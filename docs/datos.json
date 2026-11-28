@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:00:25.844941-03:00",
+ "actualizado": "2026-11-28T19:00:26.672560-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 192,
+ "total_region": 188,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,100 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Inserciones publicitarias en medios"
-   ],
-   "nueva": true,
-   "codigo": "1057062-580-COT26",
-   "nombre": "Servicio de difusión publicitaria y entrevistas en canal de televisión local de Coyhaique",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "monto": 4400000,
-   "cierre_iso": "2026-11-28T18:00:00-03:00",
-   "publicacion": "27-11 17:18",
-   "publicacion_iso": "2026-11-27T17:18:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101902",
-     "Avisos en televisión",
-     1,
-     "Emisión de un spot de difusión de admisión (de 30 a 45 segundos, provisto por la Universidad) con al menos 3 repeticiones diarias, vigente hasta el 30 de enero. El medio debe ser un canal de televisión local de Coyhaique con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD).Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes que acrediten su cumplimiento, los cuales serán requisito indispen"
-    ],
-    [
-     "82101902",
-     "Avisos en televisión",
-     6,
-     "6 entrevistas con entrevistador/a propio del canal. El medio debe ser un canal de televisión local de Coyhaique con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD)Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes que acrediten su cumplimiento, los cuales serán requisito indispensable para gestionar el pago"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-580-COT26",
-   "sin_detalle": false,
-   "descripcion": "Serv de difusión publicitaria y entrevistas en canal de tv local de Coyhaique, según se detalla en el presente cotizador, el proveedor deberá detallar lo ofertado, indicando el canal de televisión local de Coyahqiue con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD). La vigencia del contrato será hasta el 30 de enero de 2027.Las entrevistas se deben cargar en el canal de youtube del medio, el que debe contar con al menos 10 mil suscripto",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "1403-527-COT26",
-   "nombre": "COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES ",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 712328,
-   "cierre_iso": "2026-11-28T18:45:00-03:00",
-   "publicacion": "26-11 17:14",
-   "publicacion_iso": "2026-11-26T17:14:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "30103313",
-     "Molduras no metálicas",
-     7,
-     "MOLDURA PINO GP 13X68X3 RD"
-    ],
-    [
-     "30141503",
-     "Aislamiento de espuma",
-     3,
-     "ESPUMA NIVE 3 EN1 REND 10 M2 3MM"
-    ],
-    [
-     "30161710",
-     "Suelos laminados",
-     16,
-     "PISO LAMINADO 8MM NEW 2.130M2"
-    ],
-    [
-     "31211501",
-     "Pinturas al esmalte",
-     1,
-     "ESMALTE AGUA SEALC BL SAT 4GL"
-    ],
-    [
-     "32111503",
-     "Diodos emisores de luz (LED)",
-     5,
-     "PANEL LED DUAL 30X60 1800LM"
-    ],
-    [
-     "39101601",
-     "ampolletas halógenas",
-     3,
-     "LAMPARA EMERGENCIA 2 FOCOS 1600LM"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-527-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -134,6 +40,41 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-635-COT26",
    "sin_detalle": false,
    "descripcion": "Servicio de caracterización y animación de personaje navideño (Viejo Pascuero) con vestimenta completa en óptimo estado, para entrega de regalos y caramelos en Juntas de Vecinos de la comuna, coordinado por el Departamento de Organizaciones Comunitarias (OOCC).",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Inserciones publicitarias en medios"
+   ],
+   "nueva": false,
+   "codigo": "1057062-580-COT26",
+   "nombre": "Servicio de difusión publicitaria y entrevistas en canal de televisión local de Coyhaique",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 4400000,
+   "cierre_iso": "2026-11-29T18:41:00-03:00",
+   "publicacion": "27-11 17:18",
+   "publicacion_iso": "2026-11-27T17:18:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101902",
+     "Avisos en televisión",
+     1,
+     "Emisión de un spot de difusión de admisión (de 30 a 45 segundos, provisto por la Universidad) con al menos 3 repeticiones diarias, vigente hasta el 30 de enero. El medio debe ser un canal de televisión local de Coyhaique con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD).Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes que acrediten su cumplimiento, los cuales serán requisito indispen"
+    ],
+    [
+     "82101902",
+     "Avisos en televisión",
+     6,
+     "6 entrevistas con entrevistador/a propio del canal. El medio debe ser un canal de televisión local de Coyhaique con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD)Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes que acrediten su cumplimiento, los cuales serán requisito indispensable para gestionar el pago"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-580-COT26",
+   "sin_detalle": false,
+   "descripcion": "Serv de difusión publicitaria y entrevistas en canal de tv local de Coyhaique, según se detalla en el presente cotizador, el proveedor deberá detallar lo ofertado, indicando el canal de televisión local de Coyahqiue con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD). La vigencia del contrato será hasta el 30 de enero de 2027.Las entrevistas se deben cargar en el canal de youtube del medio, el que debe contar con al menos 10 mil suscripto",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -414,6 +355,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-527-COT26",
+   "nombre": "COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES ",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 712328,
+   "cierre_iso": "2026-11-28T18:45:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-527-COT26",
+   "primera_vista_iso": "2026-11-26T18:00:27-03:00",
+   "removida_iso": "2026-11-28T19:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-565-COT26",
    "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
