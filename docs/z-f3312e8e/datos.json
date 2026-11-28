@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T17:00:22.891376-03:00",
+ "actualizado": "2026-11-28T18:00:25.844941-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 198,
+ "total_region": 192,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -610,7 +610,7 @@
    "motivos": [
     "Servicios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1494998-32-COT26",
    "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.",
    "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
@@ -668,7 +668,7 @@
    "motivos": [
     "eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "868-122-COT26",
    "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.",
    "organismo": "GOBIERNO REGIONAL DE AYSEN",

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T17:00:22.891376-03:00",
+ "actualizado": "2026-11-28T18:00:25.844941-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 198,
+ "total_region": 192,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,94 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión",
-    "publicidad"
-   ],
-   "nueva": true,
-   "codigo": "1057062-579-COT26",
-   "nombre": "Servicio de Difusión de Magíster en Cambio Climático en diario de circulación nacional según fisabs 2621_URY 21991",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "monto": 2677500,
-   "cierre_iso": "2026-11-28T17:00:00-03:00",
-   "publicacion": "27-11 16:24",
-   "publicacion_iso": "2026-11-27T16:24:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101504",
-     "Publicidad en periódicos",
-     1,
-     "Servicio de Difusión de Magíster en Cambio Climático en diario de circulación en Región Metropolitana y al menos una más, por 7 días corridos desde emitida la OC. El medio propuesto debe acreditar una circulación física y tráfico digital que garantice la llegada masiva al segmento objetivo, concentrado en la Región Metropolitana y al menos otra región, según especificaciones técnicas adjuntas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-579-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere el servicio de Difusión de Magíster en Cambio Climático en diario de circulación nacional según especificaciones técnicas adjuntas. Compra sujeta a posibles multas por incumplimientos.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "2495-731-COT26",
-   "nombre": "PRODUCCION CARROS LOCOS",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
-   "monto": 3479800,
-   "cierre_iso": "2026-11-28T17:00:00-03:00",
-   "publicacion": "27-11 15:39",
-   "publicacion_iso": "2026-11-27T15:39:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "PRODUCCION INTEGRAL DE CARROS LOCOS SEGUN TDR ADJUNTAS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-731-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE CONTRATAR SERVICIO DE PRODUCCION INTEGRAL PARA CARRERA DE CARROS LOCOS A REALIZARSE EN EL MES DE ENERO, SE PREVILEGIARA PROVEEDOR DE LA COMUNA DE COYHAIQUE CON DISPONIBILIDAD INMEDIATA Y DISPOSICION A MODIFICACIONES, ADJUNTAR COTIZACION SEGUN LO SOLICITADO EN TDR Y CONTAR CON PERSONALIDAD JURIDICA",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "1057062-565-COT26",
-   "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "monto": 1050000,
-   "cierre_iso": "2026-11-28T17:39:00-03:00",
-   "publicacion": "22-11 16:14",
-   "publicacion_iso": "2026-11-22T16:14:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "80141612",
-     "Campañas publicitarias o de marketing",
-     1,
-     "Servicio de difusión con vigencia hasta el 30 de enero que incluye: 2 publicaciones semanales en sitio web y redes sociales; al menos 1 reel semanal; historias semanales sin límite predeterminado; 1 banner web permanente (formato vertical y/o pop-up); 1 entrevista mensual en estudio o terreno; y apoyo en redacción, adaptación gráfica y difusión. El medio digital debe contar con sitio web y acreditar al menos 160 mil seguidores en Facebook y 50 mil seguidores en Instagram."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-565-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de difusión con vigencia hasta el 30 de enero 2027, según se detalla en el presente cotizador, Proveedor debe adjuntar lo ofertado, e indicar el Medio digital Regional de Aysén, enfocado 100% a información regional, que incluya sitio web, Instagram y Facebook, debe indicar el sitio web, el cual debe contener noticias y espacio publicitario. Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -289,7 +201,7 @@
    "motivos": [
     "radio"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4066-573-COT26",
    "nombre": "SERVICIO DE TRANSPORTE TALLER DE BOCHAS  \t",
    "organismo": "I MUNICIPALIDAD RIO IBANEZ",
@@ -502,6 +414,61 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1057062-565-COT26",
+   "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 1050000,
+   "cierre_iso": "2026-11-28T17:39:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-565-COT26",
+   "primera_vista_iso": "2026-11-22T17:00:25-03:00",
+   "removida_iso": "2026-11-28T18:00:25-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "2495-731-COT26",
+   "nombre": "PRODUCCION CARROS LOCOS",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 3479800,
+   "cierre_iso": "2026-11-28T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-731-COT26",
+   "primera_vista_iso": "2026-11-27T16:08:41-03:00",
+   "removida_iso": "2026-11-28T18:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1057062-579-COT26",
+   "nombre": "Servicio de Difusión de Magíster en Cambio Climático en diario de circulación nacional según fisabs 2621_URY 21991",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 2677500,
+   "cierre_iso": "2026-11-28T17:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión",
+    "publicidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-579-COT26",
+   "primera_vista_iso": "2026-11-27T17:00:26-03:00",
+   "removida_iso": "2026-11-28T18:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1107283-201-COT26",
    "nombre": "ADQUISICIÓN DE INSUMOS DE OFICINA, INSUMOS DE HIGIENE Y LABORATORIO,",
@@ -1661,24 +1628,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-561-COT26",
    "primera_vista_iso": "2026-11-20T17:00:37-03:00",
    "removida_iso": "2026-11-22T18:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2713-1451-COT26",
-   "nombre": "Habilitación y optimización de espacios públicos para la vida saludable: baños de naturaleza - Folio 1537 - DIDECO",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "monto": 1900000,
-   "cierre_iso": "2026-11-21T17:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1451-COT26",
-   "primera_vista_iso": "2026-11-20T18:00:24-03:00",
-   "removida_iso": "2026-11-21T18:00:23-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
