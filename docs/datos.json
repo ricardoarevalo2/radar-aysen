@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-29T16:00:24.519441-03:00",
+ "actualizado": "2026-11-29T17:00:25.858633-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 168,
+ "total_region": 166,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1195-635-COT26",
-   "nombre": "Contratación de servicio de caracterización de personaje navideño (Viejo Pascuero)",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "Ilustre Municipalidad de Coyhaique",
-   "monto": 1500000,
-   "cierre_iso": "2026-11-29T16:00:00-03:00",
-   "publicacion": "26-11 16:53",
-   "publicacion_iso": "2026-11-26T16:53:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Servicio de caracterización y animación de personaje navideño (Viejo Pascuero) con vestimenta completa en óptimo estado, para entrega de regalos y caramelos en Juntas de Vecinos de la comuna, coordinado por el Departamento de Organizaciones Comunitarias (OOCC)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-635-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de caracterización y animación de personaje navideño (Viejo Pascuero) con vestimenta completa en óptimo estado, para entrega de regalos y caramelos en Juntas de Vecinos de la comuna, coordinado por el Departamento de Organizaciones Comunitarias (OOCC).",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -355,6 +326,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1195-635-COT26",
+   "nombre": "Contratación de servicio de caracterización de personaje navideño (Viejo Pascuero)",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 1500000,
+   "cierre_iso": "2026-11-29T16:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-635-COT26",
+   "primera_vista_iso": "2026-11-26T17:00:26-03:00",
+   "removida_iso": "2026-11-29T17:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-527-COT26",
    "nombre": "COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES ",
