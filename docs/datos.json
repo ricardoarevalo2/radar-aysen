@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-29T18:00:25.268842-03:00",
+ "actualizado": "2026-11-29T19:00:33.388782-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 164,
+ "total_region": 163,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,41 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Inserciones publicitarias en medios"
-   ],
-   "nueva": false,
-   "codigo": "1057062-580-COT26",
-   "nombre": "Servicio de difusión publicitaria y entrevistas en canal de televisión local de Coyhaique",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "monto": 4400000,
-   "cierre_iso": "2026-11-29T18:41:00-03:00",
-   "publicacion": "27-11 17:18",
-   "publicacion_iso": "2026-11-27T17:18:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101902",
-     "Avisos en televisión",
-     1,
-     "Emisión de un spot de difusión de admisión (de 30 a 45 segundos, provisto por la Universidad) con al menos 3 repeticiones diarias, vigente hasta el 30 de enero. El medio debe ser un canal de televisión local de Coyhaique con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD).Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes que acrediten su cumplimiento, los cuales serán requisito indispen"
-    ],
-    [
-     "82101902",
-     "Avisos en televisión",
-     6,
-     "6 entrevistas con entrevistador/a propio del canal. El medio debe ser un canal de televisión local de Coyhaique con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD)Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes que acrediten su cumplimiento, los cuales serán requisito indispensable para gestionar el pago"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-580-COT26",
-   "sin_detalle": false,
-   "descripcion": "Serv de difusión publicitaria y entrevistas en canal de tv local de Coyhaique, según se detalla en el presente cotizador, el proveedor deberá detallar lo ofertado, indicando el canal de televisión local de Coyahqiue con señal abierta, señal digital en cableoperador local (ej. VTR) y alcance interregional (ej. TelSur - GTD). La vigencia del contrato será hasta el 30 de enero de 2027.Las entrevistas se deben cargar en el canal de youtube del medio, el que debe contar con al menos 10 mil suscripto",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -326,6 +291,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1057062-580-COT26",
+   "nombre": "Servicio de difusión publicitaria y entrevistas en canal de televisión local de Coyhaique",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 4400000,
+   "cierre_iso": "2026-11-29T18:41:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Inserciones publicitarias en medios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-580-COT26",
+   "primera_vista_iso": "2026-11-27T18:00:34-03:00",
+   "removida_iso": "2026-11-29T19:00:33-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1195-635-COT26",
    "nombre": "Contratación de servicio de caracterización de personaje navideño (Viejo Pascuero)",
@@ -1540,24 +1523,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1521-95-COT26",
    "primera_vista_iso": "2026-11-20T16:00:41-03:00",
    "removida_iso": "2026-11-23T10:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2713-1452-COT26",
-   "nombre": "Servicio de producción y desarrollo de la actividad “One Song \" Folio 1517",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "monto": 400000,
-   "cierre_iso": "2026-11-22T18:18:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1452-COT26",
-   "primera_vista_iso": "2026-11-20T19:00:27-03:00",
-   "removida_iso": "2026-11-22T19:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
