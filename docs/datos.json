@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-30T10:00:39.598852-03:00",
+ "actualizado": "2026-11-30T11:00:27.659756-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 141,
+ "total_region": 134,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,65 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1049-COT26",
-   "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 400000,
-   "cierre_iso": "2026-11-30T10:00:00-03:00",
-   "publicacion": "27-11 09:12",
-   "publicacion_iso": "2026-11-27T09:12:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101507",
-     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
-     6,
-     "Kit de Poste Separador de fila pilar de acero con cinta retráctil azul para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo al requerimiento adjunto a la presente compra"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1049-COT26",
-   "sin_detalle": false,
-   "descripcion": "La adquisición de recursos tiene como finalidad fortalecer los procesos de enseñanza y aprendizaje mediante experiencias prácticas, innovadoras y contextualizadas. Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "4066-573-COT26",
-   "nombre": "SERVICIO DE TRANSPORTE TALLER DE BOCHAS  \t",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 255000,
-   "cierre_iso": "2026-11-30T11:00:00-03:00",
-   "publicacion": "27-11 16:25",
-   "publicacion_iso": "2026-11-27T16:25:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "78111804",
-     "Servicios de taxi",
-     1,
-     "Se requiere contratar el servicio de transporte para 10 a 15 personas aproximadamente, usuarios beneficiarios participantes de la actividad Taller de Bochas en Puerto Ingeniero Ibáñez, para realizar traslados dentro del radio urbano"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-573-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere un servicio de transporte para la correcta ejecución del taller de bochas realizado en en el gimnasio IND de la localidad de Río Ibañez.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -164,6 +105,35 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "radio"
+   ],
+   "nueva": false,
+   "codigo": "4066-573-COT26",
+   "nombre": "SERVICIO DE TRANSPORTE TALLER DE BOCHAS  \t",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO",
+   "monto": 255000,
+   "cierre_iso": "2026-11-30T14:00:00-03:00",
+   "publicacion": "27-11 16:25",
+   "publicacion_iso": "2026-11-27T16:25:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "78111804",
+     "Servicios de taxi",
+     1,
+     "Se requiere contratar el servicio de transporte para 10 a 15 personas aproximadamente, usuarios beneficiarios participantes de la actividad Taller de Bochas en Puerto Ingeniero Ibáñez, para realizar traslados dentro del radio urbano"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-573-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere un servicio de transporte para la correcta ejecución del taller de bochas realizado en en el gimnasio IND de la localidad de Río Ibañez.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "registro fotográfico"
    ],
    "nueva": false,
@@ -216,6 +186,95 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1058-COT26",
    "sin_detalle": false,
    "descripcion": "Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación estudiantil, además de apoyar la difusión de las actividades institucionales y el mejoramiento de los espacios educativos.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1403-534-COT26",
+   "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 712328,
+   "cierre_iso": "2026-12-01T11:30:00-03:00",
+   "publicacion": "30-11 10:47",
+   "publicacion_iso": "2026-11-30T10:47:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "30103313",
+     "Molduras no metálicas",
+     7,
+     "MOLDURA PINO GP 13X68X3 RD"
+    ],
+    [
+     "30141503",
+     "Aislamiento de espuma",
+     3,
+     "ESPUMA NIVE 3 EN1 REND 10 M2 3MM"
+    ],
+    [
+     "30161710",
+     "Suelos laminados",
+     16,
+     "PISO LAMINADO 8MM NEW 2.130M2"
+    ],
+    [
+     "31211501",
+     "Pinturas al esmalte",
+     1,
+     "ESMALTE AGUA SEALC BL SAT 4GL"
+    ],
+    [
+     "32111503",
+     "Diodos emisores de luz (LED)",
+     5,
+     "PANEL LED DUAL 30X60 1800LM"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     3,
+     "LAMPARA EMERGENCIA 2 FOCOS 1600LM"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "marketing",
+    "publicidad"
+   ],
+   "nueva": true,
+   "codigo": "2713-1486-COT26",
+   "nombre": "Comunicaciones Sol.1513 .",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "monto": 600000,
+   "cierre_iso": "2026-12-01T12:00:00-03:00",
+   "publicacion": "30-11 10:12",
+   "publicacion_iso": "2026-11-30T10:12:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "60105409",
+     "Materiales educativos de publicidad y marketing de marca",
+     6,
+     "LETRERO TELA PVC Blackout segun especificaciones tecnicas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1486-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de Letreo tela pvc Blackout según detalle, las ofertas deberán: incluir la totalidad de los productos solicitados, ajustarse al presupuesto disponible , el oferente asumirá COSTO DE TRANSPORTE, hasta Aysén(no desglosarlo como ítem aparte), debe incluir ficha técnica e indicar plazo de entrega se contará desde el dia habíl subsiguiente al envio o/c. Ofertas que no cumplan con lo anterior serán rechazadas.Oferta debe presentar cotizacion con la especificaciones solicitadas.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -291,6 +350,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1049-COT26",
+   "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 400000,
+   "cierre_iso": "2026-11-30T10:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1049-COT26",
+   "primera_vista_iso": "2026-11-27T10:00:28-03:00",
+   "removida_iso": "2026-11-30T11:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1343644-118-COT26",
    "nombre": "SERVICIO DE PRODUCCIÓN PARA CIERRE EVENTO DEPORTIVO R.L.G. ",
@@ -1450,24 +1528,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-598-COT26",
    "primera_vista_iso": "2026-11-20T19:00:27-03:00",
    "removida_iso": "2026-11-23T14:00:23-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4609-324-COT26",
-   "nombre": "TALLERES ELABORACION FERMENTADO Y ENCURTIDO.",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "monto": 4000000,
-   "cierre_iso": "2026-11-23T11:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-324-COT26",
-   "primera_vista_iso": "2026-11-19T16:00:25-03:00",
-   "removida_iso": "2026-11-23T12:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
