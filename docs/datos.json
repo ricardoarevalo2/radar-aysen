@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:00:30.252295-03:00",
+ "actualizado": "2026-11-30T13:00:26.886418-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 151,
@@ -15,94 +15,6 @@
  },
  "filas": [
   {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4609-336-COT26",
-   "nombre": "SERVICIO DE PRODUCCION EVENTO",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 7200000,
-   "cierre_iso": "2026-11-30T12:00:00-03:00",
-   "publicacion": "27-11 15:57",
-   "publicacion_iso": "2026-11-27T15:57:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "SERVICIO DE PRODUCCION TECNICA Y ARTISTICA FERIA PRODUCTIVA LOCAL CHILE CHICO 2026. (Detalle en TDR adjunto)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-336-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION SERVICIO DE PRODUCCION EVENTO",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales",
-    "transmisión en vivo"
-   ],
-   "nueva": false,
-   "codigo": "868-120-COT26",
-   "nombre": "SERVICIO DE OPERACIÓN TECNICA PARA LA TRANSMISIÓN EN VIVO DE LAS SESIONES PLENARIAS Y TRABAJO DE COMISIONES DEL CONSEJO REGIONAL DE AYSÉN ",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 3712800,
-   "cierre_iso": "2026-11-30T12:00:00-03:00",
-   "publicacion": "27-11 13:18",
-   "publicacion_iso": "2026-11-27T13:18:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80111715",
-     "Profesionales",
-     1,
-     "Según Cotización Adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-120-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén requiere contar con el servicio de operación técnica de los equipos audiovisuales institucionales para transmitir en vivo las sesiones públicas tanto ordinarias como extraordinarias y el trabajo de comisiones del Consejo Regional de Aysén, por su canal institucional de You Tube. La transmisión y publicación facilitan el acceso de la ciudadanía a las deliberaciones del Consejo Regional, conforme al principio de transparencia en la función pública.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios de televisión"
-   ],
-   "nueva": false,
-   "codigo": "1426103-33-COT26",
-   "nombre": "Servicio de Televisión por cable o IP para los centros IP-IRC y LAE IP Coyhaique ",
-   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
-   "unidad": "DIRECCIÓN REGIONAL DE AYSÉN",
-   "monto": 5000000,
-   "cierre_iso": "2026-11-30T12:00:00-03:00",
-   "publicacion": "23-11 17:16",
-   "publicacion_iso": "2026-11-23T17:16:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "83111801",
-     "Servicios de televisión por cable",
-     12,
-     "Servicio mensual de televisión por cable o IP, según ETA adjuntos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-33-COT26",
-   "sin_detalle": false,
-   "descripcion": "Este servicio es para poder contar con contenido informativo, educativo y recreativo par los jóvenes \nque se encuentra en los centros.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "POSIBLE",
    "motivos": [
     "radio"
@@ -113,7 +25,7 @@
    "organismo": "I MUNICIPALIDAD RIO IBANEZ",
    "unidad": "DIDECO",
    "monto": 255000,
-   "cierre_iso": "2026-11-30T14:00:00-03:00",
+   "cierre_iso": "2026-11-30T15:00:00-03:00",
    "publicacion": "27-11 16:25",
    "publicacion_iso": "2026-11-27T16:25:00-03:00",
    "ofertas": 0,
@@ -373,6 +285,35 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "2494-328-COT26",
+   "nombre": "Servicio Circense para un espectáculo a los vecinos y vecinas del Barrio Villa General Bernales - Programa Recuperación de Barrios / MINVU",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "monto": 450000,
+   "cierre_iso": "2026-12-02T11:00:00-03:00",
+   "publicacion": "30-11 12:03",
+   "publicacion_iso": "2026-11-30T12:03:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Espectáculo de circo de aproximadamente 40 minutos que contemple malabares, monociclos, hula hula, equilibrios y actividades participativas con el público. El servicio debe contemplar una instancia artística participativa con el público para que los asistentes puedan interactuar con los elementos del circo. LOS DETALLES Y ESPECIFICACIONES DEL SERVICIO SE ENCUENTRAN EN EL DOCUMENTO ADJUNTO(LAS BASES)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-328-COT26",
+   "sin_detalle": false,
+   "descripcion": "El servicio debe integrar espectáculo de circo de aproximadamente 40 minutos que contemple malabares, monociclos, hula hula, equilibrios y actividades participativas con el público. El servicio debe contemplar una instancia artística participativa con el público para que los asistentes puedan interactuar con los elementos del circo. LOS DETALLES SE ENCUENTRAN EN LAS BASES ADJUNTA.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "difusión"
@@ -412,9 +353,75 @@
    "descripcion": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental. según solicitud adjunta.",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios de televisión"
+   ],
+   "nueva": false,
+   "codigo": "1426103-33-COT26",
+   "nombre": "Servicio de Televisión por cable o IP para los centros IP-IRC y LAE IP Coyhaique ",
+   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+   "unidad": "DIRECCIÓN REGIONAL DE AYSÉN",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-07T06:43:00-03:00",
+   "publicacion": "23-11 17:16",
+   "publicacion_iso": "2026-11-23T17:16:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "83111801",
+     "Servicios de televisión por cable",
+     12,
+     "Servicio mensual de televisión por cable o IP, según ETA adjuntos."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-33-COT26",
+   "sin_detalle": false,
+   "descripcion": "Este servicio es para poder contar con contenido informativo, educativo y recreativo par los jóvenes \nque se encuentra en los centros.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "868-120-COT26",
+   "nombre": "SERVICIO DE OPERACIÓN TECNICA PARA LA TRANSMISIÓN EN VIVO DE LAS SESIONES PLENARIAS Y TRABAJO DE COMISIONES DEL CONSEJO REGIONAL DE AYSÉN ",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 3712800,
+   "cierre_iso": "2026-11-30T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales",
+    "transmisión en vivo"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-120-COT26",
+   "primera_vista_iso": "2026-11-27T14:00:26-03:00",
+   "removida_iso": "2026-11-30T13:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "4609-336-COT26",
+   "nombre": "SERVICIO DE PRODUCCION EVENTO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 7200000,
+   "cierre_iso": "2026-11-30T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-336-COT26",
+   "primera_vista_iso": "2026-11-27T16:08:41-03:00",
+   "removida_iso": "2026-11-30T13:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1049-COT26",
    "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
@@ -1575,24 +1582,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1442-COT26",
    "primera_vista_iso": "2026-11-19T18:00:24-03:00",
    "removida_iso": "2026-11-24T09:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1195-598-COT26",
-   "nombre": "EJECUCIÓN DEL FESTIVAL DE LA MORILLA 2026",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 7000000,
-   "cierre_iso": "2026-11-23T13:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-598-COT26",
-   "primera_vista_iso": "2026-11-20T19:00:27-03:00",
-   "removida_iso": "2026-11-23T14:00:23-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
