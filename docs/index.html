@@ -1,55 +1,51 @@
 <!doctype html>
 <!--
   PLANTILLA DEL REPORTE — Radar de Oportunidades de Negocio (Compra Ágil + Licitaciones Públicas)
-  Diseño Dark Tech compacto optimizado para triaje diario rápido con panel lateral (Drawer).
+  Diseño pizarra oscuro minimalista, limpio y rápido de escanear con Drawer de lectura rápida.
 -->
 <html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#0B0F17">
+  <meta name="theme-color" content="#0F141D">
   <title>Radar de Oportunidades</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0B0F17;
-      --surface: #111722;
-      --surface-hover: #161F2E;
-      --surface-subtle: #1A2333;
-      --border: #222D40;
-      --border-strong: #32425C;
+      /* Paleta pizarra oscura descansada */
+      --bg: #0F141D;
+      --surface: #161D2A;
+      --surface-hover: #1C2536;
+      --surface-subtle: #121824;
+      --surface-pill: #1E2738;
+      --border: rgba(148, 163, 184, 0.13);
+      --border-strong: rgba(148, 163, 184, 0.24);
 
-      --text-solid: #FFFFFF;
-      --text-main: #E2E8F0;
+      /* Jerarquía tipográfica serena */
+      --text-solid: #F8FAFC;
+      --text-main: #CBD5E1;
       --text-secondary: #94A3B8;
       --text-muted: #64748B;
 
+      /* Color reservado solo para señales reales */
       --accent-blue: #38BDF8;
       --accent-blue-soft: rgba(56, 189, 248, 0.12);
-      --accent-blue-border: rgba(56, 189, 248, 0.35);
-
-      --emerald: #34D399;
-      --emerald-soft: rgba(52, 211, 153, 0.12);
-      --emerald-border: rgba(52, 211, 153, 0.32);
+      --accent-blue-border: rgba(56, 189, 248, 0.32);
 
       --amber: #FBBF24;
-      --amber-soft: rgba(251, 191, 36, 0.13);
-      --amber-border: rgba(251, 191, 36, 0.36);
+      --amber-soft: rgba(251, 191, 36, 0.12);
+      --amber-border: rgba(251, 191, 36, 0.34);
 
       --rose: #FB7185;
-      --rose-soft: rgba(251, 113, 133, 0.14);
-      --rose-border: rgba(251, 113, 133, 0.38);
+      --rose-soft: rgba(251, 113, 133, 0.13);
+      --rose-border: rgba(251, 113, 133, 0.34);
 
-      --purple: #C084FC;
-      --purple-soft: rgba(192, 132, 252, 0.12);
-      --purple-border: rgba(192, 132, 252, 0.32);
-
-      --orange: #FB923C;
-      --orange-soft: rgba(251, 146, 60, 0.13);
-      --orange-border: rgba(251, 146, 60, 0.35);
+      --emerald: #34D399;
+      --emerald-soft: rgba(52, 211, 153, 0.11);
+      --emerald-border: rgba(52, 211, 153, 0.28);
 
       --radius: 12px;
       --radius-sm: 8px;
@@ -63,220 +59,217 @@
       color: var(--text-main);
       font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 13.5px;
-      line-height: 1.45;
+      line-height: 1.48;
       padding-bottom: 72px;
       -webkit-font-smoothing: antialiased;
     }
     body.drawer-open { overflow: hidden; }
     .mono { font-family: "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
 
-    /* ── Barra Superior ── */
+    /* ── Barra Superior Ultra-Limpia ── */
     .top-bar {
-      background: rgba(11, 15, 23, 0.88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      background: rgba(15, 20, 29, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 30;
-      padding: 12px 20px;
+      padding: 10px 20px;
     }
     .top-bar-inner {
-      max-width: 1160px;
+      max-width: 1120px;
       margin: 0 auto;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
     }
     .brand-meta {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       min-width: 0;
+      flex-wrap: wrap;
     }
     .brand-mark {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, #38BDF8 0%, #2563EB 100%);
-      color: #0B0F17;
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: var(--surface-pill);
+      border: 1px solid var(--border-strong);
+      color: var(--accent-blue);
       display: flex;
       align-items: center;
       justify-content: center;
       flex: none;
-      box-shadow: 0 0 18px rgba(56, 189, 248, 0.32);
-    }
-    .brand-copy { min-width: 0; }
-    .brand-line {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
     }
     .brand-title {
-      font-size: 15.5px;
+      font-size: 14.5px;
       font-weight: 800;
       color: var(--text-solid);
       letter-spacing: -0.02em;
     }
-    .company-pill {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 9999px;
-      background: var(--accent-blue-soft);
-      border: 1px solid var(--accent-blue-border);
-      color: var(--accent-blue);
+    .brand-sep { color: var(--text-muted); font-size: 12px; }
+    .brand-company {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
     }
-    .brand-sub {
-      font-size: 11.5px;
-      color: var(--text-secondary);
-      margin-top: 1px;
+    .brand-region {
+      font-size: 12px;
+      color: var(--text-muted);
     }
     .status-indicator {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       font-size: 11.5px;
-      color: var(--text-secondary);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 5px 12px;
-      border-radius: 9999px;
+      color: var(--text-muted);
       white-space: nowrap;
     }
+    .status-indicator b { color: var(--text-secondary); font-weight: 600; }
     .live-dot {
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--emerald);
-      box-shadow: 0 0 8px var(--emerald);
       flex: none;
     }
-    .live-dot.old { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+    .live-dot.old { background: var(--amber); }
 
-    /* ── Contenedor Principal ── */
+    /* ── Contenedor Central ── */
     .app-container {
-      max-width: 1160px;
-      margin: 20px auto 0;
+      max-width: 1120px;
+      margin: 14px auto 0;
       padding: 0 20px;
     }
 
-    /* ── Aviso API caída ── */
     .alert-banner {
       display: flex;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin: 0 0 16px;
-      padding: 10px 14px;
-      border-radius: var(--radius);
+      margin: 0 0 12px;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
       border: 1px solid var(--amber-border);
       background: var(--amber-soft);
       color: var(--text-main);
       font-size: 12.5px;
     }
-    .alert-banner .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); flex: none; }
+    .alert-banner .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); flex: none; }
 
-    /* ── Tarjetas de Triaje Clicables ── */
-    .triage-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-    .triage-card {
-      appearance: none;
-      text-align: left;
-      font: inherit;
+    /* ── Cabecera Unificada de Filtros (1 solo bloque compacto) ── */
+    .control-dock {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 13px 15px;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      transition: border-color 0.15s, background 0.15s, transform 0.12s, box-shadow 0.15s;
-      position: relative;
-      color: var(--text-main);
+      margin-bottom: 16px;
+      overflow: hidden;
     }
-    .triage-card:hover {
-      background: var(--surface-hover);
-      border-color: var(--border-strong);
-      transform: translateY(-1px);
-    }
-    .triage-top {
+    .dock-row {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 6px;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 8px 12px;
     }
-    .triage-label {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+    .dock-row + .dock-row {
+      border-top: 1px solid var(--border);
+      background: rgba(15, 20, 29, 0.28);
+    }
+
+    /* Píldoras principales */
+    .pill-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .nav-pill {
+      appearance: none;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
       color: var(--text-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 9999px;
+      padding: 5px 11px;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      transition: background 0.14s, color 0.14s, border-color 0.14s;
+      white-space: nowrap;
     }
-    .t-dot {
-      width: 7px;
-      height: 7px;
+    .nav-pill:hover {
+      color: var(--text-solid);
+      background: rgba(148, 163, 184, 0.08);
+    }
+    .nav-pill[aria-pressed="true"] {
+      background: var(--surface-pill);
+      color: var(--text-solid);
+      border-color: var(--border-strong);
+    }
+    .pill-n {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .nav-pill[aria-pressed="true"] .pill-n { color: var(--text-main); }
+
+    /* Señales de color sutiles solo para alertas reales */
+    .nav-pill .sig-dot {
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       flex: none;
     }
-    .triage-val {
-      font-size: 26px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-      color: var(--text-solid);
-    }
-    .triage-sub {
-      font-size: 11px;
-      color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
+    .nav-pill.p-unread .sig-dot { background: var(--accent-blue); }
+    .nav-pill.p-unread.has-n .pill-n { color: var(--accent-blue); }
+    .nav-pill.p-urgent.has-n { color: var(--rose); }
+    .nav-pill.p-urgent.has-n .pill-n { color: var(--rose); }
+    .nav-pill.p-urgent.has-n[aria-pressed="true"] { background: var(--rose-soft); border-color: var(--rose-border); }
+    .nav-pill.p-star .star-ico { color: var(--amber); }
+    .nav-pill.p-star[aria-pressed="true"] { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+    .nav-pill.p-star[aria-pressed="true"] .pill-n { color: var(--amber); }
 
-    .triage-card.t-blue .t-dot { background: var(--accent-blue); box-shadow: 0 0 7px var(--accent-blue); }
-    .triage-card.t-rose .t-dot { background: var(--rose); }
-    .triage-card.t-rose.has-items .triage-val { color: var(--rose); text-shadow: 0 0 12px rgba(251, 113, 133, 0.25); }
-    .triage-card.t-amber .t-dot { background: var(--amber); }
-    .triage-card.t-amber .triage-label { color: var(--amber); }
-    .triage-card.t-emerald .t-dot { background: var(--emerald); }
-    .triage-card.t-purple .t-dot { background: var(--purple); }
-
-    .triage-card[aria-pressed="true"] {
-      background: var(--surface-hover);
-      transform: translateY(-1px);
-    }
-    .triage-card.t-blue[aria-pressed="true"] { border-color: var(--accent-blue); box-shadow: 0 0 0 1px var(--accent-blue-soft), inset 0 2px 0 var(--accent-blue); }
-    .triage-card.t-rose[aria-pressed="true"] { border-color: var(--rose); box-shadow: 0 0 0 1px var(--rose-soft), inset 0 2px 0 var(--rose); }
-    .triage-card.t-amber[aria-pressed="true"] { border-color: var(--amber); box-shadow: 0 0 0 1px var(--amber-soft), inset 0 2px 0 var(--amber); }
-    .triage-card.t-emerald[aria-pressed="true"] { border-color: var(--emerald); box-shadow: 0 0 0 1px var(--emerald-soft), inset 0 2px 0 var(--emerald); }
-    .triage-card.t-purple[aria-pressed="true"] { border-color: var(--purple); box-shadow: 0 0 0 1px var(--purple-soft), inset 0 2px 0 var(--purple); }
-
-    /* ── Barra de Filtros Compacta ── */
-    .filter-shelf {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 8px 10px;
-      display: flex;
+    .dock-right {
+      margin-left: auto;
+      display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 6px;
       flex-wrap: wrap;
-      margin-bottom: 18px;
     }
+
+    .btn-ghost {
+      height: 27px;
+      padding: 0 10px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.14s;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn-ghost:hover { color: var(--text-solid); border-color: var(--border-strong); background: var(--surface-hover); }
+    .dest-msg { font-size: 11.5px; color: var(--emerald); font-weight: 600; }
+
+    /* Segunda línea del dock: buscador + mecanismo + orden + toggles */
     .search-field {
-      flex: 1 1 220px;
+      flex: 1 1 210px;
       position: relative;
       display: flex;
       align-items: center;
@@ -289,80 +282,70 @@
     }
     .search-field input {
       width: 100%;
-      height: 34px;
-      padding: 0 10px 0 32px;
-      background: var(--bg);
+      height: 31px;
+      padding: 0 10px 0 30px;
+      background: var(--surface-subtle);
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
+      border-radius: 7px;
+      font-family: inherit;
       font-size: 12.5px;
       color: var(--text-solid);
       outline: none;
       transition: border-color 0.15s;
     }
-    .search-field input:focus {
-      border-color: var(--accent-blue);
-      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.14);
-    }
+    .search-field input:focus { border-color: var(--border-strong); }
     .search-field input::placeholder { color: var(--text-muted); }
 
-    .segmented-tabs {
+    .segmented {
       display: inline-flex;
-      background: var(--bg);
-      padding: 3px;
+      background: var(--surface-subtle);
+      padding: 2px;
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
+      border-radius: 7px;
       gap: 2px;
     }
-    .tab-btn {
+    .seg-btn {
       border: 0;
       background: transparent;
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       color: var(--text-secondary);
-      padding: 5px 10px;
-      border-radius: 6px;
+      padding: 4px 8px;
+      border-radius: 5px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      transition: all 0.15s;
+      transition: all 0.13s;
       white-space: nowrap;
     }
-    .tab-btn:hover { color: var(--text-solid); }
-    .tab-btn[aria-pressed="true"] {
-      background: var(--surface-subtle);
+    .seg-btn:hover { color: var(--text-solid); }
+    .seg-btn[aria-pressed="true"] {
+      background: var(--surface-pill);
       color: var(--text-solid);
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
     }
-    .tab-counter {
-      font-size: 10.5px;
+    .seg-btn .seg-n {
       font-family: "JetBrains Mono", monospace;
-      padding: 1px 5px;
-      background: var(--surface);
-      border-radius: 9999px;
-      color: var(--text-secondary);
-    }
-    .tab-btn[aria-pressed="true"] .tab-counter {
-      background: var(--accent-blue);
-      color: #0B0F17;
-      font-weight: 700;
+      font-size: 10.5px;
+      color: var(--text-muted);
     }
 
     .order-select {
-      height: 34px;
-      padding: 0 28px 0 10px;
-      background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 8px center;
+      height: 31px;
+      padding: 0 26px 0 9px;
+      background: var(--surface-subtle) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 8px center;
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
+      border-radius: 7px;
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
-      color: var(--text-main);
+      color: var(--text-secondary);
       cursor: pointer;
       outline: none;
       appearance: none;
     }
+    .order-select:hover { color: var(--text-solid); border-color: var(--border-strong); }
 
     .quick-toggles {
       display: inline-flex;
@@ -374,103 +357,37 @@
     .toggle-chip {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 12px;
+      gap: 5px;
+      font-size: 11.5px;
       font-weight: 500;
-      color: var(--text-secondary);
+      color: var(--text-muted);
       cursor: pointer;
       user-select: none;
       white-space: nowrap;
     }
-    .toggle-chip input { accent-color: var(--accent-blue); width: 14px; height: 14px; margin: 0; }
+    .toggle-chip:hover { color: var(--text-secondary); }
+    .toggle-chip input { accent-color: var(--accent-blue); width: 13px; height: 13px; margin: 0; }
 
-    .view-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-      padding: 8px 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      font-size: 12px;
-      color: var(--text-secondary);
-    }
-    .view-bar b { color: var(--text-solid); }
-    .view-bar-actions { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-
-    .btn-subtle {
-      height: 28px;
-      padding: 0 10px;
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 600;
-      background: var(--bg);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.15s;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .btn-subtle:hover { color: var(--text-solid); border-color: var(--accent-blue); }
-    .dest-msg { font-size: 11.5px; color: var(--emerald); font-weight: 600; }
-
-    /* ── Insignias ── */
-    .badge-pill {
-      font-size: 10px;
-      font-weight: 700;
-      padding: 1.5px 6px;
-      border-radius: 5px;
-      white-space: nowrap;
-      line-height: 1.4;
-      letter-spacing: 0.01em;
-    }
-    .badge-pill.mec-ca { background: rgba(56, 189, 248, 0.10); color: #7DD3FC; border: 1px solid rgba(56, 189, 248, 0.28); }
-    .badge-pill.mec-lic { background: var(--orange-soft); color: #FDBA74; border: 1px solid var(--orange-border); }
-    .badge-pill.rubro { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
-    .badge-pill.pos { background: var(--purple-soft); color: var(--purple); border: 1px solid var(--purple-border); }
-    .badge-pill.new { background: var(--accent-blue); color: #0B0F17; }
-    .badge-pill.nd { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
-    .badge-pill.gracia { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
-    .badge-pill.st-activa { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
-    .badge-pill.st-eval { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
-    .badge-pill.st-adj { background: var(--accent-blue-soft); color: var(--accent-blue); border: 1px solid var(--accent-blue-border); }
-    .badge-pill.st-cerrada { background: var(--surface-subtle); color: var(--text-secondary); border: 1px solid var(--border); }
-    .badge-pill.st-cancel { background: var(--rose-soft); color: var(--rose); border: 1px solid var(--rose-border); }
-    .badge-pill.st-cot { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
-    .badge-pill.st-desc { background: var(--surface-subtle); color: var(--text-muted); border: 1px solid var(--border); }
-
-    /* ── Grupos y Lista Compacta ── */
-    .group-section { margin-bottom: 22px; }
+    /* ── Grupos y Lista Principal ── */
+    .group-section { margin-bottom: 20px; }
     .group-header {
-      font-size: 12.5px;
+      font-size: 11.5px;
       font-weight: 700;
-      color: var(--text-solid);
-      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin: 0 0 8px 2px;
       display: flex;
       align-items: center;
       gap: 8px;
     }
     .group-header::after { content: ""; flex: 1; height: 1px; background: var(--border); }
     .group-count {
-      font-size: 10.5px;
       font-family: "JetBrains Mono", monospace;
-      font-weight: 700;
-      color: var(--accent-blue);
-      background: var(--accent-blue-soft);
-      padding: 1px 7px;
-      border-radius: 9999px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
     }
-    .group-count.amber { color: var(--amber); background: var(--amber-soft); }
-    .group-count.purple { color: var(--purple); background: var(--purple-soft); }
-    .group-count.emerald { color: var(--emerald); background: var(--emerald-soft); }
 
     .items-list {
       background: var(--surface);
@@ -479,53 +396,50 @@
       overflow: hidden;
     }
 
-    /* Fila Compacta Escaneable */
+    /* ── Fila Limpia en Dos Niveles ── */
     .opp-row {
       display: grid;
-      grid-template-columns: 50px minmax(0, 1fr) auto;
-      align-items: center;
+      grid-template-columns: 44px minmax(0, 1fr) auto;
+      align-items: flex-start;
       gap: 12px;
-      padding: 10px 14px;
+      padding: 13px 16px;
       border-bottom: 1px solid var(--border);
       cursor: pointer;
       transition: background 0.12s ease;
-      position: relative;
     }
     .opp-row:last-child { border-bottom: 0; }
     .opp-row:hover { background: var(--surface-hover); }
-    .opp-row.active-in-drawer { background: rgba(56, 189, 248, 0.08); box-shadow: inset 3px 0 0 var(--accent-blue); }
-    .opp-row.unseen { background: rgba(56, 189, 248, 0.035); }
-    .opp-row.unseen:hover { background: rgba(56, 189, 248, 0.075); }
-    .opp-row.is-seen .opp-title { color: #CBD5E1; font-weight: 600; }
-    .opp-row.is-discarded { opacity: 0.45; }
+    .opp-row.active-in-drawer { background: rgba(56, 189, 248, 0.07); box-shadow: inset 2.5px 0 0 var(--accent-blue); }
+    .opp-row.is-discarded { opacity: 0.42; }
     .opp-row.is-discarded .opp-title { text-decoration: line-through; color: var(--text-muted); }
-    .opp-row.is-starred { box-shadow: inset 3px 0 0 var(--amber); }
-    .opp-row.is-starred.active-in-drawer { box-shadow: inset 3px 0 0 var(--accent-blue); }
 
+    /* Columna izquierda: punto no leída + estrella */
     .opp-left {
       display: flex;
       align-items: center;
-      gap: 8px;
-      justify-content: flex-start;
+      gap: 6px;
+      padding-top: 1px;
     }
-    .unread-dot {
+    .unread-slot {
       width: 8px;
       height: 8px;
-      border-radius: 50%;
-      background: var(--accent-blue);
-      box-shadow: 0 0 8px var(--accent-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex: none;
     }
-    .unread-dot.read {
-      background: transparent;
-      box-shadow: none;
-      border: 1px solid rgba(100, 116, 139, 0.35);
+    .unread-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+      box-shadow: 0 0 7px rgba(56, 189, 248, 0.55);
     }
 
     .star-btn {
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
       border: 1px solid transparent;
       background: transparent;
       color: var(--text-muted);
@@ -535,111 +449,172 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: all 0.12s;
+      transition: color 0.12s, background 0.12s;
       padding: 0;
       flex: none;
     }
-    .star-btn:hover { color: var(--amber); background: var(--amber-soft); border-color: var(--amber-border); }
-    .star-btn[aria-pressed="true"] { color: var(--amber); text-shadow: 0 0 8px rgba(251, 191, 36, 0.4); }
+    .star-btn:hover { color: var(--amber); background: var(--amber-soft); }
+    .star-btn[aria-pressed="true"] { color: var(--amber); }
 
-    .opp-body { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-    .opp-meta-top {
+    /* Columna central: Línea 1 (Título) + Línea 2 (Contexto y qué piden) */
+    .opp-body { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+    .opp-title {
+      font-size: 14.2px;
+      font-weight: 700;
+      color: var(--text-solid);
+      line-height: 1.38;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .opp-row.is-seen .opp-title {
+      color: #B9C4D4;
+      font-weight: 600;
+    }
+
+    .opp-line2 {
       display: flex;
-      align-items: center;
-      gap: 6px;
+      align-items: baseline;
+      gap: 7px;
       flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+    .mec-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+      flex: none;
+      align-self: center;
+    }
+    .mec-tag.ca {
+      background: rgba(148, 163, 184, 0.10);
+      color: var(--text-secondary);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+    }
+    .mec-tag.lic {
+      background: rgba(251, 191, 36, 0.08);
+      color: #D6B97B;
+      border: 1px solid rgba(251, 191, 36, 0.24);
+    }
+    .opp-org {
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 12px;
+    }
+    .opp-piden {
+      color: var(--text-secondary);
+      font-size: 12px;
+    }
+    .opp-piden strong {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .opp-motivos-subtle {
+      color: var(--text-muted);
+      font-size: 11.5px;
+    }
+    .opp-note-line {
+      font-size: 12px;
+      font-style: italic;
+      color: var(--text-secondary);
+      padding-left: 2px;
+      line-height: 1.35;
+    }
+    .opp-adj-line {
       font-size: 11.5px;
       color: var(--text-secondary);
     }
-    .opp-org {
-      color: var(--text-secondary);
-      font-weight: 600;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 340px;
-    }
-    .opp-code-mini {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 10.5px;
-      color: var(--text-muted);
-    }
-    .opp-title {
-      font-size: 13.8px;
-      font-weight: 700;
-      color: var(--text-solid);
-      line-height: 1.32;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .opp-reasons {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      flex-wrap: wrap;
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-    .reason-chip {
-      font-size: 10.5px;
-      padding: 0.5px 6px;
-      border-radius: 4px;
-      background: var(--surface-subtle);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-    }
-    .reason-chip.rubro { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald-border); }
-    .reason-chip.pos { background: var(--purple-soft); color: var(--purple); border-color: var(--purple-border); }
+    .opp-adj-line b { color: var(--text-solid); font-weight: 600; }
 
+    /* Columna derecha: Monto + Cierre (+ etapa en seguimiento / descartar) */
     .opp-right {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 14px;
       flex: none;
+      padding-top: 1px;
     }
     .opp-col-monto {
       text-align: right;
-      min-width: 104px;
+      min-width: 96px;
     }
     .opp-monto {
       font-family: "JetBrains Mono", monospace;
       font-size: 13.5px;
       font-weight: 700;
       color: var(--text-solid);
-      line-height: 1.2;
+      line-height: 1.25;
     }
-    .opp-ofertas {
+    .opp-row.is-seen .opp-monto { color: var(--text-main); }
+    .opp-submeta {
       font-size: 11px;
       color: var(--text-muted);
-      margin-top: 1px;
+      margin-top: 2px;
     }
+
     .opp-col-cierre {
       text-align: right;
-      min-width: 112px;
+      min-width: 118px;
     }
     .cierre-pill {
       display: inline-block;
       font-family: "JetBrains Mono", monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       padding: 2px 7px;
-      border-radius: 6px;
-      background: var(--surface-subtle);
+      border-radius: 5px;
+      background: var(--surface-pill);
       color: var(--text-main);
       border: 1px solid var(--border);
+      line-height: 1.35;
     }
-    .cierre-pill.urg-red { background: var(--rose-soft); color: var(--rose); border-color: var(--rose-border); }
-    .cierre-pill.urg-amber { background: var(--amber-soft); color: var(--amber); border-color: var(--amber-border); }
-    .cierre-pill.closed { color: var(--text-muted); background: var(--bg); }
-    .cierre-sub {
-      font-size: 10.5px;
+    .cierre-pill.urg-red {
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-color: var(--rose-border);
+    }
+    .cierre-pill.closed {
+      background: transparent;
       color: var(--text-muted);
-      margin-top: 2px;
+      border-color: var(--border);
     }
+    .cierre-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      white-space: nowrap;
+    }
+
+    /* Píldora cíclica compacta de etapa en ★ Seguimiento */
+    .stage-pill {
+      appearance: none;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 9999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.13s;
+      margin-top: 1px;
+    }
+    .stage-pill:hover { border-color: var(--text-secondary); color: var(--text-solid); }
+    .stage-pill.et-preparando { border-color: var(--amber-border); color: var(--amber); background: var(--amber-soft); }
+    .stage-pill.et-postulada { border-color: var(--emerald-border); color: var(--emerald); background: var(--emerald-soft); }
+    .stage-pill.et-seguimiento { border-color: var(--accent-blue-border); color: var(--accent-blue); background: var(--accent-blue-soft); }
+
     .row-dismiss {
-      width: 26px;
-      height: 26px;
+      width: 24px;
+      height: 24px;
       border-radius: 6px;
       border: 1px solid transparent;
       background: transparent;
@@ -648,104 +623,39 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      opacity: 0.45;
-      transition: all 0.12s;
+      opacity: 0;
+      transition: opacity 0.12s, color 0.12s, background 0.12s;
       padding: 0;
+      margin-top: 1px;
     }
-    .opp-row:hover .row-dismiss { opacity: 1; }
-    .row-dismiss:hover { color: var(--rose); background: var(--rose-soft); border-color: var(--rose-border); }
+    .opp-row:hover .row-dismiss,
+    .opp-row:focus-within .row-dismiss,
+    .opp-row.is-discarded .row-dismiss { opacity: 0.7; }
+    .row-dismiss:hover { opacity: 1 !important; color: var(--rose); background: var(--rose-soft); }
 
-    /* ── Bloque Personal en Destacadas (Etapa + Nota + Adjudicación) ── */
-    .track-bar {
-      grid-column: 2 / -1;
+    /* Bloque discreto para posibles plegadas en Todas */
+    .posibles-collapsed-bar {
       display: flex;
       align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-top: 6px;
-      padding-top: 8px;
-      border-top: 1px dashed rgba(50, 66, 92, 0.65);
-    }
-    .stage-select {
-      height: 28px;
-      padding: 0 24px 0 8px;
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 700;
-      border: 1px solid var(--border-strong);
-      background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 6px center;
-      color: var(--text-main);
-      cursor: pointer;
-      outline: none;
-      appearance: none;
-    }
-    .stage-select.et-revisar { border-color: var(--border-strong); color: var(--text-secondary); }
-    .stage-select.et-preparando { border-color: var(--amber-border); color: var(--amber); background-color: rgba(251, 191, 36, 0.08); }
-    .stage-select.et-postulada { border-color: var(--emerald-border); color: var(--emerald); background-color: rgba(52, 211, 153, 0.08); }
-    .stage-select.et-seguimiento { border-color: var(--accent-blue-border); color: var(--accent-blue); background-color: rgba(56, 189, 248, 0.08); }
-
-    .note-input {
-      flex: 1 1 220px;
-      height: 28px;
-      padding: 0 9px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 12px;
-      outline: none;
-      transition: border-color 0.15s;
-    }
-    .note-input:focus { border-color: var(--amber); }
-    .note-input::placeholder { color: var(--text-muted); }
-
-    .adj-inline {
-      margin-top: 4px;
-      padding: 5px 9px;
-      border-radius: 6px;
-      background: var(--accent-blue-soft);
-      border: 1px solid rgba(56, 189, 248, 0.24);
-      font-size: 11.5px;
-      color: var(--text-main);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .adj-inline b { color: var(--text-solid); }
-
-    /* ── Sección Posibles Plegable ── */
-    details.posibles-box {
-      margin-bottom: 22px;
+      justify-content: space-between;
+      padding: 10px 14px;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px dashed var(--border-strong);
       border-radius: var(--radius);
-      overflow: hidden;
-    }
-    details.posibles-box > summary {
-      cursor: pointer;
-      list-style: none;
-      padding: 11px 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12.5px;
-      font-weight: 700;
       color: var(--text-secondary);
-      user-select: none;
+      font-size: 12.5px;
+      cursor: pointer;
+      width: 100%;
+      font-family: inherit;
+      text-align: left;
+      transition: background 0.13s, color 0.13s;
+      margin-bottom: 20px;
     }
-    details.posibles-box > summary::-webkit-details-marker { display: none; }
-    details.posibles-box > summary:hover { background: var(--surface-hover); color: var(--text-solid); }
-    details.posibles-box > summary .chev { margin-left: auto; font-size: 11px; color: var(--text-muted); transition: transform 0.15s; }
-    details.posibles-box[open] > summary { border-bottom: 1px solid var(--border); color: var(--text-solid); }
-    details.posibles-box[open] > summary .chev { transform: rotate(180deg); }
-    details.posibles-box .items-list { border: 0; border-radius: 0; }
+    .posibles-collapsed-bar:hover { background: var(--surface-hover); color: var(--text-solid); }
 
     /* ── Historial de cerradas y Pendientes ── */
     details.expander-box {
-      margin-top: 22px;
+      margin-top: 20px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -754,11 +664,11 @@
     details.expander-box > summary {
       cursor: pointer;
       list-style: none;
-      padding: 11px 15px;
+      padding: 11px 16px;
       display: flex;
       align-items: center;
       gap: 8px;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--text-secondary);
     }
@@ -768,15 +678,9 @@
     details.expander-box[open] > summary { border-bottom: 1px solid var(--border); color: var(--text-solid); }
     details.expander-box[open] > summary::after { transform: rotate(180deg); }
     details.expander-box .items-list { border: 0; border-radius: 0; }
-    details.expander-box ul {
-      padding: 10px 15px;
-      list-style: none;
-      margin: 0;
-      display: grid;
-      gap: 7px;
-    }
+    details.expander-box ul { padding: 10px 16px; list-style: none; margin: 0; display: grid; gap: 7px; }
     details.expander-box li { font-size: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
-    .deal-code { font-family: "JetBrains Mono", monospace; font-weight: 700; color: var(--accent-blue); text-decoration: none; }
+    .deal-code { font-family: "JetBrains Mono", monospace; font-weight: 600; color: var(--accent-blue); text-decoration: none; }
     .deal-code:hover { text-decoration: underline; }
 
     .empty-shelf {
@@ -789,13 +693,29 @@
       font-size: 13px;
     }
 
+    /* ── Insignias usadas dentro del Drawer ── */
+    .badge-pill {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-pill);
+      color: var(--text-secondary);
+    }
+    .badge-pill.st-activa { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald-border); }
+    .badge-pill.st-adj { background: var(--accent-blue-soft); color: var(--accent-blue); border-color: var(--accent-blue-border); }
+    .badge-pill.st-eval { background: var(--amber-soft); color: var(--amber); border-color: var(--amber-border); }
+    .badge-pill.st-cancel { background: var(--rose-soft); color: var(--rose); border-color: var(--rose-border); }
+
     /* ── Panel Lateral Deslizante (Drawer) ── */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(5, 8, 14, 0.65);
-      backdrop-filter: blur(4px);
-      -webkit-backdrop-filter: blur(4px);
+      background: rgba(8, 11, 18, 0.62);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
       z-index: 60;
       opacity: 0;
       pointer-events: none;
@@ -809,9 +729,9 @@
       right: 0;
       bottom: 0;
       width: min(620px, 100vw);
-      background: #0E141F;
+      background: #131924;
       border-left: 1px solid var(--border-strong);
-      box-shadow: -18px 0 48px rgba(0, 0, 0, 0.55);
+      box-shadow: -16px 0 44px rgba(0, 0, 0, 0.45);
       z-index: 70;
       display: flex;
       flex-direction: column;
@@ -823,7 +743,7 @@
     .drawer-head {
       padding: 16px 20px 14px;
       border-bottom: 1px solid var(--border);
-      background: rgba(17, 23, 34, 0.92);
+      background: var(--surface);
       flex: none;
     }
     .drawer-head-top {
@@ -833,24 +753,14 @@
       gap: 8px;
       margin-bottom: 10px;
     }
-    .drawer-badges {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .drawer-nav {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      flex: none;
-    }
+    .drawer-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .drawer-nav { display: inline-flex; align-items: center; gap: 4px; flex: none; }
     .icon-btn {
-      width: 30px;
-      height: 30px;
+      width: 29px;
+      height: 29px;
       border-radius: 7px;
       border: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--surface-subtle);
       color: var(--text-secondary);
       cursor: pointer;
       display: inline-flex;
@@ -859,20 +769,17 @@
       font-size: 14px;
       transition: all 0.12s;
     }
-    .icon-btn:hover:not(:disabled) { color: var(--text-solid); border-color: var(--accent-blue); background: var(--surface-hover); }
+    .icon-btn:hover:not(:disabled) { color: var(--text-solid); border-color: var(--border-strong); background: var(--surface-hover); }
     .icon-btn:disabled { opacity: 0.3; cursor: default; }
 
     .drawer-title {
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 800;
       color: var(--text-solid);
-      line-height: 1.32;
+      line-height: 1.35;
       margin: 0 0 6px;
     }
-    .drawer-org {
-      font-size: 12.5px;
-      color: var(--text-secondary);
-    }
+    .drawer-org { font-size: 12.5px; color: var(--text-secondary); }
     .drawer-org b { color: var(--text-main); }
 
     .drawer-body {
@@ -899,17 +806,12 @@
       font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: var(--text-muted);
       margin-bottom: 3px;
     }
-    .dkpi-val {
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--text-solid);
-    }
+    .dkpi-val { font-size: 14.5px; font-weight: 800; color: var(--text-solid); }
     .dkpi-val.urg-red { color: var(--rose); }
-    .dkpi-val.urg-amber { color: var(--amber); }
     .dkpi-sub { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
 
     .d-section-label {
@@ -945,19 +847,56 @@
       gap: 8px;
     }
     .d-track-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .stage-select {
+      height: 30px;
+      padding: 0 26px 0 9px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 7px center;
+      color: var(--text-main);
+      cursor: pointer;
+      outline: none;
+      appearance: none;
+    }
+    .stage-select.et-preparando { border-color: var(--amber-border); color: var(--amber); }
+    .stage-select.et-postulada { border-color: var(--emerald-border); color: var(--emerald); }
+    .stage-select.et-seguimiento { border-color: var(--accent-blue-border); color: var(--accent-blue); }
+    .note-input {
+      flex: 1 1 220px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-solid);
+      font-family: inherit;
+      font-size: 12.5px;
+      outline: none;
+    }
+    .note-input:focus { border-color: var(--amber); }
+    .note-input::placeholder { color: var(--text-muted); }
 
-    /* Tabla de Ítems */
+    .adj-banner {
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-blue-soft);
+      border: 1px solid var(--accent-blue-border);
+      font-size: 12px;
+      color: var(--text-main);
+    }
+    .adj-banner b { color: var(--text-solid); }
+
+    /* Tabla de Ítems en Drawer */
     .items-table-wrap {
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       overflow-x: auto;
       background: var(--surface);
     }
-    .items-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 12.5px;
-    }
+    .items-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
     .items-table th {
       text-align: left;
       font-size: 10.5px;
@@ -965,7 +904,7 @@
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--text-muted);
-      background: var(--bg);
+      background: var(--surface-subtle);
       padding: 8px 10px;
       border-bottom: 1px solid var(--border);
       white-space: nowrap;
@@ -977,7 +916,7 @@
       color: var(--text-main);
     }
     .items-table tr:last-child td { border-bottom: 0; }
-    .items-table tr.rubro-match td { background: rgba(52, 211, 153, 0.06); }
+    .items-table tr.rubro-match td { background: rgba(52, 211, 153, 0.05); }
     .items-table .td-qty { font-family: "JetBrains Mono", monospace; font-weight: 700; color: var(--accent-blue); white-space: nowrap; }
     .items-table .td-code { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--text-secondary); white-space: nowrap; }
     .items-table tr.rubro-match .td-code { color: var(--emerald); font-weight: 700; }
@@ -987,7 +926,7 @@
     .drawer-foot {
       padding: 12px 20px;
       border-top: 1px solid var(--border);
-      background: rgba(17, 23, 34, 0.96);
+      background: var(--surface);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -995,41 +934,36 @@
       flex-wrap: wrap;
       flex: none;
     }
-    .drawer-foot-left, .drawer-foot-right {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      flex-wrap: wrap;
-    }
+    .drawer-foot-left, .drawer-foot-right { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
     .d-btn {
-      height: 34px;
-      padding: 0 12px;
+      height: 33px;
+      padding: 0 11px;
       border-radius: var(--radius-sm);
       font-family: inherit;
       font-size: 12px;
       font-weight: 700;
       border: 1px solid var(--border-strong);
-      background: var(--surface-subtle);
+      background: var(--surface-pill);
       color: var(--text-solid);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
       text-decoration: none;
-      transition: all 0.14s;
+      transition: all 0.13s;
       white-space: nowrap;
     }
-    .d-btn:hover { background: #233046; border-color: #475569; }
+    .d-btn:hover { background: var(--surface-hover); border-color: var(--text-secondary); }
     .d-btn.star-active { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
     .d-btn.seen-active { background: var(--emerald-soft); border-color: var(--emerald-border); color: var(--emerald); }
     .d-btn.disc-active { background: var(--rose-soft); border-color: var(--rose-border); color: var(--rose); }
-    .d-btn.portal-btn { background: var(--bg); border-color: var(--border-strong); color: var(--accent-blue); }
+    .d-btn.portal-btn { background: transparent; border-color: var(--border-strong); color: var(--accent-blue); }
     .d-btn.portal-btn:hover { border-color: var(--accent-blue); background: var(--accent-blue-soft); }
 
     /* ── Footer ── */
     footer {
-      margin-top: 36px;
-      padding-top: 20px;
+      margin-top: 32px;
+      padding-top: 18px;
       border-top: 1px solid var(--border);
       font-size: 12px;
       color: var(--text-muted);
@@ -1040,35 +974,31 @@
     .rubro-capsule {
       background: var(--surface);
       border: 1px solid var(--border);
-      padding: 2.5px 8px;
-      border-radius: 6px;
-      color: var(--text-secondary);
-      font-size: 11.5px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      color: var(--text-muted);
+      font-size: 11px;
     }
-    .rubro-capsule .k { font-family: "JetBrains Mono", monospace; margin-right: 4px; font-weight: 600; color: var(--accent-blue); }
+    .rubro-capsule .k { font-family: "JetBrains Mono", monospace; margin-right: 4px; color: var(--text-secondary); }
 
     /* ── Adaptabilidad ── */
-    @media (max-width: 960px) {
-      .triage-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .opp-org { max-width: 220px; }
-    }
-    @media (max-width: 720px) {
-      .triage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 760px) {
       .opp-row {
-        grid-template-columns: 44px minmax(0, 1fr);
+        grid-template-columns: 40px minmax(0, 1fr);
         gap: 8px 10px;
-        align-items: start;
+        padding: 12px 12px;
       }
-      .opp-title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
       .opp-right {
         grid-column: 2 / -1;
         justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
         padding-top: 4px;
-        gap: 10px;
       }
       .opp-col-monto, .opp-col-cierre { text-align: left; min-width: 0; }
-      .track-bar { grid-column: 1 / -1; }
-      .quick-toggles { margin-left: 0; }
+      .row-dismiss { opacity: 0.65; }
+      .quick-toggles, .dock-right { margin-left: 0; }
       .drawer-kpis { grid-template-columns: 1fr; }
     }
   </style>
@@ -1079,19 +1009,16 @@
   <div class="top-bar-inner">
     <div class="brand-meta">
       <div class="brand-mark" aria-hidden="true">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.4" y2="5.6"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.4" y2="5.6"/></svg>
       </div>
-      <div class="brand-copy">
-        <div class="brand-line">
-          <span class="brand-title">Radar de Oportunidades</span>
-          <span class="company-pill" id="empresa" hidden></span>
-        </div>
-        <div class="brand-sub">Compra Ágil y Licitaciones · <span id="region">Región de Aysén</span></div>
-      </div>
+      <span class="brand-title">Radar de Oportunidades</span>
+      <span class="brand-sep" id="emp-sep" hidden>·</span>
+      <span class="brand-company" id="empresa" hidden></span>
+      <span class="brand-region">· Compra Ágil y Licitaciones · <span id="region">Región de Aysén</span></span>
     </div>
     <div class="status-indicator">
       <span class="live-dot"></span>
-      <span>Revisado <b id="hace" style="color: var(--text-solid); font-weight: 700;">—</b> · <span id="fecha">—</span></span>
+      <span>Revisado <b id="hace">—</b> · <span id="fecha">—</span></span>
     </div>
   </div>
 </header>
@@ -1099,72 +1026,49 @@
 <div class="app-container">
   <div id="api-alert-slot"></div>
 
-  <!-- 1. Tarjetas de Triaje Rápido Clicables -->
-  <section class="triage-grid" id="triage-grid" aria-label="Triaje rápido">
-    <button type="button" class="triage-card t-blue" data-f="sin_revisar">
-      <div class="triage-top"><span class="triage-label"><span class="t-dot"></span>Sin revisar</span></div>
-      <div class="triage-val mono" id="k-sinrev">0</div>
-      <div class="triage-sub">Pendientes de lectura rápida</div>
-    </button>
+  <!-- 1. Cabecera Unificada de Controles (sin tarjetas grandes ni barra secundaria) -->
+  <section class="control-dock" aria-label="Filtros y búsqueda">
+    <div class="dock-row">
+      <div class="pill-nav" id="tabs-filtro" role="group" aria-label="Vistas rápidas">
+        <button type="button" class="nav-pill" data-f="todas">Todas <span class="pill-n" id="k-todas">0</span></button>
+        <button type="button" class="nav-pill p-unread" id="pill-sinrev" data-f="sin_revisar"><span class="sig-dot"></span>Sin revisar <span class="pill-n" id="k-sinrev">0</span></button>
+        <button type="button" class="nav-pill p-urgent" id="pill-urg24" data-f="urgentes">Cierran &lt; 24h <span class="pill-n" id="k-urg24">0</span></button>
+        <button type="button" class="nav-pill p-star" data-f="destacadas"><span class="star-ico">★</span>Seguimiento <span class="pill-n" id="k-dest">0</span></button>
+        <button type="button" class="nav-pill" data-f="rubro">Tus rubros <span class="pill-n" id="k-rubro">0</span></button>
+      </div>
+      <div class="dock-right" id="dock-actions"></div>
+    </div>
 
-    <button type="button" class="triage-card t-rose" id="card-urg24" data-f="urgentes">
-      <div class="triage-top"><span class="triage-label"><span class="t-dot"></span>Cierran &lt; 24 h</span></div>
-      <div class="triage-val mono" id="k-urg24">0</div>
-      <div class="triage-sub">Plazo crítico hoy / mañana</div>
-    </button>
+    <div class="dock-row">
+      <div class="search-field">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input id="q" type="search" placeholder="Buscar organismo, título, ítem o código..." autocomplete="off">
+      </div>
 
-    <button type="button" class="triage-card t-amber" data-f="destacadas">
-      <div class="triage-top"><span class="triage-label">★ En seguimiento</span></div>
-      <div class="triage-val mono" id="k-dest">0</div>
-      <div class="triage-sub">Tablero personal con respaldo</div>
-    </button>
+      <div class="segmented" id="tabs-mecanismo" role="group" aria-label="Mecanismo">
+        <button type="button" class="seg-btn" data-m="todos">Todos <span class="seg-n" id="m-todos">0</span></button>
+        <button type="button" class="seg-btn" data-m="compra_agil">Compra Ágil <span class="seg-n" id="m-ca">0</span></button>
+        <button type="button" class="seg-btn" data-m="licitacion">Licitaciones <span class="seg-n" id="m-lic">0</span></button>
+      </div>
 
-    <button type="button" class="triage-card t-emerald" data-f="rubro">
-      <div class="triage-top"><span class="triage-label"><span class="t-dot"></span>En tus rubros</span></div>
-      <div class="triage-val mono" id="k-rubro">0</div>
-      <div class="triage-sub">Código ONU · <span id="k-monto">$0</span></div>
-    </button>
+      <select id="orden" class="order-select" aria-label="Ordenar">
+        <option value="cierre">Por cierre</option>
+        <option value="monto">Por monto</option>
+        <option value="recientes">Más recientes</option>
+      </select>
 
-    <button type="button" class="triage-card t-purple" data-f="posible">
-      <div class="triage-top"><span class="triage-label"><span class="t-dot"></span>Posibles</span></div>
-      <div class="triage-val mono" id="k-pos">0</div>
-      <div class="triage-sub">Mención por palabra clave</div>
-    </button>
+      <div class="quick-toggles">
+        <label class="toggle-chip" title="Mostrar coincidencias por palabras clave en la lista general">
+          <input id="mostrar-posibles" type="checkbox"> Posibles (<span id="k-pos">0</span>)
+        </label>
+        <label class="toggle-chip" title="Incluir oportunidades que ya descartaste">
+          <input id="mostrar-descartadas" type="checkbox"> Descartadas (<span id="c-desc">0</span>)
+        </label>
+      </div>
+    </div>
   </section>
 
-  <!-- Barra de búsqueda, mecanismo y control de ruido -->
-  <div class="filter-shelf">
-    <div class="search-field">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-      <input id="q" type="search" placeholder="Buscar por organismo, título, código o ítem..." autocomplete="off">
-    </div>
-
-    <div class="segmented-tabs" id="tabs-mecanismo" role="group" aria-label="Filtro por mecanismo">
-      <button type="button" class="tab-btn" data-m="todos">Todos <span class="tab-counter" id="m-todos">0</span></button>
-      <button type="button" class="tab-btn" data-m="compra_agil">Compra Ágil <span class="tab-counter" id="m-ca">0</span></button>
-      <button type="button" class="tab-btn" data-m="licitacion">Licitaciones <span class="tab-counter" id="m-lic">0</span></button>
-    </div>
-
-    <select id="orden" class="order-select" aria-label="Ordenar resultados">
-      <option value="cierre">Por cierre</option>
-      <option value="monto">Por monto</option>
-      <option value="recientes">Más recientes</option>
-    </select>
-
-    <div class="quick-toggles">
-      <label class="toggle-chip" title="Desplegar oportunidades detectadas solo por palabras clave en la vista general">
-        <input id="mostrar-posibles" type="checkbox"> Mostrar posibles
-      </label>
-      <label class="toggle-chip" title="Mostrar oportunidades que ya descartaste">
-        <input id="mostrar-descartadas" type="checkbox"> Descartadas (<span id="c-desc">0</span>)
-      </label>
-    </div>
-  </div>
-
-  <!-- Barra contextual de la vista activa / acciones rápidas -->
-  <div class="view-bar" id="view-bar"></div>
-
-  <!-- Lista principal / Tablero Destacadas -->
+  <!-- Lista principal / Tablero ★ Seguimiento -->
   <main id="lista"></main>
 
   <!-- Historial de cerradas últimos 7 días -->
@@ -1189,15 +1093,15 @@
   </footer>
 </div>
 
-<!-- 2. Panel Lateral Deslizante (Drawer) -->
+<!-- Panel Lateral Deslizante (Drawer) -->
 <div class="drawer-backdrop" id="drawer-backdrop"></div>
 <aside class="drawer-panel" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
   <div class="drawer-head">
     <div class="drawer-head-top">
       <div class="drawer-badges" id="drawer-badges"></div>
       <div class="drawer-nav">
-        <button type="button" class="icon-btn" id="drawer-prev" title="Oportunidad anterior (←)">‹</button>
-        <button type="button" class="icon-btn" id="drawer-next" title="Oportunidad siguiente (→)">›</button>
+        <button type="button" class="icon-btn" id="drawer-prev" title="Anterior (←)">‹</button>
+        <button type="button" class="icon-btn" id="drawer-next" title="Siguiente (→)">›</button>
         <button type="button" class="icon-btn" id="drawer-close" title="Cerrar (Esc)">✕</button>
       </div>
     </div>
@@ -1214,7 +1118,6 @@
 const D = JSON.parse(document.getElementById('datos').textContent);
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pesos = n => n ? '$' + Math.round(n).toLocaleString('es-CL') : '—';
 const fmtMonto = (n, mon) => {
   if (n == null || n === '' || Number(n) <= 0) return '—';
   const m = String(mon || 'CLP').trim().toUpperCase();
@@ -1227,11 +1130,11 @@ const PREFIJOS_RUBRO = new Set(Object.keys(D.rubros || {}).map(k => String(k).sl
 
 const ICON = {
   ext: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
-  x: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
-  check: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
+  x: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+  check: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
 };
 
-// ── Persistencia compatible con localStorage previo ──
+// ── Persistencia intacta en localStorage ──
 let estado = {};
 try { estado = JSON.parse(localStorage.getItem('radar_estado') || '{}') || {}; } catch (e) { estado = {}; }
 const guardarEstado = () => { try { localStorage.setItem('radar_estado', JSON.stringify(estado)) } catch (e) {} };
@@ -1255,10 +1158,16 @@ if (typeof destacadas !== 'object' || Array.isArray(destacadas)) destacadas = {}
 const guardarDestacadas = () => { try { localStorage.setItem(K_DEST, JSON.stringify(destacadas)) } catch (e) {} };
 
 // Preferencias de UI
+let mostrarPosibles = false;
+try { mostrarPosibles = localStorage.getItem('radar_mostrar_posibles') === '1'; } catch (e) {}
+let mostrarDescartadas = false;
+try { mostrarDescartadas = localStorage.getItem('radar_mostrar_descartadas') === '1'; } catch (e) {}
+
 let filtro = 'todas';
 try {
   const fSaved = localStorage.getItem('radar_filtro_v2') || localStorage.getItem('radar_filtro') || 'todas';
-  if (['todas', 'sin_revisar', 'urgentes', 'destacadas', 'rubro', 'posible'].includes(fSaved)) filtro = fSaved;
+  if (fSaved === 'posible') { filtro = 'todas'; mostrarPosibles = true; }
+  else if (['todas', 'sin_revisar', 'urgentes', 'destacadas', 'rubro'].includes(fSaved)) filtro = fSaved;
 } catch (e) {}
 
 let mecanismo = 'todos';
@@ -1267,16 +1176,11 @@ try {
   if (['todos', 'compra_agil', 'licitacion'].includes(mSaved)) mecanismo = mSaved;
 } catch (e) {}
 
-let mostrarPosibles = false;
-try { mostrarPosibles = localStorage.getItem('radar_mostrar_posibles') === '1'; } catch (e) {}
-let mostrarDescartadas = false;
-try { mostrarDescartadas = localStorage.getItem('radar_mostrar_descartadas') === '1'; } catch (e) {}
-
 let destMsg = '';
 let drawerCodigo = null;
 let listaVisibleCodigos = [];
 
-// ── Normalización de fuentes ──
+// ── Normalización de datos ──
 function normCompraAgil(f) {
   return {
     ...f,
@@ -1328,13 +1232,10 @@ function buscarOportunidad(cod) {
     || null;
 }
 
-// ── Reglas de triaje y estado ──
+// ── Reglas de triaje ──
 function esDescartada(cod) { return estado[cod] === 'descartada'; }
-function esCotizada(cod) { return estado[cod] === 'cotizada'; }
 function esVista(cod) { return cod in vistas; }
-function esSinRevisar(f) {
-  return !(f.codigo in vistas) && !destacadas[f.codigo] && !estado[f.codigo];
-}
+function esSinRevisar(f) { return !(f.codigo in vistas) && !destacadas[f.codigo] && !estado[f.codigo]; }
 function cierraEn24h(f) {
   if (esDescartada(f.codigo)) return false;
   const t = Date.parse(f.cierre_iso);
@@ -1356,19 +1257,14 @@ function resolverEstadoReal(item, desdeHistorial) {
 
 function categoriaDestacada(snap) {
   const low = String(snap.estado_actual || '').toLowerCase();
-  if (snap.adj_nombre || low.includes('adjudic') || low.includes('desiert') || low.includes('cancel') || low.includes('revoc')) {
-    return 'resueltas';
-  }
+  if (snap.adj_nombre || low.includes('adjudic') || low.includes('desiert') || low.includes('cancel') || low.includes('revoc')) return 'resueltas';
   const t = Date.parse(snap.cierre_iso);
-  if ((low === 'activa' || low === 'publicada') && (isNaN(t) || t >= Date.now())) {
-    return 'abiertas';
-  }
+  if ((low === 'activa' || low === 'publicada') && (isNaN(t) || t >= Date.now())) return 'abiertas';
   return 'evaluacion';
 }
 
 function crearSnapshot(item, desdeHistorial) {
   const ahoraIso = new Date().toISOString();
-  const estActual = resolverEstadoReal(item, desdeHistorial);
   return {
     codigo: item.codigo,
     mecanismo: item.mecanismo || 'compra_agil',
@@ -1386,7 +1282,7 @@ function crearSnapshot(item, desdeHistorial) {
     publicacion_iso: item.publicacion_iso || '',
     cierre_iso: item.cierre_iso || '',
     link: item.link || '',
-    estado_actual: estActual,
+    estado_actual: resolverEstadoReal(item, desdeHistorial),
     estado_api: item.estado_api || item.estado || null,
     adj_nombre: item.adj_nombre || null,
     adj_monto: item.adj_monto ?? null,
@@ -1426,7 +1322,6 @@ function sincronizarDestacadas() {
       cambio = true;
     } else if (histMap.has(cod)) {
       const h = histMap.get(cod);
-      const merged = { ...snap, ...h };
       destacadas[cod] = {
         ...snap,
         mecanismo: h.mecanismo || snap.mecanismo || 'compra_agil',
@@ -1442,14 +1337,13 @@ function sincronizarDestacadas() {
         adj_nombre: h.adj_nombre || snap.adj_nombre || null,
         adj_monto: h.adj_monto ?? snap.adj_monto ?? null,
         adj_iso: h.adj_iso || snap.adj_iso || null,
-        estado_actual: resolverEstadoReal(merged, true),
+        estado_actual: resolverEstadoReal({ ...snap, ...h }, true),
         etapa: etapaKeep,
         nota: notaKeep,
         ultima_sync_iso: ahoraIso,
       };
       cambio = true;
     } else {
-      // Ya no existe en los JSON del servidor (>7 días): preservar snapshot íntegro
       if (!ETAPAS.includes(snap.etapa)) { snap.etapa = etapaKeep; cambio = true; }
       if (typeof snap.nota !== 'string') { snap.nota = notaKeep; cambio = true; }
       if (snap.estado_actual === 'Activa' && !isNaN(Date.parse(snap.cierre_iso)) && Date.parse(snap.cierre_iso) < ahora) {
@@ -1466,13 +1360,11 @@ function toggleDestacada(cod) {
     delete destacadas[cod];
   } else {
     const act = todasActivas().find(f => f.codigo === cod);
-    if (act) {
-      destacadas[cod] = crearSnapshot(act, false);
-    } else {
+    if (act) destacadas[cod] = crearSnapshot(act, false);
+    else {
       const h = todoHistorial().find(x => x.codigo === cod);
       if (h) destacadas[cod] = crearSnapshot(h, true);
     }
-    // Al destacar, también se considera vista
     if (!(cod in vistas)) { vistas[cod] = Date.now(); guardarVistas(); }
   }
   guardarDestacadas();
@@ -1480,8 +1372,7 @@ function toggleDestacada(cod) {
 }
 
 function toggleVista(cod, forzar) {
-  const actual = cod in vistas;
-  const nuevo = typeof forzar === 'boolean' ? forzar : !actual;
+  const nuevo = typeof forzar === 'boolean' ? forzar : !(cod in vistas);
   if (nuevo) vistas[cod] = Date.now();
   else delete vistas[cod];
   guardarVistas();
@@ -1504,24 +1395,27 @@ function actualizarSeguimiento(cod, campo, valor) {
   guardarDestacadas();
 }
 
+function avanzarEtapa(cod) {
+  const snap = destacadas[cod];
+  if (!snap) return;
+  const idx = ETAPAS.indexOf(snap.etapa);
+  snap.etapa = ETAPAS[(idx + 1) % ETAPAS.length];
+  guardarDestacadas();
+  refrescarTodo();
+}
+
 function exportarDestacadas() {
-  const payload = {
-    version: 2,
-    empresa: D.empresa || '',
-    exportado: new Date().toISOString(),
-    destacadas,
-  };
+  const payload = { version: 2, empresa: D.empresa || '', exportado: new Date().toISOString(), destacadas };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
   const slug = (D.empresa || 'radar').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'radar';
-  const fecha = new Date().toISOString().slice(0, 10);
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `destacadas-${slug}-${fecha}.json`;
+  a.download = `destacadas-${slug}-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.appendChild(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 200);
-  destMsg = `✓ Exportadas ${Object.keys(destacadas).length} destacadas con etapas y notas.`;
-  pintar();
+  destMsg = `✓ Exportadas ${Object.keys(destacadas).length}`;
+  pintarAccionesDock();
 }
 
 function importarDestacadas(archivo) {
@@ -1531,11 +1425,8 @@ function importarDestacadas(archivo) {
     try {
       const raw = JSON.parse(reader.result);
       const origen = raw && typeof raw === 'object' && raw.destacadas && typeof raw.destacadas === 'object' ? raw.destacadas : raw;
-      let lista = [];
-      if (Array.isArray(origen)) lista = origen;
-      else if (origen && typeof origen === 'object') lista = Object.values(origen);
-      else throw new Error('Formato inválido');
-
+      const lista = Array.isArray(origen) ? origen : (origen && typeof origen === 'object' ? Object.values(origen) : null);
+      if (!lista) throw new Error('Formato inválido');
       let nuevas = 0, actualizadas = 0;
       for (const it of lista) {
         if (!it || typeof it !== 'object' || !it.codigo) continue;
@@ -1553,17 +1444,17 @@ function importarDestacadas(archivo) {
       }
       guardarDestacadas();
       sincronizarDestacadas();
-      destMsg = `✓ Importación lista: ${nuevas} nueva(s), ${actualizadas} actualizada(s).`;
+      destMsg = `✓ +${nuevas} / ${actualizadas} act.`;
       refrescarTodo();
     } catch (err) {
-      destMsg = '⚠️ Archivo JSON inválido o sin destacadas reconocibles.';
-      pintar();
+      destMsg = '⚠️ JSON inválido';
+      pintarAccionesDock();
     }
   };
   reader.readAsText(archivo);
 }
 
-// ── Tiempo y formato ──
+// ── Formato de tiempo, ítems solicitados y etiquetas ──
 function reloj(iso) {
   const t = Date.parse(iso);
   if (isNaN(t)) return { corto: '—', largo: 'Sin fecha', d: '', cls: '', vencida: false };
@@ -1577,43 +1468,58 @@ function reloj(iso) {
   if (h < 1) { const m = Math.max(1, Math.round(h * 60)); corto = m + 'm'; largo = m + ' min'; }
   else if (h < 48) { const hr = Math.round(h); corto = hr + 'h'; largo = hr + (hr === 1 ? ' hora' : ' horas'); }
   else { const ds = Math.round(h / 24); corto = ds + 'd'; largo = ds + (ds === 1 ? ' día' : ' días'); }
-  const cls = h < 24 ? 'urg-red' : h < 48 ? 'urg-amber' : '';
+  // Color de alerta solo cuando < 24h
+  const cls = h < 24 ? 'urg-red' : '';
   return { corto, largo, d: fecha, cls, vencida: false };
 }
 
-function badgeMecanismo(f) {
-  if (f.mecanismo === 'licitacion') {
-    const sub = f.tipo_licitacion ? ` ${esc(f.tipo_licitacion)}` : '';
-    return `<span class="badge-pill mec-lic">Licitación${sub}</span>`;
+function resumenProductos(productos) {
+  if (!Array.isArray(productos) || !productos.length) return '';
+  const limpios = [];
+  for (const p of productos) {
+    const nombreRaw = String((p && p[1]) || (p && p[3]) || '').replace(/\s+/g, ' ').trim();
+    if (!nombreRaw) continue;
+    const nombre = nombreRaw.length > 44 ? nombreRaw.slice(0, 43).trimEnd() + '…' : nombreRaw;
+    const cantRaw = p[2];
+    let cantStr = '';
+    if (cantRaw != null && cantRaw !== '') {
+      const num = Number(cantRaw);
+      cantStr = !isNaN(num) ? ` (${Number.isInteger(num) ? num : num})` : ` (${cantRaw})`;
+    }
+    limpios.push(nombre + cantStr);
   }
-  return '<span class="badge-pill mec-ca">Compra Ágil</span>';
+  if (!limpios.length) return '';
+  const mostrados = limpios.slice(0, 2).join(', ');
+  const extra = limpios.length > 2 ? ` +${limpios.length - 2} más` : '';
+  return mostrados + extra;
 }
 
-function badgeEstadoReal(est) {
+function etiquetaMecanismoFila(f) {
+  if (f.mecanismo === 'licitacion') {
+    const t = (f.tipo_licitacion || 'LIC').trim().toUpperCase();
+    return `<span class="mec-tag lic" title="Licitación Pública (${esc(t)})">${esc(t)}</span>`;
+  }
+  return '<span class="mec-tag ca" title="Compra Ágil">CA</span>';
+}
+
+function badgeEstadoDrawer(est) {
   const s = String(est || 'Cerrada');
   const low = s.toLowerCase();
   if (low === 'activa' || low === 'publicada') return '<span class="badge-pill st-activa">Abierta</span>';
   if (low.includes('adjudic')) return '<span class="badge-pill st-adj">Adjudicada</span>';
   if (low.includes('desiert') || low.includes('cancel') || low.includes('revoc')) return `<span class="badge-pill st-cancel">${esc(s)}</span>`;
   if (low.includes('evaluaci')) return '<span class="badge-pill st-eval">En evaluación</span>';
-  return `<span class="badge-pill st-cerrada">${esc(s)}</span>`;
+  return `<span class="badge-pill">${esc(s)}</span>`;
 }
 
 function claseEtapa(etapa) {
   if (etapa === 'Preparando oferta') return 'et-preparando';
   if (etapa === 'Postulada') return 'et-postulada';
   if (etapa === 'Solo seguimiento') return 'et-seguimiento';
-  return 'et-revisar';
+  return '';
 }
 
-function htmlAdjudicacion(f) {
-  if (!f.adj_nombre && !f.adj_monto) return '';
-  const monto = f.adj_monto ? ` · <b>${fmtMonto(f.adj_monto, f.moneda)}</b>` : '';
-  const fecha = f.adj_iso ? ` · ${esc(String(f.adj_iso).slice(0, 10))}` : '';
-  return `<div class="adj-inline">Adjudicatario: <b>${esc(f.adj_nombre || 'Informado')}</b>${monto}${fecha}</div>`;
-}
-
-// ── Renderizado de fila compacta ──
+// ── 2. Renderizado de fila limpia en dos niveles ──
 function filaHTML(f, opciones) {
   const opts = opciones || {};
   const esDestView = Boolean(opts.destacada);
@@ -1623,72 +1529,76 @@ function filaHTML(f, opciones) {
   const sinRev = !esDestView && !esHistView && esSinRevisar(f);
   const vista = esVista(f.codigo);
   const desc = esDescartada(f.codigo);
-  const cot = esCotizada(f.codigo);
-  const esRubro = f.tipo === 'OPORTUNIDAD';
   const esLic = f.mecanismo === 'licitacion';
 
   const cls = [
     'opp-row',
-    sinRev ? 'unseen' : (vista && !esDestView && !esHistView ? 'is-seen' : ''),
+    !sinRev && (vista || esDestView || esHistView) ? 'is-seen' : '',
     desc && !esDestView ? 'is-discarded' : '',
-    esStar ? 'is-starred' : '',
     drawerCodigo === f.codigo ? 'active-in-drawer' : '',
   ].filter(Boolean).join(' ');
 
-  const motivos = (f.motivos || []).slice(0, 3)
-    .map(m => `<span class="reason-chip ${esRubro ? 'rubro' : 'pos'}">${esc(m)}</span>`).join('');
+  // Resumen de ítems solicitados + motivos sutiles
+  const piden = resumenProductos(f.productos);
+  const motivosTxt = (f.motivos || []).slice(0, 3).join(', ');
+  const subParts = [];
+  if (piden) subParts.push(`<span class="opp-piden"><strong>Piden:</strong> ${esc(piden)}</span>`);
+  if (motivosTxt) subParts.push(`<span class="opp-motivos-subtle">· ${esc(motivosTxt)}</span>`);
 
-  const ofertasSub = esLic
-    ? esc(f.comuna || f.publicacion || 'Licitación')
-    : `${f.ofertas || 0} of.${f.publicacion ? ' · ' + esc(f.publicacion) : ''}`;
+  // Nota personal discreta en cursiva (solo en ★ Seguimiento si existe)
+  const notaHTML = (esDestView && f.nota && f.nota.trim())
+    ? `<div class="opp-note-line">“${esc(f.nota.trim())}”</div>`
+    : '';
 
-  let trackHTML = '';
-  if (esDestView) {
-    const etapa = ETAPAS.includes(f.etapa) ? f.etapa : 'Por revisar';
-    const optsEtapa = ETAPAS.map(e => `<option value="${esc(e)}"${e === etapa ? ' selected' : ''}>${esc(e)}</option>`).join('');
-    trackHTML = `<div class="track-bar">
-      <select class="stage-select ${claseEtapa(etapa)}" data-etapa="${esc(f.codigo)}" aria-label="Etapa personal">${optsEtapa}</select>
-      <input class="note-input" type="text" data-nota="${esc(f.codigo)}" value="${esc(f.nota || '')}" placeholder="Nota personal breve (se guarda automáticamente)..." maxlength="160">
-    </div>`;
-  }
+  // Adjudicación discreta si existe en cerradas/seguimiento
+  const adjHTML = ((esDestView || esHistView) && (f.adj_nombre || f.adj_monto))
+    ? `<div class="opp-adj-line">Adjudicada a <b>${esc(f.adj_nombre || 'Informado')}</b>${f.adj_monto ? ' · ' + fmtMonto(f.adj_monto, f.moneda) : ''}</div>`
+    : '';
+
+  // Sub-dato bajo monto
+  const subMonto = esLic
+    ? esc(f.comuna || f.codigo)
+    : `${f.ofertas || 0} of. · ${esc(f.codigo)}`;
+
+  // Píldora cíclica compacta de etapa (solo en ★ Seguimiento)
+  const etapaActual = ETAPAS.includes(f.etapa) ? f.etapa : 'Por revisar';
+  const etapaPillHTML = esDestView
+    ? `<button type="button" class="stage-pill ${claseEtapa(etapaActual)}" data-cycle-etapa="${esc(f.codigo)}" title="Clic para avanzar a la siguiente etapa">${esc(etapaActual)}</button>`
+    : '';
 
   return `<article class="${cls}" data-cod="${esc(f.codigo)}">
     <div class="opp-left">
-      <span class="unread-dot${sinRev ? '' : ' read'}" title="${sinRev ? 'Sin revisar' : 'Revisada'}"></span>
-      <button type="button" class="star-btn" data-star="1" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Destacadas' : 'Guardar en Destacadas'}" aria-label="Destacar">${esStar ? '★' : '☆'}</button>
+      <span class="unread-slot" title="${sinRev ? 'Sin revisar' : ''}">${sinRev ? '<span class="unread-dot"></span>' : ''}</span>
+      <button type="button" class="star-btn" data-star="1" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Seguimiento' : 'Guardar en Seguimiento'}" aria-label="Seguimiento">${esStar ? '★' : '☆'}</button>
     </div>
+
     <div class="opp-body">
-      <div class="opp-meta-top">
-        ${badgeMecanismo(f)}
-        ${esRubro ? '<span class="badge-pill rubro">Tu rubro</span>' : '<span class="badge-pill pos">Posible</span>'}
-        ${esDestView || esHistView ? badgeEstadoReal(f.estado_actual || resolverEstadoReal(f, esHistView)) : ''}
-        ${!esDestView && !esHistView && f.nueva ? '<span class="badge-pill new">Nueva</span>' : ''}
-        ${f.en_gracia ? '<span class="badge-pill gracia">Verificar</span>' : ''}
-        ${cot ? '<span class="badge-pill st-cot">Cotizada</span>' : ''}
-        ${desc ? '<span class="badge-pill st-desc">Descartada</span>' : ''}
-        <span class="opp-org" title="${esc(f.organismo)}">${esc(f.organismo || '—')}</span>
-        <span class="opp-code-mini">${esc(f.codigo)}</span>
+      <div class="opp-title">${esc(f.nombre)}</div>
+      <div class="opp-line2">
+        ${etiquetaMecanismoFila(f)}
+        <span class="opp-org">${esc(f.organismo || 'Organismo no informado')}</span>
+        ${subParts.join(' ')}
       </div>
-      <div class="opp-title" title="${esc(f.nombre)}">${esc(f.nombre)}</div>
-      ${motivos ? `<div class="opp-reasons">${motivos}</div>` : ''}
-      ${(esDestView || esHistView) ? htmlAdjudicacion(f) : ''}
+      ${notaHTML}
+      ${adjHTML}
     </div>
+
     <div class="opp-right">
+      ${etapaPillHTML}
       <div class="opp-col-monto">
         <div class="opp-monto">${fmtMonto(f.monto, f.moneda)}</div>
-        <div class="opp-ofertas">${ofertasSub}</div>
+        <div class="opp-submeta">${subMonto}</div>
       </div>
       <div class="opp-col-cierre">
         <span class="cierre-pill ${r.cls}">${esc(r.corto)}</span>
         <div class="cierre-sub">${esc(r.d || '')}</div>
       </div>
-      ${!esDestView && !esHistView ? `<button type="button" class="row-dismiss" data-dismiss="1" title="${desc ? 'Restaurar oportunidad' : 'Descartar oportunidad'}" aria-label="Descartar">${ICON.x}</button>` : ''}
+      ${!esDestView && !esHistView ? `<button type="button" class="row-dismiss" data-dismiss="1" title="${desc ? 'Restaurar' : 'Descartar'}" aria-label="Descartar">${ICON.x}</button>` : ''}
     </div>
-    ${trackHTML}
   </article>`;
 }
 
-// ── Contadores y Tarjetas de Triaje ──
+// ── Contadores y Acciones Contextuales del Dock ──
 function actualizarContadores() {
   const todas = todasActivas();
   const porMec = todas.filter(f => mecanismo === 'todos' || f.mecanismo === mecanismo);
@@ -1698,18 +1608,15 @@ function actualizarContadores() {
   const rubros = noDesc.filter(f => f.tipo === 'OPORTUNIDAD');
   const posibles = noDesc.filter(f => f.tipo === 'POSIBLE');
   const descN = porMec.filter(f => esDescartada(f.codigo)).length;
-  const montoRubros = rubros.reduce((s, f) => {
-    const m = String(f.moneda || 'CLP').toUpperCase();
-    return (!m || m === 'CLP' || m === 'CL$' || m === '$') ? s + (Number(f.monto) || 0) : s;
-  }, 0);
 
+  $('#k-todas').textContent = noDesc.length;
   $('#k-sinrev').textContent = sinRev.length;
+  $('#pill-sinrev').classList.toggle('has-n', sinRev.length > 0);
   $('#k-urg24').textContent = urg24.length;
-  $('#card-urg24').classList.toggle('has-items', urg24.length > 0);
+  $('#pill-urg24').classList.toggle('has-n', urg24.length > 0);
   $('#k-dest').textContent = Object.keys(destacadas).length;
   $('#k-rubro').textContent = rubros.length;
   $('#k-pos').textContent = posibles.length;
-  $('#k-monto').textContent = montoRubros ? pesos(montoRubros) : '$0';
   $('#c-desc').textContent = descN;
 
   const activasNoDesc = todas.filter(f => !esDescartada(f.codigo));
@@ -1717,79 +1624,56 @@ function actualizarContadores() {
   $('#m-ca').textContent = activasNoDesc.filter(f => f.mecanismo === 'compra_agil').length;
   $('#m-lic').textContent = activasNoDesc.filter(f => f.mecanismo === 'licitacion').length;
 
-  document.querySelectorAll('#triage-grid .triage-card').forEach(b => {
+  document.querySelectorAll('#tabs-filtro .nav-pill').forEach(b => {
     b.setAttribute('aria-pressed', b.dataset.f === filtro);
   });
-  document.querySelectorAll('#tabs-mecanismo button').forEach(b => {
+  document.querySelectorAll('#tabs-mecanismo .seg-btn').forEach(b => {
     b.setAttribute('aria-pressed', b.dataset.m === mecanismo);
   });
+  pintarAccionesDock();
+}
+
+function pintarAccionesDock() {
+  const slot = $('#dock-actions');
+  if (filtro === 'destacadas') {
+    slot.innerHTML = `
+      ${destMsg ? `<span class="dest-msg">${esc(destMsg)}</span>` : ''}
+      <button type="button" class="btn-ghost" id="btn-export-dest">Exportar JSON</button>
+      <button type="button" class="btn-ghost" id="btn-import-dest">Importar JSON</button>
+      <input type="file" id="input-import-dest" accept=".json,application/json" hidden>
+    `;
+    $('#btn-export-dest').onclick = exportarDestacadas;
+    const inp = $('#input-import-dest');
+    $('#btn-import-dest').onclick = () => inp.click();
+    inp.onchange = e => { if (e.target.files && e.target.files[0]) importarDestacadas(e.target.files[0]); inp.value = ''; };
+    return;
+  }
+
+  const sinRevN = todasActivas().filter(f => (mecanismo === 'todos' || f.mecanismo === mecanismo) && esSinRevisar(f)).length;
+  if (sinRevN > 0) {
+    slot.innerHTML = `<button type="button" class="btn-ghost" id="btn-marcar-todas">Marcar ${sinRevN} como vistas</button>`;
+    $('#btn-marcar-todas').onclick = () => {
+      const ahora = Date.now();
+      todasActivas().forEach(f => {
+        if ((mecanismo === 'todos' || f.mecanismo === mecanismo) && esSinRevisar(f)) vistas[f.codigo] = ahora;
+      });
+      guardarVistas();
+      refrescarTodo();
+    };
+  } else {
+    slot.innerHTML = '';
+  }
 }
 
 function ordenarLista(arr, orden) {
   const copia = arr.slice();
-  if (orden === 'monto') {
-    return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
-  }
-  if (orden === 'recientes') {
-    return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
-  }
-  // Por cierre: primero sin revisar dentro de su bloque si no es destacadas, y por cierre más próximo
+  if (orden === 'monto') return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
+  if (orden === 'recientes') return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
   return copia.sort((a, b) => {
     const srA = esSinRevisar(a) ? 0 : 1, srB = esSinRevisar(b) ? 0 : 1;
     if (srA !== srB) return srA - srB;
     return (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999');
   });
-}
-
-function pintarBarraVista(totalMostrado) {
-  const bar = $('#view-bar');
-  const titulos = {
-    todas: 'Vista general · Rubros directos arriba y posibles agrupadas',
-    sin_revisar: 'Cola de triaje · Sin revisar',
-    urgentes: 'Prioridad crítica · Cierran en menos de 24 horas',
-    destacadas: 'Tablero personal · ★ Destacadas en seguimiento',
-    rubro: 'Filtro activo · En tus rubros (código ONU directo)',
-    posible: 'Filtro activo · Posibles por palabra clave',
-  };
-
-  let acciones = '';
-  if (filtro === 'destacadas') {
-    acciones = `
-      ${destMsg ? `<span class="dest-msg">${esc(destMsg)}</span>` : ''}
-      <button type="button" class="btn-subtle" id="btn-export-dest">Exportar JSON</button>
-      <button type="button" class="btn-subtle" id="btn-import-dest">Importar JSON</button>
-      <input type="file" id="input-import-dest" accept=".json,application/json" hidden>
-      <button type="button" class="btn-subtle" id="btn-ver-todas">Ver todas</button>
-    `;
-  } else {
-    const sinRevActivas = todasActivas().filter(f => (mecanismo === 'todos' || f.mecanismo === mecanismo) && esSinRevisar(f));
-    acciones = `
-      ${sinRevActivas.length ? `<button type="button" class="btn-subtle" id="btn-marcar-todas-vistas">Marcar ${sinRevActivas.length} como vistas</button>` : ''}
-      ${filtro !== 'todas' ? `<button type="button" class="btn-subtle" id="btn-ver-todas">✕ Quitar filtro</button>` : ''}
-    `;
-  }
-
-  bar.innerHTML = `<span><b>${titulos[filtro] || ''}</b> · ${totalMostrado} resultado(s)</span><div class="view-bar-actions">${acciones}</div>`;
-
-  const bTodas = $('#btn-ver-todas');
-  if (bTodas) bTodas.onclick = () => { filtro = 'todas'; destMsg = ''; guardarPrefFiltro(); refrescarTodo(); };
-
-  const bMark = $('#btn-marcar-todas-vistas');
-  if (bMark) bMark.onclick = () => {
-    const ahora = Date.now();
-    todasActivas().forEach(f => {
-      if ((mecanismo === 'todos' || f.mecanismo === mecanismo) && esSinRevisar(f)) vistas[f.codigo] = ahora;
-    });
-    guardarVistas();
-    refrescarTodo();
-  };
-
-  const bExp = $('#btn-export-dest'), bImp = $('#btn-import-dest'), inp = $('#input-import-dest');
-  if (bExp) bExp.onclick = exportarDestacadas;
-  if (bImp && inp) {
-    bImp.onclick = () => inp.click();
-    inp.onchange = e => { if (e.target.files && e.target.files[0]) importarDestacadas(e.target.files[0]); inp.value = ''; };
-  }
 }
 
 function pintar() {
@@ -1804,16 +1688,14 @@ function pintar() {
   ].join(' ').toLowerCase().includes(q);
   const coincideMec = f => mecanismo === 'todos' || f.mecanismo === mecanismo;
 
-  // ── Vista 4: Tablero Personal ★ Destacadas ──
+  // ── 3. Tablero ★ Seguimiento Compacto ──
   if (filtro === 'destacadas') {
     const items = Object.values(destacadas).filter(f => coincideMec(f) && coincideTexto(f));
-    pintarBarraVista(items.length);
-
     if (!items.length) {
       listaVisibleCodigos = [];
       const vacio = Object.keys(destacadas).length
-        ? 'Ninguna oportunidad destacada coincide con tu búsqueda o filtro actual.'
-        : 'Aún no tienes oportunidades en seguimiento. Presiona ☆ en cualquier fila o dentro del panel lateral para guardarla aquí de forma permanente.';
+        ? 'Ninguna oportunidad en seguimiento coincide con tu búsqueda.'
+        : 'Aún no tienes oportunidades en seguimiento. Presiona ☆ en cualquier fila o dentro del panel lateral para guardarla aquí.';
       out.innerHTML = `<div class="empty-shelf">${vacio}</div>`;
       return;
     }
@@ -1830,13 +1712,13 @@ function pintar() {
     let html = '';
     if (abiertas.length) {
       html += `<section class="group-section">
-        <div class="group-header">Abiertas · ordenadas por cierre próximo <span class="group-count emerald">${abiertas.length}</span></div>
+        <div class="group-header">Abiertas <span class="group-count">${abiertas.length}</span></div>
         <div class="items-list">${abiertas.map(f => filaHTML(f, { destacada: true })).join('')}</div>
       </section>`;
     }
     if (evaluacion.length) {
       html += `<section class="group-section">
-        <div class="group-header">Cerradas en evaluación <span class="group-count amber">${evaluacion.length}</span></div>
+        <div class="group-header">Cerradas en evaluación <span class="group-count">${evaluacion.length}</span></div>
         <div class="items-list">${evaluacion.map(f => filaHTML(f, { destacada: true })).join('')}</div>
       </section>`;
     }
@@ -1860,16 +1742,13 @@ function pintar() {
   if (filtro === 'sin_revisar') base = base.filter(esSinRevisar);
   else if (filtro === 'urgentes') base = base.filter(cierraEn24h);
   else if (filtro === 'rubro') base = base.filter(f => f.tipo === 'OPORTUNIDAD');
-  else if (filtro === 'posible') base = base.filter(f => f.tipo === 'POSIBLE');
-
-  pintarBarraVista(base.length);
 
   if (!base.length) {
     listaVisibleCodigos = [];
     const msgVacio = q
       ? `Nada coincide con “${esc(q)}”.`
       : filtro === 'sin_revisar'
-        ? '¡Todo revisado! No quedan oportunidades pendientes en tu cola.'
+        ? 'Todo revisado. No quedan oportunidades pendientes.'
         : filtro === 'urgentes'
           ? 'No hay oportunidades cerrando en las próximas 24 horas.'
           : 'No hay oportunidades en esta vista.';
@@ -1877,48 +1756,49 @@ function pintar() {
     return;
   }
 
-  // En vista general ("todas"): Rubros directos y novedades visibles arriba; Posibles agrupadas y plegables
   if (filtro === 'todas') {
     const prioritarias = ordenarLista(base.filter(f => f.tipo === 'OPORTUNIDAD' || (f.nueva && esSinRevisar(f))), orden);
     const idsPrio = new Set(prioritarias.map(f => f.codigo));
     const posiblesResto = ordenarLista(base.filter(f => !idsPrio.has(f.codigo)), orden);
+    const expandirPos = mostrarPosibles || Boolean(q) || prioritarias.length === 0;
 
-    listaVisibleCodigos = [...prioritarias, ...posiblesResto].map(f => f.codigo);
+    listaVisibleCodigos = expandirPos
+      ? [...prioritarias, ...posiblesResto].map(f => f.codigo)
+      : prioritarias.map(f => f.codigo);
 
     let html = '';
     if (prioritarias.length) {
       html += `<section class="group-section">
-        <div class="group-header">Relevantes · En tus rubros y novedades <span class="group-count emerald">${prioritarias.length}</span></div>
+        <div class="group-header">En tus rubros y novedades <span class="group-count">${prioritarias.length}</span></div>
         <div class="items-list">${prioritarias.map(f => filaHTML(f)).join('')}</div>
       </section>`;
     }
     if (posiblesResto.length) {
-      const abrirPos = mostrarPosibles || Boolean(q) || prioritarias.length === 0;
-      html += `<details class="posibles-box" id="box-posibles"${abrirPos ? ' open' : ''}>
-        <summary>
-          <span>Posibles por palabra clave</span>
-          <span class="group-count purple">${posiblesResto.length}</span>
-          <span style="font-weight:500;color:var(--text-muted);font-size:11.5px;">${abrirPos ? 'clic para ocultar' : 'clic para desplegar'}</span>
-          <span class="chev">▾</span>
-        </summary>
-        <div class="items-list">${posiblesResto.map(f => filaHTML(f)).join('')}</div>
-      </details>`;
+      if (expandirPos) {
+        html += `<section class="group-section">
+          <div class="group-header">Posibles por palabra clave <span class="group-count">${posiblesResto.length}</span></div>
+          <div class="items-list">${posiblesResto.map(f => filaHTML(f)).join('')}</div>
+        </section>`;
+      } else {
+        html += `<button type="button" class="posibles-collapsed-bar" id="btn-expand-pos">
+          <span>+ ${posiblesResto.length} posibles por palabra clave ocultas</span>
+          <span style="color:var(--text-muted);font-size:11.5px;">Mostrar ▾</span>
+        </button>`;
+      }
     }
     out.innerHTML = html;
-    const boxPos = $('#box-posibles');
-    if (boxPos) {
-      boxPos.addEventListener('toggle', () => {
-        if (!q && prioritarias.length > 0) {
-          mostrarPosibles = boxPos.open;
-          $('#mostrar-posibles').checked = mostrarPosibles;
-          try { localStorage.setItem('radar_mostrar_posibles', mostrarPosibles ? '1' : '0') } catch (e) {}
-        }
-      });
+    const bExpPos = $('#btn-expand-pos');
+    if (bExpPos) {
+      bExpPos.onclick = () => {
+        mostrarPosibles = true;
+        $('#mostrar-posibles').checked = true;
+        try { localStorage.setItem('radar_mostrar_posibles', '1'); } catch (e) {}
+        pintar();
+      };
     }
     return;
   }
 
-  // Cualquier vista filtrada puntual (sin_revisar, urgentes, rubro, posible)
   const ordenados = ordenarLista(base, orden);
   listaVisibleCodigos = ordenados.map(f => f.codigo);
   out.innerHTML = `<section class="group-section">
@@ -1935,13 +1815,12 @@ function pintarHistorial() {
   $('#historial-lista').innerHTML = hist.map(h => filaHTML(h, { historial: true })).join('');
 }
 
-// ── 2. Panel Lateral Deslizante (Drawer) ──
+// ── Panel Lateral Deslizante (Drawer) ──
 function abrirDrawer(cod) {
   const item = buscarOportunidad(cod);
   if (!item) return;
   drawerCodigo = cod;
 
-  // Al abrir el panel, marca automáticamente la oportunidad como Vista en localStorage
   if (!(cod in vistas)) {
     vistas[cod] = Date.now();
     guardarVistas();
@@ -1980,27 +1859,24 @@ function renderizarDrawer(f) {
   const esStar = Boolean(destacadas[f.codigo]);
   const vista = esVista(f.codigo);
   const desc = esDescartada(f.codigo);
-  const esRubro = f.tipo === 'OPORTUNIDAD';
   const esLic = f.mecanismo === 'licitacion';
   const snap = destacadas[f.codigo] || null;
   const estReal = f.estado_actual || resolverEstadoReal(f, false);
 
+  const mecLbl = esLic ? `Licitación ${f.tipo_licitacion || ''}`.trim() : 'Compra Ágil';
   $('#drawer-badges').innerHTML = [
-    badgeMecanismo(f),
-    esRubro ? '<span class="badge-pill rubro">Tu rubro</span>' : '<span class="badge-pill pos">Posible</span>',
-    badgeEstadoReal(estReal),
-    `<span class="opp-code-mini" style="font-size:11.5px;color:var(--accent-blue);">${esc(f.codigo)}</span>`,
+    `<span class="badge-pill">${esc(mecLbl)}</span>`,
+    badgeEstadoDrawer(estReal),
+    `<span class="mono" style="font-size:11.5px;color:var(--accent-blue);">${esc(f.codigo)}</span>`,
   ].join('');
 
   $('#drawer-title').textContent = f.nombre || f.codigo;
   $('#drawer-org').innerHTML = `<b>${esc(f.organismo || 'Organismo no informado')}</b>${f.unidad ? ' · ' + esc(f.unidad) : ''}${f.comuna && (!f.unidad || !f.unidad.toLowerCase().includes(f.comuna.toLowerCase())) ? ' · ' + esc(f.comuna) : ''}`;
 
-  // Botones prev/next
   const idx = listaVisibleCodigos.indexOf(f.codigo);
   $('#drawer-prev').disabled = idx <= 0;
   $('#drawer-next').disabled = idx === -1 || idx >= listaVisibleCodigos.length - 1;
 
-  // Bloque de seguimiento personal si está destacada
   let trackDrawer = '';
   if (snap) {
     const etapa = ETAPAS.includes(snap.etapa) ? snap.etapa : 'Por revisar';
@@ -2014,17 +1890,18 @@ function renderizarDrawer(f) {
     </div>`;
   }
 
-  // Motivos de coincidencia
-  const motivosHTML = (f.motivos || []).length
-    ? `<div><div class="d-section-label">Coincidencia detectada</div><div class="opp-reasons">${f.motivos.map(m => `<span class="reason-chip ${esRubro ? 'rubro' : 'pos'}" style="font-size:11.5px;padding:3px 8px;">${esc(m)}</span>`).join('')}</div></div>`
+  const adjBanner = (f.adj_nombre || f.adj_monto)
+    ? `<div class="adj-banner">Adjudicatario: <b>${esc(f.adj_nombre || 'Informado')}</b>${f.adj_monto ? ' · <b>' + fmtMonto(f.adj_monto, f.moneda) + '</b>' : ''}${f.adj_iso ? ' · ' + esc(String(f.adj_iso).slice(0, 10)) : ''}</div>`
     : '';
 
-  // Descripción
+  const motivosHTML = (f.motivos || []).length
+    ? `<div><div class="d-section-label">Coincidencia (${f.tipo === 'OPORTUNIDAD' ? 'Rubro ONU' : 'Palabra clave'})</div><div style="font-size:12.5px;color:var(--text-main);">${esc(f.motivos.join(' · '))}</div></div>`
+    : '';
+
   const descTexto = f.sin_detalle
-    ? 'Mercado Público no entregó el detalle completo de esta compra. Revisa la ficha oficial para ver los requerimientos.'
+    ? 'Mercado Público no entregó el detalle completo de esta compra. Revisa la ficha oficial.'
     : (f.descripcion || 'Sin descripción adicional informada por el organismo.');
 
-  // Tabla de ítems/productos solicitados
   const prods = Array.isArray(f.productos) ? f.productos : [];
   let tablaHTML = '';
   if (prods.length) {
@@ -2079,7 +1956,7 @@ function renderizarDrawer(f) {
         <div class="dkpi-sub">${f.en_gracia ? 'En verificación de estado' : 'Hora de Chile continental'}</div>
       </div>
     </div>
-    ${htmlAdjudicacion(f)}
+    ${adjBanner}
     ${trackDrawer}
     ${motivosHTML}
     <div>
@@ -2089,7 +1966,6 @@ function renderizarDrawer(f) {
     ${tablaHTML}
   `;
 
-  // Enlazar etapa y nota dentro del drawer
   const dEtapa = $('#drawer-etapa'), dNota = $('#drawer-nota');
   if (dEtapa) {
     dEtapa.onchange = () => {
@@ -2101,13 +1977,12 @@ function renderizarDrawer(f) {
   if (dNota) {
     dNota.oninput = () => {
       actualizarSeguimiento(f.codigo, 'nota', dNota.value);
-      const rowInp = document.querySelector(`.note-input[data-nota="${CSS.escape(f.codigo)}"]`);
-      if (rowInp && rowInp !== dNota) rowInp.value = dNota.value;
+      if (filtro === 'destacadas') pintar();
     };
   }
 
   const extraCA = !esLic
-    ? `<a class="btn-subtle" href="https://compra-agil.mercadopublico.cl/resumen-cotizacion/${encodeURIComponent(f.codigo)}" target="_blank" rel="noopener" title="Requiere sesión en Mercado Público">Compra Ágil ${ICON.ext}</a>`
+    ? `<a class="btn-ghost" href="https://compra-agil.mercadopublico.cl/resumen-cotizacion/${encodeURIComponent(f.codigo)}" target="_blank" rel="noopener" title="Requiere sesión iniciada">Compra Ágil ${ICON.ext}</a>`
     : '';
 
   $('#drawer-foot').innerHTML = `
@@ -2127,10 +2002,6 @@ function renderizarDrawer(f) {
   $('#d-btn-desc').onclick = () => { toggleDescartada(f.codigo); const act = buscarOportunidad(f.codigo); if (act) renderizarDrawer(act); };
 }
 
-function guardarPrefFiltro() {
-  try { localStorage.setItem('radar_filtro_v2', filtro); } catch (e) {}
-}
-
 function refrescarTodo() {
   actualizarContadores();
   pintar();
@@ -2141,18 +2012,17 @@ function refrescarTodo() {
   }
 }
 
-// ── Eventos globales ──
-document.querySelectorAll('#triage-grid .triage-card').forEach(btn => {
+// ── Eventos ──
+document.querySelectorAll('#tabs-filtro .nav-pill').forEach(btn => {
   btn.addEventListener('click', () => {
-    const target = btn.dataset.f;
-    filtro = (filtro === target) ? 'todas' : target;
+    filtro = btn.dataset.f;
     destMsg = '';
-    guardarPrefFiltro();
+    try { localStorage.setItem('radar_filtro_v2', filtro); } catch (e) {}
     refrescarTodo();
   });
 });
 
-document.querySelectorAll('#tabs-mecanismo button').forEach(btn => {
+document.querySelectorAll('#tabs-mecanismo .seg-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     mecanismo = btn.dataset.m;
     try { localStorage.setItem('radar_mecanismo', mecanismo); } catch (e) {}
@@ -2162,12 +2032,14 @@ document.querySelectorAll('#tabs-mecanismo button').forEach(btn => {
 
 $('#q').addEventListener('input', pintar);
 $('#orden').addEventListener('change', pintar);
+
 $('#mostrar-posibles').checked = mostrarPosibles;
 $('#mostrar-posibles').addEventListener('change', e => {
   mostrarPosibles = e.target.checked;
   try { localStorage.setItem('radar_mostrar_posibles', mostrarPosibles ? '1' : '0'); } catch (err) {}
   pintar();
 });
+
 $('#mostrar-descartadas').checked = mostrarDescartadas;
 $('#mostrar-descartadas').addEventListener('change', e => {
   mostrarDescartadas = e.target.checked;
@@ -2181,6 +2053,12 @@ function manejarClickLista(e) {
     e.stopPropagation();
     const row = starBtn.closest('.opp-row');
     if (row) toggleDestacada(row.dataset.cod);
+    return;
+  }
+  const stageBtn = e.target.closest('button[data-cycle-etapa]');
+  if (stageBtn) {
+    e.stopPropagation();
+    avanzarEtapa(stageBtn.dataset.cycleEtapa);
     return;
   }
   const dismissBtn = e.target.closest('button[data-dismiss]');
@@ -2198,24 +2076,6 @@ function manejarClickLista(e) {
 $('#lista').addEventListener('click', manejarClickLista);
 $('#historial-lista').addEventListener('click', manejarClickLista);
 
-// Cambios de etapa y nota en el tablero ★ Destacadas
-$('#lista').addEventListener('change', e => {
-  const sel = e.target.closest('select[data-etapa]');
-  if (sel) {
-    const cod = sel.dataset.etapa;
-    actualizarSeguimiento(cod, 'etapa', sel.value);
-    sel.className = 'stage-select ' + claseEtapa(sel.value);
-    if (drawerCodigo === cod) {
-      const act = buscarOportunidad(cod);
-      if (act) renderizarDrawer(act);
-    }
-  }
-});
-$('#lista').addEventListener('input', e => {
-  const inp = e.target.closest('input[data-nota]');
-  if (inp) actualizarSeguimiento(inp.dataset.nota, 'nota', inp.value);
-});
-
 $('#drawer-close').onclick = cerrarDrawer;
 $('#drawer-backdrop').onclick = cerrarDrawer;
 $('#drawer-prev').onclick = () => navegarDrawer(-1);
@@ -2229,7 +2089,7 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowRight') navegarDrawer(1);
 });
 
-// ── Inicialización estática de cabecera, pie y estado API ──
+// ── Inicialización estática ──
 (function initStatic() {
   const d = new Date(D.actualizado);
   $('#fecha').textContent = d.toLocaleDateString('es-CL', {day:'2-digit', month:'2-digit'}) + ' ' + d.toLocaleTimeString('es-CL', {hour:'2-digit', minute:'2-digit', hour12:false});
@@ -2242,6 +2102,7 @@ document.addEventListener('keydown', e => {
   if (D.empresa) {
     $('#empresa').textContent = D.empresa;
     $('#empresa').hidden = false;
+    $('#emp-sep').hidden = false;
     document.title = 'Radar de Oportunidades · ' + D.empresa;
   }
   $('#rubros').innerHTML = Object.entries(D.rubros || {}).map(([c, n]) => `<span class="rubro-capsule"><span class="k">${esc(c)}</span>${esc(n)}</span>`).join('');
@@ -2259,7 +2120,7 @@ document.addEventListener('keydown', e => {
   }
 })();
 
-// Carga opcional de licitaciones.json sin afectar Compra Ágil si no existe
+// Carga opcional de licitaciones.json sin romper Compra Ágil si no existe
 function cargarLicitaciones() {
   fetch('./licitaciones.json', { cache: 'no-cache' })
     .then(r => (r.ok ? r.json() : null))
@@ -2274,7 +2135,7 @@ function cargarLicitaciones() {
       sincronizarDestacadas();
       refrescarTodo();
     })
-    .catch(() => { /* sin licitaciones.json o abierto vía file://: continúa solo con Compra Ágil */ });
+    .catch(() => { /* sin licitaciones.json o abierto vía file:// */ });
 }
 
 sincronizarDestacadas();
