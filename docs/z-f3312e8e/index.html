@@ -511,6 +511,25 @@
       box-shadow: inset 3px 0 0 var(--sky);
     }
     .opp-row.tier-inbox:hover { background: var(--surface-inbox-hover); }
+    .opp-row.tier-inbox.peeked {
+      box-shadow: inset 3px 0 0 rgba(56, 189, 248, 0.32);
+      background: rgba(13, 18, 27, 0.18);
+    }
+    .opp-row.tier-inbox.peeked .opp-title { color: #DCE5F2; font-weight: 600; }
+    .opp-row.tier-inbox.peeked .opp-monto { color: #DCE5F2; }
+    .peek-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+      flex: none;
+      margin-top: 2px;
+    }
 
     /* Estilo apagado y compacto en Ya revisadas (no compite con la bandeja) */
     .opp-row.tier-reviewed {
@@ -1255,6 +1274,7 @@ try {
 let destMsg = '';
 let drawerCodigo = null;
 let listaVisibleCodigos = [];
+const abiertasEnSesion = new Set();
 
 // ── Normalización de fuentes ──
 function normCompraAgil(f) {
@@ -1311,7 +1331,11 @@ function buscarOportunidad(cod) {
 // ── Reglas de triaje ──
 function esDescartada(cod) { return estado[cod] === 'descartada'; }
 function esVista(cod) { return cod in vistas; }
-function esSinRevisar(f) { return !(f.codigo in vistas) && !destacadas[f.codigo] && !estado[f.codigo]; }
+function esVistaConfirmada(cod) { return (cod in vistas) && !abiertasEnSesion.has(cod); }
+function esSinRevisar(f) {
+  if (destacadas[f.codigo] || estado[f.codigo]) return false;
+  return !(f.codigo in vistas) || abiertasEnSesion.has(f.codigo);
+}
 function cierraEn24h(f) {
   if (esDescartada(f.codigo)) return false;
   const t = Date.parse(f.cierre_iso);
@@ -1441,14 +1465,18 @@ function toggleDestacada(cod) {
       const h = todoHistorial().find(x => x.codigo === cod);
       if (h) destacadas[cod] = crearSnapshot(h, true);
     }
-    if (!(cod in vistas)) { vistas[cod] = Date.now(); guardarVistas(); }
+    abiertasEnSesion.delete(cod);
+    vistas[cod] = Date.now();
+    guardarVistas();
   }
   guardarDestacadas();
   refrescarTodo();
 }
 
 function toggleVista(cod, forzar) {
-  const nuevo = typeof forzar === 'boolean' ? forzar : !(cod in vistas);
+  const confirmada = esVistaConfirmada(cod);
+  const nuevo = typeof forzar === 'boolean' ? forzar : !confirmada;
+  abiertasEnSesion.delete(cod);
   if (nuevo) vistas[cod] = Date.now();
   else delete vistas[cod];
   guardarVistas();
@@ -1459,7 +1487,9 @@ function toggleDescartada(cod) {
   if (estado[cod] === 'descartada') delete estado[cod];
   else {
     estado[cod] = 'descartada';
-    if (!(cod in vistas)) { vistas[cod] = Date.now(); guardarVistas(); }
+    abiertasEnSesion.delete(cod);
+    vistas[cod] = Date.now();
+    guardarVistas();
   }
   guardarEstado();
   refrescarTodo();
@@ -1609,9 +1639,12 @@ function filaHTML(f, opciones) {
   const esLic = f.mecanismo === 'licitacion';
   const esRubro = f.tipo === 'OPORTUNIDAD';
 
+  const esPeeked = esInbox && abiertasEnSesion.has(f.codigo);
+
   const cls = [
     'opp-row',
     esInbox ? 'tier-inbox' : (esReviewed ? 'tier-reviewed' : ''),
+    esPeeked ? 'peeked' : '',
     desc && !esDest ? 'is-discarded' : '',
     drawerCodigo === f.codigo ? 'active-in-drawer' : '',
   ].filter(Boolean).join(' ');
@@ -1672,6 +1705,7 @@ function filaHTML(f, opciones) {
     <div class="opp-main">
       <div class="opp-lvl1">
         <div class="opp-title">${esc(f.nombre)}</div>
+        ${esPeeked ? '<span class="peek-tag">Vistazo rápido</span>' : ''}
         ${esInbox && esRubro ? '<span class="rubro-dot">Tu rubro</span>' : ''}
       </div>
       <div class="opp-lvl2">
@@ -1756,6 +1790,19 @@ function ordenarLista(arr, orden) {
     if (urgA !== urgB) return urgA - urgB;
     const tA = a.tipo === 'OPORTUNIDAD' ? 0 : 1, tB = b.tipo === 'OPORTUNIDAD' ? 0 : 1;
     if (tA !== tB) return tA - tB;
+    return (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999');
+  });
+}
+
+function ordenarRevisadas(arr, orden) {
+  const copia = arr.slice();
+  if (orden === 'monto') return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
+  if (orden === 'recientes') return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
+  // En modo por defecto, prioriza arriba las revisadas más recientemente (vistas[cod] descendente)
+  return copia.sort((a, b) => {
+    const va = Number(vistas[a.codigo]) || 0;
+    const vb = Number(vistas[b.codigo]) || 0;
+    if (vb !== va) return vb - va;
     return (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999');
   });
 }
@@ -1888,7 +1935,7 @@ function pintar() {
   const revPosOcultas = incluirPos ? 0 : todasRevisadas.filter(f => f.tipo !== 'OPORTUNIDAD').length;
 
   const ordInbox = ordenarLista(sinRevVisibles, orden);
-  const ordRev = ordenarLista(revVisibles, orden);
+  const ordRev = ordenarRevisadas(revVisibles, orden);
 
   // Vista solo "Sin revisar"
   if (filtro === 'sin_revisar') {
@@ -1937,7 +1984,10 @@ function enlazarBotonesBandeja(ordInbox) {
   if (bTodas) {
     bTodas.onclick = () => {
       const ahora = Date.now();
-      ordInbox.forEach(f => { vistas[f.codigo] = ahora; });
+      ordInbox.forEach(f => {
+        abiertasEnSesion.delete(f.codigo);
+        vistas[f.codigo] = ahora;
+      });
       guardarVistas();
       refrescarTodo();
     };
@@ -1967,7 +2017,10 @@ function abrirDrawer(cod) {
   if (!item) return;
   drawerCodigo = cod;
 
-  if (!(cod in vistas)) {
+  // Registra la lectura en vistas, pero mantiene la fila en la bandeja superior
+  // durante la sesión actual (abiertasEnSesion) para evitar que salte al cerrarla.
+  if (!(cod in vistas) && !destacadas[cod] && !estado[cod]) {
+    abiertasEnSesion.add(cod);
     vistas[cod] = Date.now();
     guardarVistas();
   }
@@ -2003,7 +2056,7 @@ function navegarDrawer(delta) {
 function renderizarDrawer(f) {
   const r = reloj(f.cierre_iso);
   const esStar = Boolean(destacadas[f.codigo]);
-  const vista = esVista(f.codigo);
+  const vistaConf = esVistaConfirmada(f.codigo);
   const desc = esDescartada(f.codigo);
   const esLic = f.mecanismo === 'licitacion';
   const snap = destacadas[f.codigo] || null;
@@ -2134,7 +2187,7 @@ function renderizarDrawer(f) {
   $('#drawer-foot').innerHTML = `
     <div class="drawer-foot-left">
       <button type="button" class="d-btn${esStar ? ' star-active' : ''}" id="d-btn-star">${esStar ? '★ Quitar destacada' : '☆ Destacar'}</button>
-      <button type="button" class="d-btn${vista ? ' seen-active' : ''}" id="d-btn-vista" title="${vista ? 'Clic para volver a marcar como No vista' : 'Marcar como Vista'}">${ICON.check} ${vista ? 'Vista' : 'Marcar vista'}</button>
+      <button type="button" class="d-btn${vistaConf ? ' seen-active' : ''}" id="d-btn-vista" title="${vistaConf ? 'Clic para volver a marcar como No vista' : 'Confirmar como revisada y mover a Ya revisadas'}">${ICON.check} ${vistaConf ? 'Vista' : 'Marcar vista'}</button>
       <button type="button" class="d-btn${desc ? ' disc-active' : ''}" id="d-btn-desc">${ICON.x} ${desc ? 'Descartada' : 'Descartar'}</button>
     </div>
     <div class="drawer-foot-right">
