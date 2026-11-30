@@ -1,0 +1,333 @@
+{
+ "actualizado": "2026-11-30T16:32:55.128040-03:00",
+ "empresa": "Zeus Electricidad",
+ "total_chile": 4551,
+ "total_aysen": 80,
+ "filas": [
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "2713-209-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIO DE PRODUCCION EVENTO ANIVERSARIO AYSEN",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "10-11 09:17",
+   "publicacion_iso": "2026-11-10T09:17:52.263000-03:00",
+   "cierre": "01-12 15:00",
+   "cierre_iso": "2026-12-01T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Ilustre Municipalidad de Aysén llama a presentar ofertas para contratar   servicio de producción y desarrollo de eventos para la presentación de artistas nacionales, internacionales, locales además de producción técnica de iluminación, sonido y todos los requerimientos necesarios para la correcta ejecución de las actividades planificadas , las cuales se llevaran a cabo en el Parque Municipal en Puerto Aysen, en el marco del Aniversario N° 99 de la ciudad de Puerto Aysen, entre los días 09 y 22 de enero de 2027, según Bases Técnicas adjuntas.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "La Ilustre Municipalidad de Aysén llama a presentar ofertas para contratar   servicio de producción y desarrollo de eventos para la presentación de artistas nacionales, internacionales, locales además de producción técnica de iluminación, sonido y todos l"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-209-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad",
+    "electricista"
+   ],
+   "nueva": true,
+   "codigo": "1274667-29-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-3 AUXILIARES MANTENCION APS AYSEN 2027",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 29811492.0,
+   "moneda": "CLP",
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "02-12 15:00",
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE 3 COMPRAS DE SERVICIOS PARA CUBRIR REQUERIMIENTOS SOLICITADOS A MANTENCION APS DE PUERTO AYSEN DURANTE EL AÑO 2027, EN LAS AREAS DE GASFITERIA ,ELECTRICIDAD Y AREAS VERDES MAS OTROS REQUERIMIENTOS.",
+   "productos": [
+    [
+     "80111601",
+     "Personal administrativo temporal",
+     12.0,
+     "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN DE GASFITERIA Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE."
+    ],
+    [
+     "80111601",
+     "Personal administrativo temporal",
+     12.0,
+     "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN ELECTRICISTA Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICCIEMBRE 2027 INCLUSIVE."
+    ],
+    [
+     "80111601",
+     "Personal administrativo temporal",
+     12.0,
+     "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN AREAS VERDES Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE.\t12\tMes"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-29-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "instalaciones eléctricas"
+   ],
+   "nueva": true,
+   "codigo": "3791-92-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Construcción Sede Nuevo Horizonte de Puerto Cisnes",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas · Cisnes",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 321857000.0,
+   "moneda": "CLP",
+   "publicacion": "27-10 09:44",
+   "publicacion_iso": "2026-10-27T09:44:00-03:00",
+   "cierre": "02-12 15:30",
+   "cierre_iso": "2026-12-02T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El Proyecto considera construcción de una sede social de 181,3 m², que incluye sede comunitaria de 71,7 m² (salón principal, cocina, baño universal y bodega), patio cubierto de 72 m², ruta accesible de 14,5 m² y terraza posterior de 23,1 m². en fundaciones de hormigón, estructura mixta de acero y madera y  revestimientos exteriores en madera e interiores de contrachapado; cubierta traslúcida continua; instalaciones eléctricas, de agua potable y alcantarillado, entre otras.",
+   "productos": [
+    [
+     "72131502",
+     "Construcción de casas",
+     1.0,
+     "Licitación para la contratación de las obras del proyecto “Construcción Sede Junta de Vecinos Nuevo Horizonte de Puerto Cisnes, Comuna de Cisnes, código BIP 40075028-0\", según lo indican los antecedentes anexados"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-92-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos",
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "2494-102-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "ADORNOS Y LUCES PARA NAVIDAD",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION · Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "03-12 15:00",
+   "cierre_iso": "2026-12-03T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "SE REQUIERE ADQUIRIR ADORNOS Y LUCES PARA NAVIDAD.",
+   "productos": [
+    [
+     "32111503",
+     "Diodos emisores de luz (LED)",
+     1.0,
+     "Se requiere adquirir productos LÍNEA 1 : CINTA según requerimientos especificados en bases técnicas de la presente licitación."
+    ],
+    [
+     "39111704",
+     "Luces proyectantes",
+     1.0,
+     "Se requiere adquirir productos LÍNEA 2: LUCES según requerimientos especificados en bases técnicas de la presente licitación."
+    ],
+    [
+     "31211507",
+     "Pinturas en aerosol",
+     1.0,
+     "Se requiere adquirir productos LÍNEA 3: ADORNOS según requerimientos especificados en bases técnicas de la presente licitación."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-102-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "4144-24-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "unidad": "Finanzas · Lago Verde",
+   "comuna": "Lago Verde",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "03-12 15:35",
+   "cierre_iso": "2026-12-03T15:35:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El objetivo principal de esta licitación Pública es contratar una producción integral de amplificación, sonido, iluminación, pantalla led junto con presentación artística,\r\npara actividad municipal en la comuna de Lago Verde, conforme a las especificaciones técnicas mínimas exigidas en estas Bases.\r\nEl servicio comprende el transporte, montaje, operación técnica durante toda la jornada, pruebas de sonido y desmontaje completo de los equipos, además de la gestión, traslado y presentación en vivo de la agrupación artística requerida",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "SERVICIO DE PRODUCCION PARA EVENTO  ANIVERSARIO n°90 LOCALIDAD DE LAGO VERDE. COMUNA DE LAGO VERDE"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4144-24-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "707426-46-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "CONTRATAR EL SERVICIO DE  RENOVACIÓN DE SELLOS VERDES PARA JARDINES  INFANTILES Y SALAS CUNA DE FUNDACIÓN  INTEGRA, REGIÓN DE AYSÉN.",
+   "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+   "unidad": "Regional Aysen · Santiago",
+   "comuna": "Santiago",
+   "region": "Región Metropolitana de Santiago",
+   "motivo_geo": "Menciona Aysén/comuna (comprador: Región Metropolitana de Santiago)",
+   "monto": 7166668.0,
+   "moneda": "CLP",
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "04-12 15:00",
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Fundación Integra requiere contratar la adquisición de \nRenovación de Sellos verdes para jardines infantiles y salas cuna Fundación Integra Región DE AYSÉN.",
+   "productos": [
+    [
+     "72102301",
+     "Supervisión de instalación, ajuste o mantenimiento de calderas",
+     10.0,
+     "CONTRATAR EL SERVICIO DE  RENOVACIÓN DE SELLOS VERDES PARA JARDINES  INFANTILES Y SALAS CUNA DE FUNDACIÓN  INTEGRA, REGIÓN DE AYSÉN."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707426-46-L126"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "3791-98-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "L2 Materiales Herramientas y EPP proyecto FRIL Señalética en Raúl Marín",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas · Cisnes",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "11-11 16:29",
+   "publicacion_iso": "2026-11-11T16:29:00-03:00",
+   "cierre": "07-12 15:30",
+   "cierre_iso": "2026-12-07T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Adquisición de Materiales, Herramientas y EPP de proyecto FRIL Construcción Señalética Vial y Espacios Públicos en Puerto Raúl Marín Balmaceda, Segunda Licitación",
+   "productos": [
+    [
+     "30131501",
+     "Bloques de cemento",
+     1.0,
+     "Línea 1: Adoquines, cemento y otros. Hasta $51.895.424.- impuesto incluido, de acuerdo a detalle."
+    ],
+    [
+     "30221010",
+     "Zona de juegos infantiles",
+     1.0,
+     "Linea 2: TRES JUEGOS MODULARES DE MADERA. Hasta: $31.355.370.- Iva Incluido"
+    ],
+    [
+     "30221010",
+     "Zona de juegos infantiles",
+     1.0,
+     "LÍNEA 3: MOBILIARIO URBANO, MÁQUINAS DE EJERCICIO Y SUPERFICIE DE SEGURIDAD. Hasta: $26.305.664.- Iva Incluido"
+    ],
+    [
+     "30102212",
+     "Plancha de cinc",
+     1.0,
+     "LÍNEA 4: CUBIERTA TECHO Y AGUAS LLUVIAS SECTOR MÁQUINAS DE EJERCICIO Hasta: $4.839.492.- Iva Incluido"
+    ],
+    [
+     "72102201",
+     "Instalación o servicio de sistemas de energía eléctrica",
+     1.0,
+     "LÍNEA 5: INSTALACIÓN ELÉCTRICA PLAZOLETAS. Hasta $24.343.663.- Iva Incluido"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-98-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos",
+    "iluminación",
+    "red eléctrica"
+   ],
+   "nueva": true,
+   "codigo": "3791-107-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Red Eléctrica Sector Muelle de Melimoyu",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas · Cisnes",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 53041782.0,
+   "moneda": "CLP",
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "28-12 15:30",
+   "cierre_iso": "2026-12-28T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Licitación pública de Proyecto PMB, aprobado por SUBDERE para mejorar el sistema de alumbrado del sector de la rampa de Melimoyu y de su calle de acceso, reemplazando el alumbrado solar existente, deteriorado y en desuso, por un sistema de alimentación eléctrica alterna (220 V) con respaldo de energía, de acuerdo a Bases y demás documentos del proceso",
+   "productos": [
+    [
+     "39111603",
+     "Alumbrado público",
+     1.0,
+     "Mejoramiento Red Eléctrica y Obras Anexas Sector Muelle de Melimoyu, según lo indican los antecedentes anexados."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26"
+  }
+ ],
+ "historial": []
+}

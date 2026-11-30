@@ -48,6 +48,10 @@
       --purple-soft: rgba(192, 132, 252, 0.12);
       --purple-border: rgba(192, 132, 252, 0.3);
 
+      --orange: #FB923C;
+      --orange-soft: rgba(251, 146, 60, 0.14);
+      --orange-border: rgba(251, 146, 60, 0.35);
+
       --radius: 12px;
       --radius-sm: 8px;
     }
@@ -432,10 +436,18 @@
     }
     .badge-pill.rubro { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
     .badge-pill.pos { background: var(--purple-soft); color: var(--purple); border: 1px solid var(--purple-border); }
+    .badge-pill.mec-ca { background: rgba(56, 189, 248, 0.10); color: #7DD3FC; border: 1px solid rgba(56, 189, 248, 0.28); }
+    .badge-pill.mec-lic { background: var(--orange-soft); color: #FDBA74; border: 1px solid var(--orange-border); }
+    .badge-pill.st-activa { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
+    .badge-pill.st-adj { background: var(--accent-blue-soft); color: var(--accent-blue); border: 1px solid rgba(56, 189, 248, 0.35); }
+    .badge-pill.st-cerrada { background: var(--surface-subtle); color: var(--text-secondary); border: 1px solid var(--border); }
+    .badge-pill.st-cancel { background: var(--rose-soft); color: var(--rose); border: 1px solid var(--rose-border); }
     .badge-pill.new { background: var(--accent-blue); color: #0B0F17; }
     .badge-pill.nd { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
     .badge-pill.gracia { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
     .deal-card.en-gracia { border-left: 3px solid var(--amber); }
+    .deal-card.starred { border-color: rgba(251, 191, 36, 0.45); box-shadow: inset 3px 0 0 var(--amber); }
+    .deal-card.starred.unseen { border-color: var(--accent-blue); box-shadow: inset 3px 0 0 var(--amber), 0 0 0 1px var(--accent-blue-soft); }
 
     .deal-title {
       font-size: 15px;
@@ -570,6 +582,138 @@
       color: #0B0F17;
       border-color: var(--accent-blue);
     }
+    .btn-deal.btn-star {
+      width: 32px;
+      padding: 0;
+      font-size: 16px;
+      line-height: 1;
+      color: var(--text-muted);
+    }
+    .btn-deal.btn-star:hover {
+      color: var(--amber);
+      border-color: var(--amber-border);
+      background: var(--amber-soft);
+    }
+    .btn-deal.btn-star[aria-pressed="true"] {
+      color: var(--amber);
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      text-shadow: 0 0 8px rgba(251, 191, 36, 0.35);
+    }
+
+    .tab-btn.tab-star { color: var(--amber); }
+    .tab-btn.tab-star[aria-pressed="true"] {
+      background: var(--amber-soft);
+      color: var(--amber);
+      box-shadow: inset 0 0 0 1px var(--amber-border);
+    }
+    .tab-btn.tab-star[aria-pressed="true"] .tab-counter {
+      background: var(--amber);
+      color: #0B0F17;
+    }
+
+    .mech-tabs .tab-btn { font-size: 12px; padding: 5px 10px; }
+
+    /* Barra discreta de respaldo dentro de Destacadas */
+    .dest-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding: 10px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .dest-toolbar-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-subtle {
+      height: 28px;
+      padding: 0 10px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: var(--bg);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s;
+    }
+    .btn-subtle:hover { color: var(--text-solid); border-color: var(--accent-blue); }
+    .dest-msg { font-size: 11.5px; color: var(--emerald); font-weight: 600; }
+
+    /* Adjudicación y estado en cerradas/destacadas */
+    .adj-banner {
+      margin-top: 6px;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-blue-soft);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 12px;
+      color: var(--text-main);
+    }
+    .adj-banner b { color: var(--text-solid); }
+
+    /* Historial de cerradas */
+    details.history-expander {
+      margin-top: 26px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+    }
+    details.history-expander > summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text-main);
+      padding: 6px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+    }
+    details.history-expander > summary::-webkit-details-marker { display: none; }
+    details.history-expander > summary::after { content: '▾'; margin-left: auto; color: var(--text-muted); transition: transform .15s; }
+    details.history-expander[open] > summary::after { transform: rotate(180deg); }
+    .history-list {
+      margin-top: 12px;
+      display: grid;
+      gap: 8px;
+    }
+    .history-row {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.15s;
+    }
+    .history-row:hover { border-color: #334155; }
+    .history-row.starred { border-color: rgba(251, 191, 36, 0.45); box-shadow: inset 3px 0 0 var(--amber); }
+    .history-main { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+    .history-title { font-weight: 700; font-size: 13.5px; color: var(--text-solid); line-height: 1.35; }
+    .history-meta { font-size: 12px; color: var(--text-secondary); display: flex; flex-wrap: wrap; gap: 8px; }
+    .history-side { display: flex; align-items: center; gap: 8px; flex: none; }
+    .history-monto { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 13.5px; color: var(--text-solid); text-align: right; }
+    @media (max-width: 640px) {
+      .history-row { flex-direction: column; }
+      .history-side { width: 100%; justify-content: space-between; }
+    }
 
     /* Adaptabilidad */
     @media (max-width: 860px) {
@@ -662,7 +806,7 @@
   <div class="top-bar-inner">
     <div class="brand-meta">
       <span class="brand-title" id="empresa"></span>
-      <span class="region-badge">Radar Compra Ágil · <span id="region">Aysén</span></span>
+      <span class="region-badge">Radar Mercado Público · <span id="region">Aysén</span></span>
     </div>
     <div class="status-indicator">
       <span class="live-dot"></span>
@@ -705,10 +849,17 @@
       <input id="q" type="search" placeholder="Buscar por organismo, producto o código..." autocomplete="off">
     </div>
 
-    <div class="segmented-tabs" role="group" aria-label="Filtro de rubro">
+    <div class="segmented-tabs" id="tabs-filtro" role="group" aria-label="Filtro de categoría">
       <button type="button" class="tab-btn" data-f="todas">Todas <span class="tab-counter" id="c-todas">0</span></button>
       <button type="button" class="tab-btn" data-f="rubro">Tus Rubros <span class="tab-counter" id="c-rubro">0</span></button>
       <button type="button" class="tab-btn" data-f="posible">Posibles <span class="tab-counter" id="c-pos">0</span></button>
+      <button type="button" class="tab-btn tab-star" data-f="destacadas">★ Destacadas <span class="tab-counter" id="c-dest">0</span></button>
+    </div>
+
+    <div class="segmented-tabs mech-tabs" id="tabs-mecanismo" role="group" aria-label="Filtro por mecanismo">
+      <button type="button" class="tab-btn" data-m="todos">Todos <span class="tab-counter" id="m-todos">0</span></button>
+      <button type="button" class="tab-btn" data-m="compra_agil">Compra Ágil <span class="tab-counter" id="m-ca">0</span></button>
+      <button type="button" class="tab-btn" data-m="licitacion">Licitaciones <span class="tab-counter" id="m-lic">0</span></button>
     </div>
 
     <select id="orden" class="order-select" aria-label="Ordenar resultados">
@@ -724,6 +875,11 @@
 
   <main id="lista"></main>
 
+  <details class="history-expander" id="historial-sec" hidden>
+    <summary><span>Historial de cerradas (últimos 7 días)</span> <span class="group-count" id="c-hist">0</span></summary>
+    <div class="history-list" id="historial-lista"></div>
+  </details>
+
   <details class="pending-expander" id="nd" hidden>
     <summary></summary>
     <ul></ul>
@@ -731,37 +887,287 @@
 
   <footer>
     <div>
-      <span id="total">0</span> compras ágiles abiertas en la región al momento de la revisión. Fuente: API Compra Ágil de Mercado Público.
+      <span id="total">0</span> compras ágiles abiertas en la región al momento de la revisión<span id="lic-footer-info"></span>. Fuente: API Compra Ágil y API Licitaciones de Mercado Público.
       Se revisa cada hora entre 06:30 y 21:30.
-      <br>* El número de ofertas viene de la API de Mercado Público y puede estar atrasado; el dato al día está en la ficha.
+      <br>* En Compra Ágil, el número de ofertas viene de la API de Mercado Público y puede estar atrasado; el dato al día está en la ficha.
     </div>
     <div class="rubros-stream" id="rubros"></div>
   </footer>
 </div>
 
-<script type="application/json" id="datos">{"actualizado": "2026-11-30T16:00:23.788228-03:00", "empresa": "Zeus Electricidad", "region": "Región de Aysén", "total_region": 160, "rubros": {"25172700": "Aire acondicionado", "25173900": "Componentes eléctricos", "26121500": "Conductores eléctricos", "26121600": "Cables eléctricos y accesorios", "39121300": "Cajas y accesorios eléctricos", "39121700": "Suministros y accesorios eléctricos", "60104700": "Materiales de física de energía y electricidad", "60104900": "Materiales de física de electricidad", "72102200": "Servicios eléctricos", "40101700": "Enfriamiento (aires acondicionados)", "72102300": "Gasfitería, calefacción y aire acondicionado", "39121500": "Interruptores, controles y relés", "39121400": "Conectores, enchufes y terminales"}, "filas": [{"tipo": "OPORTUNIDAD", "motivos": ["Servicios eléctricos"], "nueva": false, "codigo": "1494998-32-COT26", "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.", "organismo": "Servicio de Biodiversidad y Áreas Protegidas", "unidad": "Dirección Regional de Aysén", "monto": 1200000, "cierre_iso": "2026-11-30T16:30:00-03:00", "publicacion": "27-11 16:29", "publicacion_iso": "2026-11-27T16:29:00-03:00", "ofertas": 0, "productos": [["72102201", "Instalación o servicio de sistemas de energía eléctrica", 1, "El Servicio de Biodiversidad y Áreas Protegidas (SBAP) requiere contratar el servicio especializado de instalaciones y mejoramiento eléctrico, que comprende la instalación de 6 soquetes y ampolletas; 6 enchufes; 3 cajas moldeada; 2 foco proyector; luminaria, 5 tuberías EMT; 2 Cajas EMT; 1 cámara de registro PVC y accesorios para instalaciones, en el Parque Nacional Cerro Castillo."]], "link": "https://buscador.mercadopublico.cl/ficha?code=1494998-32-COT26", "sin_detalle": false, "descripcion": "El Servicio de Biodiversidad y Áreas Protegidas, en adelante \"SBAP\", invita a proveedores a presentar cotizaciones para ejecutar el servicio de instalaciones y mejoramiento eléctrico en el Parque Nacional Cerro Castillo. Considerar TDR y Anexo N°1 adjunto.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["eléctrico"], "nueva": true, "codigo": "2494-327-COT26", "nombre": "SERVICIO ELÉCTRICO TRABAJOS NAVIDAD", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "unidad": "SECRETARIA COMUNAL DE PLANIFICACION", "monto": 6080900, "cierre_iso": "2026-12-01T10:00:00-03:00", "publicacion": "30-11 09:56", "publicacion_iso": "2026-11-30T09:56:00-03:00", "ofertas": 0, "productos": [["81101605", "Servicios electromecánicos", 1, "SE REQUIERE CONTRATAR SERVICIO ELÉCTRICO PARA TRABAJOS VARIOS DE NAVIDAD (SEGÚN ESPECIFICACIONES ADJUNTAS). SE DARÁ PRIORIDAD A PROVEEDORES LOCALES. SE REQUIERE DOCUMENTACIÓN QUE ACREDITE CERTIFICACIÓN (LICENCIA SEC, OTROS). SE RECHAZA CUALQUIER OFERTA QUE CONTENGA COSTOS ADICIONALES. SE SOLICITA INDICAR DATOS DE CONTACTO Y BANCARIOS EN COTIZACIÓN."]], "link": "https://buscador.mercadopublico.cl/ficha?code=2494-327-COT26", "sin_detalle": false, "descripcion": "SE REQUIERE CONTRATAR SERVICIO ELÉCTRICO PARA TRABAJOS VARIOS DE NAVIDAD (SEGÚN ESPECIFICACIONES ADJUNTAS). SE DARÁ PRIORIDAD A PROVEEDORES LOCALES. SE REQUIERE DOCUMENTACIÓN QUE ACREDITE CERTIFICACIÓN (LICENCIA SEC, OTROS). SE RECHAZA CUALQUIER OFERTA QUE CONTENGA COSTOS ADICIONALES. SE SOLICITA INDICAR DATOS DE CONTACTO Y BANCARIOS EN COTIZACIÓN.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["iluminación"], "nueva": true, "codigo": "1233615-1058-COT26", "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "unidad": "Servicio Local de Educación Pública Aysén", "monto": 450000, "cierre_iso": "2026-12-01T10:15:00-03:00", "publicacion": "30-11 09:59", "publicacion_iso": "2026-11-30T09:59:00-03:00", "ofertas": 0, "productos": [["39111504", "Sistemas de iluminación de escenario o estudio", 1, "Recursos para el aprendizaje e innovación (atril, focos y otros) para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo a requerimiento adjunto a la presente compra (llenar formulario 1)"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1058-COT26", "sin_detalle": false, "descripcion": "Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación estudiantil, además de apoyar la difusión de las actividades institucionales y el mejoramiento de los espacios educativos.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "nueva": true, "codigo": "1233615-1059-COT26", "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "unidad": "Servicio Local de Educación Pública Aysén", "monto": 302470, "cierre_iso": "2026-12-01T10:30:00-03:00", "publicacion": "30-11 10:22", "publicacion_iso": "2026-11-30T10:22:00-03:00", "ofertas": 0, "productos": [["26121636", "Cables de alimentación", 1, "insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral, de acuerdo a requerimiento adjunto a la presente compra (debe llenar el formulario N°1)"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26", "sin_detalle": false, "descripcion": "Se solicita la adquisición de insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["electricidad"], "nueva": true, "codigo": "2713-1484-COT26", "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ", "organismo": "I MUNICIPALIDAD DE AYSEN", "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES", "monto": 400000, "cierre_iso": "2026-12-01T11:15:00-03:00", "publicacion": "30-11 11:01", "publicacion_iso": "2026-11-30T11:01:00-03:00", "ofertas": 0, "productos": [["49101702", "Trofeos", 3, "Trofeo de participación para los equipos del Campeonato de Kin Ball.\n- Altura máxima 30 cm, con base y figura.\n- Placa grabada o impresa con la leyenda: \"Campeonato de Kin Ball – Programa de Promoción de la Salud 2026 – Ilustre Municipalidad de Aysén y SEREMI de Salud Aysén\".\n- Quedan en poder de los equipos.\n- Entregados en el recinto antes del inicio de la actividad.\n- Adjuntar imagen referencial en la oferta."], ["50202306", "Refrescos", 1, "Stand de hidratación para participantes, martes 15/12/2026, 13:00 a 18:00 hrs.\n- 1 dispensador con disponibilidad total mínima de 20 litros de agua potable durante la actividad, presentado sobre una mesa.\n- Llave o sistema que permita el llenado de botellas de los participantes.\n- 90 vasos desechables nuevos.\n- Instalado antes del inicio de la actividad; el proveedor retira dispensador y mesa al término."], ["53102902", "Prendas de deporte y buzos de hombre", 30, "Arriendo de  petos o pecheras deportivas, 10 por color en 3 colores distintos, para diferenciar a los tres equipos.\n- Limpios y en buen estado.\n- Entregados en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no quedan en propiedad municipal. El proveedor los retira al término."], ["90111603", "Salas de reuniones o banquetes", 1, "Arriendo de recinto deportivo techado para Campeonato de Kin Ball, martes 15/12/2026, 13:00 a 18:00 hrs.\n- Capacidad mínima 150 personas.\n- Ubicado dentro del radio urbano de Puerto Aysén.\n- Con electricidad disponible.\n- Baños habilitados y separados para hombres y mujeres, con jabón, papel higiénico y toalla de papel o secador, en condiciones adecuadas de higiene.\n- Uso exclusivo durante todo el campeonato.\n- Indicar nombre y dirección del recinto en la oferta"], ["94101702", "Asociaciones deportivas de empleados", 1, "Servicio de árbitro de Kin Ball (hombre o mujer) para dirigir el campeonato completo, martes 15/12/2026, de 13:00 a 18:00 hrs, en Puerto Aysén.\n- Debe acreditar certificado de curso o de federación de Kin Ball, adjunto a la oferta.\n- Presentarse en el recinto antes del inicio de la actividad."], ["94101702", "Asociaciones deportivas de empleados", 1, "Arriendo de balón de Kin Ball reglamentario, diámetro aproximado 1,22 m, en buen estado.\n- Incluye inflador.\n- Entregado inflado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no queda en propiedad municipal. El proveedor lo retira al término."], ["94101702", "Asociaciones deportivas de empleados", 1, "Arriendo de tablero de puntajes, manual (abatible) o electrónico.\n- Marcador para 2 equipos.\n- Legible a 10 m de distancia.\n- Instalado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; el proveedor lo retira al término.\n- Adjuntar imagen referencial en la oferta."]], "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26", "sin_detalle": false, "descripcion": "Servicio de producción del Campeonato de Kin Ball, Programa PROMOS 2026, el 15/12/2026 de 13:00 a 18:00 hrs en Puerto Aysén. Incluye: arriendo de recinto techado (mín. 150 personas, baños y electricidad, radio urbano), árbitro certificado, balón reglamentario con inflador, 30 petos en 3 colores, 3 trofeos con placa, tablero de puntajes y stand de hidratación (20 L, 90 vasos). Presupuesto máximo $400.000 IVA incluido. Se adjudica todo a un solo proveedor. Ver ET adjuntas.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["ampolletas"], "nueva": true, "codigo": "1403-534-COT26", "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "unidad": "Región de Aysén", "monto": 712328, "cierre_iso": "2026-12-01T11:30:00-03:00", "publicacion": "30-11 10:47", "publicacion_iso": "2026-11-30T10:47:00-03:00", "ofertas": 0, "productos": [["30103313", "Molduras no metálicas", 7, "MOLDURA PINO GP 13X68X3 RD"], ["30141503", "Aislamiento de espuma", 3, "ESPUMA NIVE 3 EN1 REND 10 M2 3MM"], ["30161710", "Suelos laminados", 16, "PISO LAMINADO 8MM NEW 2.130M2"], ["31211501", "Pinturas al esmalte", 1, "ESMALTE AGUA SEALC BL SAT 4GL"], ["32111503", "Diodos emisores de luz (LED)", 5, "PANEL LED DUAL 30X60 1800LM"], ["39101601", "ampolletas halógenas", 3, "LAMPARA EMERGENCIA 2 FOCOS 1600LM"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26", "sin_detalle": false, "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "nueva": true, "codigo": "553153-21-COT26", "nombre": "Materiales de construcción", "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA", "unidad": "Orasmi 114-O", "monto": 950000, "cierre_iso": "2026-12-02T07:56:00-03:00", "publicacion": "25-11 14:35", "publicacion_iso": "2026-11-25T14:35:00-03:00", "ofertas": 2, "productos": [["30141502", "Colchas aislantes", 1, "Membrana hidrofuga de 75 m2"], ["30152003", "Murallas de fibrocemento", 2, "Planchas de fibrocemento similar o equivalente a simplísima de 1.20x2.40 x 6mm"], ["31162810", "Empalmes o placas de unión", 1, "Caja de empalme 7010"], ["31162906", "Abrazaderas de manguera o tubo", 10, "Abrazaderas caddy 20 mm"], ["31162906", "Abrazaderas de manguera o tubo", 2, "Cabezas de servicio 20 mm"], ["31162906", "Abrazaderas de manguera o tubo", 3, "Prensas de retención plásticas"], ["31231302", "Tubería de cobre", 3, "Tubería IMC de 20 mm"], ["31231302", "Tubería de cobre", 1, "Barra de cobre"], ["39121435", "Hilos o cables de conexión", 80, "Cable concéntrico 2x6"], ["40142306", "Asientos de tubería", 1, "Cámara de registro PVC de 160 mm"], ["40142317", "Codo de tubería", 3, "Conectores HUB IMC de 20 mm"], ["52152105", "Mamaderas o accesorios", 18, "Planchas de yeso cartón de 1,2x2.4x10 mm"], ["52152105", "Mamaderas o accesorios", 6, "Planchas de terciado ranurado de 1.20x2.40x9mm"]], "link": "https://buscador.mercadopublico.cl/ficha?code=553153-21-COT26", "sin_detalle": false, "descripcion": "Se requiere cotizar materiales de construcción para beneficiarios del fondo ORASMI, con entrega en la Delegación Presidencial, ubicada en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "nueva": false, "codigo": "1905-90-COT26", "nombre": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique", "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICAC", "unidad": "Dirección Regional XI Región", "monto": 6000000, "cierre_iso": "2026-12-03T08:01:00-03:00", "publicacion": "19-11 17:28", "publicacion_iso": "2026-11-19T17:28:00-03:00", "ofertas": 1, "productos": [["72102305", "Servicios de reparación, mantenimiento o reparación de aire acondicionado", 1, "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1905-90-COT26", "sin_detalle": false, "descripcion": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "nueva": false, "codigo": "1233615-1054-COT26", "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP", "organismo": "Servicio Local de Educación Pública Aysén", "unidad": "Servicio Local de Educación Pública Aysén", "monto": 238000, "cierre_iso": "2026-12-03T08:51:00-03:00", "publicacion": "27-11 15:08", "publicacion_iso": "2026-11-27T15:08:00-03:00", "ofertas": 0, "productos": [["72102305", "Servicios de reparación, mantenimiento o reparación de aire acondicionado", 1, "Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP, SEGUN DETALLE ADJUNTO"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26", "sin_detalle": false, "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["eléctricos"], "nueva": false, "codigo": "868-122-COT26", "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.", "organismo": "GOBIERNO REGIONAL DE AYSEN", "unidad": "Gobierno Regional de Aysen - XI Región", "monto": 3000000, "cierre_iso": "2026-12-04T17:00:00-03:00", "publicacion": "27-11 16:05", "publicacion_iso": "2026-11-27T16:05:00-03:00", "ofertas": 0, "productos": [["26111601", "Generadores diesel", 1, "Según cotización Adjunta"]], "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26", "sin_detalle": false, "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para 02 generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje, desmontaje, instalación, conexión y puesta en marcha de tres (03) UPS de 10 kVA, monofásicas y trifásicas, en dependencias del edificio del Gobierno Regional.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["eléctrico"], "nueva": false, "codigo": "911089-110-COT26", "nombre": "ADQUISICION DEL SERVICIO PARA CONSTRUCCION DE PORTON ELECTRICO VEHICULAR Y CIERRE PERIMETRAL EN LA POBLACION DE SUBOFICIALES EN LA LOCALIDAD DE COCHRANE", "organismo": "", "unidad": "", "monto": null, "cierre_iso": "", "publicacion": "", "publicacion_iso": "", "ofertas": 0, "productos": [["72102504", "Construcción de muros de contención", 1, "Adquisicion del servicio de construccion de:\n\nUn portón corredero de fierro de 5.00mt. de largo x 2.00mt. de alto.\nPerfil (postes) de 100x100x3mm.\nUn portón peatonal de 1.00 mt de ancho x 2.00 mt de alto c/ 40 copias de llaves\nReja de fierro, 04 mt de largo x 2.00 mt de alto.\nMotor eléctrico para portón corredero vehicular 2.000 kg. c/40 controles remotos\nConexión eléctrica para portón desde la primera cámara. (50 mtl)\nCierre perimetral 45 mtl de malla acmafor verde\n\nConforme a Bases Tecnicas"]], "link": "https://buscador.mercadopublico.cl/ficha?code=911089-110-COT26", "sin_detalle": false, "descripcion": "SE SOLICITA LA ADQUISICION DEL SERVICIO PARA CONSTRUCCION DE PORTON ELECTRICO VEHICULAR Y CIERRE PERIMETRAL EN LA POBLACION DE SUBOFICIALES EN LA LOCALIDAD DE COCHRANE, CONFORME A LAS BASES TECNICAS QUE SE ADJUNTAN\n\nVISITA TERRENO EXCLUYENTE JUEVES 19NOV2026 ENTRADA POBLACION MILITAR SUBOFICIALES EN LA LOCALIDAD DE COCHRANE A LAS 10:00HRS\n\nSE SOLICITA LOS ANEXOS QUE SE ADJUNTA (ECONOMICO,DURACION,DECL.JURADA)  PARA LOS OFERENTE POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACIO", "en_gracia": true, "desaparecida_iso": "2026-11-24T11:00:26-03:00"}], "historial": [{"codigo": "868-118-COT26", "nombre": "TRABAJOS DE REPARACIÓN DE OBRAS MENORES EN EDIFICIOS GORE AYSÉN DE CALLE EJERCITO 405 Y PARRA 101, COYHAIQUE", "organismo": "GOBIERNO REGIONAL DE AYSEN", "monto": 7000000, "cierre_iso": "2026-11-30T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["electricidad"], "link": "https://buscador.mercadopublico.cl/ficha?code=868-118-COT26", "primera_vista_iso": "2026-11-26T15:00:29-03:00", "removida_iso": "2026-11-30T16:00:23-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3765-379-COT26", "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 1000000, "cierre_iso": "2026-11-30T10:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios", "Cajas y accesorios eléctricos", "Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=3765-379-COT26", "primera_vista_iso": "2026-11-24T15:00:24-03:00", "removida_iso": "2026-11-30T11:00:27-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4144-349-COT26", "nombre": "Se requiere servicio de Camaraderia para Cierre de proyecto provision e instalacion de luminarias Led", "organismo": "I MUNICIPALIDAD DE LAGO VERDE", "monto": 1100000, "cierre_iso": "2026-11-30T09:00:00-03:00", "tipo": "POSIBLE", "motivos": ["luminarias"], "link": "https://buscador.mercadopublico.cl/ficha?code=4144-349-COT26", "primera_vista_iso": "2026-11-26T16:00:28-03:00", "removida_iso": "2026-11-30T10:00:39-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4778-421-COT26", "nombre": "RELE-SOLICITUD N° 11.395-2026-UNIDAD DE DIALISIS", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 1559890, "cierre_iso": "2026-11-29T17:01:00-03:00", "tipo": "POSIBLE", "motivos": ["alargadores", "eléctricos", "enchufes"], "link": "https://buscador.mercadopublico.cl/ficha?code=4778-421-COT26", "primera_vista_iso": "2026-11-25T18:00:25-03:00", "removida_iso": "2026-11-29T18:00:25-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1403-527-COT26", "nombre": "COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES ", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "monto": 712328, "cierre_iso": "2026-11-28T18:45:00-03:00", "tipo": "POSIBLE", "motivos": ["ampolletas"], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-527-COT26", "primera_vista_iso": "2026-11-26T18:00:27-03:00", "removida_iso": "2026-11-28T19:00:26-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1092-100-COT26", "nombre": " SIC N°464 SIRE N°449 Materiales de construcción DEPRIF", "organismo": "CORP NACIONAL FORESTAL", "monto": 2382419, "cierre_iso": "2026-11-28T13:07:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos", "Conectores, enchufes y terminales", "Interruptores, controles y relés"], "link": "https://buscador.mercadopublico.cl/ficha?code=1092-100-COT26", "primera_vista_iso": "2026-11-26T11:00:27-03:00", "removida_iso": "2026-11-28T14:00:26-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1233615-1041-COT26", "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación EMTP 29.05, despacho incluido a Chile Chico.", "organismo": "Servicio Local de Educación Pública Aysén", "monto": 7000000, "cierre_iso": "2026-11-28T12:13:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Materiales de física de electricidad"], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1041-COT26", "primera_vista_iso": "2026-11-23T16:00:27-03:00", "removida_iso": "2026-11-28T13:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "734-227-COT26", "nombre": "Materiales para la habilitación de base provisoria de SAMU Aysén", "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO", "monto": 369694, "cierre_iso": "2026-11-28T11:16:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=734-227-COT26", "primera_vista_iso": "2026-11-26T11:00:27-03:00", "removida_iso": "2026-11-28T12:00:25-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4066-555-COT26", "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN Y PRESENTACIÓN MUSICAL ENCUENTRO DE ACORDEÓN Y GUITARRA 2026, Segun TDR adjuntos", "organismo": "I MUNICIPALIDAD RIO IBANEZ", "monto": 2000000, "cierre_iso": "2026-11-28T07:43:00-03:00", "tipo": "POSIBLE", "motivos": ["iluminación"], "link": "https://buscador.mercadopublico.cl/ficha?code=4066-555-COT26", "primera_vista_iso": "2026-11-24T11:00:26-03:00", "removida_iso": "2026-11-28T08:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "5575-162-COT26", "nombre": "Purificador de aire portátil con filtro HEPA, carbón activado y sensor de partículas PM1.", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 404000, "cierre_iso": "2026-11-27T19:00:00-03:00", "tipo": "POSIBLE", "motivos": ["transformador"], "link": "https://buscador.mercadopublico.cl/ficha?code=5575-162-COT26", "primera_vista_iso": "2026-11-26T19:00:24-03:00", "removida_iso": "2026-11-27T20:00:29-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1692-688-COT26", "nombre": "MANTENCION PREVENTIVA Y CORRECTIVAS DE 3 AMBULANCIAS DE LA PSR Y DEL HOSPITAL DE COCHRANE", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE", "monto": 4000000, "cierre_iso": "2026-11-27T17:10:00-03:00", "tipo": "POSIBLE", "motivos": ["interruptor"], "link": "https://buscador.mercadopublico.cl/ficha?code=1692-688-COT26", "primera_vista_iso": "2026-11-26T18:00:27-03:00", "removida_iso": "2026-11-27T18:00:34-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1233615-1016-COT26", "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "monto": 302470, "cierre_iso": "2026-11-27T16:16:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1016-COT26", "primera_vista_iso": "2026-11-19T09:00:33-03:00", "removida_iso": "2026-11-27T17:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1403-513-COT26", "nombre": "SERVICIO DE MANTENCIÓN DE AIRE A CONDICIONADO CON RECARGA DE REFRIGERANTE - CAIS COYHAIQUE", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "monto": 444763, "cierre_iso": "2026-11-27T15:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-513-COT26", "primera_vista_iso": "2026-11-25T15:00:23-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1538639-21-COT26", "nombre": "Asesoría técnico-regulatoria sobre Sistemas Eléctricos Medianos – Región de Aysén", "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN", "monto": 7200000, "cierre_iso": "2026-11-27T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-21-COT26", "primera_vista_iso": "2026-11-25T16:00:27-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1004-42-COT26", "nombre": "INSTALACIÓN DE 2 EQUIPOS DE AIRE ACONDICIONADO", "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "monto": 180000, "cierre_iso": "2026-11-27T15:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=1004-42-COT26", "primera_vista_iso": "2026-11-26T15:00:29-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3949-319-COT26", "nombre": "TUBOS DE LUZ BLANCA FRIA O AMPOLLETA PARA LUPA T 22W DE 6500K ", "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ", "monto": 60000, "cierre_iso": "2026-11-27T14:59:00-03:00", "tipo": "POSIBLE", "motivos": ["ampolleta"], "link": "https://buscador.mercadopublico.cl/ficha?code=3949-319-COT26", "primera_vista_iso": "2026-11-25T15:00:23-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1195-630-COT26", "nombre": "INSTALACION PUNTOS DE RED NUEVO EDIFICIO JPL", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 5300000, "cierre_iso": "2026-11-27T13:00:00-03:00", "tipo": "POSIBLE", "motivos": ["disyuntor", "enchufe", "enchufes"], "link": "https://buscador.mercadopublico.cl/ficha?code=1195-630-COT26", "primera_vista_iso": "2026-11-26T13:00:24-03:00", "removida_iso": "2026-11-27T14:00:26-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1312289-5-COT26", "nombre": "Cambio Luminaria SEA Región de Aysén", "organismo": "Servicio de Evaluación Ambiental", "monto": 450000, "cierre_iso": "2026-11-27T12:00:00-03:00", "tipo": "POSIBLE", "motivos": ["iluminación", "luminaria"], "link": "https://buscador.mercadopublico.cl/ficha?code=1312289-5-COT26", "primera_vista_iso": "2026-11-25T11:00:24-03:00", "removida_iso": "2026-11-27T13:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1233615-1015-COT26", "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "monto": 425000, "cierre_iso": "2026-11-27T11:07:00-03:00", "tipo": "POSIBLE", "motivos": ["iluminación"], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1015-COT26", "primera_vista_iso": "2026-11-19T09:00:33-03:00", "removida_iso": "2026-11-27T12:00:28-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1746-278-COT26", "nombre": "EQUIPOS DE AIRE ACONDICIONADO PORTÁTIL  FRÍO/CALOR", "organismo": "SUBSECRETARIA DE SALUD PUBLICA", "monto": 1600000, "cierre_iso": "2026-11-27T11:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Enfriamiento (aires acondicionados)"], "link": "https://buscador.mercadopublico.cl/ficha?code=1746-278-COT26", "primera_vista_iso": "2026-11-25T17:00:28-03:00", "removida_iso": "2026-11-27T12:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4778-420-COT26", "nombre": "INSTALACION AIRE ACONDICIONADO DE 9000 BTU", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 595000, "cierre_iso": "2026-11-27T10:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=4778-420-COT26", "primera_vista_iso": "2026-11-25T17:00:28-03:00", "removida_iso": "2026-11-27T11:00:29-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1195-624-COT26", "nombre": "MATERIALES ELECTRICOS Y FERRETERIA ", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 6200000, "cierre_iso": "2026-11-27T09:40:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1195-624-COT26", "primera_vista_iso": "2026-11-26T10:00:24-03:00", "removida_iso": "2026-11-27T10:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3950-764-COT26", "nombre": "cajas y cajonera para fonoaudiologia", "organismo": "DIRECCION SALUD RURAL", "monto": 120000, "cierre_iso": "2026-11-27T09:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3950-764-COT26", "primera_vista_iso": "2026-11-25T17:00:28-03:00", "removida_iso": "2026-11-27T10:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "868-113-COT26", "nombre": "HORNO ELECTRICO DE 60 LITROS, POTENCIA DE 2200W- FRIGOBAR SALA DE LACTANCIA, CAPACIDAD DESEADA MINIMO 40L MAXIMO 70L", "organismo": "GOBIERNO REGIONAL DE AYSEN", "monto": 250000, "cierre_iso": "2026-11-26T17:00:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctrico"], "link": "https://buscador.mercadopublico.cl/ficha?code=868-113-COT26", "primera_vista_iso": "2026-11-24T15:00:24-03:00", "removida_iso": "2026-11-26T18:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4644-164-COT26", "nombre": " MATERIAL DE FAENA III REMESA GORE MAÑIHUALES, SIC:514 SIRE:477", "organismo": "CORP NACIONAL FORESTAL", "monto": 5600000, "cierre_iso": "2026-11-26T14:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Interruptores, controles y relés"], "link": "https://buscador.mercadopublico.cl/ficha?code=4644-164-COT26", "primera_vista_iso": "2026-11-25T14:00:24-03:00", "removida_iso": "2026-11-26T15:00:29-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "868-108-COT26", "nombre": "El Gobierno Regional de Aysén, requiere, CABLES DE CONECCIONES HDMI 2.1", "organismo": "GOBIERNO REGIONAL DE AYSEN", "monto": 1000000, "cierre_iso": "2026-11-26T13:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "link": "https://buscador.mercadopublico.cl/ficha?code=868-108-COT26", "primera_vista_iso": "2026-11-23T16:00:27-03:00", "removida_iso": "2026-11-26T14:00:25-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3797-562-COT26", "nombre": "ALARGADORES", "organismo": "I MUNICIPALIDAD DE COCHRANE", "monto": 110000, "cierre_iso": "2026-11-26T13:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conductores eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3797-562-COT26", "primera_vista_iso": "2026-11-25T14:00:24-03:00", "removida_iso": "2026-11-26T14:00:25-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "2182-96-COT26", "nombre": "BANCO DE BATERIAS PARA UPS", "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL", "monto": 890000, "cierre_iso": "2026-11-26T12:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Materiales de física de electricidad"], "link": "https://buscador.mercadopublico.cl/ficha?code=2182-96-COT26", "primera_vista_iso": "2026-11-25T12:00:29-03:00", "removida_iso": "2026-11-26T13:00:24-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3950-761-COT26", "nombre": "MATERIAL PARA REHABILITACION", "organismo": "DIRECCION SALUD RURAL", "monto": 500000, "cierre_iso": "2026-11-26T11:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=3950-761-COT26", "primera_vista_iso": "2026-11-25T12:00:29-03:00", "removida_iso": "2026-11-26T12:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3791-1206-COT26", "nombre": "MATERIALES AYUDA ASISTENICAL ", "organismo": "I MUNICIPALIDAD DE CISNES", "monto": 210250, "cierre_iso": "2026-11-26T11:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Suministros y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1206-COT26", "primera_vista_iso": "2026-11-23T13:00:25-03:00", "removida_iso": "2026-11-26T12:00:28-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1057062-564-COT26", "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FCA N°101 (FISABS 2442 - 2510 - 2511)", "organismo": "UNIVERSIDAD DE AYSEN", "monto": 2642500, "cierre_iso": "2026-11-26T10:50:00-03:00", "tipo": "POSIBLE", "motivos": ["alargador"], "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26", "primera_vista_iso": "2026-11-24T11:00:26-03:00", "removida_iso": "2026-11-26T11:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1201-214-COT26", "nombre": "SER. CIO DE TELE VIGILANCIA Y SEGURIDAD", "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE", "monto": 2000000, "cierre_iso": "2026-11-26T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Servicios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1201-214-COT26", "primera_vista_iso": "2026-11-24T10:00:30-03:00", "removida_iso": "2026-11-26T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "930039-41-COT26", "nombre": " MANTENIMIENTO PREVENTIVO DE EQUIPOS DE CLIMATIZACIÓN", "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL", "monto": 5000000, "cierre_iso": "2026-11-26T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=930039-41-COT26", "primera_vista_iso": "2026-11-24T12:00:25-03:00", "removida_iso": "2026-11-26T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "911089-115-COT26", "nombre": "ADQUISICION DE MATERIAL ELECTRICO PARA LA VIVIENDA FISCAL UBICADA EN FREIRE 81, COYHAIQUE", "organismo": "Zona de Bienestar \"Coyhaique\"", "monto": 450000, "cierre_iso": "2026-11-26T07:36:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=911089-115-COT26", "primera_vista_iso": "2026-11-20T11:00:28-03:00", "removida_iso": "2026-11-26T08:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4140-113-COT26", "nombre": "MANO DE OBRA, INSTALACION DE CENTRO ELECTRICO", "organismo": "I MUNICIPALIDAD DE LAGO VERDE", "monto": 150000, "cierre_iso": "2026-11-26T04:53:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Servicios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=4140-113-COT26", "primera_vista_iso": "2026-11-20T13:00:27-03:00", "removida_iso": "2026-11-26T05:00:25-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4644-163-COT26", "nombre": " Accesorios Computacionales, Área de Intervención Vivero el Mallín SIC 508 SIRE 475", "organismo": "CORP NACIONAL FORESTAL", "monto": 250000, "cierre_iso": "2026-11-25T17:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "link": "https://buscador.mercadopublico.cl/ficha?code=4644-163-COT26", "primera_vista_iso": "2026-11-24T17:00:29-03:00", "removida_iso": "2026-11-25T18:00:25-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1078779-26-COT26", "nombre": "Adquisición de 1 (un) equipo de aire acondicionado", "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO", "monto": 303990, "cierre_iso": "2026-11-25T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=1078779-26-COT26", "primera_vista_iso": "2026-11-24T11:00:26-03:00", "removida_iso": "2026-11-25T16:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1195-612-COT26", "nombre": "REPACIONES CAMIONES RECOLECTORES MODELO ATEGO 1726", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 7100000, "cierre_iso": "2026-11-25T13:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales", "Interruptores, controles y relés"], "link": "https://buscador.mercadopublico.cl/ficha?code=1195-612-COT26", "primera_vista_iso": "2026-11-24T14:00:31-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3797-553-COT26", "nombre": "INSUMOS LABORES FAENAMIENTO CFA", "organismo": "I MUNICIPALIDAD DE COCHRANE", "monto": 2500000, "cierre_iso": "2026-11-25T12:45:00-03:00", "tipo": "POSIBLE", "motivos": ["certificación sec"], "link": "https://buscador.mercadopublico.cl/ficha?code=3797-553-COT26", "primera_vista_iso": "2026-11-24T13:00:34-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1182705-230-COT26", "nombre": " ADQUISICION DE FUNGIBLES PARA INSTALACION ELECTRICA, FOLIO N°238", "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I", "monto": 117000, "cierre_iso": "2026-11-25T12:04:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-230-COT26", "primera_vista_iso": "2026-11-23T13:00:25-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3950-758-COT26", "nombre": "articulos para vacunatorio", "organismo": "DIRECCION SALUD RURAL", "monto": 1000000, "cierre_iso": "2026-11-25T12:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3950-758-COT26", "primera_vista_iso": "2026-11-24T12:00:25-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4609-326-COT26", "nombre": "MANGUERA LED Y OTROS", "organismo": "I MUNICIPALIDAD DE CHILE CHICO", "monto": 4000000, "cierre_iso": "2026-11-25T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=4609-326-COT26", "primera_vista_iso": "2026-11-23T10:00:26-03:00", "removida_iso": "2026-11-25T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1286962-86-COT26", "nombre": "DMH SERVICIO DE ARRIENDO DE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"", "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén", "monto": 790000, "cierre_iso": "2026-11-25T09:00:00-03:00", "tipo": "POSIBLE", "motivos": ["generador"], "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-86-COT26", "primera_vista_iso": "2026-11-24T08:00:29-03:00", "removida_iso": "2026-11-25T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1403-509-COT26", "nombre": "COMPRA DE MATERIALES DE MANTENCIÓN PARA OFICINA OIRS COYHAIQUE", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "monto": 600000, "cierre_iso": "2026-11-25T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-509-COT26", "primera_vista_iso": "2026-11-24T09:00:24-03:00", "removida_iso": "2026-11-25T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3949-312-COT26", "nombre": "Mantenimiento preventivo anual de grupos electrógenos", "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ", "monto": 1000000, "cierre_iso": "2026-11-24T17:00:00-03:00", "tipo": "POSIBLE", "motivos": ["grupo electrógeno"], "link": "https://buscador.mercadopublico.cl/ficha?code=3949-312-COT26", "primera_vista_iso": "2026-11-20T16:00:41-03:00", "removida_iso": "2026-11-24T17:15:20-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "613-42-COT26", "nombre": "Servicio de mantención preventiva de líneas de calefacción y suministro e instalación de termostato programable con caja de protección", "organismo": "Ministerio de Vivienda y Urbanismo", "monto": 1400000, "cierre_iso": "2026-11-24T16:21:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=613-42-COT26", "primera_vista_iso": "2026-11-20T09:00:24-03:00", "removida_iso": "2026-11-24T17:00:29-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3791-1209-COT26", "nombre": "ARTICULOS NAVIDEÑOS ", "organismo": "I MUNICIPALIDAD DE CISNES", "monto": 4300000, "cierre_iso": "2026-11-24T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["enchufe"], "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1209-COT26", "primera_vista_iso": "2026-11-23T13:00:25-03:00", "removida_iso": "2026-11-24T16:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3540-325-COT26", "nombre": "Reptos, bateria e Insumos para Generador Kolvo", "organismo": "Ejercito de Chile", "monto": 350000, "cierre_iso": "2026-11-24T10:00:00-03:00", "tipo": "POSIBLE", "motivos": ["generador"], "link": "https://buscador.mercadopublico.cl/ficha?code=3540-325-COT26", "primera_vista_iso": "2026-11-19T15:25:38-03:00", "removida_iso": "2026-11-24T11:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1004-39-COT26", "nombre": "EQUIPOS DE AIRE ACONDICIONADO", "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "monto": 1800000, "cierre_iso": "2026-11-24T10:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Enfriamiento (aires acondicionados)"], "link": "https://buscador.mercadopublico.cl/ficha?code=1004-39-COT26", "primera_vista_iso": "2026-11-23T09:00:26-03:00", "removida_iso": "2026-11-24T11:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4066-544-COT26", "nombre": "ADQUISICIÓN DE MATERIALES PARA EL MANTENIMIENTO Y REPARACIÓN DE LAS BIBLIOTECAS PÚBLICAS DE LA COMUNA DE RÍO IBÁÑEZ.TDR ADJUNTOS", "organismo": "I MUNICIPALIDAD RIO IBANEZ", "monto": 300000, "cierre_iso": "2026-11-24T10:00:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=4066-544-COT26", "primera_vista_iso": "2026-11-23T10:00:26-03:00", "removida_iso": "2026-11-24T11:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1691-2151-COT26", "nombre": " EFCC- ASAS DE RECECTOSCOPIO DESECHABLE UD PARA REPOSICIÓN DE INS. CLINICOS HRC", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 1720000, "cierre_iso": "2026-11-24T09:39:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Suministros y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1691-2151-COT26", "primera_vista_iso": "2026-11-20T12:00:26-03:00", "removida_iso": "2026-11-24T10:00:30-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "2713-1419-COT26", "nombre": "EQUIPOS Y ACCESORIOS. FOLIO 1479 SEGURIDAD PUBLICA.", "organismo": "I MUNICIPALIDAD DE AYSEN", "monto": 299990, "cierre_iso": "2026-11-24T09:01:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1419-COT26", "primera_vista_iso": "2026-11-18T10:00:24-03:00", "removida_iso": "2026-11-24T10:00:30-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1286962-85-COT26", "nombre": "DMH SERVICIO DE ARRIENDO DE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"", "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén", "monto": 790000, "cierre_iso": "2026-11-24T07:43:00-03:00", "tipo": "POSIBLE", "motivos": ["generador"], "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-85-COT26", "primera_vista_iso": "2026-11-20T19:00:27-03:00", "removida_iso": "2026-11-24T08:00:29-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}], "pendientes": []}</script>
+<script type="application/json" id="datos">{"actualizado": "2026-11-30T16:29:23.934665-03:00", "empresa": "Zeus Electricidad", "region": "Región de Aysén", "total_region": 164, "rubros": {"25172700": "Aire acondicionado", "25173900": "Componentes eléctricos", "26121500": "Conductores eléctricos", "26121600": "Cables eléctricos y accesorios", "39121300": "Cajas y accesorios eléctricos", "39121700": "Suministros y accesorios eléctricos", "60104700": "Materiales de física de energía y electricidad", "60104900": "Materiales de física de electricidad", "72102200": "Servicios eléctricos", "40101700": "Enfriamiento (aires acondicionados)", "72102300": "Gasfitería, calefacción y aire acondicionado", "39121500": "Interruptores, controles y relés", "39121400": "Conectores, enchufes y terminales"}, "filas": [{"tipo": "OPORTUNIDAD", "motivos": ["Servicios eléctricos"], "nueva": false, "codigo": "1494998-32-COT26", "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.", "organismo": "Servicio de Biodiversidad y Áreas Protegidas", "unidad": "Dirección Regional de Aysén", "monto": 1200000, "cierre_iso": "2026-11-30T16:30:00-03:00", "publicacion": "27-11 16:29", "publicacion_iso": "2026-11-27T16:29:00-03:00", "ofertas": 0, "productos": [["72102201", "Instalación o servicio de sistemas de energía eléctrica", 1, "El Servicio de Biodiversidad y Áreas Protegidas (SBAP) requiere contratar el servicio especializado de instalaciones y mejoramiento eléctrico, que comprende la instalación de 6 soquetes y ampolletas; 6 enchufes; 3 cajas moldeada; 2 foco proyector; luminaria, 5 tuberías EMT; 2 Cajas EMT; 1 cámara de registro PVC y accesorios para instalaciones, en el Parque Nacional Cerro Castillo."]], "link": "https://buscador.mercadopublico.cl/ficha?code=1494998-32-COT26", "sin_detalle": false, "descripcion": "El Servicio de Biodiversidad y Áreas Protegidas, en adelante \"SBAP\", invita a proveedores a presentar cotizaciones para ejecutar el servicio de instalaciones y mejoramiento eléctrico en el Parque Nacional Cerro Castillo. Considerar TDR y Anexo N°1 adjunto.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["eléctrico"], "nueva": true, "codigo": "2494-327-COT26", "nombre": "SERVICIO ELÉCTRICO TRABAJOS NAVIDAD", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "unidad": "SECRETARIA COMUNAL DE PLANIFICACION", "monto": 6080900, "cierre_iso": "2026-12-01T10:00:00-03:00", "publicacion": "30-11 09:56", "publicacion_iso": "2026-11-30T09:56:00-03:00", "ofertas": 0, "productos": [["81101605", "Servicios electromecánicos", 1, "SE REQUIERE CONTRATAR SERVICIO ELÉCTRICO PARA TRABAJOS VARIOS DE NAVIDAD (SEGÚN ESPECIFICACIONES ADJUNTAS). SE DARÁ PRIORIDAD A PROVEEDORES LOCALES. SE REQUIERE DOCUMENTACIÓN QUE ACREDITE CERTIFICACIÓN (LICENCIA SEC, OTROS). SE RECHAZA CUALQUIER OFERTA QUE CONTENGA COSTOS ADICIONALES. SE SOLICITA INDICAR DATOS DE CONTACTO Y BANCARIOS EN COTIZACIÓN."]], "link": "https://buscador.mercadopublico.cl/ficha?code=2494-327-COT26", "sin_detalle": false, "descripcion": "SE REQUIERE CONTRATAR SERVICIO ELÉCTRICO PARA TRABAJOS VARIOS DE NAVIDAD (SEGÚN ESPECIFICACIONES ADJUNTAS). SE DARÁ PRIORIDAD A PROVEEDORES LOCALES. SE REQUIERE DOCUMENTACIÓN QUE ACREDITE CERTIFICACIÓN (LICENCIA SEC, OTROS). SE RECHAZA CUALQUIER OFERTA QUE CONTENGA COSTOS ADICIONALES. SE SOLICITA INDICAR DATOS DE CONTACTO Y BANCARIOS EN COTIZACIÓN.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["iluminación"], "nueva": true, "codigo": "1233615-1058-COT26", "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "unidad": "Servicio Local de Educación Pública Aysén", "monto": 450000, "cierre_iso": "2026-12-01T10:15:00-03:00", "publicacion": "30-11 09:59", "publicacion_iso": "2026-11-30T09:59:00-03:00", "ofertas": 0, "productos": [["39111504", "Sistemas de iluminación de escenario o estudio", 1, "Recursos para el aprendizaje e innovación (atril, focos y otros) para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo a requerimiento adjunto a la presente compra (llenar formulario 1)"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1058-COT26", "sin_detalle": false, "descripcion": "Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación estudiantil, además de apoyar la difusión de las actividades institucionales y el mejoramiento de los espacios educativos.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "nueva": true, "codigo": "1233615-1059-COT26", "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "unidad": "Servicio Local de Educación Pública Aysén", "monto": 302470, "cierre_iso": "2026-12-01T10:30:00-03:00", "publicacion": "30-11 10:22", "publicacion_iso": "2026-11-30T10:22:00-03:00", "ofertas": 0, "productos": [["26121636", "Cables de alimentación", 1, "insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral, de acuerdo a requerimiento adjunto a la presente compra (debe llenar el formulario N°1)"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26", "sin_detalle": false, "descripcion": "Se solicita la adquisición de insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["electricidad"], "nueva": true, "codigo": "2713-1484-COT26", "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ", "organismo": "I MUNICIPALIDAD DE AYSEN", "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES", "monto": 400000, "cierre_iso": "2026-12-01T11:15:00-03:00", "publicacion": "30-11 11:01", "publicacion_iso": "2026-11-30T11:01:00-03:00", "ofertas": 0, "productos": [["49101702", "Trofeos", 3, "Trofeo de participación para los equipos del Campeonato de Kin Ball.\n- Altura máxima 30 cm, con base y figura.\n- Placa grabada o impresa con la leyenda: \"Campeonato de Kin Ball – Programa de Promoción de la Salud 2026 – Ilustre Municipalidad de Aysén y SEREMI de Salud Aysén\".\n- Quedan en poder de los equipos.\n- Entregados en el recinto antes del inicio de la actividad.\n- Adjuntar imagen referencial en la oferta."], ["50202306", "Refrescos", 1, "Stand de hidratación para participantes, martes 15/12/2026, 13:00 a 18:00 hrs.\n- 1 dispensador con disponibilidad total mínima de 20 litros de agua potable durante la actividad, presentado sobre una mesa.\n- Llave o sistema que permita el llenado de botellas de los participantes.\n- 90 vasos desechables nuevos.\n- Instalado antes del inicio de la actividad; el proveedor retira dispensador y mesa al término."], ["53102902", "Prendas de deporte y buzos de hombre", 30, "Arriendo de  petos o pecheras deportivas, 10 por color en 3 colores distintos, para diferenciar a los tres equipos.\n- Limpios y en buen estado.\n- Entregados en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no quedan en propiedad municipal. El proveedor los retira al término."], ["90111603", "Salas de reuniones o banquetes", 1, "Arriendo de recinto deportivo techado para Campeonato de Kin Ball, martes 15/12/2026, 13:00 a 18:00 hrs.\n- Capacidad mínima 150 personas.\n- Ubicado dentro del radio urbano de Puerto Aysén.\n- Con electricidad disponible.\n- Baños habilitados y separados para hombres y mujeres, con jabón, papel higiénico y toalla de papel o secador, en condiciones adecuadas de higiene.\n- Uso exclusivo durante todo el campeonato.\n- Indicar nombre y dirección del recinto en la oferta"], ["94101702", "Asociaciones deportivas de empleados", 1, "Servicio de árbitro de Kin Ball (hombre o mujer) para dirigir el campeonato completo, martes 15/12/2026, de 13:00 a 18:00 hrs, en Puerto Aysén.\n- Debe acreditar certificado de curso o de federación de Kin Ball, adjunto a la oferta.\n- Presentarse en el recinto antes del inicio de la actividad."], ["94101702", "Asociaciones deportivas de empleados", 1, "Arriendo de balón de Kin Ball reglamentario, diámetro aproximado 1,22 m, en buen estado.\n- Incluye inflador.\n- Entregado inflado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no queda en propiedad municipal. El proveedor lo retira al término."], ["94101702", "Asociaciones deportivas de empleados", 1, "Arriendo de tablero de puntajes, manual (abatible) o electrónico.\n- Marcador para 2 equipos.\n- Legible a 10 m de distancia.\n- Instalado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; el proveedor lo retira al término.\n- Adjuntar imagen referencial en la oferta."]], "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26", "sin_detalle": false, "descripcion": "Servicio de producción del Campeonato de Kin Ball, Programa PROMOS 2026, el 15/12/2026 de 13:00 a 18:00 hrs en Puerto Aysén. Incluye: arriendo de recinto techado (mín. 150 personas, baños y electricidad, radio urbano), árbitro certificado, balón reglamentario con inflador, 30 petos en 3 colores, 3 trofeos con placa, tablero de puntajes y stand de hidratación (20 L, 90 vasos). Presupuesto máximo $400.000 IVA incluido. Se adjudica todo a un solo proveedor. Ver ET adjuntas.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["ampolletas"], "nueva": true, "codigo": "1403-534-COT26", "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "unidad": "Región de Aysén", "monto": 712328, "cierre_iso": "2026-12-01T11:30:00-03:00", "publicacion": "30-11 10:47", "publicacion_iso": "2026-11-30T10:47:00-03:00", "ofertas": 0, "productos": [["30103313", "Molduras no metálicas", 7, "MOLDURA PINO GP 13X68X3 RD"], ["30141503", "Aislamiento de espuma", 3, "ESPUMA NIVE 3 EN1 REND 10 M2 3MM"], ["30161710", "Suelos laminados", 16, "PISO LAMINADO 8MM NEW 2.130M2"], ["31211501", "Pinturas al esmalte", 1, "ESMALTE AGUA SEALC BL SAT 4GL"], ["32111503", "Diodos emisores de luz (LED)", 5, "PANEL LED DUAL 30X60 1800LM"], ["39101601", "ampolletas halógenas", 3, "LAMPARA EMERGENCIA 2 FOCOS 1600LM"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26", "sin_detalle": false, "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "nueva": true, "codigo": "553153-21-COT26", "nombre": "Materiales de construcción", "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA", "unidad": "Orasmi 114-O", "monto": 950000, "cierre_iso": "2026-12-02T07:56:00-03:00", "publicacion": "25-11 14:35", "publicacion_iso": "2026-11-25T14:35:00-03:00", "ofertas": 2, "productos": [["30141502", "Colchas aislantes", 1, "Membrana hidrofuga de 75 m2"], ["30152003", "Murallas de fibrocemento", 2, "Planchas de fibrocemento similar o equivalente a simplísima de 1.20x2.40 x 6mm"], ["31162810", "Empalmes o placas de unión", 1, "Caja de empalme 7010"], ["31162906", "Abrazaderas de manguera o tubo", 10, "Abrazaderas caddy 20 mm"], ["31162906", "Abrazaderas de manguera o tubo", 2, "Cabezas de servicio 20 mm"], ["31162906", "Abrazaderas de manguera o tubo", 3, "Prensas de retención plásticas"], ["31231302", "Tubería de cobre", 3, "Tubería IMC de 20 mm"], ["31231302", "Tubería de cobre", 1, "Barra de cobre"], ["39121435", "Hilos o cables de conexión", 80, "Cable concéntrico 2x6"], ["40142306", "Asientos de tubería", 1, "Cámara de registro PVC de 160 mm"], ["40142317", "Codo de tubería", 3, "Conectores HUB IMC de 20 mm"], ["52152105", "Mamaderas o accesorios", 18, "Planchas de yeso cartón de 1,2x2.4x10 mm"], ["52152105", "Mamaderas o accesorios", 6, "Planchas de terciado ranurado de 1.20x2.40x9mm"]], "link": "https://buscador.mercadopublico.cl/ficha?code=553153-21-COT26", "sin_detalle": false, "descripcion": "Se requiere cotizar materiales de construcción para beneficiarios del fondo ORASMI, con entrega en la Delegación Presidencial, ubicada en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "nueva": false, "codigo": "1905-90-COT26", "nombre": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique", "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICAC", "unidad": "Dirección Regional XI Región", "monto": 6000000, "cierre_iso": "2026-12-03T08:01:00-03:00", "publicacion": "19-11 17:28", "publicacion_iso": "2026-11-19T17:28:00-03:00", "ofertas": 1, "productos": [["72102305", "Servicios de reparación, mantenimiento o reparación de aire acondicionado", 1, "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1905-90-COT26", "sin_detalle": false, "descripcion": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "nueva": false, "codigo": "1233615-1054-COT26", "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP", "organismo": "Servicio Local de Educación Pública Aysén", "unidad": "Servicio Local de Educación Pública Aysén", "monto": 238000, "cierre_iso": "2026-12-03T08:51:00-03:00", "publicacion": "27-11 15:08", "publicacion_iso": "2026-11-27T15:08:00-03:00", "ofertas": 0, "productos": [["72102305", "Servicios de reparación, mantenimiento o reparación de aire acondicionado", 1, "Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP, SEGUN DETALLE ADJUNTO"]], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26", "sin_detalle": false, "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["eléctricos"], "nueva": false, "codigo": "868-122-COT26", "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.", "organismo": "GOBIERNO REGIONAL DE AYSEN", "unidad": "Gobierno Regional de Aysen - XI Región", "monto": 3000000, "cierre_iso": "2026-12-04T17:00:00-03:00", "publicacion": "27-11 16:05", "publicacion_iso": "2026-11-27T16:05:00-03:00", "ofertas": 0, "productos": [["26111601", "Generadores diesel", 1, "Según cotización Adjunta"]], "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26", "sin_detalle": false, "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para 02 generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje, desmontaje, instalación, conexión y puesta en marcha de tres (03) UPS de 10 kVA, monofásicas y trifásicas, en dependencias del edificio del Gobierno Regional.", "en_gracia": false, "desaparecida_iso": ""}, {"tipo": "POSIBLE", "motivos": ["eléctrico"], "nueva": false, "codigo": "911089-110-COT26", "nombre": "ADQUISICION DEL SERVICIO PARA CONSTRUCCION DE PORTON ELECTRICO VEHICULAR Y CIERRE PERIMETRAL EN LA POBLACION DE SUBOFICIALES EN LA LOCALIDAD DE COCHRANE", "organismo": "", "unidad": "", "monto": null, "cierre_iso": "", "publicacion": "", "publicacion_iso": "", "ofertas": 0, "productos": [["72102504", "Construcción de muros de contención", 1, "Adquisicion del servicio de construccion de:\n\nUn portón corredero de fierro de 5.00mt. de largo x 2.00mt. de alto.\nPerfil (postes) de 100x100x3mm.\nUn portón peatonal de 1.00 mt de ancho x 2.00 mt de alto c/ 40 copias de llaves\nReja de fierro, 04 mt de largo x 2.00 mt de alto.\nMotor eléctrico para portón corredero vehicular 2.000 kg. c/40 controles remotos\nConexión eléctrica para portón desde la primera cámara. (50 mtl)\nCierre perimetral 45 mtl de malla acmafor verde\n\nConforme a Bases Tecnicas"]], "link": "https://buscador.mercadopublico.cl/ficha?code=911089-110-COT26", "sin_detalle": false, "descripcion": "SE SOLICITA LA ADQUISICION DEL SERVICIO PARA CONSTRUCCION DE PORTON ELECTRICO VEHICULAR Y CIERRE PERIMETRAL EN LA POBLACION DE SUBOFICIALES EN LA LOCALIDAD DE COCHRANE, CONFORME A LAS BASES TECNICAS QUE SE ADJUNTAN\n\nVISITA TERRENO EXCLUYENTE JUEVES 19NOV2026 ENTRADA POBLACION MILITAR SUBOFICIALES EN LA LOCALIDAD DE COCHRANE A LAS 10:00HRS\n\nSE SOLICITA LOS ANEXOS QUE SE ADJUNTA (ECONOMICO,DURACION,DECL.JURADA)  PARA LOS OFERENTE POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACIO", "en_gracia": true, "desaparecida_iso": "2026-11-24T11:00:26-03:00"}], "historial": [{"codigo": "868-118-COT26", "nombre": "TRABAJOS DE REPARACIÓN DE OBRAS MENORES EN EDIFICIOS GORE AYSÉN DE CALLE EJERCITO 405 Y PARRA 101, COYHAIQUE", "organismo": "GOBIERNO REGIONAL DE AYSEN", "monto": 7000000, "cierre_iso": "2026-11-30T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["electricidad"], "link": "https://buscador.mercadopublico.cl/ficha?code=868-118-COT26", "primera_vista_iso": "2026-11-26T15:00:29-03:00", "removida_iso": "2026-11-30T16:00:23-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3765-379-COT26", "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 1000000, "cierre_iso": "2026-11-30T10:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios", "Cajas y accesorios eléctricos", "Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=3765-379-COT26", "primera_vista_iso": "2026-11-24T15:00:24-03:00", "removida_iso": "2026-11-30T11:00:27-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4144-349-COT26", "nombre": "Se requiere servicio de Camaraderia para Cierre de proyecto provision e instalacion de luminarias Led", "organismo": "I MUNICIPALIDAD DE LAGO VERDE", "monto": 1100000, "cierre_iso": "2026-11-30T09:00:00-03:00", "tipo": "POSIBLE", "motivos": ["luminarias"], "link": "https://buscador.mercadopublico.cl/ficha?code=4144-349-COT26", "primera_vista_iso": "2026-11-26T16:00:28-03:00", "removida_iso": "2026-11-30T10:00:39-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4778-421-COT26", "nombre": "RELE-SOLICITUD N° 11.395-2026-UNIDAD DE DIALISIS", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 1559890, "cierre_iso": "2026-11-29T17:01:00-03:00", "tipo": "POSIBLE", "motivos": ["alargadores", "eléctricos", "enchufes"], "link": "https://buscador.mercadopublico.cl/ficha?code=4778-421-COT26", "primera_vista_iso": "2026-11-25T18:00:25-03:00", "removida_iso": "2026-11-29T18:00:25-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1403-527-COT26", "nombre": "COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES ", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "monto": 712328, "cierre_iso": "2026-11-28T18:45:00-03:00", "tipo": "POSIBLE", "motivos": ["ampolletas"], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-527-COT26", "primera_vista_iso": "2026-11-26T18:00:27-03:00", "removida_iso": "2026-11-28T19:00:26-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1092-100-COT26", "nombre": " SIC N°464 SIRE N°449 Materiales de construcción DEPRIF", "organismo": "CORP NACIONAL FORESTAL", "monto": 2382419, "cierre_iso": "2026-11-28T13:07:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos", "Conectores, enchufes y terminales", "Interruptores, controles y relés"], "link": "https://buscador.mercadopublico.cl/ficha?code=1092-100-COT26", "primera_vista_iso": "2026-11-26T11:00:27-03:00", "removida_iso": "2026-11-28T14:00:26-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1233615-1041-COT26", "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación EMTP 29.05, despacho incluido a Chile Chico.", "organismo": "Servicio Local de Educación Pública Aysén", "monto": 7000000, "cierre_iso": "2026-11-28T12:13:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Materiales de física de electricidad"], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1041-COT26", "primera_vista_iso": "2026-11-23T16:00:27-03:00", "removida_iso": "2026-11-28T13:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "734-227-COT26", "nombre": "Materiales para la habilitación de base provisoria de SAMU Aysén", "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO", "monto": 369694, "cierre_iso": "2026-11-28T11:16:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=734-227-COT26", "primera_vista_iso": "2026-11-26T11:00:27-03:00", "removida_iso": "2026-11-28T12:00:25-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4066-555-COT26", "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN Y PRESENTACIÓN MUSICAL ENCUENTRO DE ACORDEÓN Y GUITARRA 2026, Segun TDR adjuntos", "organismo": "I MUNICIPALIDAD RIO IBANEZ", "monto": 2000000, "cierre_iso": "2026-11-28T07:43:00-03:00", "tipo": "POSIBLE", "motivos": ["iluminación"], "link": "https://buscador.mercadopublico.cl/ficha?code=4066-555-COT26", "primera_vista_iso": "2026-11-24T11:00:26-03:00", "removida_iso": "2026-11-28T08:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "5575-162-COT26", "nombre": "Purificador de aire portátil con filtro HEPA, carbón activado y sensor de partículas PM1.", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 404000, "cierre_iso": "2026-11-27T19:00:00-03:00", "tipo": "POSIBLE", "motivos": ["transformador"], "link": "https://buscador.mercadopublico.cl/ficha?code=5575-162-COT26", "primera_vista_iso": "2026-11-26T19:00:24-03:00", "removida_iso": "2026-11-27T20:00:29-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1692-688-COT26", "nombre": "MANTENCION PREVENTIVA Y CORRECTIVAS DE 3 AMBULANCIAS DE LA PSR Y DEL HOSPITAL DE COCHRANE", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE", "monto": 4000000, "cierre_iso": "2026-11-27T17:10:00-03:00", "tipo": "POSIBLE", "motivos": ["interruptor"], "link": "https://buscador.mercadopublico.cl/ficha?code=1692-688-COT26", "primera_vista_iso": "2026-11-26T18:00:27-03:00", "removida_iso": "2026-11-27T18:00:34-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1233615-1016-COT26", "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "monto": 302470, "cierre_iso": "2026-11-27T16:16:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1016-COT26", "primera_vista_iso": "2026-11-19T09:00:33-03:00", "removida_iso": "2026-11-27T17:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1403-513-COT26", "nombre": "SERVICIO DE MANTENCIÓN DE AIRE A CONDICIONADO CON RECARGA DE REFRIGERANTE - CAIS COYHAIQUE", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "monto": 444763, "cierre_iso": "2026-11-27T15:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-513-COT26", "primera_vista_iso": "2026-11-25T15:00:23-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1538639-21-COT26", "nombre": "Asesoría técnico-regulatoria sobre Sistemas Eléctricos Medianos – Región de Aysén", "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN", "monto": 7200000, "cierre_iso": "2026-11-27T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-21-COT26", "primera_vista_iso": "2026-11-25T16:00:27-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1004-42-COT26", "nombre": "INSTALACIÓN DE 2 EQUIPOS DE AIRE ACONDICIONADO", "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "monto": 180000, "cierre_iso": "2026-11-27T15:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=1004-42-COT26", "primera_vista_iso": "2026-11-26T15:00:29-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3949-319-COT26", "nombre": "TUBOS DE LUZ BLANCA FRIA O AMPOLLETA PARA LUPA T 22W DE 6500K ", "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ", "monto": 60000, "cierre_iso": "2026-11-27T14:59:00-03:00", "tipo": "POSIBLE", "motivos": ["ampolleta"], "link": "https://buscador.mercadopublico.cl/ficha?code=3949-319-COT26", "primera_vista_iso": "2026-11-25T15:00:23-03:00", "removida_iso": "2026-11-27T16:08:41-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1195-630-COT26", "nombre": "INSTALACION PUNTOS DE RED NUEVO EDIFICIO JPL", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 5300000, "cierre_iso": "2026-11-27T13:00:00-03:00", "tipo": "POSIBLE", "motivos": ["disyuntor", "enchufe", "enchufes"], "link": "https://buscador.mercadopublico.cl/ficha?code=1195-630-COT26", "primera_vista_iso": "2026-11-26T13:00:24-03:00", "removida_iso": "2026-11-27T14:00:26-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1312289-5-COT26", "nombre": "Cambio Luminaria SEA Región de Aysén", "organismo": "Servicio de Evaluación Ambiental", "monto": 450000, "cierre_iso": "2026-11-27T12:00:00-03:00", "tipo": "POSIBLE", "motivos": ["iluminación", "luminaria"], "link": "https://buscador.mercadopublico.cl/ficha?code=1312289-5-COT26", "primera_vista_iso": "2026-11-25T11:00:24-03:00", "removida_iso": "2026-11-27T13:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1233615-1015-COT26", "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén", "organismo": "Servicio Local de Educación Pública Aysén", "monto": 425000, "cierre_iso": "2026-11-27T11:07:00-03:00", "tipo": "POSIBLE", "motivos": ["iluminación"], "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1015-COT26", "primera_vista_iso": "2026-11-19T09:00:33-03:00", "removida_iso": "2026-11-27T12:00:28-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1746-278-COT26", "nombre": "EQUIPOS DE AIRE ACONDICIONADO PORTÁTIL  FRÍO/CALOR", "organismo": "SUBSECRETARIA DE SALUD PUBLICA", "monto": 1600000, "cierre_iso": "2026-11-27T11:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Enfriamiento (aires acondicionados)"], "link": "https://buscador.mercadopublico.cl/ficha?code=1746-278-COT26", "primera_vista_iso": "2026-11-25T17:00:28-03:00", "removida_iso": "2026-11-27T12:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4778-420-COT26", "nombre": "INSTALACION AIRE ACONDICIONADO DE 9000 BTU", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 595000, "cierre_iso": "2026-11-27T10:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=4778-420-COT26", "primera_vista_iso": "2026-11-25T17:00:28-03:00", "removida_iso": "2026-11-27T11:00:29-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1195-624-COT26", "nombre": "MATERIALES ELECTRICOS Y FERRETERIA ", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 6200000, "cierre_iso": "2026-11-27T09:40:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1195-624-COT26", "primera_vista_iso": "2026-11-26T10:00:24-03:00", "removida_iso": "2026-11-27T10:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3950-764-COT26", "nombre": "cajas y cajonera para fonoaudiologia", "organismo": "DIRECCION SALUD RURAL", "monto": 120000, "cierre_iso": "2026-11-27T09:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3950-764-COT26", "primera_vista_iso": "2026-11-25T17:00:28-03:00", "removida_iso": "2026-11-27T10:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "868-113-COT26", "nombre": "HORNO ELECTRICO DE 60 LITROS, POTENCIA DE 2200W- FRIGOBAR SALA DE LACTANCIA, CAPACIDAD DESEADA MINIMO 40L MAXIMO 70L", "organismo": "GOBIERNO REGIONAL DE AYSEN", "monto": 250000, "cierre_iso": "2026-11-26T17:00:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctrico"], "link": "https://buscador.mercadopublico.cl/ficha?code=868-113-COT26", "primera_vista_iso": "2026-11-24T15:00:24-03:00", "removida_iso": "2026-11-26T18:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4644-164-COT26", "nombre": " MATERIAL DE FAENA III REMESA GORE MAÑIHUALES, SIC:514 SIRE:477", "organismo": "CORP NACIONAL FORESTAL", "monto": 5600000, "cierre_iso": "2026-11-26T14:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Interruptores, controles y relés"], "link": "https://buscador.mercadopublico.cl/ficha?code=4644-164-COT26", "primera_vista_iso": "2026-11-25T14:00:24-03:00", "removida_iso": "2026-11-26T15:00:29-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "868-108-COT26", "nombre": "El Gobierno Regional de Aysén, requiere, CABLES DE CONECCIONES HDMI 2.1", "organismo": "GOBIERNO REGIONAL DE AYSEN", "monto": 1000000, "cierre_iso": "2026-11-26T13:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "link": "https://buscador.mercadopublico.cl/ficha?code=868-108-COT26", "primera_vista_iso": "2026-11-23T16:00:27-03:00", "removida_iso": "2026-11-26T14:00:25-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3797-562-COT26", "nombre": "ALARGADORES", "organismo": "I MUNICIPALIDAD DE COCHRANE", "monto": 110000, "cierre_iso": "2026-11-26T13:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conductores eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3797-562-COT26", "primera_vista_iso": "2026-11-25T14:00:24-03:00", "removida_iso": "2026-11-26T14:00:25-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "2182-96-COT26", "nombre": "BANCO DE BATERIAS PARA UPS", "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL", "monto": 890000, "cierre_iso": "2026-11-26T12:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Materiales de física de electricidad"], "link": "https://buscador.mercadopublico.cl/ficha?code=2182-96-COT26", "primera_vista_iso": "2026-11-25T12:00:29-03:00", "removida_iso": "2026-11-26T13:00:24-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3950-761-COT26", "nombre": "MATERIAL PARA REHABILITACION", "organismo": "DIRECCION SALUD RURAL", "monto": 500000, "cierre_iso": "2026-11-26T11:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=3950-761-COT26", "primera_vista_iso": "2026-11-25T12:00:29-03:00", "removida_iso": "2026-11-26T12:00:28-03:00", "estado_api": null, "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3791-1206-COT26", "nombre": "MATERIALES AYUDA ASISTENICAL ", "organismo": "I MUNICIPALIDAD DE CISNES", "monto": 210250, "cierre_iso": "2026-11-26T11:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Suministros y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1206-COT26", "primera_vista_iso": "2026-11-23T13:00:25-03:00", "removida_iso": "2026-11-26T12:00:28-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1057062-564-COT26", "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FCA N°101 (FISABS 2442 - 2510 - 2511)", "organismo": "UNIVERSIDAD DE AYSEN", "monto": 2642500, "cierre_iso": "2026-11-26T10:50:00-03:00", "tipo": "POSIBLE", "motivos": ["alargador"], "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26", "primera_vista_iso": "2026-11-24T11:00:26-03:00", "removida_iso": "2026-11-26T11:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1201-214-COT26", "nombre": "SER. CIO DE TELE VIGILANCIA Y SEGURIDAD", "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE", "monto": 2000000, "cierre_iso": "2026-11-26T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Servicios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1201-214-COT26", "primera_vista_iso": "2026-11-24T10:00:30-03:00", "removida_iso": "2026-11-26T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "930039-41-COT26", "nombre": " MANTENIMIENTO PREVENTIVO DE EQUIPOS DE CLIMATIZACIÓN", "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL", "monto": 5000000, "cierre_iso": "2026-11-26T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=930039-41-COT26", "primera_vista_iso": "2026-11-24T12:00:25-03:00", "removida_iso": "2026-11-26T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "911089-115-COT26", "nombre": "ADQUISICION DE MATERIAL ELECTRICO PARA LA VIVIENDA FISCAL UBICADA EN FREIRE 81, COYHAIQUE", "organismo": "Zona de Bienestar \"Coyhaique\"", "monto": 450000, "cierre_iso": "2026-11-26T07:36:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=911089-115-COT26", "primera_vista_iso": "2026-11-20T11:00:28-03:00", "removida_iso": "2026-11-26T08:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4140-113-COT26", "nombre": "MANO DE OBRA, INSTALACION DE CENTRO ELECTRICO", "organismo": "I MUNICIPALIDAD DE LAGO VERDE", "monto": 150000, "cierre_iso": "2026-11-26T04:53:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Servicios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=4140-113-COT26", "primera_vista_iso": "2026-11-20T13:00:27-03:00", "removida_iso": "2026-11-26T05:00:25-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4644-163-COT26", "nombre": " Accesorios Computacionales, Área de Intervención Vivero el Mallín SIC 508 SIRE 475", "organismo": "CORP NACIONAL FORESTAL", "monto": 250000, "cierre_iso": "2026-11-25T17:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "link": "https://buscador.mercadopublico.cl/ficha?code=4644-163-COT26", "primera_vista_iso": "2026-11-24T17:00:29-03:00", "removida_iso": "2026-11-25T18:00:25-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1078779-26-COT26", "nombre": "Adquisición de 1 (un) equipo de aire acondicionado", "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO", "monto": 303990, "cierre_iso": "2026-11-25T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=1078779-26-COT26", "primera_vista_iso": "2026-11-24T11:00:26-03:00", "removida_iso": "2026-11-25T16:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1195-612-COT26", "nombre": "REPACIONES CAMIONES RECOLECTORES MODELO ATEGO 1726", "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "monto": 7100000, "cierre_iso": "2026-11-25T13:30:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales", "Interruptores, controles y relés"], "link": "https://buscador.mercadopublico.cl/ficha?code=1195-612-COT26", "primera_vista_iso": "2026-11-24T14:00:31-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3797-553-COT26", "nombre": "INSUMOS LABORES FAENAMIENTO CFA", "organismo": "I MUNICIPALIDAD DE COCHRANE", "monto": 2500000, "cierre_iso": "2026-11-25T12:45:00-03:00", "tipo": "POSIBLE", "motivos": ["certificación sec"], "link": "https://buscador.mercadopublico.cl/ficha?code=3797-553-COT26", "primera_vista_iso": "2026-11-24T13:00:34-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1182705-230-COT26", "nombre": " ADQUISICION DE FUNGIBLES PARA INSTALACION ELECTRICA, FOLIO N°238", "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I", "monto": 117000, "cierre_iso": "2026-11-25T12:04:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-230-COT26", "primera_vista_iso": "2026-11-23T13:00:25-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3950-758-COT26", "nombre": "articulos para vacunatorio", "organismo": "DIRECCION SALUD RURAL", "monto": 1000000, "cierre_iso": "2026-11-25T12:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cajas y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=3950-758-COT26", "primera_vista_iso": "2026-11-24T12:00:25-03:00", "removida_iso": "2026-11-25T14:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4609-326-COT26", "nombre": "MANGUERA LED Y OTROS", "organismo": "I MUNICIPALIDAD DE CHILE CHICO", "monto": 4000000, "cierre_iso": "2026-11-25T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=4609-326-COT26", "primera_vista_iso": "2026-11-23T10:00:26-03:00", "removida_iso": "2026-11-25T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1286962-86-COT26", "nombre": "DMH SERVICIO DE ARRIENDO DE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"", "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén", "monto": 790000, "cierre_iso": "2026-11-25T09:00:00-03:00", "tipo": "POSIBLE", "motivos": ["generador"], "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-86-COT26", "primera_vista_iso": "2026-11-24T08:00:29-03:00", "removida_iso": "2026-11-25T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1403-509-COT26", "nombre": "COMPRA DE MATERIALES DE MANTENCIÓN PARA OFICINA OIRS COYHAIQUE", "organismo": "Dirección Regional de Gendarmeria - Coyhaique", "monto": 600000, "cierre_iso": "2026-11-25T09:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Cables eléctricos y accesorios"], "link": "https://buscador.mercadopublico.cl/ficha?code=1403-509-COT26", "primera_vista_iso": "2026-11-24T09:00:24-03:00", "removida_iso": "2026-11-25T10:00:24-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3949-312-COT26", "nombre": "Mantenimiento preventivo anual de grupos electrógenos", "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ", "monto": 1000000, "cierre_iso": "2026-11-24T17:00:00-03:00", "tipo": "POSIBLE", "motivos": ["grupo electrógeno"], "link": "https://buscador.mercadopublico.cl/ficha?code=3949-312-COT26", "primera_vista_iso": "2026-11-20T16:00:41-03:00", "removida_iso": "2026-11-24T17:15:20-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "613-42-COT26", "nombre": "Servicio de mantención preventiva de líneas de calefacción y suministro e instalación de termostato programable con caja de protección", "organismo": "Ministerio de Vivienda y Urbanismo", "monto": 1400000, "cierre_iso": "2026-11-24T16:21:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Gasfitería, calefacción y aire acondicionado"], "link": "https://buscador.mercadopublico.cl/ficha?code=613-42-COT26", "primera_vista_iso": "2026-11-20T09:00:24-03:00", "removida_iso": "2026-11-24T17:00:29-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3791-1209-COT26", "nombre": "ARTICULOS NAVIDEÑOS ", "organismo": "I MUNICIPALIDAD DE CISNES", "monto": 4300000, "cierre_iso": "2026-11-24T15:00:00-03:00", "tipo": "POSIBLE", "motivos": ["enchufe"], "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1209-COT26", "primera_vista_iso": "2026-11-23T13:00:25-03:00", "removida_iso": "2026-11-24T16:00:27-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "3540-325-COT26", "nombre": "Reptos, bateria e Insumos para Generador Kolvo", "organismo": "Ejercito de Chile", "monto": 350000, "cierre_iso": "2026-11-24T10:00:00-03:00", "tipo": "POSIBLE", "motivos": ["generador"], "link": "https://buscador.mercadopublico.cl/ficha?code=3540-325-COT26", "primera_vista_iso": "2026-11-19T15:25:38-03:00", "removida_iso": "2026-11-24T11:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1004-39-COT26", "nombre": "EQUIPOS DE AIRE ACONDICIONADO", "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "monto": 1800000, "cierre_iso": "2026-11-24T10:00:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Enfriamiento (aires acondicionados)"], "link": "https://buscador.mercadopublico.cl/ficha?code=1004-39-COT26", "primera_vista_iso": "2026-11-23T09:00:26-03:00", "removida_iso": "2026-11-24T11:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "4066-544-COT26", "nombre": "ADQUISICIÓN DE MATERIALES PARA EL MANTENIMIENTO Y REPARACIÓN DE LAS BIBLIOTECAS PÚBLICAS DE LA COMUNA DE RÍO IBÁÑEZ.TDR ADJUNTOS", "organismo": "I MUNICIPALIDAD RIO IBANEZ", "monto": 300000, "cierre_iso": "2026-11-24T10:00:00-03:00", "tipo": "POSIBLE", "motivos": ["eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=4066-544-COT26", "primera_vista_iso": "2026-11-23T10:00:26-03:00", "removida_iso": "2026-11-24T11:00:26-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1691-2151-COT26", "nombre": " EFCC- ASAS DE RECECTOSCOPIO DESECHABLE UD PARA REPOSICIÓN DE INS. CLINICOS HRC", "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "monto": 1720000, "cierre_iso": "2026-11-24T09:39:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Suministros y accesorios eléctricos"], "link": "https://buscador.mercadopublico.cl/ficha?code=1691-2151-COT26", "primera_vista_iso": "2026-11-20T12:00:26-03:00", "removida_iso": "2026-11-24T10:00:30-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "2713-1419-COT26", "nombre": "EQUIPOS Y ACCESORIOS. FOLIO 1479 SEGURIDAD PUBLICA.", "organismo": "I MUNICIPALIDAD DE AYSEN", "monto": 299990, "cierre_iso": "2026-11-24T09:01:00-03:00", "tipo": "OPORTUNIDAD", "motivos": ["Conectores, enchufes y terminales"], "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1419-COT26", "primera_vista_iso": "2026-11-18T10:00:24-03:00", "removida_iso": "2026-11-24T10:00:30-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}, {"codigo": "1286962-85-COT26", "nombre": "DMH SERVICIO DE ARRIENDO DE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"", "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén", "monto": 790000, "cierre_iso": "2026-11-24T07:43:00-03:00", "tipo": "POSIBLE", "motivos": ["generador"], "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-85-COT26", "primera_vista_iso": "2026-11-20T19:00:27-03:00", "removida_iso": "2026-11-24T08:00:29-03:00", "estado_api": "", "adj_nombre": null, "adj_monto": null, "adj_iso": null}], "pendientes": []}</script>
 
 <script>
 const D = JSON.parse(document.getElementById('datos').textContent);
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pesos = n => n ? '$' + Math.round(n).toLocaleString('es-CL') : '—';
+const fmtMonto = (n, mon) => {
+  if (n == null || n === '' || Number(n) <= 0) return '—';
+  const m = String(mon || 'CLP').trim().toUpperCase();
+  if (!m || m === 'CLP' || m === 'CL$' || m === '$') return '$' + Math.round(Number(n)).toLocaleString('es-CL');
+  return Number(n).toLocaleString('es-CL', { maximumFractionDigits: 2 }) + ' ' + esc(mon);
+};
 const DIAS = ['dom','lun','mar','mié','jue','vie','sáb'];
+
+// Estado de cotizada / descartada
 let estado = {}; try { estado = JSON.parse(localStorage.getItem('radar_estado') || '{}') } catch (e) {}
 const guardar = () => { try { localStorage.setItem('radar_estado', JSON.stringify(estado)) } catch (e) {} };
+
+// Filtros persistidos
 let filtro = 'todas';
 try { filtro = localStorage.getItem('radar_filtro') || 'todas' } catch (e) {}
+if (!['todas', 'rubro', 'posible', 'destacadas'].includes(filtro)) filtro = 'todas';
 
-// --- Compras no vistas desde tu última visita (se guarda en este navegador, por empresa) ---
+let mecanismo = 'todos';
+try { mecanismo = localStorage.getItem('radar_mecanismo') || 'todos' } catch (e) {}
+if (!['todos', 'compra_agil', 'licitacion'].includes(mecanismo)) mecanismo = 'todos';
+
+// --- Normalización de fuentes (Compra Ágil + Licitaciones) ---
+function normCompraAgil(f) {
+  return {
+    ...f,
+    mecanismo: 'compra_agil',
+    tipo_licitacion: '',
+    moneda: 'CLP',
+    comuna: f.comuna || '',
+    motivos: Array.isArray(f.motivos) ? f.motivos : [],
+    productos: Array.isArray(f.productos) ? f.productos : [],
+    estado_actual: 'Activa',
+  };
+}
+
+function normLicitacion(f) {
+  return {
+    ...f,
+    mecanismo: 'licitacion',
+    tipo_licitacion: f.tipo_licitacion || '',
+    moneda: f.moneda || 'CLP',
+    comuna: f.comuna || '',
+    motivos: Array.isArray(f.motivos) ? f.motivos : [],
+    productos: Array.isArray(f.productos) ? f.productos : [],
+    estado_actual: f.estado || 'Publicada',
+  };
+}
+
+function normHist(h, mecDef) {
+  return {
+    ...h,
+    mecanismo: h.mecanismo || mecDef,
+    tipo_licitacion: h.tipo_licitacion || '',
+    moneda: h.moneda || 'CLP',
+    motivos: Array.isArray(h.motivos) ? h.motivos : [],
+  };
+}
+
+const caFilas = (D.filas || []).map(normCompraAgil);
+const caHistorial = (D.historial || []).map(h => normHist(h, 'compra_agil'));
+let licData = null;
+let licFilas = [];
+let licHistorial = [];
+
+const todasActivas = () => [...caFilas, ...licFilas];
+const todoHistorial = () => [...caHistorial, ...licHistorial].sort((a, b) => (b.cierre_iso || '').localeCompare(a.cierre_iso || ''));
+
+// --- Destacadas (★) con snapshot completo en localStorage (por empresa) ---
+const K_DEST = 'radar_destacadas_' + (D.empresa || 'default');
+let destacadas = {};
+try { destacadas = JSON.parse(localStorage.getItem(K_DEST) || '{}') || {}; } catch (e) { destacadas = {}; }
+if (typeof destacadas !== 'object' || Array.isArray(destacadas)) destacadas = {};
+const guardarDestacadas = () => { try { localStorage.setItem(K_DEST, JSON.stringify(destacadas)) } catch (e) {} };
+let destMsg = '';
+
+function resolverEstadoHistorial(h) {
+  const est = String(h.estado_api || h.estado || '').toLowerCase();
+  if (h.adj_nombre || est.includes('adjudic')) return 'Adjudicada';
+  if (est.includes('desiert')) return 'Desierta';
+  if (est.includes('cancel')) return 'Cancelada';
+  if (est.includes('revoc')) return 'Revocada';
+  return 'Cerrada';
+}
+
+function crearSnapshot(item, desdeHistorial) {
+  const ahoraIso = new Date().toISOString();
+  const estActual = desdeHistorial
+    ? resolverEstadoHistorial(item)
+    : (Date.parse(item.cierre_iso) < Date.now() ? 'Cerrada' : 'Activa');
+  return {
+    codigo: item.codigo,
+    mecanismo: item.mecanismo || 'compra_agil',
+    tipo_licitacion: item.tipo_licitacion || '',
+    tipo: item.tipo || 'OPORTUNIDAD',
+    motivos: Array.isArray(item.motivos) ? item.motivos : [],
+    nombre: item.nombre || '',
+    organismo: item.organismo || '',
+    unidad: item.unidad || '',
+    comuna: item.comuna || '',
+    monto: item.monto ?? null,
+    moneda: item.moneda || 'CLP',
+    publicacion: item.publicacion || '',
+    publicacion_iso: item.publicacion_iso || '',
+    cierre_iso: item.cierre_iso || '',
+    link: item.link || '',
+    estado_actual: estActual,
+    estado_api: item.estado_api || item.estado || null,
+    adj_nombre: item.adj_nombre || null,
+    adj_monto: item.adj_monto ?? null,
+    adj_iso: item.adj_iso || null,
+    descripcion: item.descripcion || '',
+    productos: Array.isArray(item.productos) ? item.productos : [],
+    guardada_iso: item.guardada_iso || ahoraIso,
+    ultima_sync_iso: ahoraIso,
+  };
+}
+
+function sincronizarDestacadas() {
+  const activosMap = new Map(todasActivas().map(f => [f.codigo, f]));
+  const histMap = new Map(todoHistorial().map(h => [h.codigo, h]));
+  const ahora = Date.now();
+  const ahoraIso = new Date(ahora).toISOString();
+  let cambio = false;
+
+  for (const cod of Object.keys(destacadas)) {
+    const snap = destacadas[cod];
+    if (!snap || typeof snap !== 'object') { delete destacadas[cod]; cambio = true; continue; }
+    if (activosMap.has(cod)) {
+      const f = activosMap.get(cod);
+      const estAct = Date.parse(f.cierre_iso) < ahora ? 'Cerrada' : 'Activa';
+      destacadas[cod] = {
+        ...snap,
+        ...crearSnapshot(f, false),
+        estado_actual: estAct,
+        guardada_iso: snap.guardada_iso || ahoraIso,
+        ultima_sync_iso: ahoraIso,
+      };
+      cambio = true;
+    } else if (histMap.has(cod)) {
+      const h = histMap.get(cod);
+      destacadas[cod] = {
+        ...snap,
+        mecanismo: h.mecanismo || snap.mecanismo || 'compra_agil',
+        tipo_licitacion: h.tipo_licitacion || snap.tipo_licitacion || '',
+        nombre: h.nombre || snap.nombre,
+        organismo: h.organismo || snap.organismo,
+        monto: h.monto ?? snap.monto,
+        moneda: h.moneda || snap.moneda || 'CLP',
+        cierre_iso: h.cierre_iso || snap.cierre_iso,
+        link: h.link || snap.link,
+        motivos: (h.motivos && h.motivos.length) ? h.motivos : (snap.motivos || []),
+        estado_api: h.estado_api || snap.estado_api || null,
+        adj_nombre: h.adj_nombre || snap.adj_nombre || null,
+        adj_monto: h.adj_monto ?? snap.adj_monto ?? null,
+        adj_iso: h.adj_iso || snap.adj_iso || null,
+        estado_actual: resolverEstadoHistorial({ ...snap, ...h }),
+        ultima_sync_iso: ahoraIso,
+      };
+      cambio = true;
+    } else {
+      // Ya no existe en los JSON del servidor (>7 días): conservar snapshot íntegro
+      if (snap.estado_actual === 'Activa' && !isNaN(Date.parse(snap.cierre_iso)) && Date.parse(snap.cierre_iso) < ahora) {
+        snap.estado_actual = 'Cerrada (archivada)';
+        cambio = true;
+      }
+    }
+  }
+  if (cambio) guardarDestacadas();
+}
+
+function toggleDestacada(cod) {
+  if (destacadas[cod]) {
+    delete destacadas[cod];
+  } else {
+    const act = todasActivas().find(f => f.codigo === cod);
+    if (act) {
+      destacadas[cod] = crearSnapshot(act, false);
+    } else {
+      const h = todoHistorial().find(x => x.codigo === cod);
+      if (h) destacadas[cod] = crearSnapshot(h, true);
+    }
+  }
+  guardarDestacadas();
+  actualizarContadores();
+  pintar();
+  pintarHistorial();
+}
+
+function exportarDestacadas() {
+  const payload = {
+    version: 1,
+    empresa: D.empresa || '',
+    exportado: new Date().toISOString(),
+    destacadas,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const slug = (D.empresa || 'radar').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'radar';
+  const fecha = new Date().toISOString().slice(0, 10);
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `destacadas-${slug}-${fecha}.json`;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 200);
+  destMsg = `✓ Exportadas ${Object.keys(destacadas).length} destacadas.`;
+  pintar();
+}
+
+function importarDestacadas(archivo) {
+  if (!archivo) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const raw = JSON.parse(reader.result);
+      let origen = raw && typeof raw === 'object' && raw.destacadas && typeof raw.destacadas === 'object' ? raw.destacadas : raw;
+      let lista = [];
+      if (Array.isArray(origen)) lista = origen;
+      else if (origen && typeof origen === 'object') lista = Object.values(origen);
+      else throw new Error('Formato inválido');
+
+      let nuevas = 0, actualizadas = 0;
+      for (const it of lista) {
+        if (!it || typeof it !== 'object' || !it.codigo) continue;
+        const cod = String(it.codigo).trim();
+        if (!cod) continue;
+        const existente = destacadas[cod];
+        const snap = {
+          ...crearSnapshot(it, it.estado_actual && it.estado_actual !== 'Activa'),
+          codigo: cod,
+          estado_actual: it.estado_actual || (existente ? existente.estado_actual : 'Cerrada (archivada)'),
+          guardada_iso: it.guardada_iso || (existente && existente.guardada_iso) || new Date().toISOString(),
+        };
+        if (existente) actualizadas++; else nuevas++;
+        destacadas[cod] = snap;
+      }
+      guardarDestacadas();
+      sincronizarDestacadas();
+      actualizarContadores();
+      destMsg = `✓ Importación lista: ${nuevas} nueva(s), ${actualizadas} actualizada(s).`;
+      pintar();
+      pintarHistorial();
+    } catch (err) {
+      destMsg = '⚠️ Archivo JSON inválido o sin destacadas reconocibles.';
+      pintar();
+    }
+  };
+  reader.readAsText(archivo);
+}
+
+// --- Oportunidades no vistas desde tu última visita (se guarda en este navegador, por empresa) ---
 const K_VISTAS = 'radar_vistas_' + (D.empresa || ''), K_VISITA = 'radar_visita_' + (D.empresa || '');
 let vistas = null, ultimaVisita = null;
 try { vistas = JSON.parse(localStorage.getItem(K_VISTAS) || 'null'); ultimaVisita = localStorage.getItem(K_VISITA) } catch (e) {}
 const primeraVez = !vistas;
 if (!vistas) vistas = {};
-let noVistas = new Set(primeraVez ? [] : D.filas.map(f => f.codigo).filter(c => !(c in vistas) && !estado[c]));
+let noVistas = new Set();
+
+function recalcularNoVistas() {
+  if (primeraVez) { noVistas = new Set(); return; }
+  noVistas = new Set(todasActivas().map(f => f.codigo).filter(c => !(c in vistas) && !estado[c]));
+}
+recalcularNoVistas();
+
 function marcarVistas() {
   const ahora = Date.now(), limite = ahora - 30 * 864e5;
-  D.filas.forEach(f => { if (!(f.codigo in vistas)) vistas[f.codigo] = ahora });
+  todasActivas().forEach(f => { if (!(f.codigo in vistas)) vistas[f.codigo] = ahora });
   for (const c in vistas) if (vistas[c] < limite) delete vistas[c];
   try { localStorage.setItem(K_VISTAS, JSON.stringify(vistas)); localStorage.setItem(K_VISITA, new Date().toISOString()) } catch (e) {}
 }
@@ -769,7 +1175,7 @@ addEventListener('pagehide', marcarVistas);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') marcarVistas() });
 
 function reloj(iso) {
-  const t = Date.parse(iso); if (isNaN(t)) return {t:'—', u:'', cls:'', grupo:'Sin fecha', orden:9};
+  const t = Date.parse(iso); if (isNaN(t)) return {t:'—', u:'', d:'', cls:'', grupo:'Sin fecha', orden:9};
   const h = (t - Date.now()) / 36e5, d = new Date(t);
   const hoy = new Date(); const man = new Date(); man.setDate(hoy.getDate() + 1);
   const mismo = (a, b) => a.toDateString() === b.toDateString();
@@ -792,28 +1198,68 @@ const ICON = {
   ext: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>'
 };
 
+function badgeMecanismo(f) {
+  if (f.mecanismo === 'licitacion') {
+    const sub = f.tipo_licitacion ? ` (${esc(f.tipo_licitacion)})` : '';
+    return `<span class="badge-pill mec-lic">Licitación${sub}</span>`;
+  }
+  return '<span class="badge-pill mec-ca">Compra Ágil</span>';
+}
+
+function badgeEstado(est) {
+  const s = String(est || 'Cerrada');
+  const low = s.toLowerCase();
+  if (low === 'activa' || low === 'publicada') return '<span class="badge-pill st-activa">Activa</span>';
+  if (low.includes('adjudic')) return '<span class="badge-pill st-adj">Adjudicada</span>';
+  if (low.includes('desiert') || low.includes('cancel') || low.includes('revoc')) return `<span class="badge-pill st-cancel">${esc(s)}</span>`;
+  return `<span class="badge-pill st-cerrada">${esc(s)}</span>`;
+}
+
+function bloqueAdjudicacion(f) {
+  if (!f.adj_nombre && !f.adj_monto) return '';
+  const monto = f.adj_monto ? ` · <b>${fmtMonto(f.adj_monto, f.moneda)}</b>` : '';
+  const fecha = f.adj_iso ? ` · ${esc(String(f.adj_iso).slice(0, 10))}` : '';
+  return `<div class="adj-banner">Adjudicatario: <b>${esc(f.adj_nombre || 'Informado')}</b>${monto}${fecha}</div>`;
+}
+
 const abiertos = new Set();
 function detalle(f) {
+  if (!f.sin_detalle && !f.descripcion && !(f.productos && f.productos.length)) return '';
   let body;
   if (f.sin_detalle) body = '<div class="p-desc">Mercado Público no entregó el detalle de esta compra. Revisa la ficha.</div>';
   else {
     const desc = f.descripcion ? `<div class="d-label">Descripción</div><div class="d-desc">${esc(f.descripcion)}</div>` : '';
     const prods = (f.productos || []).map(p => `<li><div class="p-head">${p[2] != null ? `<span class="p-qty">${esc(p[2])} ×</span>` : ''}${esc(p[1])}<span class="p-code">${esc(p[0])}</span></div>${p[3] ? `<div class="p-desc">${esc(p[3])}</div>` : ''}</li>`).join('');
-    body = desc + (prods ? `<div class="d-label">Productos solicitados (${f.productos.length})</div><ol>${prods}</ol>` : '');
+    body = desc + (prods ? `<div class="d-label">Productos / Ítems (${f.productos.length})</div><ol>${prods}</ol>` : '');
   }
   return `<details class="deal-detail" data-cod="${esc(f.codigo)}"${abiertos.has(f.codigo) ? ' open' : ''}><summary>Ver detalle</summary><div class="detail-body">${body}</div></details>`;
 }
 
-function tarjeta(f) {
-  const r = reloj(f.cierre_iso), st = estado[f.codigo];
+function tarjeta(f, esVistaDestacadas) {
+  const r = reloj(f.cierre_iso), st = estado[f.codigo], esStar = Boolean(destacadas[f.codigo]);
   const esRubro = f.tipo === 'OPORTUNIDAD';
+  const esLic = f.mecanismo === 'licitacion';
   const tipo = esRubro ? '<span class="badge-pill rubro">Tu rubro</span>' : '<span class="badge-pill pos">Posible</span>';
   const nd = f.sin_detalle ? '<span class="badge-pill nd" title="Sin detalle de ítems">Sin detalle</span>' : '';
   const gracia = f.en_gracia ? '<span class="badge-pill gracia" title="Ya no aparece en el listado de Mercado Público — puede ser un 2º llamado u otro cambio. Verifica la ficha.">Verificar estado</span>' : '';
-  const motivos = f.motivos.map(m => `<span class="tag-bubble matched">${esc(m)}</span>`).join('');
-  const prods = f.productos.slice(0, 3).map(p => `<span class="tag-bubble"><span class="c-id">${esc(p[0])}</span>${esc(p[1])}</span>`).join('')
-    + (f.productos.length > 3 ? `<span class="tag-bubble">+${f.productos.length - 3} más</span>` : '');
-  const cls = ['deal-card', r.cls, esRubro ? 'is-opportunity' : 'is-possible', st ? 'done' : '', noVistas.has(f.codigo) && !st ? 'unseen' : '', f.en_gracia ? 'en-gracia' : ''].join(' ');
+  const motivos = (f.motivos || []).map(m => `<span class="tag-bubble matched">${esc(m)}</span>`).join('');
+  const prodsArr = f.productos || [];
+  const prods = prodsArr.slice(0, 3).map(p => `<span class="tag-bubble"><span class="c-id">${esc(p[0])}</span>${esc(p[1])}</span>`).join('')
+    + (prodsArr.length > 3 ? `<span class="tag-bubble">+${prodsArr.length - 3} más</span>` : '');
+  const cls = [
+    'deal-card',
+    r.cls,
+    esRubro ? 'is-opportunity' : 'is-possible',
+    (!esVistaDestacadas && st) ? 'done' : '',
+    (!esVistaDestacadas && noVistas.has(f.codigo) && !st) ? 'unseen' : '',
+    f.en_gracia ? 'en-gracia' : '',
+    esStar ? 'starred' : '',
+  ].join(' ');
+
+  const subNotaAside = esLic
+    ? `<div class="deal-offers-note">${f.publicacion ? 'Publicada ' + esc(f.publicacion) : (f.comuna ? esc(f.comuna) : 'Licitación pública')}</div>`
+    : `<div class="deal-offers-note"><span class="ofertas-aviso" title="Dato de la API de Mercado Público: puede venir atrasado. El número al día está en la ficha."><b>${f.ofertas || 0}</b> ofertas*</span>${f.publicacion ? ' · ' + esc(f.publicacion) : ''}</div>
+       <a class="deal-link2" href="https://compra-agil.mercadopublico.cl/resumen-cotizacion/${encodeURIComponent(f.codigo)}" target="_blank" rel="noopener" title="Requiere tener la sesión iniciada en Mercado Público">Ver en Compra Ágil ${ICON.ext}</a>`;
 
   return `<article class="${cls}" data-cod="${esc(f.codigo)}">
     <div class="deal-timer">
@@ -824,9 +1270,11 @@ function tarjeta(f) {
     <div class="deal-main">
       <div class="deal-top">
         <a class="deal-code" href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.codigo)}</a>
+        ${badgeMecanismo(f)}
         ${tipo}
-        ${noVistas.has(f.codigo) && !st ? '<span class="badge-pill unseen">No vista</span>' : ''}
-        ${f.nueva ? '<span class="badge-pill new">Nueva</span>' : ''}
+        ${esVistaDestacadas ? badgeEstado(f.estado_actual) : ''}
+        ${!esVistaDestacadas && noVistas.has(f.codigo) && !st ? '<span class="badge-pill unseen">No vista</span>' : ''}
+        ${!esVistaDestacadas && f.nueva ? '<span class="badge-pill new">Nueva</span>' : ''}
         ${nd}
         ${gracia}
       </div>
@@ -835,16 +1283,17 @@ function tarjeta(f) {
         <b style="color: var(--text-main);">${esc(f.organismo)}</b>
         ${f.unidad ? '<span>· ' + esc(f.unidad) + '</span>' : ''}
       </div>
+      ${bloqueAdjudicacion(f)}
       <div class="deal-tags">${motivos}${prods}</div>
       ${detalle(f)}
     </div>
     <div class="deal-aside">
       <div>
-        <div class="deal-amount-val">${pesos(f.monto)}</div>
-        <div class="deal-offers-note"><span class="ofertas-aviso" title="Dato de la API de Mercado Público: puede venir atrasado. El número al día está en la ficha."><b>${f.ofertas || 0}</b> ofertas*</span> · ${esc(f.publicacion)}</div>
-        <a class="deal-link2" href="https://compra-agil.mercadopublico.cl/resumen-cotizacion/${encodeURIComponent(f.codigo)}" target="_blank" rel="noopener" title="Requiere tener la sesión iniciada en Mercado Público">Ver en Compra Ágil ${ICON.ext}</a>
+        <div class="deal-amount-val">${fmtMonto(f.monto, f.moneda)}</div>
+        ${subNotaAside}
       </div>
       <div class="deal-actions">
+        <button class="btn-deal btn-star" type="button" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Destacadas' : 'Guardar en Destacadas'}" aria-label="Destacar" data-star="1">${esStar ? '★' : '☆'}</button>
         <a class="btn-deal btn-primary" href="${esc(f.link)}" target="_blank" rel="noopener">Ficha ${ICON.ext}</a>
         <button class="btn-deal btn-square" type="button" aria-pressed="${st === 'cotizada'}" title="Marcar cotizada" aria-label="Marcar cotizada" data-v="cotizada">${ICON.check}</button>
         <button class="btn-deal btn-square" type="button" aria-pressed="${st === 'descartada'}" title="Descartar" aria-label="Descartar" data-v="descartada">${ICON.x}</button>
@@ -853,42 +1302,180 @@ function tarjeta(f) {
   </article>`;
 }
 
+function barraDestacadas() {
+  const n = Object.keys(destacadas).length;
+  return `<div class="dest-toolbar">
+    <span>Las destacadas (${n}) se guardan en este navegador con respaldo completo, incluso tras vencer los 7 días del historial.</span>
+    <div class="dest-toolbar-actions">
+      ${destMsg ? `<span class="dest-msg">${esc(destMsg)}</span>` : ''}
+      <button type="button" class="btn-subtle" id="btn-export-dest">Exportar JSON</button>
+      <button type="button" class="btn-subtle" id="btn-import-dest">Importar JSON</button>
+      <input type="file" id="input-import-dest" accept=".json,application/json" hidden>
+    </div>
+  </div>`;
+}
+
 function pintar() {
   const q = $('#q').value.trim().toLowerCase();
   const ocultar = $('#ocultar').checked, orden = $('#orden').value;
-  let items = D.filas.filter(f =>
+
+  document.querySelectorAll('#tabs-filtro button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === filtro));
+  document.querySelectorAll('#tabs-mecanismo button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === mecanismo));
+
+  const out = $('#lista');
+  const coincideTexto = f => !q || [
+    f.codigo, f.nombre, f.organismo, f.unidad, f.comuna, f.tipo_licitacion,
+    f.descripcion, f.adj_nombre, ...(f.motivos || []), ...((f.productos || []).flat())
+  ].join(' ').toLowerCase().includes(q);
+  const coincideMecanismo = f => mecanismo === 'todos' || f.mecanismo === mecanismo;
+
+  if (filtro === 'destacadas') {
+    let items = Object.values(destacadas).filter(f => coincideMecanismo(f) && coincideTexto(f));
+    const toolbar = barraDestacadas();
+    if (!items.length) {
+      const vacio = Object.keys(destacadas).length
+        ? 'Ninguna destacada coincide con el filtro actual.'
+        : 'Aún no tienes oportunidades destacadas. Presiona ☆ en cualquier compra ágil, licitación o elemento del historial para guardarla aquí.';
+      out.innerHTML = toolbar + `<div class="empty-shelf">${vacio}</div>`;
+      enlazarToolbarDest();
+      return;
+    }
+
+    if (orden === 'monto') {
+      items.sort((a, b) => (b.monto || 0) - (a.monto || 0));
+    } else if (orden === 'recientes') {
+      items.sort((a, b) => (b.guardada_iso || '').localeCompare(a.guardada_iso || ''));
+    } else {
+      items.sort((a, b) => (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999'));
+    }
+
+    const abiertas = items.filter(f => String(f.estado_actual || '').toLowerCase() === 'activa');
+    const cerradas = items.filter(f => String(f.estado_actual || '').toLowerCase() !== 'activa');
+    let html = toolbar;
+    if (abiertas.length) {
+      html += `<section class="group-section"><div class="group-label">Destacadas abiertas <span class="group-count">${abiertas.length}</span></div><div class="items-stream">${abiertas.map(f => tarjeta(f, true)).join('')}</div></section>`;
+    }
+    if (cerradas.length) {
+      html += `<section class="group-section"><div class="group-label">Destacadas cerradas / adjudicadas <span class="group-count">${cerradas.length}</span></div><div class="items-stream">${cerradas.map(f => tarjeta(f, true)).join('')}</div></section>`;
+    }
+    out.innerHTML = html;
+    enlazarToolbarDest();
+    return;
+  }
+
+  let items = todasActivas().filter(f =>
+    coincideMecanismo(f) &&
     (filtro === 'todas' || (filtro === 'rubro' ? f.tipo === 'OPORTUNIDAD' : f.tipo === 'POSIBLE')) &&
     !(ocultar && estado[f.codigo]) &&
-    (!q || [f.codigo, f.nombre, f.organismo, f.unidad, f.descripcion, ...f.motivos, ...f.productos.flat()].join(' ').toLowerCase().includes(q)));
-  
+    coincideTexto(f)
+  );
+
   const nv = f => noVistas.has(f.codigo) ? 0 : 1;
-  if (orden === 'cierre') items = items.slice().sort((a, b) => nv(a) - nv(b));
-  document.querySelectorAll('.segmented-tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === filtro));
-  const out = $('#lista');
-  if (!items.length) { 
-    out.innerHTML = `<div class="empty-shelf">${q ? 'Nada coincide con “' + esc(q) + '”.' : 'No hay oportunidades en esta sección.'}</div>`; 
-    return; 
+  if (orden === 'cierre') {
+    items = items.slice().sort((a, b) => (nv(a) - nv(b)) || (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999'));
   }
-  
+
+  if (!items.length) {
+    out.innerHTML = `<div class="empty-shelf">${q ? 'Nada coincide con “' + esc(q) + '”.' : 'No hay oportunidades en esta sección.'}</div>`;
+    return;
+  }
+
   if (orden === 'cierre') {
     const sinRevisar = items.filter(f => noVistas.has(f.codigo) && !estado[f.codigo]);
     const vistos = items.filter(f => !noVistas.has(f.codigo) || estado[f.codigo]);
     let html = '';
     if (sinRevisar.length) {
-      html += `<section class="group-section"><div class="group-label">Sin revisar <span class="group-count">${sinRevisar.length}</span></div><div class="items-stream">${sinRevisar.map(tarjeta).join('')}</div></section>`;
+      html += `<section class="group-section"><div class="group-label">Sin revisar <span class="group-count">${sinRevisar.length}</span></div><div class="items-stream">${sinRevisar.map(f => tarjeta(f, false)).join('')}</div></section>`;
     }
     if (vistos.length) {
       const grupos = {};
       vistos.forEach(f => { const r = reloj(f.cierre_iso); (grupos[r.grupo] ||= {orden:r.orden, xs:[]}).xs.push(f) });
       const subgrupos = Object.entries(grupos).sort((a,b) => a[1].orden - b[1].orden).map(([g,v]) =>
-        `<div class="sub-group"><div class="sub-group-label">${g} <span class="group-count">${v.xs.length}</span></div><div class="items-stream">${v.xs.map(tarjeta).join('')}</div></div>`).join('');
+        `<div class="sub-group"><div class="sub-group-label">${g} <span class="group-count">${v.xs.length}</span></div><div class="items-stream">${v.xs.map(f => tarjeta(f, false)).join('')}</div></div>`).join('');
       html += `<section class="group-section"><div class="group-label">Oportunidades activas <span class="group-count">${vistos.length}</span></div>${subgrupos}</section>`;
     }
     out.innerHTML = html;
   } else {
-    items = items.slice().sort(orden === 'monto' ? (a, b) => (b.monto || 0) - (a.monto || 0) : (a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || '')).sort((a, b) => nv(a) - nv(b));
-    out.innerHTML = `<section class="group-section"><div class="group-label">${orden === 'monto' ? 'Ordenado por Monto' : 'Publicaciones Recientes'} <span class="group-count">${items.length}</span></div><div class="items-stream">${items.map(tarjeta).join('')}</div></section>`;
+    items = items.slice().sort(
+      orden === 'monto'
+        ? (a, b) => (b.monto || 0) - (a.monto || 0)
+        : (a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || '')
+    ).sort((a, b) => nv(a) - nv(b));
+    out.innerHTML = `<section class="group-section"><div class="group-label">${orden === 'monto' ? 'Ordenado por Monto' : 'Publicaciones Recientes'} <span class="group-count">${items.length}</span></div><div class="items-stream">${items.map(f => tarjeta(f, false)).join('')}</div></section>`;
   }
+}
+
+function enlazarToolbarDest() {
+  const bExp = $('#btn-export-dest'), bImp = $('#btn-import-dest'), inp = $('#input-import-dest');
+  if (bExp) bExp.onclick = exportarDestacadas;
+  if (bImp && inp) {
+    bImp.onclick = () => inp.click();
+    inp.onchange = e => { if (e.target.files && e.target.files[0]) importarDestacadas(e.target.files[0]); inp.value = ''; };
+  }
+}
+
+function pintarHistorial() {
+  const sec = $('#historial-sec');
+  const hist = todoHistorial().filter(h => mecanismo === 'todos' || h.mecanismo === mecanismo);
+  if (!hist.length) { sec.hidden = true; return; }
+  sec.hidden = false;
+  $('#c-hist').textContent = hist.length;
+  $('#historial-lista').innerHTML = hist.map(h => {
+    const esStar = Boolean(destacadas[h.codigo]);
+    const est = resolverEstadoHistorial(h);
+    const cierreTxt = h.cierre_iso ? reloj(h.cierre_iso).d : '—';
+    return `<div class="history-row${esStar ? ' starred' : ''}" data-cod="${esc(h.codigo)}">
+      <div class="history-main">
+        <div class="deal-top">
+          <a class="deal-code" href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.codigo)}</a>
+          ${badgeMecanismo(h)}
+          ${badgeEstado(est)}
+          ${h.tipo === 'OPORTUNIDAD' ? '<span class="badge-pill rubro">Tu rubro</span>' : '<span class="badge-pill pos">Posible</span>'}
+        </div>
+        <div class="history-title">${esc(h.nombre)}</div>
+        <div class="history-meta">
+          <span>${esc(h.organismo || '—')}</span>
+          <span>· Cerró: ${esc(cierreTxt)}</span>
+        </div>
+        ${bloqueAdjudicacion(h)}
+      </div>
+      <div class="history-side">
+        <div class="history-monto">${fmtMonto(h.monto, h.moneda)}</div>
+        <button class="btn-deal btn-star" type="button" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Destacadas' : 'Guardar en Destacadas'}" aria-label="Destacar" data-star="1">${esStar ? '★' : '☆'}</button>
+        <a class="btn-deal" href="${esc(h.link)}" target="_blank" rel="noopener">Ficha ${ICON.ext}</a>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function actualizarContadores() {
+  const todas = todasActivas();
+  const filtradasMec = todas.filter(f => mecanismo === 'todos' || f.mecanismo === mecanismo);
+  const ops = filtradasMec.filter(f => f.tipo === 'OPORTUNIDAD');
+  const pos = filtradasMec.filter(f => f.tipo === 'POSIBLE');
+  const ahora = Date.now();
+  const urg = filtradasMec.filter(f => { const t = Date.parse(f.cierre_iso); return t >= ahora && t - ahora < 48 * 36e5 }).length;
+  const monto = ops.reduce((s, f) => {
+    const m = String(f.moneda || 'CLP').toUpperCase();
+    return (!m || m === 'CLP' || m === 'CL$' || m === '$') ? s + (Number(f.monto) || 0) : s;
+  }, 0);
+  const nuevas = filtradasMec.filter(f => f.nueva).length;
+
+  $('#s-ops').textContent = ops.length;
+  $('#s-pos').textContent = pos.length;
+  $('#s-urg').textContent = urg;
+  $('#card-urg').classList.toggle('urgent', urg > 0);
+  $('#s-monto').textContent = monto ? pesos(monto) : '$0';
+  $('#s-nuevas').textContent = nuevas;
+
+  $('#c-todas').textContent = filtradasMec.length;
+  $('#c-rubro').textContent = ops.length;
+  $('#c-pos').textContent = pos.length;
+  $('#c-dest').textContent = Object.keys(destacadas).length;
+
+  $('#m-todos').textContent = todas.length;
+  $('#m-ca').textContent = caFilas.length;
+  $('#m-lic').textContent = licFilas.length;
 }
 
 $('#lista').addEventListener('toggle', e => {
@@ -897,41 +1484,50 @@ $('#lista').addEventListener('toggle', e => {
 }, true);
 
 $('#lista').addEventListener('click', e => {
+  const starBtn = e.target.closest('button[data-star]');
+  if (starBtn) {
+    const card = starBtn.closest('.deal-card');
+    if (card) toggleDestacada(card.dataset.cod);
+    return;
+  }
   const b = e.target.closest('button[data-v]'); if (!b) return;
   const cod = b.closest('.deal-card').dataset.cod, v = b.dataset.v;
   if (estado[cod] === v) delete estado[cod]; else estado[cod] = v;
   guardar(); pintarVisita(); pintar();
 });
 
-document.querySelectorAll('.segmented-tabs button').forEach(b => b.addEventListener('click', () => {
-  filtro = b.dataset.f; try { localStorage.setItem('radar_filtro', filtro) } catch (e) {} pintar();
+$('#historial-sec').addEventListener('click', e => {
+  const starBtn = e.target.closest('button[data-star]');
+  if (!starBtn) return;
+  const row = starBtn.closest('.history-row');
+  if (row) toggleDestacada(row.dataset.cod);
+});
+
+document.querySelectorAll('#tabs-filtro button').forEach(b => b.addEventListener('click', () => {
+  filtro = b.dataset.f;
+  destMsg = '';
+  try { localStorage.setItem('radar_filtro', filtro) } catch (e) {}
+  pintar();
+}));
+
+document.querySelectorAll('#tabs-mecanismo button').forEach(b => b.addEventListener('click', () => {
+  mecanismo = b.dataset.m;
+  try { localStorage.setItem('radar_mecanismo', mecanismo) } catch (e) {}
+  actualizarContadores();
+  pintar();
+  pintarHistorial();
 }));
 
 ['#q', '#ocultar', '#orden'].forEach(s => $(s).addEventListener(s === '#q' ? 'input' : 'change', pintar));
 
-(function () {
-  const ops = D.filas.filter(f => f.tipo === 'OPORTUNIDAD'), pos = D.filas.filter(f => f.tipo === 'POSIBLE');
-  const ahora = Date.now();
-  const urg = D.filas.filter(f => { const t = Date.parse(f.cierre_iso); return t >= ahora && t - ahora < 48 * 36e5 }).length;
-  const monto = ops.reduce((s, f) => s + (f.monto || 0), 0), nuevas = D.filas.filter(f => f.nueva).length;
+(function initStatic() {
   const d = new Date(D.actualizado);
-  
   $('#fecha').textContent = d.toLocaleDateString('es-CL', {day:'2-digit', month:'2-digit'}) + ' ' + d.toLocaleTimeString('es-CL', {hour:'2-digit', minute:'2-digit', hour12:false});
-  $('#s-ops').textContent = ops.length; 
-  $('#s-pos').textContent = pos.length; 
-  $('#s-urg').textContent = urg;
-  if (urg > 0) $('#card-urg').classList.add('urgent');
-  
-  $('#s-monto').textContent = monto ? pesos(monto) : '$0';$('#s-nuevas').textContent = nuevas;
-  $('#c-todas').textContent = D.filas.length; 
-  $('#c-rubro').textContent = ops.length; 
-  $('#c-pos').textContent = pos.length;
   $('#total').textContent = D.total_region;
   $('#region').textContent = D.region;
   if (D.empresa) { $('#empresa').textContent = D.empresa; document.title = 'Radar · ' + D.empresa; }
-  
   $('#rubros').innerHTML = Object.entries(D.rubros).map(([c, n]) => `<span class="rubro-capsule"><span class="k">${esc(c)}</span>${esc(n)}</span>`).join('');
-  
+
   if (D.pendientes && D.pendientes.length) {
     const n = D.pendientes.length;
     $('#nd').hidden = false;
@@ -940,7 +1536,7 @@ document.querySelectorAll('.segmented-tabs button').forEach(b => b.addEventListe
   }
 })();
 
-(function () {
+(function initStatus() {
   const t = Date.parse(D.actualizado), min = Math.round((Date.now() - t) / 6e4);
   const txt = min < 1 ? 'recién' : min < 60 ? `hace ${min} min` : min < 60 * 24 ? `hace ${Math.round(min / 60)} h` : `hace ${Math.round(min / 1440)} días`;
   $('#hace').textContent = txt;
@@ -961,13 +1557,40 @@ function pintarVisita() {
     const h = d.toLocaleTimeString('es-CL', {hour:'2-digit', minute:'2-digit', hour12:false});
     return d.toDateString() === hoy.toDateString() ? 'hoy ' + h : d.toDateString() === ay.toDateString() ? 'ayer ' + h : DIAS[d.getDay()] + ' ' + d.getDate() + '/' + (d.getMonth()+1) + ' ' + h })() : '';
   const n = [...noVistas].filter(c => !estado[c]).length;
-  if (primeraVez) { el.className = 'visit-banner'; el.innerHTML = '<span class="dot"></span><span>Desde ahora te voy a destacar las compras que aparezcan después de esta visita.</span>'; return }
+  if (primeraVez) { el.className = 'visit-banner'; el.innerHTML = '<span class="dot"></span><span>Desde ahora te voy a destacar las oportunidades que aparezcan después de esta visita.</span>'; return }
   if (n) { el.className = 'visit-banner hay'; el.innerHTML = `<span class="dot"></span><span><b>${n} ${n === 1 ? 'nueva' : 'nuevas'}</b> desde tu última visita${cuando ? ' (' + cuando + ')' : ''} — agrupadas en <b>Sin revisar</b> al inicio.</span><button type="button" id="ya-vi">Marcar como vistas</button>`;
     $('#ya-vi').onclick = () => { noVistas = new Set(); marcarVistas(); pintarVisita(); pintar() }; return }
   el.className = 'visit-banner'; el.innerHTML = `<span class="dot"></span><span>Sin cambios desde tu última visita${cuando ? ' (' + cuando + ')' : ''}.</span>`;
 }
+
+// Carga opcional de licitaciones.json (nunca rompe Compra Ágil si no existe o falla)
+function cargarLicitaciones() {
+  fetch('./licitaciones.json', { cache: 'no-cache' })
+    .then(r => (r.ok ? r.json() : null))
+    .then(data => {
+      if (!data || !Array.isArray(data.filas)) return;
+      licData = data;
+      licFilas = data.filas.map(normLicitacion);
+      licHistorial = (data.historial || []).map(h => normHist(h, 'licitacion'));
+      if (data.total_aysen != null) {
+        $('#lic-footer-info').textContent = ` y ${data.total_aysen} licitaciones activas en Aysén`;
+      }
+      recalcularNoVistas();
+      sincronizarDestacadas();
+      actualizarContadores();
+      pintarVisita();
+      pintar();
+      pintarHistorial();
+    })
+    .catch(() => { /* sin licitaciones.json o abierto vía file://: continúa solo con Compra Ágil */ });
+}
+
+sincronizarDestacadas();
+actualizarContadores();
 pintarVisita();
 pintar();
+pintarHistorial();
+cargarLicitaciones();
 setInterval(pintar, 60000);
 </script>
 </body>
