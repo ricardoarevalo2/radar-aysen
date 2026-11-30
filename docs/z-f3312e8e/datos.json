@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-30T16:29:23.934665-03:00",
+ "actualizado": "2026-11-30T17:00:27.973640-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 164,
+ "total_region": 174,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "1494998-32-COT26",
-   "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.",
-   "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
-   "unidad": "Dirección Regional de Aysén",
-   "monto": 1200000,
-   "cierre_iso": "2026-11-30T16:30:00-03:00",
-   "publicacion": "27-11 16:29",
-   "publicacion_iso": "2026-11-27T16:29:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102201",
-     "Instalación o servicio de sistemas de energía eléctrica",
-     1,
-     "El Servicio de Biodiversidad y Áreas Protegidas (SBAP) requiere contratar el servicio especializado de instalaciones y mejoramiento eléctrico, que comprende la instalación de 6 soquetes y ampolletas; 6 enchufes; 3 cajas moldeada; 2 foco proyector; luminaria, 5 tuberías EMT; 2 Cajas EMT; 1 cámara de registro PVC y accesorios para instalaciones, en el Parque Nacional Cerro Castillo."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1494998-32-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Servicio de Biodiversidad y Áreas Protegidas, en adelante \"SBAP\", invita a proveedores a presentar cotizaciones para ejecutar el servicio de instalaciones y mejoramiento eléctrico en el Parque Nacional Cerro Castillo. Considerar TDR y Anexo N°1 adjunto.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -363,6 +334,191 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "1294237-67-COT26",
+   "nombre": "Insumos de librería, arte, manualidades y costura, Programa Rehabilitación integral.",
+   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
+   "unidad": "ID 1294237 - Centro Comunal CCS",
+   "monto": 476467,
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "publicacion": "30-11 16:29",
+   "publicacion_iso": "2026-11-30T16:29:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "11151703",
+     "Hilo de poliéster",
+     2,
+     "Hilo nylon poliamida 200 gr negro"
+    ],
+    [
+     "20121302",
+     "Flotadores",
+     10,
+     "Tubos de espuma EPE/EVA \"Tallarín flotador\" 1.50 m"
+    ],
+    [
+     "25172604",
+     "Espejos de vehículo",
+     1,
+     "Espejo de sobremesa con soporte 40x30 cm"
+    ],
+    [
+     "31201523",
+     "Cinta para de tela",
+     10,
+     "Tela crea cruda de algodón"
+    ],
+    [
+     "31211705",
+     "Barniza de laca",
+     6,
+     "Barniz craquelador de 1 paso (80 ml)"
+    ],
+    [
+     "31211705",
+     "Barniza de laca",
+     10,
+     "Barniz base agua alto brillo 100 ml"
+    ],
+    [
+     "31371201",
+     "Compuestos densos para moldear",
+     10,
+     "Pasta para modelar secado al aire 250 gr"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Cajas de madera MDF con tapa 10x10 cm"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Porta té madera MDF 10x15 cm"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Caja MDF con tapa 15x15 cm"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Servilletero MDF manualidades"
+    ],
+    [
+     "44121708",
+     "Marcadores",
+     2,
+     "Set de 24 marcadores permanentes punta fina"
+    ],
+    [
+     "49201609",
+     "Bandas de resistencia",
+     1,
+     "Bandas elásticas caucho 6 cm diámetro (bolsa 250 gr)"
+    ],
+    [
+     "52151706",
+     "Palillos",
+     1,
+     "Juego palillos chinos o Mikado"
+    ],
+    [
+     "53112002",
+     "cordones de calzados",
+     1,
+     "Cordón elástico 1,5mm negro"
+    ],
+    [
+     "53141615",
+     "Agujas de tejedor",
+     6,
+     "Aguja mágica intercambiable (3 grosores)"
+    ],
+    [
+     "53141626",
+     "Bastidores de bordado",
+     6,
+     "Bastidor circular de madera 8\" / 20 cm"
+    ],
+    [
+     "55121606",
+     "Etiquetas autoadhesivas",
+     1,
+     "500 etiquetas autoadhesivas de 6x4 cm"
+    ],
+    [
+     "60105704",
+     "Barras de pegamento libres de ácido",
+     6,
+     "Cola fría escolar (1 litro)"
+    ],
+    [
+     "60121112",
+     "Cartón piedra",
+     10,
+     "Cartón piedra 6 pliegos dimensionado"
+    ],
+    [
+     "60121236",
+     "Pinceles",
+     40,
+     "Pinceles redondos, (10 ) N°4, (10) N°6, (10) N°12 y (10) N°16"
+    ],
+    [
+     "60121238",
+     "Frasco de pintura",
+     12,
+     "Frascos pintura acrílica 250 ml. \n\n(02 )rojo, (02) amarillo, (02) azul, (02) negro, (04) blanco."
+    ],
+    [
+     "60123001",
+     "Figuras de goma Eva",
+     10,
+     "Goma EVA de colores lisa (planchas surtidas)"
+    ],
+    [
+     "60124317",
+     "Masa de modelado",
+     4,
+     "Plasticina o masa moldeable Potes de 4 colores"
+    ],
+    [
+     "60124503",
+     "Accesorios de escultura",
+     10,
+     "Figura yeso/ziña corazón con flor 10x10 cm"
+    ],
+    [
+     "60124503",
+     "Accesorios de escultura",
+     10,
+     "Figura yeso/ziña pájaro 10x10 cm"
+    ],
+    [
+     "60124503",
+     "Accesorios de escultura",
+     10,
+     "Figura yeso/ziña corazón con alas 10x10 cm"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-67-COT26",
+   "sin_detalle": false,
+   "descripcion": "Reposición y adquisición de insumos necesarios para la correcta ejecución del programa de rehabilitación integral. \n\nRequisito excluyente: Junto con su oferta en el portal, debe adjuntar obligatoriamente:\n\n• Cotización formal adicional.\n• Imágenes referenciales de los productos.\n• Fichas o especificaciones técnicas.\n\nLas ofertas que no incluyan estos respaldos quedarán fuera de evaluación.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
    "nueva": false,
@@ -478,6 +634,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1494998-32-COT26",
+   "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.",
+   "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
+   "monto": 1200000,
+   "cierre_iso": "2026-11-30T16:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1494998-32-COT26",
+   "primera_vista_iso": "2026-11-27T17:00:26-03:00",
+   "removida_iso": "2026-11-30T17:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-118-COT26",
    "nombre": "TRABAJOS DE REPARACIÓN DE OBRAS MENORES EN EDIFICIOS GORE AYSÉN DE CALLE EJERCITO 405 Y PARRA 101, COYHAIQUE",

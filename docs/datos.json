@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-30T16:29:23.934665-03:00",
+ "actualizado": "2026-11-30T17:00:27.973640-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 164,
+ "total_region": 174,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -339,6 +339,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2494-328-COT26",
    "sin_detalle": false,
    "descripcion": "El servicio debe integrar espectáculo de circo de aproximadamente 40 minutos que contemple malabares, monociclos, hula hula, equilibrios y actividades participativas con el público. El servicio debe contemplar una instancia artística participativa con el público para que los asistentes puedan interactuar con los elementos del circo. LOS DETALLES SE ENCUENTRAN EN LAS BASES ADJUNTA.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales",
+    "transmisión en vivo"
+   ],
+   "nueva": true,
+   "codigo": "868-123-COT26",
+   "nombre": "SERVICIO DE OPERACIÓN TECNICA PARA LA TRANSMISIÓN EN VIVO DE LAS SESIONES PLENARIAS Y TRABAJO DE COMISIONES DEL CONSEJO REGIONAL DE AYSÉN",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "unidad": "Gobierno Regional de Aysen - XI Región",
+   "monto": 3712800,
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "publicacion": "30-11 16:48",
+   "publicacion_iso": "2026-11-30T16:48:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80111715",
+     "Profesionales",
+     1,
+     "Según cotización adjunta"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-123-COT26",
+   "sin_detalle": false,
+   "descripcion": "El Gobierno Regional de Aysén requiere contar con el servicio de operación técnica de los equipos audiovisuales institucionales para transmitir en vivo las sesiones públicas tanto ordinarias como extraordinarias y el trabajo de comisiones del Consejo Regional de Aysén, por su canal institucional de You Tube. La transmisión y publicación facilitan el acceso de la ciudadanía a las deliberaciones del Consejo Regional, conforme al principio de transparencia en la función pública.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
