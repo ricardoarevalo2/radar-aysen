@@ -1,0 +1,3856 @@
+{
+ "version": 1,
+ "actualizado": "2026-11-30T16:15:44-03:00",
+ "orgs_actualizado": "2026-11-30T15:57:00-03:00",
+ "prefijos_aysen_orgs": [
+  "1197594",
+  "1343644",
+  "1343645",
+  "1415",
+  "2494",
+  "2713",
+  "3791",
+  "4144",
+  "418",
+  "4608",
+  "4610",
+  "4733",
+  "5039",
+  "734"
+ ],
+ "aysen": {
+  "1003-32-LE26": {
+   "codigo": "1003-32-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "INSUMOS DE DESGASTE PARA MOTONIVELADORAS JOHN DEER",
+   "descripcion": "La Dir. Reg. de Vialidad Aysén, necesita adquirir elementos de desgaste para el funcionamiento de motoniveladoras, las cuales prestan servicio en la conservación de la red vial de la Provincia de Aysén",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - XI Región - Dirección Regional",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 26500000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "27-11 14:34",
+   "publicacion_iso": "2026-11-27T14:34:58.033000-03:00",
+   "cierre": "03-12 16:00",
+   "cierre_iso": "2026-12-03T16:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "23153313",
+     "codigo_categoria": "23153300",
+     "nombre": "Cuchillas o conjuntos de cuchillas de maquinaria",
+     "categoria": "Maquinaria para fabricación y transformación industrial / Maquinaria y suministros de procesos industriales / Herramientas de corte",
+     "descripcion": "cuchillas para motoniveladoras JONH DEERE",
+     "cantidad": 100.0
+    },
+    {
+     "codigo_producto": "22101704",
+     "codigo_categoria": "22101700",
+     "nombre": "Escarificadores",
+     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Componentes para maquinaria pesada",
+     "descripcion": "PORTA ESCARIFICADOR SEGUN ESPECIFICACIONES TEC DE BASES DE LICITACION",
+     "cantidad": 60.0
+    },
+    {
+     "codigo_producto": "22101704",
+     "codigo_categoria": "22101700",
+     "nombre": "Escarificadores",
+     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Componentes para maquinaria pesada",
+     "descripcion": "ESCARIFICADORES SEGUN ESPECIFICACIONES TECNICAS INDICADAS EN BASES DE LICITACION",
+     "cantidad": 1500.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1003-32-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1003-34-LE26": {
+   "codigo": "1003-34-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "MANTENCIÓN Y REPARACIÓN DEPENDENCIAS DEPARTAMENTO DE CONSERVACIÓN DIRECCIÓN DE VIALIDAD REGIÓN DE AYSÉN",
+   "descripcion": "Que, la Dirección Regional de Vialidad Aysén, necesita contratar servicios necesarios para mantención y reparación de dependencias del Departamento de Conservación de la Dirección de Vialidad Región de Aysén.",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - XI Región - Dirección Regional",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "03-12 17:45",
+   "cierre_iso": "2026-12-03T17:45:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111618",
+     "codigo_categoria": "80111600",
+     "nombre": "Servicios temporales de construcción",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "MANTENCIÓN Y REPARACIÓN DEPENDENCIAS DEPARTAMENTO DE CONSERVACIÓN DIRECCIÓN DE VIALIDAD REGIÓN DE AYSÉN",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1003-34-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1004-75-B226": {
+   "codigo": "1004-75-B226",
+   "tipo_licitacion": "B2",
+   "nombre": "Servicio de Seguridad y Vigilancia para la Oficina Provincial Vialidad Coyhaique",
+   "descripcion": "Servicios de Seguridad y Vigilancia para el resguardo de dependencias de la Oficina Provincial de Vialidad, Laboratorio Regional ubicado en Pasaje La Concepción N° 215 y maquinarias, vehículos y equipos asignados para faenas de la Administración Directa, los cuales requieren de vigilancia permanente y continua en recinto fiscal ubicado en Pasaje La Concepción N° 199 en la ciudad de Coyhaique.",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "25-11 12:08",
+   "publicacion_iso": "2026-11-25T12:08:00.853000-03:00",
+   "cierre": "07-12 15:35",
+   "cierre_iso": "2026-12-07T15:35:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "92101501",
+     "codigo_categoria": "92101500",
+     "nombre": "Servicios de vigilancia",
+     "categoria": "Servicios de defensa nacional, orden público y seguridad / Orden público y seguridad / Servicios de seguridad y policiales",
+     "descripcion": "Servicio de Vigilancia, 24 horas al día de lunes a domingo y festivos, para la Oficina Provincial Vialidad Coyhaique, Laboratorio Regional, Talleres, maquinarias y equipos según especificaciones técnicas.",
+     "cantidad": 24.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-75-B226",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1057062-11-LP26": {
+   "codigo": "1057062-11-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Inspección Técnica de Obra Edificio Modular UAysen",
+   "descripcion": "La Universidad de Aysén llama a Licitación Pública para la contratación del “Servicio de Inspección Técnica de Obras ITO para el proyecto de Construcción del Edificio Modular en Campus Río Coyhaique”.\r\nEl objetivo principal es supervisar que la ejecución de las obras y el desarrollo del proyecto ejecutivo se realicen en estricto cumplimento de las especificaciones técnicas, plazos contractuales, presupuestos aprobados y normativas vigentes, resguardando los intereses de la Universidad de Aysén en su calidad de mandante.\r\nEl proyecto objeto de la presente inspección consiste en la construcción de un nuevo Edificio Universitario Modular en el Campus Río Coyhaique. La obra contempla una superficie total construida de 3.800 m² aproximadamente, distribuidos en dos niveles, y se ejecutará mediante sistemas constructivos modulares o prefabricados con el fin de optimizar los tiempos de ejecución.",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "13-11 17:26",
+   "publicacion_iso": "2026-11-13T17:26:00-03:00",
+   "cierre": "03-12 15:30",
+   "cierre_iso": "2026-12-03T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "81141805",
+     "codigo_categoria": "81141800",
+     "nombre": "Inspección de edificios",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones",
+     "descripcion": "“Servicio de Inspección Técnica de Obras (ITO) para el proyecto de Construcción del Edificio Modular en Campus Río Coyhaique”.\r\n\r\nEl objetivo principal es supervisar que la ejecución de las obras y el desarrollo del proyecto ejecutivo se realicen en estri",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057062-11-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1092-13-LE26": {
+   "codigo": "1092-13-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Arriendo De Un Camión Aljibe Con Capacidad De 3000 Litros Con Conductor Para La Temporada 2026-2027",
+   "descripcion": "La Corporación Nacional Forestal, en adelante “CONAF” o “Corporación”, indistintamente, requiere Contratar los servicio de arriendo de un camión aljibe, con conductor, para el transporte de agua, químicos, insumos, equipos, herramientas e implementos destinados al combate de incendios forestales, desde cualquier localización hasta los sitios de operaciones ubicadas en lugares rurales, aeródromos y otros lugares así instruidos por la Central de Coordinaciones Regional, del Departamento de Protección Contra Incendios Forestales, CONAF, Región de Aysén siendo habitual y preferente en el territorio de la región de Aysén. Además de otros servicios operativos y/o logísticos que así instruya el mismo Departamento. El oferente deberá otorgar a su personal de turno, alojamiento diario, en dependencias que estime conveniente ajenas a CONAF",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "XI Región - Oficina Regional de Aysén",
+   "comuna": "",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 24000000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "27-11 15:33",
+   "publicacion_iso": "2026-11-27T15:33:01.867000-03:00",
+   "cierre": "09-12 15:01",
+   "cierre_iso": "2026-12-09T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "78111808",
+     "codigo_categoria": "78111800",
+     "nombre": "Arriendo de vehículos",
+     "categoria": "Servicios de transporte, almacenaje y correo / Transporte de pasajeros / Transporte de pasajeros por carretera",
+     "descripcion": "Arriendo de un camión aljibe con capacidad de 3000 litros con conductor.",
+     "cantidad": 4.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1092-13-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1197594-20-LP26": {
+   "codigo": "1197594-20-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SANEAMIENTO SANITARIO RURAL LAGO VARGAS-LOS ÑADIS",
+   "descripcion": "Las presentes bases administrativas regirán la Licitación Pública, adjudicación, contrato, plazos, sanciones y sistema de pago, de la propuesta mencionada precedentemente, conjuntamente con las especificaciones técnicas, eventuales aclaraciones, respuestas a consultas y demás antecedentes de la licitación, para llevar a cabo el proyecto “CONSTRUCCIÓN SANEAMIENTO SANITARIO RURAL, LAGO VARGAS – LOS ÑADIS, de acuerdo con estas bases y condiciones contractuales y demás documentos asociados.",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "SECPLA",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "12-11 16:24",
+   "publicacion_iso": "2026-11-12T16:24:00-03:00",
+   "cierre": "14-12 19:57",
+   "cierre_iso": "2026-12-14T19:57:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "Ejecución proyecto Construcción Saneamiento Sanitario Rural de Cochrane, Lago Vargas – Los Ñadis",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-20-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1197594-21-LP26": {
+   "codigo": "1197594-21-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "CONST. SANEAMIENTO SANITARIO RURAL SECTOR URBANO",
+   "descripcion": "Las presentes bases administrativas regirán la Licitación Pública, adjudicación, contrato, plazos, sanciones y sistema de pago, de la propuesta mencionada precedentemente, conjuntamente con las especificaciones técnicas, eventuales aclaraciones, respuestas a consultas y demás antecedentes de la licitación, para llevar a cabo el proyecto “CONSTRUCCIÓN SANEAMIENTO SANITARIO RURAL, SECTOR URBANO, de acuerdo con estas bases y condiciones contractuales y demás documentos asociados.",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "SECPLA",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 200083331.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 15:21",
+   "publicacion_iso": "2026-11-24T15:21:10.493000-03:00",
+   "cierre": "24-12 11:21",
+   "cierre_iso": "2026-12-24T11:21:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "El presente proyecto se desarrolla dentro del marco del Programa de Mejoramiento de Barrios (PMB). Su objetivo principal es contribuir a la reducción de la marginalidad sanitaria y del déficit de servicios básicos de la comuna de Cochrane.\r\n\r\nLas interven",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-21-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1197594-22-LP26": {
+   "codigo": "1197594-22-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SANEAMIENTO SANITARIO RURAL LAG COCHRANE-ESMERALDA",
+   "descripcion": "Las presentes Bases Administrativas y Técnicas regirán la Licitación Pública, adjudicación, contrato, plazos, sanciones y sistema de pago, de la propuesta mencionada precedentemente, conjuntamente con las especificaciones técnicas, eventuales aclaraciones, respuestas a consultas y demás antecedentes de la licitación, para llevar a cabo el proyecto “SANEAMIENTO SANITARIO RURAL SECTORES LAGO COCHRANE-LAGUNA ESMERALDA” Código PMB 11301230701-C, conforme a estas bases y condiciones contractuales y demás documentos asociados.",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "SECPLA",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 314652083.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "24-12 11:36",
+   "cierre_iso": "2026-12-24T11:36:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "El presente proyecto se desarrolla dentro del marco del Programa de Mejoramiento de Barrios (PMB). Su objetivo principal es contribuir a la reducción de la marginalidad sanitaria y del déficit de servicios básicos en sectores rurales apartados de la comun",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-22-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1201-33-LE26": {
+   "codigo": "1201-33-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Indumentaria Deportiva JDE 2026",
+   "descripcion": "Contar con indumentaria de competencia, para las selecciones que representarán a la Región de Aysén en los Juegos Deportivos Escolares.",
+   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+   "unidad": "I.N.D. REGION XI",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "03-12 15:01",
+   "cierre_iso": "2026-12-03T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "49211806",
+     "codigo_categoria": "49211800",
+     "nombre": "Tienda de deporte",
+     "categoria": "Equipos, suministros y accesorios deportivos y recreativos / Otros deportes / Equipos para educación física",
+     "descripcion": "Conjuntos indumentaria deportiva, según detalle en bases adjunta.",
+     "cantidad": 48.0
+    },
+    {
+     "codigo_producto": "49211806",
+     "codigo_categoria": "49211800",
+     "nombre": "Tienda de deporte",
+     "categoria": "Equipos, suministros y accesorios deportivos y recreativos / Otros deportes / Equipos para educación física",
+     "descripcion": "camisetas de atletismo, según detalle en bases adjunta",
+     "cantidad": 36.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1201-33-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1233615-69-LP26": {
+   "codigo": "1233615-69-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "convenio de suministro pellet para SLEP AYSEN.",
+   "descripcion": "CONVENIO DE SUMINISTRO PELLET PARA LOS ESTABLECIMIENTOS EDUCACIONALES DEPENDINTES DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE AYSÉN.",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 21:23",
+   "publicacion_iso": "2026-11-24T21:23:26.177000-03:00",
+   "cierre": "23-12 17:30",
+   "cierre_iso": "2026-12-23T17:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "70151903",
+     "codigo_categoria": "70151900",
+     "nombre": "Recursos de madera combustible",
+     "categoria": "Servicios agrícolas, pesqueros, forestales y relacionados con la fauna / Cultivos forestales / Recursos forestales",
+     "descripcion": "Convenio de suministro de pellet para calefacción SLEP AYSEN ,conforme a bases de licitación.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233615-69-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1233615-70-LP26": {
+   "codigo": "1233615-70-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SUMINISTROS TINTAS Y TONER E.E. SLEP AYSEN",
+   "descripcion": "es de necesidad dar continuidad con el servicio de suministro insumos de impresión tintas y tóner para Establecimientos Educacionales de la región de Aysén, que dependen del Servicio Local de Educación Pública de Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 102000000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "09-12 17:00",
+   "cierre_iso": "2026-12-09T17:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "44103105",
+     "codigo_categoria": "44103100",
+     "nombre": "Cartuchos de tinta",
+     "categoria": "Equipos, accesorios y suministros de oficina / Maquinarias, suministros y accesorios de oficina / Suministros para impresora, fax y fotocopiadora",
+     "descripcion": "ADQUISICION SUMINISTRO DE TINTAS Y TONER PARA PROGRAMA 01 Y 02 DE ESTABLECIMIENTOS EDUCACIONALES",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233615-70-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-27-LE26": {
+   "codigo": "1274667-27-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-DOS COMPRAS SERVICIO CONTABILIDAD CESFAM  2027",
+   "descripcion": "SE REQUIERE ADQUIRIR DOS COMPRAS DE SERVICIO DE TECNICO ADMINISTRATIVO EN CONTABILIDAD Y TECNICO ADMINISTRATIVO EN TESORERIA PARA EL CESFAM DE PUERTO AYSEN DURANTE EL AÑO 2027",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 23257800.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "02-12 09:00",
+   "cierre_iso": "2026-12-02T09:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111707",
+     "codigo_categoria": "80111700",
+     "nombre": "Personal técnico",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "SE REQUIERE COMPRA SERVICIO DE TECNICO ADMINISTRATIVO DE CONTABILIDAD DESDE EL 01.ENERO.2027 AL 31.DICIEMBE.2027 INCLUSIVE PARA CESFAM DE PUERTO AYSEN",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111707",
+     "codigo_categoria": "80111700",
+     "nombre": "Personal técnico",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "SE REQUIERE COMPRA SERVICIO DE TECNICO ADMINISTRATIVO DE TESORERIA DESDE EL 01.ENERO.2027 AL 31.DICIEMBE.2027 INCLUSIVE PARA CESFAM DE PUERTO AYSEN",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-27-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-28-LE26": {
+   "codigo": "1274667-28-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-COMPRA SERVICIO MATRONA CESFAM AYSEN 2027",
+   "descripcion": "SE REQUIERE ADQUIRIR COMPRA DE SERVICIO PROFESIONAL MATRONA PARA PROGRAMA ESPACIO AMIGABLE DE LA ATENCION PRIMARIA DE PUERTO AYSEN A CARGO DEL CESFAM DE PUERTO AYSEN POR DOCE MESES DURANTE EL AÑO 2027",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 22211760.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "12-11 17:34",
+   "publicacion_iso": "2026-11-12T17:34:25.603000-03:00",
+   "cierre": "02-12 15:00",
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA SERVICIO PROFESIONAL MATRON(A) PARA PROGRAMA ESPACIO AMIGABLE DEL CESFAM DE PUERTO AYSEN DESDE EL 01 ENERO 2027 O DESDE EL MOMENTO DE LA ACEPTACIÓN DE LA ORDEN DE COMPRA EN MERCADO PUBLICO HASTA EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-28-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-29-LE26": {
+   "codigo": "1274667-29-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-3 AUXILIARES MANTENCION APS AYSEN 2027",
+   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE 3 COMPRAS DE SERVICIOS PARA CUBRIR REQUERIMIENTOS SOLICITADOS A MANTENCION APS DE PUERTO AYSEN DURANTE EL AÑO 2027, EN LAS AREAS DE GASFITERIA ,ELECTRICIDAD Y AREAS VERDES MAS OTROS REQUERIMIENTOS.",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 29811492.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "02-12 15:00",
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN DE GASFITERIA Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN ELECTRICISTA Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICCIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN AREAS VERDES Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE.\t12\tMes",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-29-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-30-LE26": {
+   "codigo": "1274667-30-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-3 COMPRAS SERVICIO ADQUISICIONES Y BODEGA",
+   "descripcion": "SE REQUIERE ADQQUISICIÓN DE 3 COMPRAS DE SERVICIO PARA ADQUISICIONES Y BODEGA DEL CESFAM DE PUERTO AYSEN POR DOCE MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 43319904.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "09-12 15:30",
+   "cierre_iso": "2026-12-09T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA DE SERVICIO, PROFESIONAL ENCARGADO DE ADQUISICIONES CESFAM PUERTO AYSEN DEPENDIENTE DE COORDINACION ADMINISTRATIVA APS AYSEN ,DESDE EL 01 ENERO 2027 AL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111707",
+     "codigo_categoria": "80111700",
+     "nombre": "Personal técnico",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA DE SERVICIO COMO TECNICO ENCARGADO(A) DE BODEGA CESFAM PUERTO AYSEN DEPENDIENTE DE COORDINACION ADMINISTRATIVA APS AYSEN DESDE EL 01.ENERO.2027 AL 31.DICIEMBRE.2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "COMPRA DE SERVICIO COMO AUXILIAR DE BODEGA CESFAM PUERTO AYSEN DEPENDIENTE DE COORDINACION ADMINISTRATIVA APS AYSEN DESDE EL 01.ENERO.2027 AL 31.DICIEMBRE.2027 INCLUSIVE.",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-30-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-31-LE26": {
+   "codigo": "1274667-31-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-COMPRA SERVICIO PROFESIONAL TIC 2027",
+   "descripcion": "SE REQUIERE COMPRA DE SERVICIO DE PROFESIONAL EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACIONESTIC POR UN PERIODO DE 12 MESES , DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE PARA EL CESFAM DE PUERTO AYSEN Y SUS UNIDADES DE DEPENDENCIA.",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 22211760.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "10-12 09:00",
+   "cierre_iso": "2026-12-10T09:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA SERVICIO PROFESIONAL EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACIONES DEL CESFAM DE PUERTO AYSEN DESDE EL 01 ENERO 2027 O EL MOMENTO DE LA ACEPTACIÓN DE LA ORDEN DE COMPRA EN MERCADO PUBLICO HASTA EL 31 DICIEMBRE 2027 INCLUSIVE",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-31-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-32-LE26": {
+   "codigo": "1274667-32-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-DOS COMPRAS SERVICIO TECNICO ENFERMERIA 2027",
+   "descripcion": "SE REQUIERE DOS COMPRAS DE SERVICIO DE TECNICO EN ENFERMERIA NIVEL SUPERIOR PARA POLICLINICO Y FARMACIA RESPECTIVAMENTE DURANTE LOS DOCE MESES DEL AÑO 2027 EN EL CECOSF PUERTO CHACABUCO",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 23257800.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "14-12 15:00",
+   "cierre_iso": "2026-12-14T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111707",
+     "codigo_categoria": "80111700",
+     "nombre": "Personal técnico",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA SERVICIO TECNICO EN ENFERMERIA NIVEL SUPERIOR PARA POLICLINICO CECOSF PTO. CHACABUCO POR DOCE MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111707",
+     "codigo_categoria": "80111700",
+     "nombre": "Personal técnico",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA SERVICIO TECNICO EN ENFERMERIA NIVEL SUPERIOR PARA FARMACIA CECOSF PTO. CHACABUCO POR DOCE MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-32-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-33-LE26": {
+   "codigo": "1274667-33-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-AGENTE COMUNITARIO Y OTROS 2027 CESFAM AYSEN",
+   "descripcion": "SE REQUIEIRE ADQUISICION DE 3 COMPRAS DE SERVICIO , UNO PARA AGENTE COMUNITARIO PARA ATENDER CESFAM PUERTO AYSEN Y CECOSF RIBERA SUR DE PTO. AYSEN, UN FACILITADORA INTERCULTURAL PARA CESFAM PTO. AYSEN Y UN AGETNE TERAPEUTICO INTERCULTURAL PARA CECOSF RIBERA SUR PTO. AYSEN , POR 12 MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027 INCLUSIVE.",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 20604000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 11:23",
+   "publicacion_iso": "2026-11-24T11:23:57.293000-03:00",
+   "cierre": "15-12 09:00",
+   "cierre_iso": "2026-12-15T09:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "COMPRA DE SERVICIO AGENTE COMUNITARIO PARA CESFAM PTO. AYSEN Y CECOSF RIBERA SUR POR DOCE MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "COMPRA DE SERVICIO FACILITADOR(A) INTERCULTURAL CESFAM PTO. AYSEN SUR POR DOCE MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "80111601",
+     "codigo_categoria": "80111600",
+     "nombre": "Personal administrativo temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "COMPRA DE SERVICIO AGENTE TERAPEUTICO INTERCULTURAL CECOSF RIBERA SUR  DE PTO. AYSEN SUR POR DOCE MESES ENTRE EL 01 ENERO 2027 Y EL 31 DICIEMBRE 2027 INCLUSIVE.",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-33-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1274667-34-LE26": {
+   "codigo": "1274667-34-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "JJA-COMPRA SERVICIO MATRONA CESFAM AYSEN 2027",
+   "descripcion": "SE REQUIERE ADQUISICIÓN COMPRA SERVICIOS MATRONA, PARA SECTOR ROJO CESFAM PUERTO AYSEN POR DOCE MESES ENTRE EL 01 ENERO 2027 AL 31 DICIEMBRE 2027 INCLUSIVE.",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 22211760.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "26-11 15:57",
+   "publicacion_iso": "2026-11-26T15:57:20.747000-03:00",
+   "cierre": "18-12 09:00",
+   "cierre_iso": "2026-12-18T09:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "COMPRA SERVICIO PROFESIONAL MATRON(A) PARA SECTOR ROJO CESFAM PUERTO AYSEN POR DOCE MESES ENTRE EL 01 ENERO 2027 AL 31 DICIEMBRE 2027 INCLUSIVE",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-34-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1280-55-LP26": {
+   "codigo": "1280-55-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "EMULSIONES ASFALTICAS PUENTE LEONES  - COCHRANE",
+   "descripcion": "Se requiere adquirir emulsiones asfálticas para aplicación de lechada asfáltica y sello asfaltico. Que las emulsiones deben ser entregadas en sector Puente Leones, Ruta 7 Km 851, distante 29 km al sur de Puerto Tranquilo e igualmente en la localidad de Cochrane. Se deben incluir en el precio unitario de la oferta los costos de producción, carguío, transporte de emulsiones.",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Direccion de Vialidad - XI Región - Provincia de Cochrane",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 260000000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "27-11 16:16",
+   "publicacion_iso": "2026-11-27T16:16:45.607000-03:00",
+   "cierre": "09-12 15:10",
+   "cierre_iso": "2026-12-09T15:10:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "30121601",
+     "codigo_categoria": "30121600",
+     "nombre": "Asfalto",
+     "categoria": "Artículos para estructuras, obras y construcciones / Pavimento para carreteras y caminos / Asfaltos",
+     "descripcion": "Emulsión asfáltica  CQS 1h – entregado en Sector Puente Leones",
+     "cantidad": 125000.0
+    },
+    {
+     "codigo_producto": "30121601",
+     "codigo_categoria": "30121600",
+     "nombre": "Asfalto",
+     "categoria": "Artículos para estructuras, obras y construcciones / Pavimento para carreteras y caminos / Asfaltos",
+     "descripcion": "Emulsión asfáltica CQS-1H entregado en Recinto Fiscal Cochrane",
+     "cantidad": 50000.0
+    },
+    {
+     "codigo_producto": "30121601",
+     "codigo_categoria": "30121600",
+     "nombre": "Asfalto",
+     "categoria": "Artículos para estructuras, obras y construcciones / Pavimento para carreteras y caminos / Asfaltos",
+     "descripcion": "Emulsión asfáltica CRS-2 entregado en Recinto Fiscal Cochrane",
+     "cantidad": 50000.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-55-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1343644-27-LE26": {
+   "codigo": "1343644-27-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Producción Artística Integral Año Nuevo",
+   "descripcion": "Servicio de Producción artística integral, en modalidad presencial para la correcta realización del evento cultural y recreativo denominado “Producción Artística Integral Año Nuevo, comuna de O’Higgins”, a desarrollarse la noche del 01 de enero de 2027 en la localidad de Villa O’Higgins, comuna de O’Higgins, Región de Aysén – Chile.",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "DIDECO",
+   "comuna": "O Higgins",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "25-11 16:39",
+   "publicacion_iso": "2026-11-25T16:39:26.617000-03:00",
+   "cierre": "03-12 09:00",
+   "cierre_iso": "2026-12-03T09:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80141607",
+     "codigo_categoria": "80141600",
+     "nombre": "Producción de eventos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
+     "descripcion": "PRODUCCIÓN ARTÍSTICA INTEGRAL CONMEMORACIÓN AÑO NUEVO, COMUNA DE O’HIGGINS",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343644-27-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1343645-17-LP26": {
+   "codigo": "1343645-17-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "PASEO PEATONAL LAGO CIERVO Y ACCESO POLIFUNCIONAL",
+   "descripcion": "CONSTRUCCIÓN PASEO PEATONAL LAGO CIERVO Y ACCESO POLIFUNCIONAL TURÍSTICO, VILLA OHIGGINS código 1-B-2026-150",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "SECPLAN",
+   "comuna": "O Higgins",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "20-11 12:03",
+   "publicacion_iso": "2026-11-20T12:03:33.873000-03:00",
+   "cierre": "21-12 15:01",
+   "cierre_iso": "2026-12-21T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "CONSTRUCCIÓN PASEO PEATONAL LAGO CIERVO Y ACCESO POLIFUNCIONAL TURÍSTICO, VILLA O'HIGGINS",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-17-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1343645-18-LP26": {
+   "codigo": "1343645-18-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "CONSTRUCCION MIRADOR PASARELA HISTORICA EL MAYER",
+   "descripcion": "CONSTRUCCION MIRADOR PASARELA HISTORICA EL MAYER, COMUNA DE OHIGGINS.",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "SECPLAN",
+   "comuna": "O Higgins",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "28-12 16:00",
+   "cierre_iso": "2026-12-28T16:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "CONSTRUCCION MIRADOR PASARELA HISTORICA EL MAYER, COMUNA DE O'HIGGINS.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-18-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1343645-22-CO26": {
+   "codigo": "1343645-22-CO26",
+   "tipo_licitacion": "CO",
+   "nombre": "GEO MEMBRANAS",
+   "descripcion": "Adquisición de dos geomembranas de 0,75 mm y 1,5 mm para la operatividad del relleno sanitario de la comuna de O’Higgins.",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "SECPLAN",
+   "comuna": "O Higgins",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 15:33",
+   "publicacion_iso": "2026-11-24T15:33:45.703000-03:00",
+   "cierre": "07-12 17:00",
+   "cierre_iso": "2026-12-07T17:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "30151505",
+     "codigo_categoria": "30151500",
+     "nombre": "Membranas para techos",
+     "categoria": "Artículos para estructuras, obras y construcciones / Materiales para terminaciones exteriores / Materiales para techumbres",
+     "descripcion": "Geomembrana e=0,75mm NOMINAL\r\nFormato: 7,01 x 210 m\r\nCantidad: 1 Rollo",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30151505",
+     "codigo_categoria": "30151500",
+     "nombre": "Membranas para techos",
+     "categoria": "Artículos para estructuras, obras y construcciones / Materiales para terminaciones exteriores / Materiales para techumbres",
+     "descripcion": "Geomembrana e=1,50mm NOMINAL\r\nFormato: 7,01 x 210 m\r\nCantidad: 1 Rollo",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-22-CO26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1403-24-CO26": {
+   "codigo": "1403-24-CO26",
+   "tipo_licitacion": "CO",
+   "nombre": "SERV. RET. RES. DOM. Y ESCOMBROS PARA CCP COYH.",
+   "descripcion": "POR UN PERIODO DE 24 MESES.\r\nVISITA A TERRENO OBLIGATORIA",
+   "organismo": "DIRECCION GENERAL DE GENDARMERIA DE CHIL",
+   "unidad": "Región de Aysén",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 35000000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "30-11 14:06",
+   "publicacion_iso": "2026-11-30T14:06:01.743000-03:00",
+   "cierre": "15-12 17:00",
+   "cierre_iso": "2026-12-15T17:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "76121501",
+     "codigo_categoria": "76121500",
+     "nombre": "Recolección, destrucción, transformación o eliminación de basuras",
+     "categoria": "Servicios de limpieza industrial / Eliminación y tratamiento de desechos / Recolección y eliminación de desechos",
+     "descripcion": "Servicio de retiro de residuos domiciliarios 02 veces por semana, volumen estimado 4m3 (2400 kg) a 8 m3 (4800 kg), por 24 meses.\r\ny cumplir con la documentación solicita en antecedentes administrativos y técnicos",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "76121501",
+     "codigo_categoria": "76121500",
+     "nombre": "Recolección, destrucción, transformación o eliminación de basuras",
+     "categoria": "Servicios de limpieza industrial / Eliminación y tratamiento de desechos / Recolección y eliminación de desechos",
+     "descripcion": "Servicio de retiro de escombros, segun requerimiento, volumen estimado 5000 kg a 20 m3, por 24 meses.\r\ny cumplir con la documentación solicita en antecedentes administrativos y técnicos",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1403-24-CO26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1415-6-LE26": {
+   "codigo": "1415-6-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "CONTRATACIÓN DEL SERVICIO DE OBRAS MENORES DPPA",
+   "descripcion": "CONTRATACIÓN DEL SERVICIO DE OBRAS MENORES: SUMINISTRO E INSTALACIÓN DE VENTANAS DE PVC CON TERMOPANEL Y PERSIANAS ROLLER PARA LA DELEGACIÓN PRESIDENCIAL PROVINCIAL DE AYSÉN",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE AYSÉN",
+   "unidad": "Delegación Presidencial Provincial de Aysén",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "26-11 12:32",
+   "publicacion_iso": "2026-11-26T12:32:14.967000-03:00",
+   "cierre": "09-12 15:01",
+   "cierre_iso": "2026-12-09T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "CONTRATACIÓN DEL SERVICIO DE OBRAS MENORES: SUMINISTRO E INSTALACIÓN DE VENTANAS DE PVC CON TERMOPANEL Y PERSIANAS ROLLER PARA LA DELEGACIÓN PRESIDENCIAL PROVINCIAL DE AYSÉN",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1415-6-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1494998-4-LP26": {
+   "codigo": "1494998-4-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "REPARACIÓN Y CARENA LM PETREL V SBAP REGIÓN AYSÉN",
+   "descripcion": "El Servicio de Biodiversidad y Áreas Protegidas SBAP y la Corporación Nacional Forestal CONAF celebraron, con fecha 25 de septiembre de 2026, el Convenio de Colaboración para el “Mejoramiento de instalaciones e infraestructura existentes en las áreas protegidas”. En el marco de dicho convenio, el SBAP de la Dirección Regional de Aysén del General Carlos Ibáñez del Campo requiere la contratación del servicio de mantención y reparación de embarcación institucional lancha a motor “Petrel V”, con el fin de facilitar la administración efectiva de las áreas protegidas, donde gran parte de estas se encuentran en zonas insulares, costeras o apartadas, a las que se accede exclusivamente por vía marítima. De la misma forma, facilitar los medios materiales necesarios para el ejercicio de las funciones de los trabajadores que sean traspasados al SBAP, favoreciendo la continuidad de la gestión de dichas áreas y preparando las condiciones materiales para su futura administración por el Servicio.",
+   "organismo": "SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS",
+   "unidad": "Dirección Regional de Aysén",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 95000000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "11-11 11:05",
+   "publicacion_iso": "2026-11-11T11:05:00-03:00",
+   "cierre": "04-12 15:00",
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "25111512",
+     "codigo_categoria": "25111500",
+     "nombre": "Barco de trabajo de gas o petróleo",
+     "categoria": "Vehículos y equipamiento en general / Embarcaciones / Embarcaciones comerciales",
+     "descripcion": "CONTRATAR EL SERVICIO DE CARENA PARA LA LANCHA L/M PETREL V Y LAS REPARACIONES QUE SE REQUIEREN, SBAP REGIÓN DE AYSÉN.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1494998-4-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "1905-3-LE26": {
+   "codigo": "1905-3-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Servicio de Monitoreo de alarmas y vigilancia",
+   "descripcion": "Servicio de Monitoreo de alarmas y vigilancia electrónica del Servicio de Registro Civil e Identificación de la Región de Aysén",
+   "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICACION",
+   "unidad": "Dirección Regional XI Región",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 09:10",
+   "publicacion_iso": "2026-11-24T09:10:18.143000-03:00",
+   "cierre": "09-12 18:00",
+   "cierre_iso": "2026-12-09T18:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "92121701",
+     "codigo_categoria": "92121700",
+     "nombre": "Mantenimiento de alarmas",
+     "categoria": "Servicios de defensa nacional, orden público y seguridad / Seguridad y protección personal / Sistemas de seguridad",
+     "descripcion": "Servicio de monitoreo de alarmas y vigilancia electrónica",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1905-3-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2494-100-LP26": {
+   "codigo": "2494-100-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "EQUIPAMIENTO URBANO PLAZA DE LA BANDERA",
+   "descripcion": "El proyecto “EQUIPAMIENTO URBANO PLAZA DE LA BANDERA” CÓDIGO BIP 40044853-0, comuna de Coyhaique, está ubicado en la ciudad de Coyhaique, en calle Av. Baquedano intersección calle Condell. El proyecto se desarrollará en una superficie total de 346.76 m2, incluyendo reposición de pavimento, construcción de una estructura techada y un muro medianero hacia el deslinde sur de la plaza.  El proyecto apunta a resaltar el valor de la madera como elemento de construcción local junto con la utilización de la tejuela artesanal, con el fin de poner en valor el material y el oficio con una identidad regional.\r\n\r\nLos materiales a utilizar en la obra serán de primera calidad proveniente de un distribuidor certificado, los cuales deben estar libre de imperfecciones o cualquier alteración que pueda afectar su comportamiento organizado.",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 193998000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "18-12 15:00",
+   "cierre_iso": "2026-12-18T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "EQUIPAMIENTO URBANO PLAZA DE LA BANDERA",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-100-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2494-101-LP26": {
+   "codigo": "2494-101-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "OFERTA PROGRAMÁTICA MANTENCIÓN DE ÁREAS VERDES",
+   "descripcion": "OFERTA PROGRAMÁTICA, MANTENCIÓN DE PARQUES, ÁREAS VERDES YO JARDINES BOTÁNICOS, ZONA URBANA, COMUNA DE COYHAIQUE, PERIODO 10 AL 31 DE DICIEMBRE DE 2026.",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 130249340.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "23-11 20:32",
+   "publicacion_iso": "2026-11-23T20:32:22.597000-03:00",
+   "cierre": "04-12 15:00",
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "70111703",
+     "codigo_categoria": "70111700",
+     "nombre": "Servicios de sembradío o mantenimiento de jardines",
+     "categoria": "Servicios agrícolas, pesqueros, forestales y relacionados con la fauna / Horticultura / Parques, jardines y huertos",
+     "descripcion": "MANTENCIÓN DE PARQUES, ÁREAS VERDES Y/O JARDINES BOTÁNICOS, ZONA URBANA, COMUNA DE COYHAIQUE",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-101-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2494-102-LE26": {
+   "codigo": "2494-102-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "ADORNOS Y LUCES PARA NAVIDAD",
+   "descripcion": "SE REQUIERE ADQUIRIR ADORNOS Y LUCES PARA NAVIDAD.",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "03-12 15:00",
+   "cierre_iso": "2026-12-03T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "32111503",
+     "codigo_categoria": "32111500",
+     "nombre": "Diodos emisores de luz (LED)",
+     "categoria": "Artículos de electrónica / Diodos, transistores y semiconductores / Diodos",
+     "descripcion": "Se requiere adquirir productos LÍNEA 1 : CINTA según requerimientos especificados en bases técnicas de la presente licitación.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "39111704",
+     "codigo_categoria": "39111700",
+     "nombre": "Luces proyectantes",
+     "categoria": "Artículos eléctricos y de iluminación / Artefactos y accesorios de iluminación / Iluminación de emergencia",
+     "descripcion": "Se requiere adquirir productos LÍNEA 2: LUCES según requerimientos especificados en bases técnicas de la presente licitación.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "31211507",
+     "codigo_categoria": "31211500",
+     "nombre": "Pinturas en aerosol",
+     "categoria": "Artículos de fabricación y producción / Pinturas, diluyentes y accesorios para pintado / Pinturas",
+     "descripcion": "Se requiere adquirir productos LÍNEA 3: ADORNOS según requerimientos especificados en bases técnicas de la presente licitación.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-102-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2494-95-LP26": {
+   "codigo": "2494-95-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "“ADQUISICIÓN FABRICACIÓN Y SUMINISTRO DE ESTRUCTURA ÁRBOL DE NAVIDAD COMUNA DE COYHAIQUE”",
+   "descripcion": "“ADQUISICIÓN, FABRICACIÓN Y SUMINISTRO DE ESTRUCTURA ÁRBOL DE NAVIDAD, COMUNA DE COYHAIQUE”, con el objeto de seleccionar al proveedor que desarrolle la fabricación, suministro, control de calidad, traslado y entrega conforme en dependencias municipales de los componentes metálicos modulares que conformarán la estructura del Árbol de Navidad Comunal.",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "01-12 15:01",
+   "cierre_iso": "2026-12-01T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "11101712",
+     "codigo_categoria": "11101700",
+     "nombre": "Aleación ferrosa",
+     "categoria": "Productos derivados de minerales, plantas y animales / Minerales y metales / Metales base",
+     "descripcion": "ADQUISICIÓN, FABRICACIÓN Y SUMINISTRO DE ESTRUCTURA ÁRBOL DE NAVIDAD, COMUNA DE COYHAIQUE”, con el objeto de seleccionar al proveedor que desarrolle la fabricación, suministro, control de calidad, traslado y entrega conforme en dependencias municipales de",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-95-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2494-97-LP26": {
+   "codigo": "2494-97-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Gestor Documental para Municipalidad de Coyhaique",
+   "descripcion": "La Ilustre Municipalidad de Coyhaique, a través de la Secretaría de Planificación Comunal, llama a licitación pública para el servicio de “GESTOR DOCUMENTAL PARA LA MUNICIPALIDAD DE COYHAIQUE ”, que permita administrar documentos y expedientes institucionales durante su ciclo de vida, vinculándolos con las funciones, procesos y procedimientos utilizados por el Municipio, con el objetivo de seleccionar al prestador de servicios que, de acuerdo a las Bases Administrativas y Técnicas, presente la oferta más conveniente para los intereses municipales.",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "11-11 09:59",
+   "publicacion_iso": "2026-11-11T09:59:00-03:00",
+   "cierre": "07-12 15:01",
+   "cierre_iso": "2026-12-07T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "43232304",
+     "codigo_categoria": "43232300",
+     "nombre": "Software del sistema de administración de bases de datos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de consultas y gestión de datos",
+     "descripcion": "“GESTOR DOCUMENTAL PARA LA MUNICIPALIDAD DE COYHAIQUE",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-97-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-209-LP26": {
+   "codigo": "2713-209-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIO DE PRODUCCION EVENTO ANIVERSARIO AYSEN",
+   "descripcion": "La Ilustre Municipalidad de Aysén llama a presentar ofertas para contratar   servicio de producción y desarrollo de eventos para la presentación de artistas nacionales, internacionales, locales además de producción técnica de iluminación, sonido y todos los requerimientos necesarios para la correcta ejecución de las actividades planificadas , las cuales se llevaran a cabo en el Parque Municipal en Puerto Aysen, en el marco del Aniversario N° 99 de la ciudad de Puerto Aysen, entre los días 09 y 22 de enero de 2027, según Bases Técnicas adjuntas.",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "10-11 09:17",
+   "publicacion_iso": "2026-11-10T09:17:52.263000-03:00",
+   "cierre": "01-12 15:00",
+   "cierre_iso": "2026-12-01T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80141607",
+     "codigo_categoria": "80141600",
+     "nombre": "Producción de eventos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
+     "descripcion": "La Ilustre Municipalidad de Aysén llama a presentar ofertas para contratar   servicio de producción y desarrollo de eventos para la presentación de artistas nacionales, internacionales, locales además de producción técnica de iluminación, sonido y todos l",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-209-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-217-LE26": {
+   "codigo": "2713-217-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Programa habitabilidad 2025",
+   "descripcion": "Programa habitabilidad 2025 de acuerdo a las bases de licitación",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "18-11 12:29",
+   "publicacion_iso": "2026-11-18T12:29:46.423000-03:00",
+   "cierre": "03-12 15:00",
+   "cierre_iso": "2026-12-03T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "Programa habitabilidad de acuerdo a las bases de licitación",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-217-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-220-LP26": {
+   "codigo": "2713-220-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Reposición Media Luna Club de Huasos Villa Mañihuales",
+   "descripcion": "La Ilustre Municipalidad de Aysén, en adelante el Municipio, con el propósito de cumplir con las funciones que le encomienda la Ley Orgánica Constitucional de Municipalidades requiere contratar la ejecución de las obras del proyecto Reposición Media Luna Club de Huasos, Villa Mañihuales. Tomando en consideración la obligatoriedad que pesa sobre el Municipio, de someter sus procesos de compras a la Ley 19.886, la Ley 21.634 que moderniza de Ley de compra públicas y su respectivo Reglamento del año 2024, en concordancia con el artículo 66 de la Ley Orgánica de Municipalidades y sin perjuicio de lo dispuesto en los incisos 4°,5° y 6° del artículo 8 de la Ley Orgánica de Municipalidades, surge la necesidad de redactar las presentes bases para efectos de regular el proceso de licitación y contratación que provea el requerimiento pretendido.",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 11:28",
+   "publicacion_iso": "2026-11-24T11:28:31.507000-03:00",
+   "cierre": "28-12 15:01",
+   "cierre_iso": "2026-12-28T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "Reposición Media Luna Club de Huasos, Villa Mañihuales",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-220-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-221-LE26": {
+   "codigo": "2713-221-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "DAF. SERVICIO PLATAFORMA DOCUMENTAL FOLIO 1541",
+   "descripcion": "Que, el Director de Administración y Finanzas a través de la unidad de informática y mediante solicitud N°1541, de fecha 24 de noviembre de 2026, solicita licitar un servicio integral en modalidad SaaS para la continuidad, ampliación, migración y soporte técnico de una Plataforma Documental y de Correspondencia SaaS de la Ilustre Municipalidad de Aysén, garantizando una alta disponibilidad, seguridad y una óptima interoperabilidad con los servicios del Estado. Lo anterior, por un periodo de 24 meses.",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "25-11 15:46",
+   "publicacion_iso": "2026-11-25T15:46:02.007000-03:00",
+   "cierre": "07-12 15:31",
+   "cierre_iso": "2026-12-07T15:31:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "43232202",
+     "codigo_categoria": "43232200",
+     "nombre": "Programas de gestión de documentos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión de contenidos",
+     "descripcion": "ADQUISICION DE UN SERVICIO INTEGRAL EN MODALIDAD SAAS PARA LA CONTINUIDAD, AMPLIACIÓN, MIGRACIÓN Y SOPORTE TÉCNICO DE UNA PLATAFORMA DOCUMENTAL Y DE CORRESPONDENCIA SAAS DE LA ILUSTRE MUNICIPALIDAD DE AYSÉN, SOLICITUD FOLIO 1541, DAF/INFORMATICA",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-221-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-222-CO26": {
+   "codigo": "2713-222-CO26",
+   "tipo_licitacion": "CO",
+   "nombre": "Capacitaciones DAF - Folio 1544 -DAF",
+   "descripcion": "contratar el servicio de capacitación para funcionarios de la Dirección de Administración y Finanzas, en cinco líneas que se licitan y adjudican por la totalidad, para la Ilustre Municipalidad de Aysén",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "07-12 15:00",
+   "cierre_iso": "2026-12-07T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111504",
+     "codigo_categoria": "80111500",
+     "nombre": "Formación, capacitación y entrenamiento de personal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Consultorías para el desarrollo de recursos humanos",
+     "descripcion": "Contratos de licitación y arriendo y revisión de bases, de acuerdo a las bases de licitación.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "80111504",
+     "codigo_categoria": "80111500",
+     "nombre": "Formación, capacitación y entrenamiento de personal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Consultorías para el desarrollo de recursos humanos",
+     "descripcion": "Contabilidad municipal, cierre del ejercicio 2026 y apertura 2027; tesorería municipal, conciliaciones bancarias e ingresos por permisos de circulación, de acuerdo a las bases de licitación.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "80111504",
+     "codigo_categoria": "80111500",
+     "nombre": "Formación, capacitación y entrenamiento de personal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Consultorías para el desarrollo de recursos humanos",
+     "descripcion": "Patentes municipales y derechos de aseo: procesos y cálculos, de acuerdo a las bases de licitación.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "80111504",
+     "codigo_categoria": "80111500",
+     "nombre": "Formación, capacitación y entrenamiento de personal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Consultorías para el desarrollo de recursos humanos",
+     "descripcion": "Código del Trabajo aplicado a las municipalidades y contratos de prestadores de servicios a honorarios, de acuerdo a las bases de licitación.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "80111504",
+     "codigo_categoria": "80111500",
+     "nombre": "Formación, capacitación y entrenamiento de personal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Consultorías para el desarrollo de recursos humanos",
+     "descripcion": "Ciberseguridad: marco legal, estándares y respuesta ante incidentes, de acuerdo a las bases de licitación.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-222-CO26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-223-L126": {
+   "codigo": "2713-223-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "DIDECOALBERGUE CAMARAS DE VIGILANCIA FOLIO 1527",
+   "descripcion": "La municipalidad de Aysén, a través de la dirección de DIDECO, necesita adquirir suministro de 07 cámaras de vigilancia con dispositivo de almacenamiento de video en red y accesorios, y un servicio de instalación de sistema de televigilancia y mantención por 05 meses, necesario para albergue municipal, solicitud  N°1527,",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "26-11 16:47",
+   "publicacion_iso": "2026-11-26T16:47:03.057000-03:00",
+   "cierre": "03-12 15:30",
+   "cierre_iso": "2026-12-03T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "46171610",
+     "codigo_categoria": "46171600",
+     "nombre": "Cámaras de seguridad",
+     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
+     "descripcion": "Servicio de Suministro de 07 cámaras de vigilancia con dispositivos de almacenamiento de vídeo en red y accesorios.DIDECO-ALBERGUE, Solicitud de adquisiciones folio N°1524, presupuesto disponible $1.900.000.-",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "46171610",
+     "codigo_categoria": "46171600",
+     "nombre": "Cámaras de seguridad",
+     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
+     "descripcion": "Servicio de instalación de sistema de televigilancia y mantención por 05 meses.DIECO/ALBERGUE, Solicitud de adquisiciones folio N° 1524, presupuesto disponible $2.200.000.-",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-223-L126",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "2713-224-LE26": {
+   "codigo": "2713-224-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "DAF-ADQUISICIONDE LICENCIAS DE SOFTWARE FOLIO 1500",
+   "descripcion": "Que, la Municipalidad de Aysén necesita adquirir licencias de software para ingeniería, construcción y diseño arquitectónico para ser utilizado por personal municipal de las distintas áreas técnicas del Municipio, de acuerdo a solicitud de adquisición N.º 1500 de D.A.F., para el Municipio de Aysen.",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "27-11 16:51",
+   "publicacion_iso": "2026-11-27T16:51:00.997000-03:00",
+   "cierre": "14-12 15:30",
+   "cierre_iso": "2026-12-14T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "43231512",
+     "codigo_categoria": "43231500",
+     "nombre": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "descripcion": "LICENCIAS DE SOFTWARE     \r\nPRESUPUESTO LINEA 1  $41.200.000.      \r\nSEGUN DETALLES EN ANEXO ECONOMICO N°3\r\nDAF-SOLICITUD FOLIO 1500",
+     "cantidad": 20.0
+    },
+    {
+     "codigo_producto": "43231512",
+     "codigo_categoria": "43231500",
+     "nombre": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "descripcion": "LICENCIA DE SOFTWARE DE RENDERIZADO 3D Y VISUALIZACION  ARQUITECTONICA EN TIEMPO REAL, PRESUPUESTO LINEA 2  $1.350.000.\r\n DAF-SOLICITUD DE ADQUISICIONES FOLIO 1500",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "43231512",
+     "codigo_categoria": "43231500",
+     "nombre": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "descripcion": "LICENCIA DE SOFTWARE DE FOTOGRAMETRIA Y PROCESAMIENTO 3D A PARTIR DE IMAGENES \r\nPRESUPUESTO LINEA 3  $4.450.000. DAF-SOLICITUD ADQUISICIONES 1500",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "43231512",
+     "codigo_categoria": "43231500",
+     "nombre": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "descripcion": "LICENCIA DE SOFTWARE DE SISTEMAS DE INFORMACION GEOGRAFICA (SIG/GIS) Y PROCESAMIENTO DE DATOS ESPACIALES \r\nPRESUPUESTO LINEA 4  $ 1.150.000. \r\nDAF-SOLICITUD FOLIO 1500",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "43231512",
+     "codigo_categoria": "43231500",
+     "nombre": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "descripcion": "LICENCIA DE SOFTWARE DE CALCULO, DISEÑO Y SIMULACION  DE ILUMINACION PROFESIONAL \r\nPRESUPUESTO LINEA 5 $900.000.\r\nDAF-SOLICITUD FOLIO 1500",
+     "cantidad": 2.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-224-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-102-LP26": {
+   "codigo": "3791-102-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Mejoramiento Cancha de Pasto Sintético Raúl Becker de Puerto Cisnes",
+   "descripcion": "Se trata de un proceso licitatorio para contratar las obras de reposición de una cancha de Pasto Sintético, de una superficie aproximada de 525 m2 y un Área Deportiva aledaña, de acuerdo a las Bases y demás documentos de licitación pública.",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 90000000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "17-12 15:30",
+   "cierre_iso": "2026-12-17T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131502",
+     "codigo_categoria": "72131500",
+     "nombre": "Construcción de casas",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
+     "descripcion": "Mejoramiento Cancha de Pasto Sintético Raúl Becker de Puerto Cisnes, según lo indican los antecedentes anexados.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-102-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-103-LP26": {
+   "codigo": "3791-103-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Construcción Multicancha Escuela Amanda Labarca",
+   "descripcion": "Licitación Pública para ejecutar la Construcción de una multicancha con carpeta de hormigón y medidas reglamentarias, de una superficie aproximada de 646 m², emplazada en el recinto de la Escuela Amanda Labarca Huberstone, Avenida Rosselot S/N, localidad de Puerto Raúl Marín Balmaceda, comuna de Cisnes, Región de Aysén",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 193998000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "18-11 09:45",
+   "publicacion_iso": "2026-11-18T09:45:59.957000-03:00",
+   "cierre": "18-12 15:30",
+   "cierre_iso": "2026-12-18T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131502",
+     "codigo_categoria": "72131500",
+     "nombre": "Construcción de casas",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
+     "descripcion": "Licitación para la contratación de las obras del proyecto “CONSTRUCCIÓN MULTICANCHA ESCUELA AMANDA LABARCA DE PUERTO RAÚL MARÍN BALMACEDA” Código BIP 40059952-0, según lo indican los antecedentes anexados",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-103-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-104-LP26": {
+   "codigo": "3791-104-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "CONSTRUCCIÓN SALA MULTIPROPÓSITO PUYUHUAPI",
+   "descripcion": "Construcción de un recinto con  una superficie total de 132,2 m² del tipo sala de usos múltiples, ubicado en Carretera Austral esquina Calle 7 de la localidad de Puerto Puyuhuapi, comuna de Cisnes, Región de Aysén, destinado a recibir, en una ubicación estratégica, a los visitantes que llegan a Puyuhuapi.",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 161663717.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "21-12 15:30",
+   "cierre_iso": "2026-12-21T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131502",
+     "codigo_categoria": "72131500",
+     "nombre": "Construcción de casas",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
+     "descripcion": "Licitación para la contratación de las obras del proyecto CONSTRUCCIÓN SALA MULTIPROPÓSITO PUYUHUAPI”, Código 1-C-2024-1214, según lo indican los antecedentes anexados",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-104-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-106-LE26": {
+   "codigo": "3791-106-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Contratación Artista Aniversario Puerto Cisnes 2027 L2",
+   "descripcion": "Contratación de un (1) artista o agrupación musical para su presentación el viernes 12 de febrero de 2027, en Puerto Cisnes, con motivo del Aniversario Puerto Cisnes 2027, Comuna de Cisnes, de acuerdo a lo señalado en Bases y demás documentos de Licitación.",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 35700000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "30-11 12:47",
+   "publicacion_iso": "2026-11-30T12:47:06.473000-03:00",
+   "cierre": "10-12 15:30",
+   "cierre_iso": "2026-12-10T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80141607",
+     "codigo_categoria": "80141600",
+     "nombre": "Producción de eventos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
+     "descripcion": "Un (1) artista o agrupación musical nacional para una presentación en vivo de al menos 60 minutos durante el Aniversario Puerto Cisnes 2027",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-106-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-107-LE26": {
+   "codigo": "3791-107-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Red Eléctrica Sector Muelle de Melimoyu",
+   "descripcion": "Licitación pública de Proyecto PMB, aprobado por SUBDERE para mejorar el sistema de alumbrado del sector de la rampa de Melimoyu y de su calle de acceso, reemplazando el alumbrado solar existente, deteriorado y en desuso, por un sistema de alimentación eléctrica alterna (220 V) con respaldo de energía, de acuerdo a Bases y demás documentos del proceso",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 53041782.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "28-12 15:30",
+   "cierre_iso": "2026-12-28T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "39111603",
+     "codigo_categoria": "39111600",
+     "nombre": "Alumbrado público",
+     "categoria": "Artículos eléctricos y de iluminación / Artefactos y accesorios de iluminación / Iluminación de interiores",
+     "descripcion": "Mejoramiento Red Eléctrica y Obras Anexas Sector Muelle de Melimoyu, según lo indican los antecedentes anexados.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-92-LP26": {
+   "codigo": "3791-92-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Construcción Sede Nuevo Horizonte de Puerto Cisnes",
+   "descripcion": "El Proyecto considera construcción de una sede social de 181,3 m², que incluye sede comunitaria de 71,7 m² (salón principal, cocina, baño universal y bodega), patio cubierto de 72 m², ruta accesible de 14,5 m² y terraza posterior de 23,1 m². en fundaciones de hormigón, estructura mixta de acero y madera y  revestimientos exteriores en madera e interiores de contrachapado; cubierta traslúcida continua; instalaciones eléctricas, de agua potable y alcantarillado, entre otras.",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 321857000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "27-10 09:44",
+   "publicacion_iso": "2026-10-27T09:44:00-03:00",
+   "cierre": "02-12 15:30",
+   "cierre_iso": "2026-12-02T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131502",
+     "codigo_categoria": "72131500",
+     "nombre": "Construcción de casas",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
+     "descripcion": "Licitación para la contratación de las obras del proyecto “Construcción Sede Junta de Vecinos Nuevo Horizonte de Puerto Cisnes, Comuna de Cisnes, código BIP 40075028-0\", según lo indican los antecedentes anexados",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-92-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-95-LE26": {
+   "codigo": "3791-95-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Construcción de Vivienda Programa DS-10 en Puerto Cisnes",
+   "descripcion": "Licitación Pública del proyecto “Construcción en sitio del residente, Programa DS-10, UNA CSR, en Puerto Cisnes”. Monto:  1.711 UF",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 1711.0,
+   "moneda": "CLF",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "11-12 15:30",
+   "cierre_iso": "2026-12-11T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131502",
+     "codigo_categoria": "72131500",
+     "nombre": "Construcción de casas",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
+     "descripcion": "Línea 1: Subsidio Sra. Palmenia Vargas Diaz;   UF 1.711,0\r\nPROGRAMA D.S. 10, en Puerto Cisnes.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-95-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-98-LP26": {
+   "codigo": "3791-98-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "L2 Materiales Herramientas y EPP proyecto FRIL Señalética en Raúl Marín",
+   "descripcion": "Adquisición de Materiales, Herramientas y EPP de proyecto FRIL Construcción Señalética Vial y Espacios Públicos en Puerto Raúl Marín Balmaceda, Segunda Licitación",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "11-11 16:29",
+   "publicacion_iso": "2026-11-11T16:29:00-03:00",
+   "cierre": "07-12 15:30",
+   "cierre_iso": "2026-12-07T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "30131501",
+     "codigo_categoria": "30131500",
+     "nombre": "Bloques de cemento",
+     "categoria": "Artículos para estructuras, obras y construcciones / Productos de construcción estructurales / Bloques",
+     "descripcion": "Línea 1: Adoquines, cemento y otros. Hasta $51.895.424.- impuesto incluido, de acuerdo a detalle.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30221010",
+     "codigo_categoria": "30221000",
+     "nombre": "Zona de juegos infantiles",
+     "categoria": "Artículos para estructuras, obras y construcciones / Construcciones permanentes / Construcciones comerciales y de recreación",
+     "descripcion": "Linea 2: TRES JUEGOS MODULARES DE MADERA. Hasta: $31.355.370.- Iva Incluido",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30221010",
+     "codigo_categoria": "30221000",
+     "nombre": "Zona de juegos infantiles",
+     "categoria": "Artículos para estructuras, obras y construcciones / Construcciones permanentes / Construcciones comerciales y de recreación",
+     "descripcion": "LÍNEA 3: MOBILIARIO URBANO, MÁQUINAS DE EJERCICIO Y SUPERFICIE DE SEGURIDAD. Hasta: $26.305.664.- Iva Incluido",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30102212",
+     "codigo_categoria": "30102200",
+     "nombre": "Plancha de cinc",
+     "categoria": "Artículos para estructuras, obras y construcciones / Materiales estructurales básicos / Plancha",
+     "descripcion": "LÍNEA 4: CUBIERTA TECHO Y AGUAS LLUVIAS SECTOR MÁQUINAS DE EJERCICIO Hasta: $4.839.492.- Iva Incluido",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "72102201",
+     "codigo_categoria": "72102200",
+     "nombre": "Instalación o servicio de sistemas de energía eléctrica",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Servicios eléctricos",
+     "descripcion": "LÍNEA 5: INSTALACIÓN ELÉCTRICA PLAZOLETAS. Hasta $24.343.663.- Iva Incluido",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-98-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3791-99-LP26": {
+   "codigo": "3791-99-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Materiales y Herramientas FRIL Espacios y Vias de Circulación Puerto Cisnes.",
+   "descripcion": "Tercera licitación para adquisición de Materiales y herramientas CONSTRUCCIÓN Y MEJORAMIENTO DE DIVERSAS VÍAS DE CIRCULACIÓN Y OBRAS ANEXAS DE PUERTO CISNES",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 97918698.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "16-11 10:33",
+   "publicacion_iso": "2026-11-16T10:33:22.603000-03:00",
+   "cierre": "07-12 15:30",
+   "cierre_iso": "2026-12-07T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "30103601",
+     "codigo_categoria": "30103600",
+     "nombre": "Vigas de madera",
+     "categoria": "Artículos para estructuras, obras y construcciones / Materiales estructurales básicos / Productos estructurales",
+     "descripcion": "Línea 1: Madera y Ferretería. Hasta $6.948.410.- impuesto incluido, de acuerdo a detalle.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "72101703",
+     "codigo_categoria": "72101700",
+     "nombre": "Construcción de aceras, veredas, cunetas",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Trabajo en hormigón",
+     "descripcion": "Línea 2: HORMIGÓN PREMEZCLADO. Hasta $69.258.000.- impuesto incluido, de acuerdo a detalle.",
+     "cantidad": 200.0
+    },
+    {
+     "codigo_producto": "22101610",
+     "codigo_categoria": "22101600",
+     "nombre": "Distribuidoras de áridos",
+     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Equipos de pavimentación",
+     "descripcion": "Línea 3: ARIDOS. Hasta $7.984.900.- impuesto incluido, de acuerdo a detalle.",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "72101702",
+     "codigo_categoria": "72101700",
+     "nombre": "Servicios de lechada de cemento o mampostería",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Trabajo en hormigón",
+     "descripcion": "Línea 4: MAMPOSTERÍA (PREFABRICADOS DE HORMIGÓN). Hasta $8.858.360.- impuesto incluido, de acuerdo a detalle",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "82101501",
+     "codigo_categoria": "82101500",
+     "nombre": "Letreros publicitarios",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "descripcion": "Línea 5: EQUIPAMIENTO URBANO. Hasta $2.124.150.- impuesto incluido, de acuerdo a detalle",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "46181503",
+     "codigo_categoria": "46181500",
+     "nombre": "Trajes de trabajo protectores",
+     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad y protección personal / Ropa protectora de seguridad contra materias peligrosas",
+     "descripcion": "Línea 6: EPP Y HERRAMIENTAS. Hasta $2.744.878.- impuesto incluido, de acuerdo a detalle",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-99-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3950-49-LE26": {
+   "codigo": "3950-49-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "REHABILITACIÓN DE VIVIENDA FISCAL Y REPOSICIÓN DEL CERCO PERIMETRAL DEL FRONTIS DEL PSR DE PUERTO IBÁÑEZ",
+   "descripcion": "La presente licitación tiene por objeto mejorar las condiciones de habitabilidad, seguridad y conversación de la infraestructura fiscal asociada al PSR de Puerto Ibañez, mediante la rehabilitación de la vivienda fiscal y la reposición del cerco perimetral del frontis, contribuyendo a resguardar las instalaciones, proteger los bienes públicos y entregar condiciones adecuadas para el funcionamiento.",
+   "organismo": "DIRECCION SALUD RURAL",
+   "unidad": "Dirección de Salud Rural",
+   "comuna": "",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "27-11 12:10",
+   "publicacion_iso": "2026-11-27T12:10:00-03:00",
+   "cierre": "14-12 16:00",
+   "cierre_iso": "2026-12-14T16:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111613",
+     "codigo_categoria": "80111600",
+     "nombre": "Mano de obra temporal",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal",
+     "descripcion": "REHABILITACIÓN DE VIVIENDA FISCAL Y REPOSICIÓN DEL CERCO PERIMETRAL DEL FRONTIS DEL PSR DE PUERTO IBÁÑEZ",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-49-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "3950-53-LP26": {
+   "codigo": "3950-53-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIO DE ASEO POSTAS RURALES 2027",
+   "descripcion": "La Dirección de Salud Rural requiere contratar el servicio de aseo y limpieza de sus establecimientos de atención primaria de salud rural, mediante líneas independientes por establecimiento, con el propósito de mantener condiciones adecuadas de limpieza, higiene y seguridad para funcionarios y usuarios. El servicio comprenderá una prestación diaria de dos horas, de lunes a viernes, excluidos los días festivos, salvo que las bases dispongan expresamente otra modalidad. La Dirección de Salud Rural proporcionará los productos e insumos de aseo necesarios, conforme a la disponibilidad y requerimientos técnicos de cada establecimiento.",
+   "organismo": "DIRECCION SALUD RURAL",
+   "unidad": "Dirección de Salud Rural",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 39285708.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "10-12 15:30",
+   "cierre_iso": "2026-12-10T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN POSTA RURAL PUERTO SANCHEZ, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL LAGO ATRAVESADO, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL VALLE SIMPSON, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL LAGO VERDE, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL VILLA ORTEGA, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL VILLA AMENGUAL, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL ÑIREHUAO, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL EL BLANCO,COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL PUERTO AGUIRRE, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL BALMACEDA, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "76111501",
+     "codigo_categoria": "76111500",
+     "nombre": "Servicios de limpieza de edificios",
+     "categoria": "Servicios de limpieza industrial / Servicios de limpieza / Servicios de limpieza de edificios y oficinas en general",
+     "descripcion": "SERVICIO DE ASEO EN PORTA RURAL EL GATO, COTIZAR VALOR NETO MENSUAL A DEMAS EL SERVICIO SE PRESTARA DE LUNES A VIERNES POR 2 HORAS DIARIAS EN UN BLOQUE DE MAÑANA O TYARDE COORDINADO CON ENCARGADO DE POSTA.",
+     "cantidad": 12.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-53-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4144-24-LE26": {
+   "codigo": "4144-24-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
+   "descripcion": "El objetivo principal de esta licitación Pública es contratar una producción integral de amplificación, sonido, iluminación, pantalla led junto con presentación artística,\r\npara actividad municipal en la comuna de Lago Verde, conforme a las especificaciones técnicas mínimas exigidas en estas Bases.\r\nEl servicio comprende el transporte, montaje, operación técnica durante toda la jornada, pruebas de sonido y desmontaje completo de los equipos, además de la gestión, traslado y presentación en vivo de la agrupación artística requerida",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "unidad": "Finanzas",
+   "comuna": "Lago Verde",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "03-12 15:35",
+   "cierre_iso": "2026-12-03T15:35:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80141607",
+     "codigo_categoria": "80141600",
+     "nombre": "Producción de eventos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
+     "descripcion": "SERVICIO DE PRODUCCION PARA EVENTO  ANIVERSARIO n°90 LOCALIDAD DE LAGO VERDE. COMUNA DE LAGO VERDE",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4144-24-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "418-75-LP26": {
+   "codigo": "418-75-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "CONVENIO SUMINISTRO DE INSUMOS CIRUGÍA RODILLA HPA",
+   "descripcion": "Abastecer de insumos clínicos e instrumental para actuales y nuevas prestaciones traumatológicas del Hospital de Puerto Aysén.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "unidad": "H Puerto Aysén",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "11-11 12:09",
+   "publicacion_iso": "2026-11-11T12:09:31.423000-03:00",
+   "cierre": "01-12 18:00",
+   "cierre_iso": "2026-12-01T18:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "42211504",
+     "codigo_categoria": "42211500",
+     "nombre": "Ayudas para estar de pie",
+     "categoria": "Equipamiento y suministros médicos / Ayuda para personas con discapacidad / Artículos de ayuda para desplazamiento de discapacitados",
+     "descripcion": "CONVENIO SUMINISTRO DE INSUMOS DE CIRUGÍA PROTESIS PRIMARIA DE RODILLA",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-75-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4608-3-LE26": {
+   "codigo": "4608-3-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "INSUMOS REPOSICION CALZADA HCV DIVERSOS TRAMOS",
+   "descripcion": "El objetivo de la presente licitación es, con los recursos disponibles de la remesa actual, adquirir insumos de primer orden herramientas, cementos y aditivos, áridos y materiales de construcción, con la finalidad de dar inicio y continuidad a los procesos constructivos del Proyecto FRIL “Reposición Calzada HCV Diversos Tramos, Comuna de Chile Chico”, ejecutado por la Ilustre Municipalidad de Chile Chico bajo la modalidad de administración directa.",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Direccion Obras",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "30-11 17:00",
+   "cierre_iso": "2026-11-30T17:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "27111508",
+     "codigo_categoria": "27111500",
+     "nombre": "Sierras",
+     "categoria": "Herramientas y maquinaria en general / Herramientas manuales / Herramientas de corte, estaje y punzones",
+     "descripcion": "HERRAMIENTAS",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30111601",
+     "codigo_categoria": "30111600",
+     "nombre": "Cemento",
+     "categoria": "Artículos para estructuras, obras y construcciones / Hormigón, cemento y yeso / Cemento y cal",
+     "descripcion": "CEMENTO Y ADITIVOS",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "11111611",
+     "codigo_categoria": "11111600",
+     "nombre": "Grava",
+     "categoria": "Productos derivados de minerales, plantas y animales / Tierra y piedra / Piedras",
+     "descripcion": "ARIDOS",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "11121610",
+     "codigo_categoria": "11121600",
+     "nombre": "Maderas duras",
+     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
+     "descripcion": "MATERIALES DE CONSTRUCCION",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4608-3-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4610-84-LR26": {
+   "codigo": "4610-84-LR26",
+   "tipo_licitacion": "LR",
+   "nombre": "Festival de la Voz Chile Chico 2027",
+   "descripcion": "La Municipalidad de Chile Chico requiere contratar el servicio de producción técnica y artística para la versión 2027 del “Festival de la Voz”, siendo éste un hito tradicional para la participación comunitaria, favoreciendo la integración familiar, el esparcimiento y la recreación.",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Secplac",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 443037000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "04-11 11:16",
+   "publicacion_iso": "2026-11-04T11:16:42.563000-03:00",
+   "cierre": "04-12 11:30",
+   "cierre_iso": "2026-12-04T11:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80141607",
+     "codigo_categoria": "80141600",
+     "nombre": "Producción de eventos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
+     "descripcion": "Producción técnica y artística Festival de la Voz, Chile Chico 2027",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-84-LR26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4610-96-LE26": {
+   "codigo": "4610-96-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Convenio de Servicio de Medios de Comunicación",
+   "descripcion": "La I. Municipalidad de Chile Chico requiere fortalecer la visibilidad y posicionamiento del municipio a nivel regional mediante la difusión estratégica de sus actividades culturales, sociales y de gestión. Para ello, se busca contratar un convenio de servicios de difusión televisiva, campaña digital, diseño gráfico y producción de contenidos visuales, prensa escritadigital y difusión radial local.",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Secplac",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "23-11 17:13",
+   "publicacion_iso": "2026-11-23T17:13:52.993000-03:00",
+   "cierre": "03-12 13:00",
+   "cierre_iso": "2026-12-03T13:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "82101602",
+     "codigo_categoria": "82101600",
+     "nombre": "Publicidad en televisión",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad en medios no impresos",
+     "descripcion": "Servicio de medios de comunicación para difusión de gestión municipal en canal televisivo regional por 12 meses",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "82101603",
+     "codigo_categoria": "82101600",
+     "nombre": "Publicidad en Internet",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad en medios no impresos",
+     "descripcion": "Servicio de medios de comunicación para difusión de la gestión municipal en Redes Sociales por 12 meses",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "82141501",
+     "codigo_categoria": "82141500",
+     "nombre": "Servicios de diagramación y diseño gráfico",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Diseño gráfico / Diseño",
+     "descripcion": "Servicio de diseño gráfico, línea gráfica institucional y contenidos visuales por 12 meses",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "82101504",
+     "codigo_categoria": "82101500",
+     "nombre": "Publicidad en periódicos",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "descripcion": "Servicio de medios de comunicación para difusión de gestión municipal en medio regional de prensa escrita y digital por 12 meses",
+     "cantidad": 12.0
+    },
+    {
+     "codigo_producto": "82101601",
+     "codigo_categoria": "82101600",
+     "nombre": "Publicidad en radio",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad en medios no impresos",
+     "descripcion": "Servicio de medios de comunicación para difusión de gestión municipal en radio local y comunitaria por 24 meses",
+     "cantidad": 24.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-96-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4610-97-LP26": {
+   "codigo": "4610-97-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Construcción Galpón Municipal Puerto Guadal 3",
+   "descripcion": "La presente Licitación es convocada por la Municipalidad de Chile Chico, la que evaluará las ofertas presentadas y adjudicará al proponente que presente la mejor oferta para la ejecución de las obras Construcción Galpón Municipal Puerto Guadal; y, supervisará la ejecución de las obras y contrato respectivo mediante la Unidad Técnica que para dichos efectos se designe mediante Decreto expedido por el Alcalde de la I. Municipalidad de Chile Chico.",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Secplac",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "25-11 15:40",
+   "publicacion_iso": "2026-11-25T15:40:34.717000-03:00",
+   "cierre": "28-12 15:01",
+   "cierre_iso": "2026-12-28T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "Construcción Galpón Municipal Puerto Guadal",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-97-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4649-12-LP26": {
+   "codigo": "4649-12-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "“CONV. SUMIN DE TRANSP DE PRODUCTOS FORESTALES A I",
+   "descripcion": "La Corporación Nacional Forestal, en adelante “CONAF” o “Corporación”, indistintamente, requiere contratar “CONVENIO SUMINISTRO DE TRANSPORTE DE PRODUCTOS FORESTALES”, para las diversas actividades propias del Programa GORE Ecosistemas Forestales con Enfoque en Silvicultura Preventiva en la región de Aysén; Coyhaique, Región de Aysén.",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "XI Región - Prov. Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 202552280.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "02-11 12:06",
+   "publicacion_iso": "2026-11-02T12:06:00-03:00",
+   "cierre": "01-12 12:00",
+   "cierre_iso": "2026-12-01T12:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "90121503",
+     "codigo_categoria": "90121500",
+     "nombre": "Servicio de fletes",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Asistencia para viajes / Agentes de viajes",
+     "descripcion": "en faena, desde lugares de manejo en la Reserva Nacional Traslado (incluye carga y descarga) de aproximadamente 5.000 m3 de leña (larga de metro o choco) según disponibilidad Coyhaique hasta lugar de acopio en Planta de elaboración ubicada en calle Errázu",
+     "cantidad": 5000.0
+    },
+    {
+     "codigo_producto": "90121503",
+     "codigo_categoria": "90121500",
+     "nombre": "Servicio de fletes",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Asistencia para viajes / Agentes de viajes",
+     "descripcion": "Traslado (incluye carga y descarga) de leña hacía sector rural (Balmaceda, El Blanco, Valle Simpson, Villa Frei, Villa Lago Atravesado, Villa Ortega, Villa Ñirehuao, etc.), 400 m3 de leña aproximadamente (larga de metro o choco) según disponibilidad, desd",
+     "cantidad": 400.0
+    },
+    {
+     "codigo_producto": "90121503",
+     "codigo_categoria": "90121500",
+     "nombre": "Servicio de fletes",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Asistencia para viajes / Agentes de viajes",
+     "descripcion": "Trasladar (incluye carga y descarga) entre 15.000 pp (aproximadamente) en trozas según disponibilidad en faena desde interior del bosque de la Reserva Nacional Coyhaique hasta lugar de acopio en Planta de elaboración ubicada en calle Errázuriz 2102, Coyha",
+     "cantidad": 15000.0
+    },
+    {
+     "codigo_producto": "90121503",
+     "codigo_categoria": "90121500",
+     "nombre": "Servicio de fletes",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Asistencia para viajes / Agentes de viajes",
+     "descripcion": "Traslado de aproximadamente 700 m3 de leña (larga de metro o choco) según disponibilidad en faena, desde lugares de manejo en la Reserva Nacional Coyhaique hasta Galpón ubicado en la misma Reserva, sector caballerizas.",
+     "cantidad": 700.0
+    },
+    {
+     "codigo_producto": "90121503",
+     "codigo_categoria": "90121500",
+     "nombre": "Servicio de fletes",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Asistencia para viajes / Agentes de viajes",
+     "descripcion": "Transporte otros productos, flete (incluye carga y descarga). El o los oferentes deberán señalar el valor a cobrar por kilómetro recorrido en el traslado de otros productos según sea el lugar de destino.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4649-12-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4733-39-LP26": {
+   "codigo": "4733-39-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Reposición de galpón Municipal Guaitecas",
+   "descripcion": "Reposición de galpón Municipal, localidad de Melinka, Comuna de Guaitecas",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "comuna": "Las Guaitecas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "09-11 12:14",
+   "publicacion_iso": "2026-11-09T12:14:40.653000-03:00",
+   "cierre": "07-12 15:01",
+   "cierre_iso": "2026-12-07T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131501",
+     "codigo_categoria": "72131500",
+     "nombre": "Construcción de edificios y departamentos",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
+     "descripcion": "Reposición de galpon Municipal, Melina",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-39-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4733-44-LE26": {
+   "codigo": "4733-44-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "MEJORAMIENTO DIVERSAS DEPENDENCIAS MUNICIPALES",
+   "descripcion": "La Ilustre municipalidad de Guaitecas, tiene como objetivo la ejecución \r\nde trabajos de instalación, reparación, mantención, habilitación y \r\nmejoramiento en distintas dependencias municipales, de acuerdo con \r\nlos requerimientos definidos por la Municipalidad. El contratista \r\ndeberá considerar todos los materiales, mano de obra, herramientas, \r\nequipos, traslados, protecciones y labores complementarias necesarias \r\npara entregar cada intervención completamente terminada, operativa \r\ny en condiciones de uso",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "comuna": "Las Guaitecas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "24-11 17:09",
+   "publicacion_iso": "2026-11-24T17:09:24.527000-03:00",
+   "cierre": "09-12 15:30",
+   "cierre_iso": "2026-12-09T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72101607",
+     "codigo_categoria": "72101600",
+     "nombre": "Instalación o reparación de paredes",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Revestimientos de techos, paredes o metalistería",
+     "descripcion": "La Ilustre municipalidad de Guaitecas, tiene como objetivo la ejecución \r\nde trabajos de instalación, reparación, mantención, habilitación y \r\nmejoramiento en distintas dependencias municipales, de acuerdo con \r\nlos requerimientos definidos por la Municip",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-44-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4733-45-LE26": {
+   "codigo": "4733-45-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "FONDO CONSURSABLE INNOVACION FIAAS-GUAITECAS 2026",
+   "descripcion": "Las presentes bases tienen por objetivo reglamentar los llamados a propuesta pública yo privada de la Municipalidad de Guaitecas y, por tanto, serán parte integrante del contrato, regulando la contratación del servicio de ejecución del fondo concursable de innovación yo asociatividad para artesanos, agrupaciones forestales, madereros, leñeros, actividad silvícola y otros FIAASGUAITECAS 2026 del Programa Transferencia Diversificación productiva para la comuna de Guaitecas CÓDIGO BIP 40066201-0.",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "comuna": "Las Guaitecas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "07-12 15:30",
+   "cierre_iso": "2026-12-07T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80101505",
+     "codigo_categoria": "80101500",
+     "nombre": "Asesorías en gestión estratégica",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Consultorías o asesorías en gestión empresarial / Servicios de consultoría en gestión de empresas",
+     "descripcion": "Las presentes bases tienen por objetivo reglamentar los llamados a propuesta pública y/o privada de la Municipalidad de Guaitecas y, por tanto, serán parte integrante del contrato, regulando la contratación del servicio de ejecución del fondo concursable",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-45-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "4778-24-B226": {
+   "codigo": "4778-24-B226",
+   "tipo_licitacion": "B2",
+   "nombre": "SERVICIO ADMINISTRADO DE CONTACT CENTER OMNICANAL",
+   "descripcion": "La presente licitación tiene por objeto la contratación de un Servicio Administrado de Contact Center Omnicanal con apoyo de Inteligencia Artificial IA, destinado a la gestión integral, automatización, centralización y seguimiento de la contactabilidad de los usuarios y pacientes del Hospital Regional Coyhaique en adelante, HRC o el Hospital.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos y Servicios Generales",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "07-12 16:00",
+   "cierre_iso": "2026-12-07T16:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "43232903",
+     "codigo_categoria": "43232900",
+     "nombre": "Software para centrales de comunicación digital",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software para trabajo en redes",
+     "descripcion": "SERVICIO ADMINISTRADO DE CONTACT CENTER OMNICANAL CON IA",
+     "cantidad": 24.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4778-24-B226",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "5039-13-LP26": {
+   "codigo": "5039-13-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "NORMALIZACIÓN Y MEJORAMIENTO SEDE COMUNITARIA VILLA CERRO CASTILLO COMUNA DE RÍO IBÁÑEZ",
+   "descripcion": "NORMALIZACIÓN Y MEJORAMIENTO SEDE COMUNITARIA VILLA CERRO CASTILLO, COMUNA DE RÍO IBÁÑEZ",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "SECPLAN",
+   "comuna": "",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 333221000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "29-12 15:59",
+   "cierre_iso": "2026-12-29T15:59:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72131702",
+     "codigo_categoria": "72131700",
+     "nombre": "Construcción de obras civiles",
+     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras",
+     "descripcion": "NORMALIZACIÓN Y MEJORAMIENTO SEDE COMUNITARIA VILLA CERRO CASTILLO, COMUNA DE RÍO IBÁÑEZ",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5039-13-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "5048-82-O126": {
+   "codigo": "5048-82-O126",
+   "tipo_licitacion": "O1",
+   "nombre": "MEJ RUTA 7 SUR, ALC. CASCADA-SAN SEBASTIÁN, TR. RIO IBAÑEZ, AYSÉN",
+   "descripcion": "El proyecto contempla la pavimentación y mejoramiento de la Ruta 7 Sur entre los km 737,031 y 752,031, incluyendo obras de movimiento de tierras, drenaje y saneamiento, construcción del Puente Becerra, estabilización de taludes, pavimentación de accesos e instalaciones complementarias, seguridad vial y demás obras asociadas.",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "comuna": "Santiago Centro",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "30-11 11:00",
+   "publicacion_iso": "2026-11-30T11:00:17.967000-03:00",
+   "cierre": "02-02 10:30",
+   "cierre_iso": "2027-02-02T10:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "101101001",
+     "codigo_categoria": "101000000",
+     "nombre": "Licitación Pública de Obra",
+     "categoria": "Consultoria / Consultoria / Planificación y Factibilidad",
+     "descripcion": "Licitación Pública de Obra",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-82-O126",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "5254-1-LP26": {
+   "codigo": "5254-1-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "ESTADIA CON ALIMENTACION PACIENTES EN SANTIAGO",
+   "descripcion": "Contratar el servicio de estadía y alimentación en Santiago para pacientes y acompañantes derivados desde el Hospital Regional de Coyhaique. Busca garantizar la continuidad de atención y recuperación mediante condiciones adecuadas, seguras y oportunas de habitabilidad, higiene y nutrición, conforme a las especificaciones técnicas de las Bases Especiales.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Gestión de Compras y Traslados",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "30-11 11:27",
+   "publicacion_iso": "2026-11-30T11:27:55.167000-03:00",
+   "cierre": "22-12 17:00",
+   "cierre_iso": "2026-12-22T17:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "90111501",
+     "codigo_categoria": "90111500",
+     "nombre": "Hoteles",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Instalaciones hoteleras, alojamientos y centros de eventos / Hoteles, moteles y hostales",
+     "descripcion": "Servicio de estadía y alojamiento  para usuarios trasladados y/o sus acompañantes. El servicio debe contemplar diariamente, por cada persona alojada, desayuno, almuerzo y cena",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5254-1-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "613-10-LR26": {
+   "codigo": "613-10-LR26",
+   "tipo_licitacion": "LR",
+   "nombre": "PLAN REGULADOR COMUNAL COYHAIQUE",
+   "descripcion": "Elaborar el Plan Regulador de Coyhaique para la ciudad de Coyhaique y las localidades Villa Frei y Lago Atravesado, con todos sus componentes normativos, preceptos legales y reglamentos vigentes, contenidos en la Ley General de Urbanismo y Construcciones y respectiva Ordenanza General.",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE LA VIVIENDA Y URBANISMO",
+   "unidad": "SEREMI MINVU XI REGION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "04-11 10:42",
+   "publicacion_iso": "2026-11-04T10:42:00-03:00",
+   "cierre": "04-12 15:00",
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "93142001",
+     "codigo_categoria": "93142000",
+     "nombre": "Servicios de planificación de desarrollo urbano",
+     "categoria": "Organizaciones y consultorías políticas, demográficas, económicas, sociales y de administración pública / Desarrollo social, demográfico y comunitario / Desarrollo urbano",
+     "descripcion": "PLAN REGULADOR COMUNAL DE COYHAIQUE",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=613-10-LR26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "707426-46-L126": {
+   "codigo": "707426-46-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "CONTRATAR EL SERVICIO DE  RENOVACIÓN DE SELLOS VERDES PARA JARDINES  INFANTILES Y SALAS CUNA DE FUNDACIÓN  INTEGRA, REGIÓN DE AYSÉN.",
+   "descripcion": "Fundación Integra requiere contratar la adquisición de \nRenovación de Sellos verdes para jardines infantiles y salas cuna Fundación Integra Región DE AYSÉN.",
+   "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+   "unidad": "Regional Aysen",
+   "comuna": "Santiago",
+   "region": "Región Metropolitana de Santiago",
+   "motivo_geo": "Menciona Aysén/comuna (comprador: Región Metropolitana de Santiago)",
+   "monto": 7166668.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "04-12 15:00",
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72102301",
+     "codigo_categoria": "72102300",
+     "nombre": "Supervisión de instalación, ajuste o mantenimiento de calderas",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Gasfitería, calefacción y aire acondicionado",
+     "descripcion": "CONTRATAR EL SERVICIO DE  RENOVACIÓN DE SELLOS VERDES PARA JARDINES  INFANTILES Y SALAS CUNA DE FUNDACIÓN  INTEGRA, REGIÓN DE AYSÉN.",
+     "cantidad": 10.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707426-46-L126",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "734-75-LR26": {
+   "codigo": "734-75-LR26",
+   "tipo_licitacion": "LR",
+   "nombre": "SISTEMA AUTOMATIZADO DE CONTACTABILIDAD",
+   "descripcion": "La presente contratación tiene como objetivo adquirir el servicio y habilitar un “SISTEMA AUTOMATIZADO DE CONTACTABILIDAD MEDIANTE IA PARA LOS ESTABLECIMIENTOS DE LA RED DEL SERVICIO DE SALUD AYSÉN, POR UN PERIODO DE 36 MESES”, vía compra coordinada conjunta con el propósito de fortalecer los procesos de comunicación entre los establecimientos de salud y sus usuarios. Esta solución tecnológica busca optimizar la confirmación de citas, la entrega de recordatorios, la difusión de información relevante y la gestión de campañas informativas, todo ello mediante canales digitales como WhatsApp, llamada telefónica con IA, entre otros. La implementación de esta plataforma permitirá mejorar la eficiencia operativa, reducir inasistencias, apoyar la gestión clínica y contribuir al cumplimiento de los objetivos estratégicos del Servicio de Salud Aysén en materia de atención oportuna y centrada en el usuario.",
+   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
+   "unidad": "DIRECCION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 697328824.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "11-11 17:49",
+   "publicacion_iso": "2026-11-11T17:49:00-03:00",
+   "cierre": "21-12 19:00",
+   "cierre_iso": "2026-12-21T19:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "43231501",
+     "codigo_categoria": "43231500",
+     "nombre": "Software de centro de llamadas o soporte técnico (call centers o contact center)",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "descripcion": "“SISTEMA AUTOMATIZADO DE CONTACTABILIDAD MEDIANTE IA PARA LOS ESTABLECIMIENTOS DE LA RED DEL SERVICIO DE SALUD AYSÉN, POR UN PERIODO DE 36 MESES”.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-75-LR26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "734-76-LE26": {
+   "codigo": "734-76-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "ASESORIA TECNICA ADMINISTRATIVA",
+   "descripcion": "ASESORIA TECNICA ADMINISTRATIVA PARA LA SECCIÓN DE EQUIPAMIENTO DEL SUBDEPARTAMENTO DE RECURSOS FISICOS DEL SERVICIO DE SALUD AYSÉN, POR UN PERIODO DE 12 MESES",
+   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
+   "unidad": "DIRECCION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 14065680.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "18-11 08:34",
+   "publicacion_iso": "2026-11-18T08:34:40.887000-03:00",
+   "cierre": "30-11 18:00",
+   "cierre_iso": "2026-11-30T18:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "ASESORIA TÉCNICA ADMINISTRATIVA PARA SECCIÓN EQUIIPAMIENTO DEL SERVICIO DE SALUD AYSÉN",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-76-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "734-78-LE26": {
+   "codigo": "734-78-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "ECOGRAFÍAS TRANSVAGINALES O TRANSABDOMINALES",
+   "descripcion": "El objetivo de la presente contratación consiste en la realización de prestaciones orientadas a la atención de mujeres que se encuentren en edad de climaterio y que requieran uso de terapia de reemplazo hormonal THR o no hormonal, según lo indicado en norma técnica, pertenecientes a los establecimientos de Atención Primaria de Salud de la Comuna de Coyhaique y Puerto Aysén.",
+   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
+   "unidad": "DIRECCION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "23-11 20:30",
+   "publicacion_iso": "2026-11-23T20:30:54.303000-03:00",
+   "cierre": "01-12 15:30",
+   "cierre_iso": "2026-12-01T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "85121808",
+     "codigo_categoria": "85121800",
+     "nombre": "Laboratorios de rayos X",
+     "categoria": "Salud, servicios sanitarios y alimentación / Medicina y servicios de salud / Laboratorios clínicos",
+     "descripcion": "Ecografías transvaginales o transabdominales, según corresponda, más la entrega de Informe Médico resultado Ecografía.",
+     "cantidad": 300.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-78-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "734-79-LE26": {
+   "codigo": "734-79-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE SOPORTE TECNICO ESPECIALISTA EN REDES",
+   "descripcion": "Objetivo General El presente proceso tiene por objetivo contratar el servicio de\r\nSoporte Técnico Especialista en Redes para desempeñarse en el Subdepartamento de\r\nTecnologías de la Información del Servicio de Salud Aysén. El proveedor adjudicado será\r\nresponsable de ejecutar labores presenciales de soporte, instalación, configuración y\r\nmantenimiento de hardware, software y redes de datos, garantizando la operatividad y\r\ncontinuidad del equipamiento e infraestructura informática de la institución.",
+   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
+   "unidad": "DIRECCION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 11513340.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "04-12 15:00",
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "SERVICIO DE SOPORTE TÉCNICO ESPECIALISTA EN REDES",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-79-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "734-80-LP26": {
+   "codigo": "734-80-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIO DE CUIDADORES DE PACIENTES PSIQUIATRICOS",
+   "descripcion": "El Servicio de Salud Aysén requiere contratar el Servicio de Cuidadores de Pacientes\r\nPsiquiátricos en Residencia Hogar Protegido del COSAM de Coyhaique por un período de\r\n12 meses, con el objeto de asegurar atención directa, apoyo, supervisión, acompañamiento\r\ny cuidados continuos a las personas con discapacidad de causa psíquica que residen\r\npermanentemente en dicho dispositivo.\r\nLa prestación deberá ejecutarse de manera presencial en las dependencias de la\r\nResidencia Hogar Protegido del COSAM Coyhaique, ubicada en Calle Los Abedules N°35,\r\ncomuna de Coyhaique, en forma continua durante las 24 horas del día, los 7 días de la\r\nsemana, incluidos sábados, domingos, feriados y festivos, en turnos de al menos 8 horas\r\ndiarias y no más de 10 horas diarias por cuidadora, contando con 2 cuidadores por cada\r\nturno establecido, integrando las necesidades habitacionales con las de apoyo y seguridad,\r\nfavoreciendo el desarrollo y fortalecimiento de habilidades para el desempeño cotidiano y\r\npromoviendo la autonomía de los residentes, de conformidad con los requerimientos\r\nestablecidos en las presentes Bases y en la normativa vigente.",
+   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
+   "unidad": "DIRECCION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 147530000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "25-11 11:28",
+   "publicacion_iso": "2026-11-25T11:28:02.003000-03:00",
+   "cierre": "15-12 15:00",
+   "cierre_iso": "2026-12-15T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "80111715",
+     "codigo_categoria": "80111700",
+     "nombre": "Profesionales",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "descripcion": "SERVICIO DE CUIDADORES DE PACIENTES PSIQUIÁTRICOS EN RESIDENCIA HOGAR PROTEGIDO POR 12 MESES.",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-80-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "734-81-LE26": {
+   "codigo": "734-81-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "CONVENIO OBRAS MENORES PARA DEPENDENCIAS SSA",
+   "descripcion": "CONVENIO PARAEJECUTAR OBRAS MENORES EN LASDEPENDENCIAS DEL SERVICIO DE SALUD AYSÉN UBICADAS DENTRO DE LA CIUDAD DE COYHAIQUE",
+   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
+   "unidad": "DIRECCION",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "25-11 15:26",
+   "publicacion_iso": "2026-11-25T15:26:48.023000-03:00",
+   "cierre": "07-12 16:00",
+   "cierre_iso": "2026-12-07T16:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "72101607",
+     "codigo_categoria": "72101600",
+     "nombre": "Instalación o reparación de paredes",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Revestimientos de techos, paredes o metalistería",
+     "descripcion": "“ADQUISICIÓN DE UN CONVENIO PARA\r\nEJECUTAR OBRAS MENORES EN LAS\r\nDEPENDENCIAS DEL SERVICIO DE SALUD\r\nAYSÉN UBICADAS DENTRO DE LA CIUDAD\r\nDE COYHAIQUE”",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-81-LE26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "828-5-O126": {
+   "codigo": "828-5-O126",
+   "tipo_licitacion": "O1",
+   "nombre": "Construccion Centro de Formacion Técnica Estatal de Aysen, etapa 1, 4 Llam",
+   "descripcion": "Construccion Centro de Formacion Técnica Estatal de Aysen, etapa 1, 4 Llamado",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Arquitectura - XI Región",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "30-10 09:54",
+   "publicacion_iso": "2026-10-30T09:54:00-03:00",
+   "cierre": "09-12 16:29",
+   "cierre_iso": "2026-12-09T16:29:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "101101001",
+     "codigo_categoria": "101000000",
+     "nombre": "Licitación Pública de Obra",
+     "categoria": "Consultoria / Consultoria / Planificación y Factibilidad",
+     "descripcion": "Licitación Pública de Obra",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=828-5-O126",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "886182-19-LP26": {
+   "codigo": "886182-19-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIOS TELECOMUNICACIONES Y REDES UAYSEN",
+   "descripcion": "La Universidad de Aysén requiere contratar los servicios de telecomunicaciones, conectividad, redes de datos, seguridad perimetral, telefonía IP, monitoreo, housing y soporte especializado, por un período de 36 meses, para las sedes y dependencias institucionales indicadas en las Bases Técnicas.",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Universidad de Aysen",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "17-11 12:26",
+   "publicacion_iso": "2026-11-17T12:26:00-03:00",
+   "cierre": "17-12 15:30",
+   "cierre_iso": "2026-12-17T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "83121703",
+     "codigo_categoria": "83121700",
+     "nombre": "Servicios relacionados con Internet",
+     "categoria": "Servicios básicos y de información pública / Bibliotecas y otros centros de información pública / Comunicación social y de masas",
+     "descripcion": "SERVICIOS DE TELECOMUNICACIONES, REDES, SEGURIDAD Y SOPORTE TECNOLÓGICO PARA LA UNIVERSIDAD DE AYSÉN, POR 36 MESES",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-19-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "886182-21-LP26": {
+   "codigo": "886182-21-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SUMINISTRO CONCESIÓN ESPACIOS DE MAQ. EXPENPENDORA",
+   "descripcion": "La Universidad de Aysén llama a Licitación Pública a todas las personas naturales o jurídicas, chilenas o extranjeras, a presentar ofertas para el “convenio de suministro de concesión de espacios para la instalación de máquinas expendedoras de alimentos y bebidas para la Universidad de Aysén” vending.",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Universidad de Aysen",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "",
+   "publicacion_iso": "",
+   "cierre": "15-12 15:35",
+   "cierre_iso": "2026-12-15T15:35:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "48111001",
+     "codigo_categoria": "48111000",
+     "nombre": "Máquinas expendedoras de raciones independientes con tazas o vasos",
+     "categoria": "Maquinarias, equipos y suministros para la industria de servicios / Máquinas expendedoras / Máquinas expendedoras de líquidos",
+     "descripcion": "Cesión de Espacio para instalación de maquinaria Expendedora en el Campus Patagonia, ubicado en Campus Patagonia, Edificio N° 1, Camino Coyhaique Alto Km. 4, Coyhaique, Región de Aysén.",
+     "cantidad": 2.0
+    },
+    {
+     "codigo_producto": "48111001",
+     "codigo_categoria": "48111000",
+     "nombre": "Máquinas expendedoras de raciones independientes con tazas o vasos",
+     "categoria": "Maquinarias, equipos y suministros para la industria de servicios / Máquinas expendedoras / Máquinas expendedoras de líquidos",
+     "descripcion": "Cesión de Espacio para Instalación de maquinaria Expendedora en el Campus Errázuriz, ubicado en Errázuriz N°532, Coyhaique, Región de Aysén.",
+     "cantidad": 2.0
+    },
+    {
+     "codigo_producto": "48111103",
+     "codigo_categoria": "48111100",
+     "nombre": "Máquinas de tentempiés o productos en envases pequeños",
+     "categoria": "Maquinarias, equipos y suministros para la industria de servicios / Máquinas expendedoras / Máquinas expendedoras de productos",
+     "descripcion": "Cesión de Espacio para instalación de maquinaria Expendedora en el Campus Patagonia, ubicado en Campus Patagonia, Edificio N° 1, Camino Coyhaique Alto Km. 4, Coyhaique, Región de Aysén.",
+     "cantidad": 2.0
+    },
+    {
+     "codigo_producto": "48111103",
+     "codigo_categoria": "48111100",
+     "nombre": "Máquinas de tentempiés o productos en envases pequeños",
+     "categoria": "Maquinarias, equipos y suministros para la industria de servicios / Máquinas expendedoras / Máquinas expendedoras de productos",
+     "descripcion": "Cesión de Espacio para Instalación de maquinaria Expendedora en el Campus Errázuriz, ubicado en Errázuriz N°532, Coyhaique, Región de Aysén.",
+     "cantidad": 2.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-21-LP26",
+   "visto": "2026-11-30T15:57:00-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "5048-57-O126": {
+   "codigo": "5048-57-O126",
+   "tipo_licitacion": "O1",
+   "nombre": "TERM MEJ RUTA 7 SUR. SECTOR: MURTA-PUERTO RÍO TRANQUILO - CAPILLA DE MARMOL",
+   "descripcion": "El proyecto contempla la terminación del mejoramiento de la Ruta 7 Sur, entre el Puente El Belga y el Acceso Capilla de Mármol, mediante obras de pavimentación, mejoramiento geométrico, movimientos de tierra, drenaje, contención, seguridad vial y obras complementarias.",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "comuna": "Santiago Centro",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "30-09 09:15",
+   "publicacion_iso": "2026-09-30T09:15:00-03:00",
+   "cierre": "21-12 15:30",
+   "cierre_iso": "2026-12-21T15:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "101101001",
+     "codigo_categoria": "101000000",
+     "nombre": "Licitación Pública de Obra",
+     "categoria": "Consultoria / Consultoria / Planificación y Factibilidad",
+     "descripcion": "Licitación Pública de Obra",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-57-O126",
+   "visto": "2026-11-30T16:13:08-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "5048-71-O126": {
+   "codigo": "5048-71-O126",
+   "tipo_licitacion": "O1",
+   "nombre": "AIF TERMINACION MEJORAMIENTO RUTA 7 SUR, SEC: MURTA",
+   "descripcion": "Supervision del copntrato que contempla la terminación del mejoramiento de la Ruta 7 Sur, entre el Puente El Belga y el Acceso Capilla de Mármol, mediante obras de pavimentación, mejoramiento geométrico, movimientos de tierra, drenaje, contención, seguridad vial y obras complementarias.",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "comuna": "Santiago Centro",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "10-11 09:30",
+   "publicacion_iso": "2026-11-10T09:30:00-03:00",
+   "cierre": "17-12 09:30",
+   "cierre_iso": "2026-12-17T09:30:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "102101001",
+     "codigo_categoria": "102000000",
+     "nombre": "Licitación Pública de Consultoria",
+     "categoria": "Consultoria / Consultoria / Planificación y Factibilidad",
+     "descripcion": "Licitación Pública de Consultoria",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-71-O126",
+   "visto": "2026-11-30T16:13:08-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "707426-45-L126": {
+   "codigo": "707426-45-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "Servicio de Alimentación Capacitación VMJ Verano 2027.",
+   "descripcion": "Fundación Integra requiere contratar servicios de coffee break y almuerzo para la realización de jornadas de capacitación de funcionarias en la ciudad de Coyhaique, en las fechas 04, 05, 06, 07 y 08 de enero de 2027.",
+   "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+   "unidad": "Regional Aysen",
+   "comuna": "Santiago",
+   "region": "Región Metropolitana de Santiago",
+   "motivo_geo": "Menciona Aysén/comuna (comprador: Región Metropolitana de Santiago)",
+   "monto": 3283183.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "17-11 14:34",
+   "publicacion_iso": "2026-11-17T14:34:58.483000-03:00",
+   "cierre": "01-12 15:00",
+   "cierre_iso": "2026-12-01T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "90101603",
+     "codigo_categoria": "90101600",
+     "nombre": "Servicios de catering",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Restaurantes y catering / Servicios de comedor y banquetes",
+     "descripcion": "Servicio de Coffee Break AM: \nDistribuido en 5 jornadas, según especificaciones técnicas.",
+     "cantidad": 105.0
+    },
+    {
+     "codigo_producto": "90101501",
+     "codigo_categoria": "90101500",
+     "nombre": "Restaurantes",
+     "categoria": "Servicios de Viajes, alimentación, alojamiento y entretenimiento / Restaurantes y catering / Establecimientos de comidas y bebidas",
+     "descripcion": "Servicio de Almuerzos, según especificaciones técnicas.",
+     "cantidad": 105.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707426-45-L126",
+   "visto": "2026-11-30T16:13:08-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  },
+  "828-4-O126": {
+   "codigo": "828-4-O126",
+   "tipo_licitacion": "O1",
+   "nombre": "REPOSICION CENTRO POLIFUNCIONAL INSTITUTO NACIONAL DE DEPORTES",
+   "descripcion": "REPOSICION CENTRO POLIFUNCIONAL INSTITUTO NACIONAL DE DEPORTES",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Arquitectura - XI Región",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "22-09 13:53",
+   "publicacion_iso": "2026-09-22T13:53:00-03:00",
+   "cierre": "07-01 11:29",
+   "cierre_iso": "2027-01-07T11:29:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "101101001",
+     "codigo_categoria": "101000000",
+     "nombre": "Licitación Pública de Obra",
+     "categoria": "Consultoria / Consultoria / Planificación y Factibilidad",
+     "descripcion": "Licitación Pública de Obra",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=828-4-O126",
+   "visto": "2026-11-30T16:13:08-03:00",
+   "ultima_activa_iso": "2026-11-30T16:15:44-03:00",
+   "removida_iso": null
+  }
+ },
+ "descartadas": {
+  "1201-34-L126": {
+   "region": "Región de Antofagasta",
+   "prefijo": "1201",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1300-56-LP26": {
+   "region": "Región de Magallanes y de la Antártica",
+   "prefijo": "1300",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1300-63-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1300",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1300-64-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1300",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1300-65-LP26": {
+   "region": "Región de Arica y Parinacota",
+   "prefijo": "1300",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1300-66-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1300",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1300-67-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1300",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "732-21-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "732",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "885-109-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "885",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "885-110-LR26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "885",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "885-112-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "885",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "885-114-LE26": {
+   "region": "Región del Ñuble",
+   "prefijo": "885",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "885-120-B226": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "885",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-55-LR26": {
+   "region": "Región de Arica y Parinacota",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-56-LS13": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-59-LR26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-64-O126": {
+   "region": "Región de Valparaíso",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-65-O126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-66-O126": {
+   "region": "Región del Biobío",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "975-67-LR26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "975",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1057509-433-LE26": {
+   "region": "Región del Ñuble",
+   "prefijo": "1057509",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1057891-28-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1057891",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1110404-291-LE26": {
+   "region": "Región de Arica y Parinacota",
+   "prefijo": "1110404",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1145-78-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1145",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1171317-100-LR26": {
+   "region": "Región del Ñuble",
+   "prefijo": "1171317",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1191688-91-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1191688",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1198-44-LE26": {
+   "region": "Región de Valparaíso",
+   "prefijo": "1198",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1202333-119-LE26": {
+   "region": "Región de Valparaíso",
+   "prefijo": "1202333",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1227338-9-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1227338",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1232565-54-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "1232565",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1233822-29-LE26": {
+   "region": "Región de Antofagasta",
+   "prefijo": "1233822",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1260-25-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1260",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1389183-77-LP26": {
+   "region": "Región del Biobío",
+   "prefijo": "1389183",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1415854-2-LR26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1415854",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1417913-164-LR26": {
+   "region": "Región de Tarapacá",
+   "prefijo": "1417913",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1437-28-LP26": {
+   "region": "Región de los Lagos",
+   "prefijo": "1437",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1469-415-L126": {
+   "region": "Región del Maule",
+   "prefijo": "1469",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1491-29-LE26": {
+   "region": "Región de Los Ríos",
+   "prefijo": "1491",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1501513-13-LP26": {
+   "region": "Región de Tarapacá",
+   "prefijo": "1501513",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1532-79-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1532",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1641-461-I226": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1641",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1656-32-L126": {
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "prefijo": "1656",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1725-254-LE26": {
+   "region": "Región de Valparaíso",
+   "prefijo": "1725",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1736-142-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1736",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "1962-15-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "1962",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2129-12-LE26": {
+   "region": "Región del Ñuble",
+   "prefijo": "2129",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2273-66-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2273",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2274-73-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2274",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2307-52-LE26": {
+   "region": "Región de los Lagos",
+   "prefijo": "2307",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2346-2-LP26": {
+   "region": "Región de Magallanes y de la Antártica",
+   "prefijo": "2346",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2409-102-LP26": {
+   "region": "Región del Biobío",
+   "prefijo": "2409",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2422-186-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2422",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2432-45-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2432",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2446-363-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "2446",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2450-123-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "2450",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2483-313-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2483",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2755-44-L126": {
+   "region": "Región de Valparaíso",
+   "prefijo": "2755",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2773-47-LE26": {
+   "region": "Región del Biobío",
+   "prefijo": "2773",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2775-144-LS26": {
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "prefijo": "2775",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2852-73-LE26": {
+   "region": "Región de los Lagos",
+   "prefijo": "2852",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2906-22-LE26": {
+   "region": "Región de Los Ríos",
+   "prefijo": "2906",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "2981-346-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2981",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3017-93-L126": {
+   "region": "Región del Biobío",
+   "prefijo": "3017",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3145-7-LE26": {
+   "region": "Región de Tarapacá",
+   "prefijo": "3145",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3211-13-LP26": {
+   "region": "Región de la Araucanía",
+   "prefijo": "3211",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3436-137-L126": {
+   "region": "Región de Valparaíso",
+   "prefijo": "3436",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3607-13-LP26": {
+   "region": "Región del Biobío",
+   "prefijo": "3607",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3612-28-LP26": {
+   "region": "Región de la Araucanía",
+   "prefijo": "3612",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3637-54-LE26": {
+   "region": "Región de Magallanes y de la Antártica",
+   "prefijo": "3637",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3656-188-LE26": {
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "prefijo": "3656",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3704-46-LP26": {
+   "region": "Región de Magallanes y de la Antártica",
+   "prefijo": "3704",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3734-37-LE26": {
+   "region": "Región del Biobío",
+   "prefijo": "3734",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3756-51-LP26": {
+   "region": "Región del Maule",
+   "prefijo": "3756",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3890-267-L126": {
+   "region": "Región de la Araucanía",
+   "prefijo": "3890",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3978-24-LP26": {
+   "region": "Región del Biobío",
+   "prefijo": "3978",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "3994-42-LP26": {
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "prefijo": "3994",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4030-31-LE26": {
+   "region": "Región de Tarapacá",
+   "prefijo": "4030",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4086-62-LP26": {
+   "region": "Región de los Lagos",
+   "prefijo": "4086",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4121-36-LP26": {
+   "region": "Región del Ñuble",
+   "prefijo": "4121",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4137-7-LE26": {
+   "region": "Región de Atacama",
+   "prefijo": "4137",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4164-51-LP26": {
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "prefijo": "4164",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4174-44-LP26": {
+   "region": "Región del Ñuble",
+   "prefijo": "4174",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "425-79-LR26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "425",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4284-204-E226": {
+   "region": "Región de la Araucanía",
+   "prefijo": "4284",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4486-44-LE26": {
+   "region": "Región del Biobío",
+   "prefijo": "4486",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4497-12-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "4497",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4642-107-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "4642",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4650-25-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "4650",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4768-68-L126": {
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "prefijo": "4768",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "4920-15-LP26": {
+   "region": "Región del Maule",
+   "prefijo": "4920",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "5053-120-LE26": {
+   "region": "Región del Maule",
+   "prefijo": "5053",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "5067-191-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "5067",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "514862-157-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "514862",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "527481-79-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "527481",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "528208-55-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "528208",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "548874-99-LE26": {
+   "region": "Región de Atacama",
+   "prefijo": "548874",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "5520-90-LS26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "5520",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "552578-62-LE26": {
+   "region": "Región del Maule",
+   "prefijo": "552578",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "559511-57-LE26": {
+   "region": "Región de Antofagasta",
+   "prefijo": "559511",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "592-32-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "592",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "5947-1-LE26": {
+   "region": "Región de Valparaíso",
+   "prefijo": "5947",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "621921-10-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "621921",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "673663-51-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "673663",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "692277-11-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "692277",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "699866-156-LP26": {
+   "region": "Región del Maule",
+   "prefijo": "699866",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "727202-109-LE26": {
+   "region": "Región de Coquimbo",
+   "prefijo": "727202",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "729509-2-LE26": {
+   "region": "Región del Biobío",
+   "prefijo": "729509",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "761-34-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "761",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "819-4-O126": {
+   "region": "Región de Tarapacá",
+   "prefijo": "819",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "838100-10-L126": {
+   "region": "Región del Biobío",
+   "prefijo": "838100",
+   "visto": "2026-11-30T15:57:00-03:00"
+  },
+  "5048-19-O126": {
+   "region": "Región de Valparaíso",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-20-O126": {
+   "region": "Región del Ñuble",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-40-LR26": {
+   "region": "Región de los Lagos",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-47-O126": {
+   "region": "Región de Tarapacá",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-49-O126": {
+   "region": "Región del Ñuble",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-62-O126": {
+   "region": "Región de los Lagos",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-67-O126": {
+   "region": "Región de Valparaíso",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-70-O126": {
+   "region": "Región del Maule",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-73-O126": {
+   "region": "Región de los Lagos",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-74-O126": {
+   "region": "Región del Biobío",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-75-O126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  },
+  "5048-88-O126": {
+   "region": "Región del Biobío",
+   "prefijo": "5048",
+   "visto": "2026-11-30T16:13:08-03:00"
+  }
+ },
+ "prefijos_otra_region": {
+  "1201": "Región de Antofagasta",
+  "1300": "Región Metropolitana de Santiago",
+  "732": "Región Metropolitana de Santiago",
+  "885": "Región Metropolitana de Santiago",
+  "975": "Región Metropolitana de Santiago",
+  "1057422": "Región del Biobío",
+  "1057509": "Región del Ñuble",
+  "1057891": "Región Metropolitana de Santiago",
+  "1110404": "Región de Arica y Parinacota",
+  "1145": "Región Metropolitana de Santiago",
+  "1171317": "Región del Ñuble",
+  "1191688": "Región Metropolitana de Santiago",
+  "1198": "Región de Valparaíso",
+  "1202333": "Región de Valparaíso",
+  "1227338": "Región Metropolitana de Santiago",
+  "1232565": "Región de Coquimbo",
+  "1233822": "Región de Antofagasta",
+  "1260": "Región Metropolitana de Santiago",
+  "1389183": "Región del Biobío",
+  "1415854": "Región Metropolitana de Santiago",
+  "1417913": "Región de Tarapacá",
+  "1437": "Región de los Lagos",
+  "1469": "Región del Maule",
+  "1491": "Región de Los Ríos",
+  "1501513": "Región de Tarapacá",
+  "1532": "Región Metropolitana de Santiago",
+  "1641": "Región Metropolitana de Santiago",
+  "1656": "Región del Libertador General Bernardo O´Higgins",
+  "1725": "Región de Valparaíso",
+  "1736": "Región Metropolitana de Santiago",
+  "1962": "Región de Coquimbo",
+  "2129": "Región del Ñuble",
+  "2273": "Región Metropolitana de Santiago",
+  "2274": "Región Metropolitana de Santiago",
+  "2307": "Región de los Lagos",
+  "2346": "Región de Magallanes y de la Antártica",
+  "2409": "Región del Biobío",
+  "2422": "Región Metropolitana de Santiago",
+  "2432": "Región Metropolitana de Santiago",
+  "2436": "Región del Maule",
+  "2446": "Región de Coquimbo",
+  "2450": "Región de Coquimbo",
+  "2483": "Región Metropolitana de Santiago",
+  "2755": "Región de Valparaíso",
+  "2773": "Región del Biobío",
+  "2775": "Región del Libertador General Bernardo O´Higgins",
+  "2852": "Región de los Lagos",
+  "2906": "Región de Los Ríos",
+  "2981": "Región Metropolitana de Santiago",
+  "3017": "Región del Biobío",
+  "3145": "Región de Tarapacá",
+  "3211": "Región de la Araucanía",
+  "3436": "Región de Valparaíso",
+  "3607": "Región del Biobío",
+  "3612": "Región de la Araucanía",
+  "3637": "Región de Magallanes y de la Antártica",
+  "3656": "Región del Libertador General Bernardo O´Higgins",
+  "3704": "Región de Magallanes y de la Antártica",
+  "3734": "Región del Biobío",
+  "3756": "Región del Maule",
+  "3890": "Región de la Araucanía",
+  "3978": "Región del Biobío",
+  "3994": "Región del Libertador General Bernardo O´Higgins",
+  "4030": "Región de Tarapacá",
+  "4086": "Región de los Lagos",
+  "4121": "Región del Ñuble",
+  "4137": "Región de Atacama",
+  "4164": "Región del Libertador General Bernardo O´Higgins",
+  "4174": "Región del Ñuble",
+  "425": "Región Metropolitana de Santiago",
+  "4284": "Región de la Araucanía",
+  "4486": "Región del Biobío",
+  "4497": "Región Metropolitana de Santiago",
+  "4642": "Región Metropolitana de Santiago",
+  "4650": "Región Metropolitana de Santiago",
+  "4768": "Región del Libertador General Bernardo O´Higgins",
+  "4920": "Región del Maule",
+  "5053": "Región del Maule",
+  "5067": "Región Metropolitana de Santiago",
+  "514862": "Región Metropolitana de Santiago",
+  "527481": "Región de Coquimbo",
+  "528208": "Región Metropolitana de Santiago",
+  "548874": "Región de Atacama",
+  "5520": "Región Metropolitana de Santiago",
+  "552578": "Región del Maule",
+  "559511": "Región de Antofagasta",
+  "592": "Región Metropolitana de Santiago",
+  "5947": "Región de Valparaíso",
+  "621921": "Región Metropolitana de Santiago",
+  "673663": "Región de Coquimbo",
+  "692277": "Región Metropolitana de Santiago",
+  "699866": "Región del Maule",
+  "727202": "Región de Coquimbo",
+  "729509": "Región del Biobío",
+  "761": "Región Metropolitana de Santiago",
+  "812799": "Región de Antofagasta",
+  "819": "Región de Tarapacá",
+  "838100": "Región del Biobío",
+  "5048": "Región del Biobío"
+ }
+}
