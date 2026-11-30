@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-30T15:00:25.823757-03:00",
+ "actualizado": "2026-11-30T16:00:23.788228-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 156,
+ "total_region": 160,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "4066-573-COT26",
-   "nombre": "SERVICIO DE TRANSPORTE TALLER DE BOCHAS  \t",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 255000,
-   "cierre_iso": "2026-11-30T15:00:00-03:00",
-   "publicacion": "27-11 16:25",
-   "publicacion_iso": "2026-11-27T16:25:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "78111804",
-     "Servicios de taxi",
-     1,
-     "Se requiere contratar el servicio de transporte para 10 a 15 personas aproximadamente, usuarios beneficiarios participantes de la actividad Taller de Bochas en Puerto Ingeniero Ibáñez, para realizar traslados dentro del radio urbano"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-573-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere un servicio de transporte para la correcta ejecución del taller de bochas realizado en en el gimnasio IND de la localidad de Río Ibañez.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -290,6 +261,93 @@
     "Ventas y marketing"
    ],
    "nueva": true,
+   "codigo": "4609-338-COT26",
+   "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-01T15:30:00-03:00",
+   "publicacion": "30-11 15:17",
+   "publicacion_iso": "2026-11-30T15:17:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "SERVICIO DE PRODUCCION TECNICA Y ARTISTICA FERIA PRODUCTIVA LOCAL, CHILE CHICO 2026 (Detalle en TDR adjunto)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SERVICIO PRODUCCION EVENTO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "4609-338-COT26",
+   "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-01T15:30:00-03:00",
+   "publicacion": "30-11 15:17",
+   "publicacion_iso": "2026-11-30T15:17:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "SERVICIO DE PRODUCCION TECNICA Y ARTISTICA FERIA PRODUCTIVA LOCAL, CHILE CHICO 2026 (Detalle en TDR adjunto)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SERVICIO PRODUCCION EVENTO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Publicidad en medios no impresos"
+   ],
+   "nueva": true,
+   "codigo": "2713-1490-COT26",
+   "nombre": "Arriendo espacio radial multiplataforma \"Voces que rompen el silencio\" - Folio 1504",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "monto": 140000,
+   "cierre_iso": "2026-12-01T16:00:00-03:00",
+   "publicacion": "30-11 15:54",
+   "publicacion_iso": "2026-11-30T15:54:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101601",
+     "Publicidad en radio",
+     1,
+     "Arriendo de 1 espacio radial de 60 minutos para el programa \"Voces que rompen el silencio\", emisión el jueves 03 de diciembre de 2026 (horario a coordinar). Transmisión en vivo por señal radial y difusión simultánea en plataformas digitales (YouTube Live y Facebook Live). Incluye sillas, micrófonos y equipos técnicos para 4 participantes, almacenamiento de la grabación y entrega del enlace completo y medios de verificación en máx. 1 día hábil. Valor con impuestos incluidos."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1490-COT26",
+   "sin_detalle": false,
+   "descripcion": "Arriendo de espacio radial de 60 minutos, transmitido en vivo por señal radial y en simultáneo por plataformas digitales (YouTube Live y Facebook Live), para el programa \"Voces que rompen el silencio\", el jueves 03 de diciembre de 2026. Incluye sillas, micrófonos y equipos técnicos para 4 participantes, coordinación previa y entrega del enlace de la grabación y medios de verificación en máx. 1 día hábil. Monto máximo $140.000 IVA incluido. Ver ET adjunta.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
    "codigo": "2494-328-COT26",
    "nombre": "Servicio Circense para un espectáculo a los vecinos y vecinas del Barrio Villa General Bernales - Programa Recuperación de Barrios / MINVU",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -385,6 +443,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-573-COT26",
+   "nombre": "SERVICIO DE TRANSPORTE TALLER DE BOCHAS  \t",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 255000,
+   "cierre_iso": "2026-11-30T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-573-COT26",
+   "primera_vista_iso": "2026-11-27T17:00:26-03:00",
+   "removida_iso": "2026-11-30T16:00:23-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-120-COT26",
    "nombre": "SERVICIO DE OPERACIÓN TECNICA PARA LA TRANSMISIÓN EN VIVO DE LAS SESIONES PLENARIAS Y TRABAJO DE COMISIONES DEL CONSEJO REGIONAL DE AYSÉN ",

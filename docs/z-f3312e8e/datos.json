@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-30T15:00:25.823757-03:00",
+ "actualizado": "2026-11-30T16:00:23.788228-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 156,
+ "total_region": 160,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "nueva": false,
-   "codigo": "868-118-COT26",
-   "nombre": "TRABAJOS DE REPARACIÓN DE OBRAS MENORES EN EDIFICIOS GORE AYSÉN DE CALLE EJERCITO 405 Y PARRA 101, COYHAIQUE",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 7000000,
-   "cierre_iso": "2026-11-30T15:00:00-03:00",
-   "publicacion": "26-11 14:47",
-   "publicacion_iso": "2026-11-26T14:47:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72101607",
-     "Instalación o reparación de paredes",
-     1,
-     "BASES TÉCNICAS ADJUNTAS : Estos trabajos son necesarios para el correcto funcionamiento de ambos edificios institucionales, ya que permiten garantizar la seguridad de las instalaciones, prevenir el deterioro de la infraestructura, brindar una adecuada atención a los usuarios y mantener las condiciones óptimas para que los funcionarios de esta Entidad cumplan con sus funciones diarias."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-118-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén, requiere la realización de trabajos de reparación, electricidad, mantención y obras menores, en los 02 Edificios Institucionales, de ubicación en calle Ejercito N°405 y calle Parra N° 101, Coyhaique.\nEDIFICIO 1, CALLE EJÉRCITO 405: viernes 27.11.2026, 10:00 hrs., espera 10 minutos, en recepción de edificio y EDIFICIO 2: CALLE PARA 101: viernes 27.11.2026, 12:00 hrs., espera 10 minutos, en recepción de edificio",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -507,6 +478,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "868-118-COT26",
+   "nombre": "TRABAJOS DE REPARACIÓN DE OBRAS MENORES EN EDIFICIOS GORE AYSÉN DE CALLE EJERCITO 405 Y PARRA 101, COYHAIQUE",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 7000000,
+   "cierre_iso": "2026-11-30T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-118-COT26",
+   "primera_vista_iso": "2026-11-26T15:00:29-03:00",
+   "removida_iso": "2026-11-30T16:00:23-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3765-379-COT26",
    "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA",
@@ -1448,24 +1437,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-85-COT26",
    "primera_vista_iso": "2026-11-20T19:00:27-03:00",
    "removida_iso": "2026-11-24T08:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1079689-564-COT26",
-   "nombre": "ADQUISICIÓN DE IMPLEMENTOS DE SEGURIDAD PARA EL PERSONAL DE MANTENIMIENTO DE CUARTELES, SERVET Y ÁREA TALLER MECÁNICO DE LA SECCIÓN LOGÍSTICA DEL DEAOPERPOL AYSÉN.",
-   "organismo": "SECCIÓN COMPRAS XI ZONA",
-   "monto": 3964057,
-   "cierre_iso": "2026-11-23T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-564-COT26",
-   "primera_vista_iso": "2026-11-20T10:00:35-03:00",
-   "removida_iso": "2026-11-23T17:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
