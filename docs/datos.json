@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T09:00:56.769615-03:00",
+ "actualizado": "2026-12-01T10:00:28.653736-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 179,
+ "total_region": 178,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -416,6 +416,35 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "radial"
+   ],
+   "nueva": true,
+   "codigo": "4140-116-COT26",
+   "nombre": "ADQUISICION DE NEUMATICOS PARA CAMIONETA MUNICIPAL ",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "unidad": "Adquisiciones",
+   "monto": 800000,
+   "cierre_iso": "2026-12-04T01:53:00-03:00",
+   "publicacion": "25-11 15:48",
+   "publicacion_iso": "2026-11-25T15:48:00-03:00",
+   "ofertas": 6,
+   "productos": [
+    [
+     "25172504",
+     "Neumáticos para camionetas o automóviles",
+     5,
+     "ADQUISICION DE 05 NEUMATICOS NUEVOS SIN USO TODO TERRENO  245/75/R16 10 TELAS COMO MINIMO (OFERENTE DEBE AJUSTARSE A LAS ESPECIFICACIONES QUE DETALLA EL ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4140-116-COT26",
+   "sin_detalle": false,
+   "descripcion": "ADQUISICION DE 5 NEUMATICOS NUEVOS SIN USO TIPO MIXTO TODO TERRENO PARA CAMIONETA MUNICIPAL MEDIDA 245/75R16 RADIAL SIN CAMARA, CATEGORIA LT, BANDA RODAMIENTO MIXTO TODO TERRENO, CON DIBUJO APTO PARA TRACCION Y EVACUACION EN ASFALTO, RIPIO Y BARRO LIGERO, CANTIDAD MINIMA DE TELA 10, CON FLANCOS REFORZADOS CONTRA CORTES IMPACTOS O PINCHAZOS CAPACIDAD DE CARGA 1400 VELOCIDAD 160 KM/HRA AJUSTARSE A LAS ESPECIFICACIONES ADJUNTAS Y RESPETAR TERMINOS FECHAS Y REQUISITOS EXIGIDOS",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "publicidad",
     "publicitarios"
    ],
@@ -440,6 +469,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1049-COT26",
    "sin_detalle": false,
    "descripcion": "La adquisición de recursos tiene como finalidad fortalecer los procesos de enseñanza y aprendizaje mediante experiencias prácticas, innovadoras y contextualizadas. Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "4609-340-COT26",
+   "nombre": "PENDON DE ESCRITORIO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 52380,
+   "cierre_iso": "2026-12-04T09:00:00-03:00",
+   "publicacion": "01-12 09:52",
+   "publicacion_iso": "2026-12-01T09:52:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101501",
+     "Letreros publicitarios",
+     1,
+     "PENDON DE ESCRITORIO 21 x 30 cm, MATERIAL TELA PVC ALTA RESOLUCION, CON SISTEMA DE ARMADO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-340-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION PENDON DE ESCRITORIO",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -723,24 +781,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-637-COT26",
    "primera_vista_iso": "2026-11-27T10:00:28-03:00",
    "removida_iso": "2026-11-28T10:00:24-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4140-116-COT26",
-   "nombre": "ADQUISICION DE NEUMATICOS PARA CAMIONETA MUNICIPAL ",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "monto": 800000,
-   "cierre_iso": "2026-11-28T08:30:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radial"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4140-116-COT26",
-   "primera_vista_iso": "2026-11-25T16:00:27-03:00",
-   "removida_iso": "2026-11-28T09:00:25-03:00",
    "estado_api": null,
    "adj_nombre": null,
    "adj_monto": null,
@@ -1652,24 +1692,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2494-316-COT26",
    "primera_vista_iso": "2026-11-20T11:00:28-03:00",
    "removida_iso": "2026-11-24T12:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1622-778-COT26",
-   "nombre": "ARTICULOS COMPUTACIONALES HOSPITAL DE SAN VICENTE DE T.T.",
-   "organismo": "SERVICIO DE SALUD HOSPITAL DE SAN VICENTE DE TAGUA TAGUA",
-   "monto": 300000,
-   "cierre_iso": "2026-11-24T09:40:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "fotografía"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1622-778-COT26",
-   "primera_vista_iso": "2026-11-23T10:00:26-03:00",
-   "removida_iso": "2026-11-24T10:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
