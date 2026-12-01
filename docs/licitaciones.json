@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T15:03:49.631579-03:00",
+ "actualizado": "2026-12-01T16:05:25.559169-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4548,
- "total_aysen": 79,
+ "total_chile": 4508,
+ "total_aysen": 78,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -10,7 +10,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1343644-27-LE26",
    "tipo_licitacion": "LE",
    "nombre": "Producción Artística Integral Año Nuevo",
@@ -44,7 +44,7 @@
    "motivos": [
     "Publicidad en medios no impresos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4610-96-LE26",
    "tipo_licitacion": "LE",
    "nombre": "Convenio de Servicio de Medios de Comunicación",
@@ -102,7 +102,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4144-24-LE26",
    "tipo_licitacion": "LE",
    "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
@@ -136,7 +136,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4610-84-LR26",
    "tipo_licitacion": "LR",
    "nombre": "Festival de la Voz Chile Chico 2027",
@@ -171,7 +171,7 @@
     "publicidad",
     "publicitarios"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3791-99-LP26",
    "tipo_licitacion": "LP",
    "nombre": "Materiales y Herramientas FRIL Espacios y Vias de Circulación Puerto Cisnes.",
@@ -235,7 +235,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3791-106-LE26",
    "tipo_licitacion": "LE",
    "nombre": "Contratación Artista Aniversario Puerto Cisnes 2027 L2",
@@ -269,7 +269,7 @@
    "motivos": [
     "Comunicación social y de masas"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "886182-19-LP26",
    "tipo_licitacion": "LP",
    "nombre": "SERVICIOS TELECOMUNICACIONES Y REDES UAYSEN",
@@ -303,7 +303,7 @@
    "motivos": [
     "difusión"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "734-75-LR26",
    "tipo_licitacion": "LR",
    "nombre": "SISTEMA AUTOMATIZADO DE CONTACTABILIDAD",

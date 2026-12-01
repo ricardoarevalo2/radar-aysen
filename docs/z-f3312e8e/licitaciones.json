@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T15:03:49.631579-03:00",
+ "actualizado": "2026-12-01T16:05:25.559169-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4548,
- "total_aysen": 79,
+ "total_chile": 4508,
+ "total_aysen": 78,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -11,7 +11,7 @@
     "electricidad",
     "electricista"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1274667-29-LE26",
    "tipo_licitacion": "LE",
    "nombre": "JJA-3 AUXILIARES MANTENCION APS AYSEN 2027",
@@ -57,7 +57,7 @@
    "motivos": [
     "instalaciones eléctricas"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3791-92-LP26",
    "tipo_licitacion": "LP",
    "nombre": "Construcción Sede Nuevo Horizonte de Puerto Cisnes",
@@ -92,7 +92,7 @@
     "eléctricos",
     "iluminación"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2494-102-LE26",
    "tipo_licitacion": "LE",
    "nombre": "ADORNOS Y LUCES PARA NAVIDAD",
@@ -138,7 +138,7 @@
    "motivos": [
     "iluminación"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4144-24-LE26",
    "tipo_licitacion": "LE",
    "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
@@ -172,7 +172,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "707426-46-L126",
    "tipo_licitacion": "L1",
    "nombre": "CONTRATAR EL SERVICIO DE  RENOVACIÓN DE SELLOS VERDES PARA JARDINES  INFANTILES Y SALAS CUNA DE FUNDACIÓN  INTEGRA, REGIÓN DE AYSÉN.",
@@ -206,7 +206,7 @@
    "motivos": [
     "Servicios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3791-98-LP26",
    "tipo_licitacion": "LP",
    "nombre": "L2 Materiales Herramientas y EPP proyecto FRIL Señalética en Raúl Marín",
@@ -266,7 +266,7 @@
     "iluminación",
     "red eléctrica"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3791-107-LE26",
    "tipo_licitacion": "LE",
    "nombre": "Red Eléctrica Sector Muelle de Melimoyu",

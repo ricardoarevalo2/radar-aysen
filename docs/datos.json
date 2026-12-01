@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T15:00:28.439246-03:00",
+ "actualizado": "2026-12-01T16:00:29.297453-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 200,
+ "total_region": 201,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -17,103 +17,9 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "4609-338-COT26",
-   "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-01T15:30:00-03:00",
-   "publicacion": "30-11 15:17",
-   "publicacion_iso": "2026-11-30T15:17:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "SERVICIO DE PRODUCCION TECNICA Y ARTISTICA FERIA PRODUCTIVA LOCAL, CHILE CHICO 2026 (Detalle en TDR adjunto)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION SERVICIO PRODUCCION EVENTO",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "2713-1484-COT26",
-   "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "monto": 400000,
-   "cierre_iso": "2026-12-01T15:30:00-03:00",
-   "publicacion": "30-11 11:01",
-   "publicacion_iso": "2026-11-30T11:01:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "49101702",
-     "Trofeos",
-     3,
-     "Trofeo de participación para los equipos del Campeonato de Kin Ball.\n- Altura máxima 30 cm, con base y figura.\n- Placa grabada o impresa con la leyenda: \"Campeonato de Kin Ball – Programa de Promoción de la Salud 2026 – Ilustre Municipalidad de Aysén y SEREMI de Salud Aysén\".\n- Quedan en poder de los equipos.\n- Entregados en el recinto antes del inicio de la actividad.\n- Adjuntar imagen referencial en la oferta."
-    ],
-    [
-     "50202306",
-     "Refrescos",
-     1,
-     "Stand de hidratación para participantes, martes 15/12/2026, 13:00 a 18:00 hrs.\n- 1 dispensador con disponibilidad total mínima de 20 litros de agua potable durante la actividad, presentado sobre una mesa.\n- Llave o sistema que permita el llenado de botellas de los participantes.\n- 90 vasos desechables nuevos.\n- Instalado antes del inicio de la actividad; el proveedor retira dispensador y mesa al término."
-    ],
-    [
-     "53102902",
-     "Prendas de deporte y buzos de hombre",
-     30,
-     "Arriendo de  petos o pecheras deportivas, 10 por color en 3 colores distintos, para diferenciar a los tres equipos.\n- Limpios y en buen estado.\n- Entregados en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no quedan en propiedad municipal. El proveedor los retira al término."
-    ],
-    [
-     "90111603",
-     "Salas de reuniones o banquetes",
-     1,
-     "Arriendo de recinto deportivo techado para Campeonato de Kin Ball, martes 15/12/2026, 13:00 a 18:00 hrs.\n- Capacidad mínima 150 personas.\n- Ubicado dentro del radio urbano de Puerto Aysén.\n- Con electricidad disponible.\n- Baños habilitados y separados para hombres y mujeres, con jabón, papel higiénico y toalla de papel o secador, en condiciones adecuadas de higiene.\n- Uso exclusivo durante todo el campeonato.\n- Indicar nombre y dirección del recinto en la oferta"
-    ],
-    [
-     "94101702",
-     "Asociaciones deportivas de empleados",
-     1,
-     "Servicio de árbitro de Kin Ball (hombre o mujer) para dirigir el campeonato completo, martes 15/12/2026, de 13:00 a 18:00 hrs, en Puerto Aysén.\n- Debe acreditar certificado de curso o de federación de Kin Ball, adjunto a la oferta.\n- Presentarse en el recinto antes del inicio de la actividad."
-    ],
-    [
-     "94101702",
-     "Asociaciones deportivas de empleados",
-     1,
-     "Arriendo de balón de Kin Ball reglamentario, diámetro aproximado 1,22 m, en buen estado.\n- Incluye inflador.\n- Entregado inflado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no queda en propiedad municipal. El proveedor lo retira al término."
-    ],
-    [
-     "94101702",
-     "Asociaciones deportivas de empleados",
-     1,
-     "Arriendo de tablero de puntajes, manual (abatible) o electrónico.\n- Marcador para 2 equipos.\n- Legible a 10 m de distancia.\n- Instalado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; el proveedor lo retira al término.\n- Adjuntar imagen referencial en la oferta."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de producción del Campeonato de Kin Ball, Programa PROMOS 2026, el 15/12/2026 de 13:00 a 18:00 hrs en Puerto Aysén. Incluye: arriendo de recinto techado (mín. 150 personas, baños y electricidad, radio urbano), árbitro certificado, balón reglamentario con inflador, 30 petos en 3 colores, 3 trofeos con placa, tablero de puntajes y stand de hidratación (20 L, 90 vasos). Presupuesto máximo $400.000 IVA incluido. Se adjudica todo a un solo proveedor. Ver ET adjuntas.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
     "Publicidad en medios no impresos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2713-1490-COT26",
    "nombre": "Arriendo espacio radial multiplataforma \"Voces que rompen el silencio\" - Folio 1504",
    "organismo": "I MUNICIPALIDAD DE AYSEN",
@@ -289,6 +195,100 @@
    "motivos": [
     "Ventas y marketing"
    ],
+   "nueva": false,
+   "codigo": "4609-338-COT26",
+   "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-02T16:11:00-03:00",
+   "publicacion": "30-11 15:17",
+   "publicacion_iso": "2026-11-30T15:17:00-03:00",
+   "ofertas": 2,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "SERVICIO DE PRODUCCION TECNICA Y ARTISTICA FERIA PRODUCTIVA LOCAL, CHILE CHICO 2026 (Detalle en TDR adjunto)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SERVICIO PRODUCCION EVENTO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": false,
+   "codigo": "2713-1484-COT26",
+   "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "monto": 400000,
+   "cierre_iso": "2026-12-02T19:58:00-03:00",
+   "publicacion": "30-11 11:01",
+   "publicacion_iso": "2026-11-30T11:01:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "49101702",
+     "Trofeos",
+     3,
+     "Trofeo de participación para los equipos del Campeonato de Kin Ball.\n- Altura máxima 30 cm, con base y figura.\n- Placa grabada o impresa con la leyenda: \"Campeonato de Kin Ball – Programa de Promoción de la Salud 2026 – Ilustre Municipalidad de Aysén y SEREMI de Salud Aysén\".\n- Quedan en poder de los equipos.\n- Entregados en el recinto antes del inicio de la actividad.\n- Adjuntar imagen referencial en la oferta."
+    ],
+    [
+     "50202306",
+     "Refrescos",
+     1,
+     "Stand de hidratación para participantes, martes 15/12/2026, 13:00 a 18:00 hrs.\n- 1 dispensador con disponibilidad total mínima de 20 litros de agua potable durante la actividad, presentado sobre una mesa.\n- Llave o sistema que permita el llenado de botellas de los participantes.\n- 90 vasos desechables nuevos.\n- Instalado antes del inicio de la actividad; el proveedor retira dispensador y mesa al término."
+    ],
+    [
+     "53102902",
+     "Prendas de deporte y buzos de hombre",
+     30,
+     "Arriendo de  petos o pecheras deportivas, 10 por color en 3 colores distintos, para diferenciar a los tres equipos.\n- Limpios y en buen estado.\n- Entregados en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no quedan en propiedad municipal. El proveedor los retira al término."
+    ],
+    [
+     "90111603",
+     "Salas de reuniones o banquetes",
+     1,
+     "Arriendo de recinto deportivo techado para Campeonato de Kin Ball, martes 15/12/2026, 13:00 a 18:00 hrs.\n- Capacidad mínima 150 personas.\n- Ubicado dentro del radio urbano de Puerto Aysén.\n- Con electricidad disponible.\n- Baños habilitados y separados para hombres y mujeres, con jabón, papel higiénico y toalla de papel o secador, en condiciones adecuadas de higiene.\n- Uso exclusivo durante todo el campeonato.\n- Indicar nombre y dirección del recinto en la oferta"
+    ],
+    [
+     "94101702",
+     "Asociaciones deportivas de empleados",
+     1,
+     "Servicio de árbitro de Kin Ball (hombre o mujer) para dirigir el campeonato completo, martes 15/12/2026, de 13:00 a 18:00 hrs, en Puerto Aysén.\n- Debe acreditar certificado de curso o de federación de Kin Ball, adjunto a la oferta.\n- Presentarse en el recinto antes del inicio de la actividad."
+    ],
+    [
+     "94101702",
+     "Asociaciones deportivas de empleados",
+     1,
+     "Arriendo de balón de Kin Ball reglamentario, diámetro aproximado 1,22 m, en buen estado.\n- Incluye inflador.\n- Entregado inflado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no queda en propiedad municipal. El proveedor lo retira al término."
+    ],
+    [
+     "94101702",
+     "Asociaciones deportivas de empleados",
+     1,
+     "Arriendo de tablero de puntajes, manual (abatible) o electrónico.\n- Marcador para 2 equipos.\n- Legible a 10 m de distancia.\n- Instalado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; el proveedor lo retira al término.\n- Adjuntar imagen referencial en la oferta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio de producción del Campeonato de Kin Ball, Programa PROMOS 2026, el 15/12/2026 de 13:00 a 18:00 hrs en Puerto Aysén. Incluye: arriendo de recinto techado (mín. 150 personas, baños y electricidad, radio urbano), árbitro certificado, balón reglamentario con inflador, 30 petos en 3 colores, 3 trofeos con placa, tablero de puntajes y stand de hidratación (20 L, 90 vasos). Presupuesto máximo $400.000 IVA incluido. Se adjudica todo a un solo proveedor. Ver ET adjuntas.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
    "nueva": true,
    "codigo": "1057062-583-COT26",
    "nombre": "Material de difusión y merchandising institucional_FCA 112 (2527, 2530, 2626)",
@@ -450,6 +450,35 @@
    "motivos": [
     "difusión"
    ],
+   "nueva": true,
+   "codigo": "1233615-1062-COT26",
+   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (hidrolavadora y manguera) para Liceo Politécnico A-1 de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 230000,
+   "cierre_iso": "2026-12-03T10:00:00-03:00",
+   "publicacion": "01-12 15:40",
+   "publicacion_iso": "2026-12-01T15:40:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40142008",
+     "Mangueras para agua",
+     1,
+     "Recursos para el aprendizaje e innovación (Hidrolavadora y manguera) para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo a requerimiento adjunto a la presente compra (debe llenar formulario 1)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1062-COT26",
+   "sin_detalle": false,
+   "descripcion": "Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación estudiantil, además de apoyar la difusión de las actividades institucionales y el mejoramiento de los espacios educativos.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
    "nueva": false,
    "codigo": "2042-448-COT26",
    "nombre": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental.",
@@ -569,6 +598,35 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1343644-120-COT26",
+   "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "DIDECO",
+   "monto": 632000,
+   "cierre_iso": "2026-12-04T08:00:00-03:00",
+   "publicacion": "01-12 15:15",
+   "publicacion_iso": "2026-12-01T15:15:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinado a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.\n-Decoración y ambientación del escenario\n-Personajes navideños\nSE ADJUNTA PDF CON REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-120-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad. SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "publicidad",
@@ -661,15 +719,15 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1343644-119-COT26",
    "nombre": "Servicios de producción y ambientación escenográfica Conmemoración de Navidad",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "unidad": "DIDECO",
-   "monto": 632000,
-   "cierre_iso": "2026-12-11T08:00:00-03:00",
-   "publicacion": "01-12 10:44",
-   "publicacion_iso": "2026-12-01T10:44:00-03:00",
+   "organismo": "",
+   "unidad": "",
+   "monto": null,
+   "cierre_iso": "",
+   "publicacion": "",
+   "publicacion_iso": "",
    "ofertas": 0,
    "productos": [
     [
@@ -682,8 +740,8 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-119-COT26",
    "sin_detalle": false,
    "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
+   "en_gracia": true,
+   "desaparecida_iso": "2026-12-01T16:00:29-03:00"
   }
  ],
  "historial": [
