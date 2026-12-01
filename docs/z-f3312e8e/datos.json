@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T10:00:28.653736-03:00",
+ "actualizado": "2026-12-01T11:00:28.952718-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 178,
+ "total_region": 190,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -22,161 +22,9 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
-    "eléctrico"
-   ],
-   "nueva": true,
-   "codigo": "2494-327-COT26",
-   "nombre": "SERVICIO ELÉCTRICO TRABAJOS NAVIDAD",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
-   "monto": 6080900,
-   "cierre_iso": "2026-12-01T10:00:00-03:00",
-   "publicacion": "30-11 09:56",
-   "publicacion_iso": "2026-11-30T09:56:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "81101605",
-     "Servicios electromecánicos",
-     1,
-     "SE REQUIERE CONTRATAR SERVICIO ELÉCTRICO PARA TRABAJOS VARIOS DE NAVIDAD (SEGÚN ESPECIFICACIONES ADJUNTAS). SE DARÁ PRIORIDAD A PROVEEDORES LOCALES. SE REQUIERE DOCUMENTACIÓN QUE ACREDITE CERTIFICACIÓN (LICENCIA SEC, OTROS). SE RECHAZA CUALQUIER OFERTA QUE CONTENGA COSTOS ADICIONALES. SE SOLICITA INDICAR DATOS DE CONTACTO Y BANCARIOS EN COTIZACIÓN."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-327-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE CONTRATAR SERVICIO ELÉCTRICO PARA TRABAJOS VARIOS DE NAVIDAD (SEGÚN ESPECIFICACIONES ADJUNTAS). SE DARÁ PRIORIDAD A PROVEEDORES LOCALES. SE REQUIERE DOCUMENTACIÓN QUE ACREDITE CERTIFICACIÓN (LICENCIA SEC, OTROS). SE RECHAZA CUALQUIER OFERTA QUE CONTENGA COSTOS ADICIONALES. SE SOLICITA INDICAR DATOS DE CONTACTO Y BANCARIOS EN COTIZACIÓN.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "iluminación"
-   ],
-   "nueva": true,
-   "codigo": "1233615-1058-COT26",
-   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 450000,
-   "cierre_iso": "2026-12-01T10:15:00-03:00",
-   "publicacion": "30-11 09:59",
-   "publicacion_iso": "2026-11-30T09:59:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39111504",
-     "Sistemas de iluminación de escenario o estudio",
-     1,
-     "Recursos para el aprendizaje e innovación (atril, focos y otros) para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo a requerimiento adjunto a la presente compra (llenar formulario 1)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1058-COT26",
-   "sin_detalle": false,
-   "descripcion": "Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación estudiantil, además de apoyar la difusión de las actividades institucionales y el mejoramiento de los espacios educativos.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios"
-   ],
-   "nueva": true,
-   "codigo": "1233615-1059-COT26",
-   "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 302470,
-   "cierre_iso": "2026-12-01T10:30:00-03:00",
-   "publicacion": "30-11 10:22",
-   "publicacion_iso": "2026-11-30T10:22:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26121636",
-     "Cables de alimentación",
-     1,
-     "insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral, de acuerdo a requerimiento adjunto a la presente compra (debe llenar el formulario N°1)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se solicita la adquisición de insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "nueva": true,
-   "codigo": "2713-1484-COT26",
-   "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "monto": 400000,
-   "cierre_iso": "2026-12-01T11:15:00-03:00",
-   "publicacion": "30-11 11:01",
-   "publicacion_iso": "2026-11-30T11:01:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "49101702",
-     "Trofeos",
-     3,
-     "Trofeo de participación para los equipos del Campeonato de Kin Ball.\n- Altura máxima 30 cm, con base y figura.\n- Placa grabada o impresa con la leyenda: \"Campeonato de Kin Ball – Programa de Promoción de la Salud 2026 – Ilustre Municipalidad de Aysén y SEREMI de Salud Aysén\".\n- Quedan en poder de los equipos.\n- Entregados en el recinto antes del inicio de la actividad.\n- Adjuntar imagen referencial en la oferta."
-    ],
-    [
-     "50202306",
-     "Refrescos",
-     1,
-     "Stand de hidratación para participantes, martes 15/12/2026, 13:00 a 18:00 hrs.\n- 1 dispensador con disponibilidad total mínima de 20 litros de agua potable durante la actividad, presentado sobre una mesa.\n- Llave o sistema que permita el llenado de botellas de los participantes.\n- 90 vasos desechables nuevos.\n- Instalado antes del inicio de la actividad; el proveedor retira dispensador y mesa al término."
-    ],
-    [
-     "53102902",
-     "Prendas de deporte y buzos de hombre",
-     30,
-     "Arriendo de  petos o pecheras deportivas, 10 por color en 3 colores distintos, para diferenciar a los tres equipos.\n- Limpios y en buen estado.\n- Entregados en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no quedan en propiedad municipal. El proveedor los retira al término."
-    ],
-    [
-     "90111603",
-     "Salas de reuniones o banquetes",
-     1,
-     "Arriendo de recinto deportivo techado para Campeonato de Kin Ball, martes 15/12/2026, 13:00 a 18:00 hrs.\n- Capacidad mínima 150 personas.\n- Ubicado dentro del radio urbano de Puerto Aysén.\n- Con electricidad disponible.\n- Baños habilitados y separados para hombres y mujeres, con jabón, papel higiénico y toalla de papel o secador, en condiciones adecuadas de higiene.\n- Uso exclusivo durante todo el campeonato.\n- Indicar nombre y dirección del recinto en la oferta"
-    ],
-    [
-     "94101702",
-     "Asociaciones deportivas de empleados",
-     1,
-     "Servicio de árbitro de Kin Ball (hombre o mujer) para dirigir el campeonato completo, martes 15/12/2026, de 13:00 a 18:00 hrs, en Puerto Aysén.\n- Debe acreditar certificado de curso o de federación de Kin Ball, adjunto a la oferta.\n- Presentarse en el recinto antes del inicio de la actividad."
-    ],
-    [
-     "94101702",
-     "Asociaciones deportivas de empleados",
-     1,
-     "Arriendo de balón de Kin Ball reglamentario, diámetro aproximado 1,22 m, en buen estado.\n- Incluye inflador.\n- Entregado inflado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no queda en propiedad municipal. El proveedor lo retira al término."
-    ],
-    [
-     "94101702",
-     "Asociaciones deportivas de empleados",
-     1,
-     "Arriendo de tablero de puntajes, manual (abatible) o electrónico.\n- Marcador para 2 equipos.\n- Legible a 10 m de distancia.\n- Instalado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; el proveedor lo retira al término.\n- Adjuntar imagen referencial en la oferta."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de producción del Campeonato de Kin Ball, Programa PROMOS 2026, el 15/12/2026 de 13:00 a 18:00 hrs en Puerto Aysén. Incluye: arriendo de recinto techado (mín. 150 personas, baños y electricidad, radio urbano), árbitro certificado, balón reglamentario con inflador, 30 petos en 3 colores, 3 trofeos con placa, tablero de puntajes y stand de hidratación (20 L, 90 vasos). Presupuesto máximo $400.000 IVA incluido. Se adjudica todo a un solo proveedor. Ver ET adjuntas.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
     "ampolletas"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1403-534-COT26",
    "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -227,6 +75,71 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
    "sin_detalle": false,
    "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "nueva": true,
+   "codigo": "2713-1484-COT26",
+   "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "monto": 400000,
+   "cierre_iso": "2026-12-01T15:30:00-03:00",
+   "publicacion": "30-11 11:01",
+   "publicacion_iso": "2026-11-30T11:01:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "49101702",
+     "Trofeos",
+     3,
+     "Trofeo de participación para los equipos del Campeonato de Kin Ball.\n- Altura máxima 30 cm, con base y figura.\n- Placa grabada o impresa con la leyenda: \"Campeonato de Kin Ball – Programa de Promoción de la Salud 2026 – Ilustre Municipalidad de Aysén y SEREMI de Salud Aysén\".\n- Quedan en poder de los equipos.\n- Entregados en el recinto antes del inicio de la actividad.\n- Adjuntar imagen referencial en la oferta."
+    ],
+    [
+     "50202306",
+     "Refrescos",
+     1,
+     "Stand de hidratación para participantes, martes 15/12/2026, 13:00 a 18:00 hrs.\n- 1 dispensador con disponibilidad total mínima de 20 litros de agua potable durante la actividad, presentado sobre una mesa.\n- Llave o sistema que permita el llenado de botellas de los participantes.\n- 90 vasos desechables nuevos.\n- Instalado antes del inicio de la actividad; el proveedor retira dispensador y mesa al término."
+    ],
+    [
+     "53102902",
+     "Prendas de deporte y buzos de hombre",
+     30,
+     "Arriendo de  petos o pecheras deportivas, 10 por color en 3 colores distintos, para diferenciar a los tres equipos.\n- Limpios y en buen estado.\n- Entregados en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no quedan en propiedad municipal. El proveedor los retira al término."
+    ],
+    [
+     "90111603",
+     "Salas de reuniones o banquetes",
+     1,
+     "Arriendo de recinto deportivo techado para Campeonato de Kin Ball, martes 15/12/2026, 13:00 a 18:00 hrs.\n- Capacidad mínima 150 personas.\n- Ubicado dentro del radio urbano de Puerto Aysén.\n- Con electricidad disponible.\n- Baños habilitados y separados para hombres y mujeres, con jabón, papel higiénico y toalla de papel o secador, en condiciones adecuadas de higiene.\n- Uso exclusivo durante todo el campeonato.\n- Indicar nombre y dirección del recinto en la oferta"
+    ],
+    [
+     "94101702",
+     "Asociaciones deportivas de empleados",
+     1,
+     "Servicio de árbitro de Kin Ball (hombre o mujer) para dirigir el campeonato completo, martes 15/12/2026, de 13:00 a 18:00 hrs, en Puerto Aysén.\n- Debe acreditar certificado de curso o de federación de Kin Ball, adjunto a la oferta.\n- Presentarse en el recinto antes del inicio de la actividad."
+    ],
+    [
+     "94101702",
+     "Asociaciones deportivas de empleados",
+     1,
+     "Arriendo de balón de Kin Ball reglamentario, diámetro aproximado 1,22 m, en buen estado.\n- Incluye inflador.\n- Entregado inflado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; no queda en propiedad municipal. El proveedor lo retira al término."
+    ],
+    [
+     "94101702",
+     "Asociaciones deportivas de empleados",
+     1,
+     "Arriendo de tablero de puntajes, manual (abatible) o electrónico.\n- Marcador para 2 equipos.\n- Legible a 10 m de distancia.\n- Instalado y operativo en el recinto antes de las 13:00 hrs del 15/12/2026.\n- Uso exclusivo durante la actividad; el proveedor lo retira al término.\n- Adjuntar imagen referencial en la oferta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio de producción del Campeonato de Kin Ball, Programa PROMOS 2026, el 15/12/2026 de 13:00 a 18:00 hrs en Puerto Aysén. Incluye: arriendo de recinto techado (mín. 150 personas, baños y electricidad, radio urbano), árbitro certificado, balón reglamentario con inflador, 30 petos en 3 colores, 3 trofeos con placa, tablero de puntajes y stand de hidratación (20 L, 90 vasos). Presupuesto máximo $400.000 IVA incluido. Se adjudica todo a un solo proveedor. Ver ET adjuntas.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -328,6 +241,64 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=553153-21-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere cotizar materiales de construcción para beneficiarios del fondo ORASMI, con entrega en la Delegación Presidencial, ubicada en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "iluminación"
+   ],
+   "nueva": false,
+   "codigo": "1233615-1058-COT26",
+   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 450000,
+   "cierre_iso": "2026-12-02T10:30:00-03:00",
+   "publicacion": "30-11 09:59",
+   "publicacion_iso": "2026-11-30T09:59:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39111504",
+     "Sistemas de iluminación de escenario o estudio",
+     1,
+     "Recursos para el aprendizaje e innovación (atril, focos y otros) para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo a requerimiento adjunto a la presente compra (llenar formulario 1)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1058-COT26",
+   "sin_detalle": false,
+   "descripcion": "Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación estudiantil, además de apoyar la difusión de las actividades institucionales y el mejoramiento de los espacios educativos.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "3950-765-COT26",
+   "nombre": "MEJORAS EN SISTEMA DE CLIMATIZACION Y AGUA CALIENTE EN ISALAS HUICHAS",
+   "organismo": "DIRECCION SALUD RURAL",
+   "unidad": "Dirección de Salud Rural",
+   "monto": 4500000,
+   "cierre_iso": "2026-12-02T11:00:00-03:00",
+   "publicacion": "01-12 10:51",
+   "publicacion_iso": "2026-12-01T10:51:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102305",
+     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
+     1,
+     "MEJORA EN SISTEMA DE CLIMATIZACION Y AGUA CALIENTE EN POSTAS DE ISLAS HUICHAS SE ADJUNTAN ESPECIFICACIONE TECNICAS."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3950-765-COT26",
+   "sin_detalle": false,
+   "descripcion": "INCLUIR GASTOS OPERACIONALES EN COTIZACION\nCERTIFICACION SEC",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -634,6 +605,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1059-COT26",
+   "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 302470,
+   "cierre_iso": "2026-12-01T10:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26",
+   "primera_vista_iso": "2026-11-30T11:00:27-03:00",
+   "removida_iso": "2026-12-01T11:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "2494-327-COT26",
+   "nombre": "SERVICIO ELÉCTRICO TRABAJOS NAVIDAD",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 6080900,
+   "cierre_iso": "2026-12-01T10:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-327-COT26",
+   "primera_vista_iso": "2026-11-30T10:00:39-03:00",
+   "removida_iso": "2026-12-01T11:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1494998-32-COT26",
    "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.",
