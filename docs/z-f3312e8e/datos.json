@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T12:00:29.157894-03:00",
+ "actualizado": "2026-12-01T13:00:28.780272-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 200,
+ "total_region": 195,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -24,7 +24,7 @@
    "motivos": [
     "electricidad"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2713-1484-COT26",
    "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
    "organismo": "I MUNICIPALIDAD DE AYSEN",
@@ -89,7 +89,7 @@
    "motivos": [
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "553153-21-COT26",
    "nombre": "Materiales de construcción",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
@@ -512,6 +512,47 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26",
    "sin_detalle": false,
    "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para 02 generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje, desmontaje, instalación, conexión y puesta en marcha de tres (03) UPS de 10 kVA, monofásicas y trifásicas, en dependencias del edificio del Gobierno Regional.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "3540-325-COT26",
+   "nombre": "Reptos, bateria e Insumos para Generador Kolvo",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "monto": 350000,
+   "cierre_iso": "2026-12-06T07:38:00-03:00",
+   "publicacion": "19-11 15:07",
+   "publicacion_iso": "2026-11-19T15:07:00-03:00",
+   "ofertas": 3,
+   "productos": [
+    [
+     "26111709",
+     "Baterías de níquel-cadmio",
+     1,
+     "Bateria 12V 32 AMP BORNES TIPO TORNILLO, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 100.000. IVA INCLUIDO"
+    ],
+    [
+     "39121608",
+     "Fusibles de clase",
+     2,
+     "Fusible 30A 250V, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 20.000. IVA INCLUIDO"
+    ],
+    [
+     "40151605",
+     "Compresores de motor",
+     1,
+     "MOTOR DE ARRANQUE N°QD114A 12V 1.2KW, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 230.000. IVA INCLUIDO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-325-COT26",
+   "sin_detalle": false,
+   "descripcion": "Indicar plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios. (LEER TÉRMINOS DE REFERENCIA ADJUNTO). Plazo desde emisión orden de compra, presupuesto disponible por ítems o línea, ajustar presupuesto*****",
    "en_gracia": false,
    "desaparecida_iso": ""
   },

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T12:00:29.157894-03:00",
+ "actualizado": "2026-12-01T13:00:28.780272-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 200,
+ "total_region": 195,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,65 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "marketing",
-    "publicidad"
-   ],
-   "nueva": false,
-   "codigo": "2713-1486-COT26",
-   "nombre": "Comunicaciones Sol.1513 .",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "monto": 600000,
-   "cierre_iso": "2026-12-01T12:00:00-03:00",
-   "publicacion": "30-11 10:12",
-   "publicacion_iso": "2026-11-30T10:12:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60105409",
-     "Materiales educativos de publicidad y marketing de marca",
-     6,
-     "LETRERO TELA PVC Blackout segun especificaciones tecnicas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1486-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquisición de Letreo tela pvc Blackout según detalle, las ofertas deberán: incluir la totalidad de los productos solicitados, ajustarse al presupuesto disponible , el oferente asumirá COSTO DE TRANSPORTE, hasta Aysén(no desglosarlo como ítem aparte), debe incluir ficha técnica e indicar plazo de entrega se contará desde el dia habíl subsiguiente al envio o/c. Ofertas que no cumplan con lo anterior serán rechazadas.Oferta debe presentar cotizacion con la especificaciones solicitadas.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicitaria"
-   ],
-   "nueva": false,
-   "codigo": "4066-572-COT26",
-   "nombre": " Servicios de Impresión, Merchandising, Información Turística",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-01T12:00:00-03:00",
-   "publicacion": "27-11 15:30",
-   "publicacion_iso": "2026-11-27T15:30:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicios de impresión de merchandising de información turística para las 5 Oficinas de Información Turística de Río Ibáñez, en lote único: 100 bolsas ecológicas, 345 llaveros, 80 sets de stickers, 65 materos enlozados, 245 stickers brillantes y 28 libretas A5 con mapas. Diseños 100% ilustrados, sin IA. Entrega en Bodega Municipal de Puerto Ingeniero Ibáñez, a más tardar el miércoles 16 de diciembre de 2026. Ver TDR y Formatos adjuntos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-572-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de diseño, impresión y entrega de merchandising para las Oficinas de Información Turística: 100 bolsas ecológicas, 345 llaveros, 80 sets de stickers, 65 materos enlozados, 245 stickers brillantes y 28 libretas A5 con mapas. Diseños 100% ilustrados, sin uso de IA. Presupuesto: $3.000.000, impuesto incluido. Entrega en Bodega Municipal de Puerto Ingeniero Ibáñez, a más tardar el miércoles 16 de diciembre de 2026. Ver TDR y Formatos N°1, N°2 y N°3 adjuntos.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -107,7 +48,7 @@
    "motivos": [
     "radio"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2713-1484-COT26",
    "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
    "organismo": "I MUNICIPALIDAD DE AYSEN",
@@ -230,7 +171,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2494-328-COT26",
    "nombre": "Servicio Circense para un espectáculo a los vecinos y vecinas del Barrio Villa General Bernales - Programa Recuperación de Barrios / MINVU",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -286,6 +227,36 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "marketing",
+    "publicidad"
+   ],
+   "nueva": false,
+   "codigo": "2713-1486-COT26",
+   "nombre": "Comunicaciones Sol.1513 .",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "monto": 600000,
+   "cierre_iso": "2026-12-02T14:07:00-03:00",
+   "publicacion": "30-11 10:12",
+   "publicacion_iso": "2026-11-30T10:12:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "60105409",
+     "Materiales educativos de publicidad y marketing de marca",
+     6,
+     "LETRERO TELA PVC Blackout segun especificaciones tecnicas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1486-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de Letreo tela pvc Blackout según detalle, las ofertas deberán: incluir la totalidad de los productos solicitados, ajustarse al presupuesto disponible , el oferente asumirá COSTO DE TRANSPORTE, hasta Aysén(no desglosarlo como ítem aparte), debe incluir ficha técnica e indicar plazo de entrega se contará desde el dia habíl subsiguiente al envio o/c. Ofertas que no cumplan con lo anterior serán rechazadas.Oferta debe presentar cotizacion con la especificaciones solicitadas.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "audiovisuales",
     "transmisión en vivo"
    ],
@@ -310,6 +281,167 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-123-COT26",
    "sin_detalle": false,
    "descripcion": "El Gobierno Regional de Aysén requiere contar con el servicio de operación técnica de los equipos audiovisuales institucionales para transmitir en vivo las sesiones públicas tanto ordinarias como extraordinarias y el trabajo de comisiones del Consejo Regional de Aysén, por su canal institucional de You Tube. La transmisión y publicación facilitan el acceso de la ciudadanía a las deliberaciones del Consejo Regional, conforme al principio de transparencia en la función pública.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1057062-583-COT26",
+   "nombre": "Material de difusión y merchandising institucional_FCA 112 (2527, 2530, 2626)",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 7280000,
+   "cierre_iso": "2026-12-03T08:00:00-03:00",
+   "publicacion": "01-12 12:57",
+   "publicacion_iso": "2026-12-01T12:57:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "14111531",
+     "Libros o cuadernos de registro",
+     30,
+     "Cuadernos (URY RED 22991) 24 x 36 cm extendido y 24 x 18 cm cerrado. Tapas duras de cartón piedra de 2 mm, revestidas en papel adhesivo semibrillo 4/4 color más termolaminado 1/1. Interior de 300 páginas (150 hojas) 1/1 negro, todas iguales. Anillado doble cero"
+    ],
+    [
+     "26111711",
+     "Baterías de litio",
+     75,
+     "Cargadores portátiles (power banks) (DCNyT) De características y diseño similares a la imagen adjunta, pequeños, con el logotipo institucional DCNyT por un lado. Capacidad de 2.200 mAh o similar, con al menos una salida USB y entrada de carga USB tipo C. Incluye cable"
+    ],
+    [
+     "44122011",
+     "Carpetas para archivos",
+     500,
+     "Carpetas institucionales (DCNyT) Tamaño oficio: cerrada 24 x 34 cm, extendida 49,5 x 42,9 cm, con bolsillo interior de 9 cm para guardar documentos. Impresión 4/0 color en papel couché 300 g, troquel estándar, según diseño adjunto."
+    ],
+    [
+     "44122011",
+     "Carpetas para archivos",
+     300,
+     "Carpetas (URY RED 22991) 24 x 30 cm cerrada, con bolsillo integrado, impresión a todo color según diseño referencial adjunto."
+    ],
+    [
+     "46171515",
+     "Estuches de llaves o llaveros",
+     100,
+     "Llaveros metálicos (DCNyT) Placa metálica, de preferencia color gris (metálico), con el logotipo institucional DCNyT por una cara según diseño adjunto. Incluye argolla."
+    ],
+    [
+     "49101609",
+     "Ornamentos y decoraciones",
+     2,
+     "Marco selfie en fomex. (URY RED 22991)  De 100 x 80 cm, fomex de 5 mm, impreso según diseño referencial adjunto."
+    ],
+    [
+     "53102512",
+     "pañuelos",
+     25,
+     "Pañuelos personalizados de 30x30 cm (URY RED 22991)  De 30 x 30 cm, personalizados según diseño."
+    ],
+    [
+     "53121608",
+     "Bolsas para compras",
+     300,
+     "Bolsas ecológicas de TNT(URY RED 22991) Estampadas a una cara, según diseño referencial adjunto"
+    ],
+    [
+     "55101515",
+     "Material de promoción o informes anuales",
+     200,
+     "Marcadores de página (URY RED 22991) 4 x 15 cm, impresos 4/4 color con termolaminado"
+    ],
+    [
+     "55121714",
+     "Banderolas",
+     2,
+     "Pendón roller de 80 x 200 cm (URY RED 22991) Con estructura roller, gráfica impresa y bolso de transporte."
+    ],
+    [
+     "55121714",
+     "Banderolas",
+     1,
+     "Pendón roller de 90 x 200 cm. (URY RED 22991) Con estructura roller, gráfica impresa y bolso de transporte."
+    ],
+    [
+     "55121714",
+     "Banderolas",
+     1,
+     "Panel araña con lateral 3000x320 cm con bolso (URY RED 22991) Frente más 2 laterales: 286 cm de ancho x 222 cm de alto. Estructura expandible, de montaje sin herramientas. Gráfica impresa por sublimación en tela, fijada con velcro. Incluye bolso de transporte."
+    ],
+    [
+     "55121714",
+     "Banderolas",
+     2,
+     "Panel araña de 4 cuerpos (programa orquesta) De 300 x 230 cm. Estructura de aluminio con conectores ultra resistentes. Textil con tela sublimada. Montaje rápido con sistema de velcro, sin herramientas. Diseño: logo Universidad de Aysén y logo Orquesta de Cámara Universidad de Aysén (se enviará al proveedor adjudicado). Imagen referencial adjunta."
+    ],
+    [
+     "55121804",
+     "Distintivos o porta distintivos",
+     50,
+     "Lanyards (URY RED 22991) Color blanco, con estampado y mosquetón."
+    ],
+    [
+     "60101401",
+     "Insignias",
+     200,
+     "pins redondos metalicos (ury red 22991) de 2,5 cm personalizados con dome (resina permanente)"
+    ],
+    [
+     "60121523",
+     "Bolígrafos permanentes",
+     750,
+     "Bolígrafos metálicos  (DCNyT) Retráctiles, metálicos o metalizados, tipo stylus, de preferencia color azul, según imagen referencial. Logotipo institucional DCNyT por un lado, respetando diseño y colores de referencia."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     100,
+     "Chapitas de 5,5 cm (URY RED 22991) Chapitas personalizadas de 5,5 cm de diámetro, según diseño."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     100,
+     "Chapitas de 2 cm  (URY RED 22991) Chapitas personalizadas de 2 cm de diámetro, según diseño."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     300,
+     "Pasaportes (URY RED 22991) Portada y contraportada en papel couché 300 g; páginas interiores en papel bond; impresión 4/4 color. Formato media carta y número de páginas según diseño referencial adjunto."
+    ],
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     300,
+     "Adhesivos troquelados 10 x 15 cm (URY RED 22991) Impresión a todo color, troquelados según diseño, con respaldo adhesivo."
+    ],
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     100,
+     "Adhesivos troquelados de 5 cm (URY RED 22991) Impresión a todo color, troquelados según diseño, con respaldo adhesivo."
+    ],
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     300,
+     "Adhesivos troquelados de 8 x 8 cm (URY RED 22991) Impresión a todo color, troquelados según diseño, con respaldo adhesivo."
+    ],
+    [
+     "90151803",
+     "Construcción o creación de stands de feria",
+     1,
+     "Stand publicitario tipo counter con cenefa (URY RED 22991) Con cenefa impresa, en PVC, según diseño referencial adjunto."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-583-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere cotizar el insumo descrito en el presente formulario. Cotización debe indicar la especificación técnica de lo ofertado y el plazo de entrega en días corridos. Deberá ser proveedor local. Se prioriza el proveedor que oferte el menor plazo ofertado que cumpla con lo especificado.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -351,6 +483,59 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
    "sin_detalle": false,
    "descripcion": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental. según solicitud adjunta.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Publicidad en medios no impresos"
+   ],
+   "nueva": true,
+   "codigo": "1092-110-COT26",
+   "nombre": "SIC 488 SIRE 486 Artículos para actividades de educación y difusión DEPRIF GORE",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "XI Región - Oficina Regional de Aysén",
+   "monto": 6000000,
+   "cierre_iso": "2026-12-03T14:30:00-03:00",
+   "publicacion": "01-12 12:21",
+   "publicacion_iso": "2026-12-01T12:21:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101603",
+     "Publicidad en Internet",
+     1,
+     "Animación 2D y adaptación vertical (Ver especificaciones técnicas adjuntas)"
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     4,
+     "Cápsulas de terreno y adaptaciones (Ver especificaciones técnicas adjuntas)"
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     5,
+     "Testimonios (Ver especificaciones técnicas adjuntas)"
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     1,
+     "Ocho recortes verticales (Ver especificaciones técnicas adjuntas)"
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     1,
+     "Televisión, redes sociales y difusión complementaria ofrecida (Ver especificaciones técnicas adjuntas)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-110-COT26",
+   "sin_detalle": false,
+   "descripcion": "Contratar la producción y difusión de contenidos audiovisuales que comuniquen a la comunidad los objetivos, acciones y resultados del proyecto. El servicio comprende una cápsula animada, cuatro cápsulas de terreno, cinco testimonios de beneficiarios, sus adaptaciones y recortes, y la difusión en televisión y redes sociales dirigida al público de la Región de Aysén (Ver especificaciones técnicas adjuntas)",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -502,6 +687,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-572-COT26",
+   "nombre": " Servicios de Impresión, Merchandising, Información Turística",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-01T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitaria"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-572-COT26",
+   "primera_vista_iso": "2026-11-27T16:08:41-03:00",
+   "removida_iso": "2026-12-01T13:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-534-COT26",
    "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
