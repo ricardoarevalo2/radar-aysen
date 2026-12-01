@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T04:00:35.440146-03:00",
+ "actualizado": "2026-12-01T05:00:38.195205-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 176,
+ "total_region": 175,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "registro fotográfico"
-   ],
-   "nueva": false,
-   "codigo": "885-925-COT26",
-   "nombre": "La Contraloria requiere contratar el mantenimiento correctivo del vehículo Nissan X-Trail, patente DTDG-37, de la Contraloría Regional de Aysé",
-   "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-   "unidad": "Contraloría General de la República",
-   "monto": 1400000,
-   "cierre_iso": "2026-12-01T04:38:00-03:00",
-   "publicacion": "12-11 15:37",
-   "publicacion_iso": "2026-11-12T15:37:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "25191513",
-     "Kit de mantenimiento de vehículo de soporte en tierra",
-     1,
-     "Contratación de mantenimiento vehicular en taller de la Región de Aysén. Incluye reemplazo de bujes traseros, amortiguadores, bieletas, bujes de cuna, intervención de cremallera y alineación con repuestos nuevos. Exige garantía mínima de 6 meses, informe técnico con registro fotográfico y entrega de piezas cambiadas. Cotizar detallando repuestos, plazos y ubicación sin cobros duplicados. Por favor apegarse a los términos de referencia."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=885-925-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere contratar el mantenimiento correctivo del vehículo Nissan X-Trail, patente DTDG-37, de la Contraloría Regional de Aysé",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -473,6 +444,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "885-925-COT26",
+   "nombre": "La Contraloria requiere contratar el mantenimiento correctivo del vehículo Nissan X-Trail, patente DTDG-37, de la Contraloría Regional de Aysé",
+   "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+   "monto": 1400000,
+   "cierre_iso": "2026-12-01T04:38:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "registro fotográfico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=885-925-COT26",
+   "primera_vista_iso": "2026-11-12T18:12:42-03:00",
+   "removida_iso": "2026-12-01T05:00:38-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4066-573-COT26",
    "nombre": "SERVICIO DE TRANSPORTE TALLER DE BOCHAS  \t",
