@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T18:00:25.706614-03:00",
+ "actualizado": "2026-12-01T19:00:27.675659-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 223,
+ "total_region": 226,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -671,6 +671,100 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4644-169-COT26",
    "sin_detalle": false,
    "descripcion": "Adquirir insumos náuticos destinados a mantener las condiciones de seguridad y operatividad de la embarcación LM GLACIARES, utilizada en labores operativas, de fiscalización, patrullaje y apoyo logístico en el Parque Nacional Laguna San Rafael",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolletas"
+   ],
+   "nueva": true,
+   "codigo": "1403-534-COT26",
+   "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 712328,
+   "cierre_iso": "2026-12-02T18:47:00-03:00",
+   "publicacion": "30-11 10:47",
+   "publicacion_iso": "2026-11-30T10:47:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "30103313",
+     "Molduras no metálicas",
+     7,
+     "MOLDURA PINO GP 13X68X3 RD"
+    ],
+    [
+     "30141503",
+     "Aislamiento de espuma",
+     3,
+     "ESPUMA NIVE 3 EN1 REND 10 M2 3MM"
+    ],
+    [
+     "30161710",
+     "Suelos laminados",
+     16,
+     "PISO LAMINADO 8MM NEW 2.130M2"
+    ],
+    [
+     "31211501",
+     "Pinturas al esmalte",
+     1,
+     "ESMALTE AGUA SEALC BL SAT 4GL"
+    ],
+    [
+     "32111503",
+     "Diodos emisores de luz (LED)",
+     5,
+     "PANEL LED DUAL 30X60 1800LM"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     3,
+     "LAMPARA EMERGENCIA 2 FOCOS 1600LM"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "1403-500-COT26",
+   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIESEL PARA GRUPO ELECTROGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 292460,
+   "cierre_iso": "2026-12-02T19:00:00-03:00",
+   "publicacion": "01-12 18:55",
+   "publicacion_iso": "2026-12-01T18:55:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "15101505",
+     "Diesel",
+     100,
+     "100 LITROS DE PETROLEO DIESEL PARA GENERADOR ESTACIONARIO Y PORTATIL."
+    ],
+    [
+     "15101507",
+     "Bencina",
+     60,
+     "60 LITROS DE BENCINA DE 93 OCTANOS PARA MOTOTRONZADORA, MOTOBOMBA Y EQUIPAMIENTO MENOR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-500-COT26",
+   "sin_detalle": false,
+   "descripcion": "LOS PRODUCTOS DEBEN SER ENTREGADOS EN ARMANDO HERNANDEZ 576, PUERTO AYSEN. FLETE INCLUIDO EN PRECIO OFERTADO. SE DESESTIMARAN OFERTAS VALORADAS EN 0 - 1 PESO. SERAN VALIDAS LAS OFERTAS QUE CUMPLAN CON LA TOTALIDAD DE LOS PRODUCTOS. CRITERIOS: 50% PRECIO, 20% PLAZO DE ENTREGA, 10% SUSTENTABILIDAD Y 20% PROVEEDOR LOCAL. NO SE ACEPTARAN OFERTAS CON ENTREGA IGUAL O SUPERIOR A 4 DIAS HABILES.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1360,24 +1454,6 @@
   }
  ],
  "historial": [
-  {
-   "codigo": "1403-534-COT26",
-   "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 712328,
-   "cierre_iso": "2026-12-01T11:30:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolletas"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
-   "primera_vista_iso": "2026-11-30T11:00:27-03:00",
-   "removida_iso": "2026-12-01T12:00:29-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
   {
    "codigo": "2494-327-COT26",
    "nombre": "SERVICIO ELÉCTRICO TRABAJOS NAVIDAD",

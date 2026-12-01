@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T18:00:25.706614-03:00",
+ "actualizado": "2026-12-01T19:00:27.675659-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 223,
+ "total_region": 226,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -77,7 +77,7 @@
    "motivos": [
     "Fotógrafos y camarógrafos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2494-331-COT26",
    "nombre": "Contratación Servicio Cabina Fotográfica - Barrio arturo PRat - Programa Recuperación de Barrios",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -187,6 +187,65 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZACION SERVICIO PRODUCCION EVENTO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1403-534-COT26",
+   "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 712328,
+   "cierre_iso": "2026-12-02T18:47:00-03:00",
+   "publicacion": "30-11 10:47",
+   "publicacion_iso": "2026-11-30T10:47:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "30103313",
+     "Molduras no metálicas",
+     7,
+     "MOLDURA PINO GP 13X68X3 RD"
+    ],
+    [
+     "30141503",
+     "Aislamiento de espuma",
+     3,
+     "ESPUMA NIVE 3 EN1 REND 10 M2 3MM"
+    ],
+    [
+     "30161710",
+     "Suelos laminados",
+     16,
+     "PISO LAMINADO 8MM NEW 2.130M2"
+    ],
+    [
+     "31211501",
+     "Pinturas al esmalte",
+     1,
+     "ESMALTE AGUA SEALC BL SAT 4GL"
+    ],
+    [
+     "32111503",
+     "Diodos emisores de luz (LED)",
+     5,
+     "PANEL LED DUAL 30X60 1800LM"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     3,
+     "LAMPARA EMERGENCIA 2 FOCOS 1600LM"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -747,24 +806,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-572-COT26",
    "primera_vista_iso": "2026-11-27T16:08:41-03:00",
    "removida_iso": "2026-12-01T13:00:28-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-534-COT26",
-   "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 712328,
-   "cierre_iso": "2026-12-01T11:30:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
-   "primera_vista_iso": "2026-11-30T11:00:27-03:00",
-   "removida_iso": "2026-12-01T12:00:29-03:00",
    "estado_api": null,
    "adj_nombre": null,
    "adj_monto": null,
@@ -1732,24 +1773,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1282238-98-COT26",
    "primera_vista_iso": "2026-11-23T17:00:24-03:00",
    "removida_iso": "2026-11-25T11:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2713-1468-COT26",
-   "nombre": " Servicio de producción artística y mediación cultural para Borde Cultural – «Entre pluma, papel y acordes - Folio 1538",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "monto": 6000000,
-   "cierre_iso": "2026-11-24T18:15:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1468-COT26",
-   "primera_vista_iso": "2026-11-23T18:34:52-03:00",
-   "removida_iso": "2026-11-24T19:00:36-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
