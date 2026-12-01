@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T19:00:27.675659-03:00",
+ "actualizado": "2026-12-01T20:00:28.149646-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 226,
+ "total_region": 229,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -888,6 +888,161 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26",
    "sin_detalle": false,
    "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1403-545-COT26",
+   "nombre": "COMPRA DE MATERIALES DE MANTENCIÓN Y REPARACIÓN UNIDAD CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 239420,
+   "cierre_iso": "2026-12-03T10:00:00-03:00",
+   "publicacion": "01-12 19:32",
+   "publicacion_iso": "2026-12-01T19:32:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "15121501",
+     "Aceite de motor",
+     1,
+     "Aceite para mezcla de motor 2 tiempos, envase 250 cc."
+    ],
+    [
+     "15121520",
+     "Lubricantes de uso general",
+     1,
+     "Lubricante multiuso en aerosol 325 ml."
+    ],
+    [
+     "23171515",
+     "Electrodos para soldar",
+     5,
+     "Electrodo para soldar E6011 3/32\", por kilo."
+    ],
+    [
+     "23171515",
+     "Electrodos para soldar",
+     5,
+     "Electrodo para soldar E7018 3/32\", por kilo."
+    ],
+    [
+     "23171515",
+     "Electrodos para soldar",
+     5,
+     "Electrodo para soldar E6011 1/8\", por kilo."
+    ],
+    [
+     "27111907",
+     "Cepillos de alambre",
+     1,
+     "Escobilla de acero manual."
+    ],
+    [
+     "30111504",
+     "Morteros",
+     2,
+     "Adhesivo cerámico en polvo, saco de 25 kg."
+    ],
+    [
+     "30111601",
+     "Cemento",
+     2,
+     "Cemento, saco de 25 kg."
+    ],
+    [
+     "30111606",
+     "Lechada de cemento",
+     3,
+     "Frague gris, bolsa de 1 kg."
+    ],
+    [
+     "31151705",
+     "Cable de acero no eléctrico",
+     1,
+     "Alambre galvanizado N°14, rollo de 1 kg."
+    ],
+    [
+     "31161504",
+     "Tornillos para metales",
+     3,
+     "Tornillo lenteja punta broca 8 x 1/2\" (caja de 100 unidades)."
+    ],
+    [
+     "31161509",
+     "Tornillos para muros en seco",
+     5,
+     "Tornillo volcanita punta broca 2\" (caja de 100 unidades)."
+    ],
+    [
+     "31162006",
+     "Clavos de alambre",
+     2,
+     "Clavo punta corriente 1 1/2\", por kilo."
+    ],
+    [
+     "31162403",
+     "Goznes",
+     2,
+     "Bisagra 3\" x 3\" (pack de 3 unidades)."
+    ],
+    [
+     "31191501",
+     "Papeles de lija",
+     10,
+     "Lija para metal grano 120."
+    ],
+    [
+     "31191506",
+     "Discos abrasivos",
+     20,
+     "Disco de corte para acero inoxidable 4 1/2\"."
+    ],
+    [
+     "31191506",
+     "Discos abrasivos",
+     5,
+     "Disco de desbaste 4 1/2\"."
+    ],
+    [
+     "31211803",
+     "Diluyentes para pinturas y barnices",
+     3,
+     "Aguarrás mineral, envase de 1 litro."
+    ],
+    [
+     "31211904",
+     "Brochas",
+     3,
+     "Brocha 3\"."
+    ],
+    [
+     "31211904",
+     "Brochas",
+     3,
+     "Brocha 2\"."
+    ],
+    [
+     "31211904",
+     "Brochas",
+     3,
+     "Brocha 1\"."
+    ],
+    [
+     "47131819",
+     "Limpiadores cáusticos o soda cáustica",
+     2,
+     "Soda cáustica, por kilo."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-545-COT26",
+   "sin_detalle": false,
+   "descripcion": "Compra de materiales de mantención y reparación para la unidad CDP Puerto Aysén: tornillos, electrodos de soldadura, discos de corte y desbaste, lijas, brochas, bisagras, clavos, cemento, adhesivo cerámico, frague, aguarrás, soda cáustica y otros, según listado. Cotizar valor unitario con IVA y despacho incluido. Plazo máximo 3 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20%. Ver requerimiento administrativo adjunto.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
