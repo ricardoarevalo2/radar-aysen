@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T17:00:29.800463-03:00",
+ "actualizado": "2026-12-01T18:00:25.706614-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 218,
+ "total_region": 223,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1065,6 +1065,197 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere cotizar los insumos detallados en el presente cotizador. Oferente deberá indicar productos con detalles técnicos, valor unitario y total por productos con impuestos incluidos, datos de contacto y plazo de entrega en días hábiles. Los productos deberán entregarse directamente en dependencias de la UAysén, Eusebio Lillo 667, Coyhaique (no en empresas de transporte).Se podría seleccionar oferta con menor plazo de entrega en días hábiles, siempre que cumpla con las EETT y presupuesto.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1092-111-COT26",
+   "nombre": "SIC 486 SIRE 482 Materiales y útiles de aseo DEPRIF",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "XI Región - Oficina Regional de Aysén",
+   "monto": 4451250,
+   "cierre_iso": "2026-12-03T16:00:00-03:00",
+   "publicacion": "01-12 17:13",
+   "publicacion_iso": "2026-12-01T17:13:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "10191506",
+     "Raticidas",
+     12,
+     "Raticida pellet 50g equivalente a klerat"
+    ],
+    [
+     "10191509",
+     "Insecticidas",
+     30,
+     "Insecticida todo insecto 390cc"
+    ],
+    [
+     "14111703",
+     "Toallas de papel",
+     176,
+     "Toalla interfoliada blanca universal 250 hojas"
+    ],
+    [
+     "14111703",
+     "Toallas de papel",
+     15,
+     "Toallitas desinfectantes multiuso 90u limón equivalente a virutex"
+    ],
+    [
+     "14111704",
+     "Papel higiénico",
+     20,
+     "Papel higiénico jumbo 6 x 500m"
+    ],
+    [
+     "23151601",
+     "Sopladores o secadores",
+     1,
+     "Soplador de Aire Inalámbrico Eléctrico 130.000 RPM equivalente a FRESMOL"
+    ],
+    [
+     "24111503",
+     "Bolsas de plástico",
+     70,
+     "Bolsa basura 50 x 70 clásica 10u"
+    ],
+    [
+     "24111503",
+     "Bolsas de plástico",
+     40,
+     "Bolsa basura 110 x 120 clásica 5u"
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     30,
+     "Guantes nitrilo azul sin polvo M caja 100u"
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     50,
+     "Guante multiuso amarillo M (par)"
+    ],
+    [
+     "47121605",
+     "Limpiadores de suelo",
+     30,
+     "Cloro tradicional limón 5l"
+    ],
+    [
+     "47121605",
+     "Limpiadores de suelo",
+     15,
+     "Limpiador de piso flotante lavanda 900 ml"
+    ],
+    [
+     "47121806",
+     "Escurridor de trapero",
+     30,
+     "Trapero algodón doble 50 x 50"
+    ],
+    [
+     "47131502",
+     "Paños de limpieza",
+     40,
+     "Paño microfibra azul  x 5u"
+    ],
+    [
+     "47131603",
+     "Esponjas",
+     70,
+     "Esponja acanalada clasica 3 + 1 unidades equivalente a virutex"
+    ],
+    [
+     "47131603",
+     "Esponjas",
+     20,
+     "Esponja orotex mediana equivalente a virutex"
+    ],
+    [
+     "47131615",
+     "Escobillones",
+     30,
+     "Escobillón básico"
+    ],
+    [
+     "47131704",
+     "Jabón de uso público o expendedoras de loción",
+     20,
+     "Jabón liquido manzana 5l"
+    ],
+    [
+     "47131803",
+     "Desinfectantes domésticos",
+     70,
+     "Limpiador desinfectante vainilla 5l"
+    ],
+    [
+     "47131803",
+     "Desinfectantes domésticos",
+     15,
+     "Antibacterial gatillo nanoparticulas cobre 500ml"
+    ],
+    [
+     "47131803",
+     "Desinfectantes domésticos",
+     40,
+     "Pastilla estanque WC x 3  equivalente a virutex"
+    ],
+    [
+     "47131805",
+     "Limpiadores de uso general",
+     50,
+     "Limpiador en crema bioactive limon 750g  equivalente a CIF"
+    ],
+    [
+     "47131805",
+     "Limpiadores de uso general",
+     7,
+     "Kit de limpieza 3 en 1 200ml"
+    ],
+    [
+     "52152203",
+     "Escobilla con dispensador de jabón",
+     10,
+     "Escobilla limpia sanitario con base equivalente a Virutex"
+    ],
+    [
+     "53131606",
+     "Desodorantes",
+     50,
+     "Desodorante aromático 225 cc frescura cítrica"
+    ],
+    [
+     "53131628",
+     "Shampoo",
+     6,
+     "Shampoo neutro floral 5l"
+    ],
+    [
+     "73101613",
+     "Servicios de producción de disolventes, glicoles o detergentes",
+     20,
+     "Lavalozas concentrado limón 5l"
+    ],
+    [
+     "73101613",
+     "Servicios de producción de disolventes, glicoles o detergentes",
+     18,
+     "Detergente matic 5l"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-111-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Corporación Nacional Forestal por medio del Departamento de Protección Contra Incendios Forestales Región de Aysén, requiere la adquisición de Materiales y útiles de aseo, destinados al abastecimiento de las Brigadas de Región de Aysén. No se cancela costos asociados al flete. (Ver especificaciones técnicas adjuntas).",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
