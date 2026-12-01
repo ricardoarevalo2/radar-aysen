@@ -231,6 +231,37 @@
     }
     .theme-toggle:hover { border-color: var(--border-strong); color: var(--text-bright); background: var(--surface-hover); }
 
+    .refresh-btn {
+      height: 29px;
+      padding: 0 12px;
+      border-radius: 9999px;
+      border: 1px solid var(--sky-border);
+      background: var(--sky-soft);
+      color: var(--sky);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.14s;
+      white-space: nowrap;
+    }
+    .refresh-btn:hover:not(:disabled) {
+      background: var(--sky);
+      border-color: var(--sky);
+      color: #FFFFFF;
+    }
+    .refresh-btn:disabled { opacity: 0.78; cursor: wait; }
+    .refresh-btn.done-ok {
+      background: var(--emerald-soft);
+      border-color: var(--emerald-border);
+      color: var(--emerald);
+    }
+    @keyframes spinRef { to { transform: rotate(360deg); } }
+    .refresh-btn.loading .ref-ico { animation: spinRef 0.8s linear infinite; }
+
     /* ── Contenedor de Carpeta con Pestañas Físicas Evidentes ── */
     .folder-shell {
       border-radius: var(--radius);
@@ -1173,6 +1204,10 @@
         <span class="live-dot"></span>
         <span>Revisado <b id="hace">—</b> · <span id="fecha">—</span></span>
       </div>
+      <button type="button" class="refresh-btn" id="btn-actualizar" title="Buscar datos actualizados sin caché">
+        <svg class="ref-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+        <span id="ref-lbl">Actualizar</span>
+      </button>
       <button type="button" class="theme-toggle" id="btn-tema" title="Cambiar entre tema claro y oscuro">☾ Oscuro</button>
     </div>
   </div>
@@ -1250,7 +1285,7 @@
 <script type="application/json" id="datos">__DATOS__</script>
 
 <script>
-const D = JSON.parse(document.getElementById('datos').textContent);
+let D = JSON.parse(document.getElementById('datos').textContent);
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtMonto = (n, mon) => {
@@ -1367,8 +1402,8 @@ function normHist(h, mecDef) {
   };
 }
 
-const caFilas = (D.filas || []).map(normCompraAgil);
-const caHistorial = (D.historial || []).map(h => normHist(h, 'compra_agil'));
+let caFilas = (D.filas || []).map(normCompraAgil);
+let caHistorial = (D.historial || []).map(h => normHist(h, 'compra_agil'));
 let licData = null;
 let licFilas = [];
 let licHistorial = [];
@@ -2441,13 +2476,13 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowRight') navegarDrawer(1);
 });
 
-// ── Inicialización estática ──
-(function initStatic() {
+// ── Inicialización y actualización de metadatos de cabecera y pie ──
+function pintarMetadatos() {
   const d = new Date(D.actualizado);
   $('#fecha').textContent = d.toLocaleDateString('es-CL', {day:'2-digit', month:'2-digit'}) + ' ' + d.toLocaleTimeString('es-CL', {hour:'2-digit', minute:'2-digit', hour12:false});
   const min = Math.round((Date.now() - Date.parse(D.actualizado)) / 6e4);
   $('#hace').textContent = min < 1 ? 'recién' : min < 60 ? `hace ${min} min` : min < 1440 ? `hace ${Math.round(min / 60)} h` : `hace ${Math.round(min / 1440)} días`;
-  if (min > 90) $('.live-dot').classList.add('old');
+  $('.live-dot').classList.toggle('old', min > 90);
 
   $('#total').textContent = D.total_region;
   if (D.region) $('#region').textContent = D.region;
@@ -2462,6 +2497,8 @@ document.addEventListener('keydown', e => {
   if (D.api_caida_iso) {
     const fmt = iso => { const dt = new Date(iso); return dt.toLocaleDateString('es-CL', {day:'2-digit', month:'2-digit'}) + ' ' + dt.toLocaleTimeString('es-CL', {hour:'2-digit', minute:'2-digit', hour12:false}); };
     $('#api-alert-slot').innerHTML = `<div class="alert-banner"><span class="dot"></span><span><b>Mercado Público no está respondiendo.</b> Estos datos son del ${fmt(D.actualizado)} y pueden faltar compras nuevas. Último intento: ${fmt(D.api_caida_iso)}.</span></div>`;
+  } else {
+    $('#api-alert-slot').innerHTML = '';
   }
 
   if (D.pendientes && D.pendientes.length) {
@@ -2469,10 +2506,11 @@ document.addEventListener('keydown', e => {
     $('#nd summary').textContent = `${n} ${n === 1 ? 'compra abierta' : 'compras abiertas'} sin detalle en Mercado Público — evaluadas por su título`;
     $('#nd ul').innerHTML = D.pendientes.map(p => `<li><a class="deal-code" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.codigo)}</a><span>${esc(p.nombre)}</span><span style="color:var(--text-muted)">${esc(p.organismo)}</span></li>`).join('');
   }
-})();
+}
+pintarMetadatos();
 
 function cargarLicitaciones() {
-  fetch('./licitaciones.json', { cache: 'no-cache' })
+  fetch('./licitaciones.json?_t=' + Date.now(), { cache: 'no-store' })
     .then(r => (r.ok ? r.json() : null))
     .then(data => {
       if (!data || !Array.isArray(data.filas)) return;
@@ -2488,10 +2526,71 @@ function cargarLicitaciones() {
     .catch(() => { /* sin licitaciones.json o abierto vía file:// */ });
 }
 
+// Botón visible de actualización en vivo (sin caché; fallback a reload en file://)
+let actualizando = false;
+let timerResetBtn = null;
+function recargarDatos() {
+  if (actualizando) return;
+  actualizando = true;
+  const btn = $('#btn-actualizar'), lbl = $('#ref-lbl');
+  if (timerResetBtn) { clearTimeout(timerResetBtn); timerResetBtn = null; }
+  btn.disabled = true;
+  btn.classList.remove('done-ok');
+  btn.classList.add('loading');
+  lbl.textContent = 'Actualizando…';
+
+  const antesCodigos = new Set(todasActivas().map(f => f.codigo));
+  const qs = '?_t=' + Date.now();
+
+  Promise.all([
+    fetch('./datos.json' + qs, { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).catch(() => null),
+    fetch('./licitaciones.json' + qs, { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).catch(() => null),
+  ]).then(([nuevoDatos, nuevasLic]) => {
+    if (!nuevoDatos || !Array.isArray(nuevoDatos.filas)) {
+      // Abierto vía file:// o sin datos.json accesible → recarga completa del navegador
+      window.location.reload();
+      return;
+    }
+    D = nuevoDatos;
+    caFilas = (D.filas || []).map(normCompraAgil);
+    caHistorial = (D.historial || []).map(h => normHist(h, 'compra_agil'));
+
+    if (nuevasLic && Array.isArray(nuevasLic.filas)) {
+      licData = nuevasLic;
+      licFilas = nuevasLic.filas.map(normLicitacion);
+      licHistorial = (nuevasLic.historial || []).map(h => normHist(h, 'licitacion'));
+      if (nuevasLic.total_aysen != null) {
+        $('#lic-footer-info').textContent = ` y ${nuevasLic.total_aysen} licitaciones activas en Aysén`;
+      }
+    }
+
+    const nuevasLlegadas = todasActivas().filter(f => !antesCodigos.has(f.codigo)).length;
+    pintarMetadatos();
+    sincronizarDestacadas();
+    refrescarTodo();
+
+    actualizando = false;
+    btn.disabled = false;
+    btn.classList.remove('loading');
+    btn.classList.add('done-ok');
+    lbl.textContent = nuevasLlegadas > 0
+      ? `✓ +${nuevasLlegadas} ${nuevasLlegadas === 1 ? 'nueva' : 'nuevas'}`
+      : '✓ Al día';
+    timerResetBtn = setTimeout(() => {
+      btn.classList.remove('done-ok');
+      lbl.textContent = 'Actualizar';
+    }, 2600);
+  }).catch(() => {
+    window.location.reload();
+  });
+}
+
+$('#btn-actualizar').addEventListener('click', recargarDatos);
+
 sincronizarDestacadas();
 refrescarTodo();
 cargarLicitaciones();
-setInterval(() => { pintarPestanas(); pintarContenido(); }, 60000);
+setInterval(() => { pintarMetadatos(); pintarPestanas(); pintarContenido(); }, 60000);
 </script>
 </body>
 </html>
