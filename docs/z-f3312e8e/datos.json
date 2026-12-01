@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T13:00:28.780272-03:00",
+ "actualizado": "2026-12-01T14:00:31.984725-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 195,
@@ -483,6 +483,277 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26",
    "sin_detalle": false,
    "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "enchufe",
+    "iluminación",
+    "instalación eléctrica",
+    "red eléctrica"
+   ],
+   "nueva": true,
+   "codigo": "886182-287-COT26",
+   "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Universidad de Aysen",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-03T13:15:00-03:00",
+   "publicacion": "01-12 13:18",
+   "publicacion_iso": "2026-12-01T13:18:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80111618",
+     "Servicios temporales de construcción",
+     1,
+     "Fabricación e instalación de bodega exterior en Campus Lillo, UAysén, ubicado en Eusebio Lillo N° 667. Debe ser de dimensiones aproximadas 2,30 m de ancho x 8,00 m de largo. Incluye estructura, piso, tabiquería, revestimiento exterior, aislación, cubierta, canal de aguas lluvias, puerta, instalación eléctrica y modificación de red eléctrica y dirección de aguas lluvias. Mayor información en especificaciones técnicas adjuntas."
+    ],
+    [
+     "80111618",
+     "Servicios temporales de construcción",
+     1,
+     "Fabricación e instalación de bodega exterior modular en Campus Lillo, UAysén, ubicado en Eusebio Lillo N° 667. Debe ser de dimensiones aproximadas 1,20 m de ancho x 2,40 m de largo. Incluye piso de terciado de 18 mm, tabiquería Metalcon o equivalente, revestimiento exterior Internit de 5 mm o equivalente, una repisa de 0,60 x 2,40 m, una puerta de 0,70 m y cubierta de zinc acanalado. Mayor información en especificaciones técnicas adjuntas."
+    ],
+    [
+     "80111618",
+     "Servicios temporales de construcción",
+     1,
+     "Provisión e instalación de tabique vidriado tipo mampara termopanel, color antracita, línea 700 o equivalente, en Campus Errázuriz, ubicado en Errázuriz N° 532. Incluye mampara con puerta y ventana, tabique superior de Metalcon o equivalente, revestimiento de volcanita y pintura, instalación de enchufe doble y centro de iluminación. Dimensiones y demás características según especificaciones técnicas e imágenes referenciales adjuntas. Mayor información en especificaciones técnicas adjuntas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere servicio integral de fabricación e instalación de dos bodegas exteriores en Campus Lillo y una mampara vidriada en termopanel en Campus Errázuriz. Modalidad llave en mano, incluyendo materiales, mano de obra y modificaciones de aguas lluvias, según EETT adjuntas. Se priorizará el menor plazo de entrega, siempre que la oferta cumpla con todas las EETT y se ajuste al presupuesto disponible.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador"
+   ],
+   "nueva": true,
+   "codigo": "1057062-564-COT26",
+   "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FCA N°101 (FISABS 2442 - 2510 - 2511)",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 2642500,
+   "cierre_iso": "2026-12-03T13:57:00-03:00",
+   "publicacion": "24-11 10:47",
+   "publicacion_iso": "2026-11-24T10:47:00-03:00",
+   "ofertas": 2,
+   "productos": [
+    [
+     "14111509",
+     "Artículos de papelería",
+     4,
+     "Block o libro para colorear diseño Lettering (Torre o equivalente de similares características)/FISABS N°2511_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Block o libro para colorear Mándalas Meditación (ed. Saldaña o equivalente de similares características)/FISABS N°2511_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Block o libro de Mándalas para desarrollar la creatividad (Mundicrom o equivalente de similares características)/FISABS N°2511_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     4,
+     "Block o libro Lettering Creativo (ed. Saldaña o equivalente de similares características)/FISABS N°2511_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     4,
+     "Block para colorear \"Criaturas Ocultas\", Artel o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     4,
+     "Block para colorear \"Dersi Estuvo Aquí\" Artel o equivalente de similares características con lustraciones /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Kit pintura de diamante diseño de Llama 18x18 cm  o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Lápices de colores 48 colores + sacapuntas, Faber-Castell o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     12,
+     "Plasticina 12 colores /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     12,
+     "Estuche de marcadores de doble punta lettering 24 colores (Punta pincel 4,3mm y punta 2,3mm.) o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Marcadores Permanentes Sharpie Glam Pop Set 24 Colores o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     6,
+     "Caja papel alta Resolución Doble Faz Matte A3/220g/50 Hojas o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     6,
+     "Caja lámina para termolaminar Oficio 175 mic. (100 un.) Rhein o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Caja láminas para termolaminar Carta 125 mic. (100 un.) Rhein o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     10,
+     "Caja Opalina Gofrada Carta x 100 un. 200 grs o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Caja Opalina Gofrada Carta Cream x 125 un. 200 grs o equivalente de similares características /FISABS N°2510_URY 23991"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     1,
+     "Anilladora manual (Ibispiral Pro Oficio PC360M o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Bandeja cesta / revistero malla metálica 3 div. o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     5,
+     "Caja láminas termolaminar tamaño Oficio 125 mic. (100 un.) o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     1,
+     "Termolaminadora GBC 250 A4 o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Porta lápiz metálico rejilla cuadrado 8x10 cm o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     25,
+     "Carpeta plastificada c/accoclip y bolsillo, color verde /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     25,
+     "Carpeta plastificada c/accoclip y bolsillo, color azul /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Portaclips magnético redondo doble Adix o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     100,
+     "Pliego papel Kraft 55x77 cm (60 grs) o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     60,
+     "Pliegos cartulina colores fluorescentes (60 pliegos colores surtidos) /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Dispensador de cinta adhesiva chico Isofit o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     2,
+     "Pizarra magnética planificador mensual Data Zone 60x45 cm o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     3,
+     "Alargador 6 entradas c/protección voltaje (Philco) o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Mouse inalámbrico Kensington SureTrack Dual o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     1,
+     "Cargador de pilas Duracell c/4 pilas AA 2500mAh o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     30,
+     "Plumones de pizarra color verde /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Portamina Fiesta Pentel 0.7 negro o equivalente de similares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Lápiz tinta Pilot G-2 0.7 color verde o equivalente de similares características /FISABS N°2442_URY 2457"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere cotizar los insumos detallados en el presente cotizador. Oferente deberá indicar productos con detalles técnicos, valor unitario y total por productos con impuestos incluidos, datos de contacto y plazo de entrega en días hábiles. Los productos deberán entregarse directamente en dependencias de la UAysén, Eusebio Lillo 667, Coyhaique (no en empresas de transporte).Se podría seleccionar oferta con menor plazo de entrega en días hábiles, siempre que cumpla con las EETT y presupuesto.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1203,24 +1474,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1206-COT26",
    "primera_vista_iso": "2026-11-23T13:00:25-03:00",
    "removida_iso": "2026-11-26T12:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1057062-564-COT26",
-   "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FCA N°101 (FISABS 2442 - 2510 - 2511)",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "monto": 2642500,
-   "cierre_iso": "2026-11-26T10:50:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "alargador"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26",
-   "primera_vista_iso": "2026-11-24T11:00:26-03:00",
-   "removida_iso": "2026-11-26T11:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
