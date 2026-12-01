@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T14:00:31.984725-03:00",
+ "actualizado": "2026-12-01T15:00:28.439246-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 195,
+ "total_region": 200,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -246,6 +246,187 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Cables eléctricos y accesorios",
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "3765-398-COT26",
+   "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Hospital Doctor  Leopoldo Ortega Rodríguez",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "publicacion": "01-12 14:56",
+   "publicacion_iso": "2026-12-01T14:56:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26121613",
+     "Cable aislado o forrado",
+     1,
+     "ROLLO CABLE CORDON ELECTRICO 3 X 1,5 (100 METROS)"
+    ],
+    [
+     "26121634",
+     "Cable de cobre",
+     50,
+     "PRENSA ESTOPA PG-11"
+    ],
+    [
+     "27111704",
+     "Enchufes",
+     10,
+     "ENCHUFE EMBUTIDO ARMADO SIMPLE 2P+T 10 A"
+    ],
+    [
+     "30101504",
+     "Ángulos de acero",
+     3,
+     "ANGULO LAMINADO 20 X 20 X 2MM X 6 METROS"
+    ],
+    [
+     "31151609",
+     "Eslabones de cadena",
+     50,
+     "CADENA 3,5MM (ESLABÓN)"
+    ],
+    [
+     "31161504",
+     "Tornillos para metales",
+     200,
+     "TORNILLO CABEZA LENTEJA 8 X 1.5/8 PUNTA BROCA"
+    ],
+    [
+     "31161504",
+     "Tornillos para metales",
+     200,
+     "TORNILLO CABEZA LENTEJA 8 X 1 PUNTA BROCA"
+    ],
+    [
+     "31161807",
+     "Golillas planas",
+     100,
+     "GOLILLA PLANA 3/16"
+    ],
+    [
+     "31161807",
+     "Golillas planas",
+     100,
+     "GOLILLA PLANA 5/16"
+    ],
+    [
+     "31162305",
+     "Abrazaderas de montaje",
+     50,
+     "ABRAZADERA TIPO CADDY 25 MM"
+    ],
+    [
+     "31162305",
+     "Abrazaderas de montaje",
+     50,
+     "ABRAZADERA METALICA TIPO OMEGA 20 MM"
+    ],
+    [
+     "31211507",
+     "Pinturas en aerosol",
+     4,
+     "PINTURA SPRAY COLOR GRIS"
+    ],
+    [
+     "31231310",
+     "Tubería de acero",
+     20,
+     "TUBERIA CONDUIT RIGIDA GALVANIZADA 20MM X 3 MTS"
+    ],
+    [
+     "39111505",
+     "Iluminación empotrada",
+     50,
+     "TUBOS LED T8 DE 18W, 120CM"
+    ],
+    [
+     "39111505",
+     "Iluminación empotrada",
+     10,
+     "HALÓGENO LED 100W"
+    ],
+    [
+     "39111706",
+     "Luces de emergencia o estroboscópicas",
+     4,
+     "LAMPARA DE EMERGENCIA LED 2 FOCOS"
+    ],
+    [
+     "39121205",
+     "Canaletas para cables",
+     20,
+     "CANALETA ELECTRICA CON ADHESIVO PVC 40X16X2MTS"
+    ],
+    [
+     "39121303",
+     "Cajas eléctricas",
+     5,
+     "CAJAS GALVANIZADAS A-11 100X100X65 CON TAPA"
+    ],
+    [
+     "39121303",
+     "Cajas eléctricas",
+     10,
+     "CAJA PLASTICA CHUQUI PARA TUBERIA Y CANALETA"
+    ],
+    [
+     "39121311",
+     "Accesorios eléctricos",
+     2,
+     "INTERRUPTOR AUTOMATICO DE 10 A 250 V"
+    ],
+    [
+     "39121311",
+     "Accesorios eléctricos",
+     2,
+     "INTERRUPTOR AUTOMATICO DE 16 A 250 V"
+    ],
+    [
+     "39121311",
+     "Accesorios eléctricos",
+     10,
+     "TAPA PLASTICA CIEGA BLANCA (ELECTRICA)"
+    ],
+    [
+     "39121431",
+     "Conectores estancos de cables",
+     3,
+     "EQUIPO ESTANCO DOBLE LED 2X18W 120CM"
+    ],
+    [
+     "40141705",
+     "Caños",
+     50,
+     "COPLAS TUBERIA EMT 20MM"
+    ],
+    [
+     "40141705",
+     "Caños",
+     50,
+     "TERMINAL EMT LEC 20MM"
+    ],
+    [
+     "40142317",
+     "Codo de tubería",
+     20,
+     "CODO 90° CONDUIT GALVANIZADO 20MM"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3765-398-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE MATERIALES DE ELECTRICOS PARA EFECTUAR MANTENIMIENTO CORRECTIVO DE LAS LUCES DE EMERGENCIA Y LUMINARIAS DEL ESTABLECIMIENTO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Cajas y accesorios eléctricos"
    ],
    "nueva": true,
@@ -425,6 +606,78 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-67-COT26",
    "sin_detalle": false,
    "descripcion": "Reposición y adquisición de insumos necesarios para la correcta ejecución del programa de rehabilitación integral. \n\nRequisito excluyente: Junto con su oferta en el portal, debe adjuntar obligatoriamente:\n\n• Cotización formal adicional.\n• Imágenes referenciales de los productos.\n• Fichas o especificaciones técnicas.\n\nLas ofertas que no incluyan estos respaldos quedarán fuera de evaluación.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "4644-169-COT26",
+   "nombre": "Insumos náuticos para embarcación LM GLACIARES SIC 409 SIRE 417",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "XI Región - Oficina Provincial Aysen",
+   "monto": 420000,
+   "cierre_iso": "2026-12-02T17:00:00-03:00",
+   "publicacion": "01-12 14:01",
+   "publicacion_iso": "2026-12-01T14:01:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "31231104",
+     "Bronce en barra labrada",
+     2,
+     "Ojo bronce M10"
+    ],
+    [
+     "39111518",
+     "Luz de mano o de extensión",
+     1,
+     "Luz navegación mediana negra todo horizonte"
+    ],
+    [
+     "39121311",
+     "Accesorios eléctricos",
+     5,
+     "Luz de emergencia para chalecos salvavidas"
+    ],
+    [
+     "39121311",
+     "Accesorios eléctricos",
+     2,
+     "Luz de navegación bicolor"
+    ],
+    [
+     "39121411",
+     "Cajas de Bornes para fusibles",
+     1,
+     "Flanche bornes bateria reforzado negativo"
+    ],
+    [
+     "39121411",
+     "Cajas de Bornes para fusibles",
+     1,
+     "Flanche bornes bateria reforzado positivo"
+    ],
+    [
+     "42171917",
+     "Estuches o bolsas de primeros auxilios para los servicios médicos de urgencias o accesorios",
+     1,
+     "Botiquín para embarcación N°4"
+    ],
+    [
+     "46171602",
+     "Bocina de seguridad",
+     1,
+     "Bocina para embarcación inoxidable 12V"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4644-169-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquirir insumos náuticos destinados a mantener las condiciones de seguridad y operatividad de la embarcación LM GLACIARES, utilizada en labores operativas, de fiscalización, patrullaje y apoyo logístico en el Parque Nacional Laguna San Rafael",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1745,24 +1998,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=613-42-COT26",
    "primera_vista_iso": "2026-11-20T09:00:24-03:00",
    "removida_iso": "2026-11-24T17:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3791-1209-COT26",
-   "nombre": "ARTICULOS NAVIDEÑOS ",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "monto": 4300000,
-   "cierre_iso": "2026-11-24T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "enchufe"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1209-COT26",
-   "primera_vista_iso": "2026-11-23T13:00:25-03:00",
-   "removida_iso": "2026-11-24T16:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

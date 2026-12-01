@@ -1,43 +1,9 @@
 {
- "actualizado": "2026-12-01T14:04:38.570034-03:00",
+ "actualizado": "2026-12-01T15:03:49.631579-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4616,
- "total_aysen": 81,
+ "total_chile": 4548,
+ "total_aysen": 79,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "2713-209-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "SERVICIO DE PRODUCCION EVENTO ANIVERSARIO AYSEN",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "comuna": "Aysén",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "publicacion": "10-11 09:17",
-   "publicacion_iso": "2026-11-10T09:17:52.263000-03:00",
-   "cierre": "01-12 15:00",
-   "cierre_iso": "2026-12-01T15:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "La Ilustre Municipalidad de Aysén llama a presentar ofertas para contratar   servicio de producción y desarrollo de eventos para la presentación de artistas nacionales, internacionales, locales además de producción técnica de iluminación, sonido y todos los requerimientos necesarios para la correcta ejecución de las actividades planificadas , las cuales se llevaran a cabo en el Parque Municipal en Puerto Aysen, en el marco del Aniversario N° 99 de la ciudad de Puerto Aysen, entre los días 09 y 22 de enero de 2027, según Bases Técnicas adjuntas.",
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1.0,
-     "La Ilustre Municipalidad de Aysén llama a presentar ofertas para contratar   servicio de producción y desarrollo de eventos para la presentación de artistas nacionales, internacionales, locales además de producción técnica de iluminación, sonido y todos l"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-209-LP26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -366,5 +332,27 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-75-LR26"
   }
  ],
- "historial": []
+ "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LP",
+   "codigo": "2713-209-LP26",
+   "nombre": "SERVICIO DE PRODUCCION EVENTO ANIVERSARIO AYSEN",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "monto": null,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-01T15:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-209-LP26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-01T15:03:49-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  }
+ ]
 }
