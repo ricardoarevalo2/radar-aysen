@@ -61,8 +61,17 @@
 
       --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
       --shadow-inbox: 0 4px 14px rgba(2, 132, 199, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-folder: 0 6px 22px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05);
       --shadow-drawer: -16px 0 44px rgba(15, 23, 42, 0.16);
       --backdrop: rgba(15, 23, 42, 0.35);
+
+      /* Paleta de carpeta para las pestañas (inspirada en pestañas físicas) */
+      --tab-rail: #354764;
+      --tab-inactive: #52678A;
+      --tab-inactive-hover: #60779E;
+      --tab-inactive-text: #EDF2FA;
+      --tab-active-bg: #FFFFFF;
+      --tab-active-text: #0F172A;
 
       --radius: 12px;
       --radius-sm: 8px;
@@ -114,8 +123,16 @@
 
       --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
       --shadow-inbox: 0 8px 24px rgba(0, 0, 0, 0.32);
+      --shadow-folder: 0 10px 30px rgba(0, 0, 0, 0.38);
       --shadow-drawer: -18px 0 48px rgba(0, 0, 0, 0.55);
       --backdrop: rgba(6, 9, 15, 0.65);
+
+      --tab-rail: #233047;
+      --tab-inactive: #314363;
+      --tab-inactive-hover: #3B5075;
+      --tab-inactive-text: #D7E2F2;
+      --tab-active-bg: #151C29;
+      --tab-active-text: #FFFFFF;
     }
 
     * { box-sizing: border-box; }
@@ -147,7 +164,7 @@
     .top-bar-head {
       max-width: 1180px;
       margin: 0 auto;
-      padding: 11px 20px 8px;
+      padding: 10px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -214,14 +231,20 @@
     }
     .theme-toggle:hover { border-color: var(--border-strong); color: var(--text-bright); background: var(--surface-hover); }
 
-    /* ── Navegación Principal por Pestañas Reales ── */
+    /* ── Contenedor de Carpeta con Pestañas Físicas Evidentes ── */
+    .folder-shell {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-folder);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--tab-active-bg);
+    }
     .main-tabs-wrap {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0 20px;
+      background: var(--tab-rail);
+      padding: 9px 14px 0 14px;
       display: flex;
       align-items: flex-end;
-      gap: 4px;
+      gap: 5px;
       overflow-x: auto;
       scrollbar-width: none;
     }
@@ -232,63 +255,76 @@
       font-family: inherit;
       font-size: 13.5px;
       font-weight: 700;
-      color: var(--text-secondary);
-      background: transparent;
+      color: var(--tab-inactive-text);
+      background: var(--tab-inactive);
       border: 0;
-      border-bottom: 2.5px solid transparent;
-      padding: 10px 16px 10px;
+      padding: 9px 18px 9px;
+      margin-top: 4px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 8px;
       white-space: nowrap;
-      transition: color 0.14s, border-color 0.14s, background 0.14s;
-      border-radius: 8px 8px 0 0;
-      margin-bottom: -1px;
+      transition: background 0.14s, color 0.14s, padding 0.14s, margin-top 0.14s;
+      border-radius: 9px 9px 0 0;
+      position: relative;
     }
     .main-tab:hover {
-      color: var(--text-bright);
-      background: var(--surface-hover);
+      background: var(--tab-inactive-hover);
+      color: #FFFFFF;
     }
     .main-tab[aria-selected="true"] {
-      color: var(--text-bright);
-      border-bottom-color: var(--sky);
-      background: transparent;
+      background: var(--tab-active-bg);
+      color: var(--tab-active-text);
+      padding: 11px 20px 11px;
+      margin-top: 0;
+      box-shadow: 0 -2px 8px rgba(15, 23, 42, 0.12);
     }
-    .main-tab.tab-star[aria-selected="true"] {
-      border-bottom-color: var(--amber-star);
-      color: var(--text-bright);
-    }
-    .tab-star-ico { color: var(--amber-star); font-size: 14px; }
+    .tab-star-ico { color: #FCD34D; font-size: 14px; }
+    .main-tab[aria-selected="true"] .tab-star-ico { color: var(--amber-star); }
 
-    /* Contadores en pestañas */
+    /* Contadores adaptados al contraste de pestaña inactiva vs activa */
     .tab-badge-new {
       font-family: "JetBrains Mono", monospace;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 800;
       padding: 1.5px 7px;
       border-radius: 9999px;
+      background: #38BDF8;
+      color: #0B1220;
+    }
+    .main-tab[aria-selected="true"] .tab-badge-new {
       background: var(--sky-soft);
       color: var(--sky);
       border: 1px solid var(--sky-border);
     }
     .tab-badge-urg {
-      width: 7px;
-      height: 7px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      background: var(--rose);
+      background: #FB7185;
+      box-shadow: 0 0 0 2px rgba(251, 113, 133, 0.3);
       flex: none;
     }
     .tab-badge-total {
       font-family: "JetBrains Mono", monospace;
       font-size: 11px;
-      font-weight: 600;
-      padding: 1px 6px;
+      font-weight: 700;
+      padding: 1px 7px;
       border-radius: 9999px;
-      background: var(--surface-pill);
-      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.18);
+      color: #F8FAFC;
     }
-    .main-tab[aria-selected="true"] .tab-badge-total { color: var(--text-secondary); }
+    .main-tab[aria-selected="true"] .tab-badge-total {
+      background: var(--surface-pill);
+      color: var(--text-secondary);
+    }
+
+    /* Hoja de contenido fusionada con la pestaña activa */
+    .folder-body {
+      background: var(--tab-active-bg);
+      padding: 18px 20px 22px;
+    }
 
     /* ── Contenedor Principal ── */
     .app-container {
@@ -318,12 +354,11 @@
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 16px;
-      padding: 10px 14px;
-      background: var(--surface);
+      margin-bottom: 18px;
+      padding: 10px 12px;
+      background: var(--surface-soft);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow-card);
+      border-radius: var(--radius-sm);
     }
     .search-field {
       flex: 1 1 220px;
@@ -1102,6 +1137,10 @@
 
     /* ── Adaptabilidad Móvil / Tablet ── */
     @media (max-width: 920px) {
+      .folder-body { padding: 14px 12px 16px; }
+      .main-tabs-wrap { padding: 8px 10px 0; }
+      .main-tab { padding: 8px 13px; font-size: 12.5px; }
+      .main-tab[aria-selected="true"] { padding: 10px 15px; }
       .col-header { display: none; }
       .grid-ca, .grid-lic, .grid-seg, .grid-hist {
         grid-template-columns: 1fr;
@@ -1137,43 +1176,47 @@
       <button type="button" class="theme-toggle" id="btn-tema" title="Cambiar entre tema claro y oscuro">☾ Oscuro</button>
     </div>
   </div>
-
-  <!-- Navegación Principal por Pestañas Reales -->
-  <nav class="main-tabs-wrap" id="main-tabs" role="tablist" aria-label="Secciones principales">
-    <button type="button" class="main-tab" role="tab" data-tab="compra_agil" aria-selected="true">
-      <span>Compra Ágil</span>
-      <span id="tab-ca-badges"></span>
-    </button>
-    <button type="button" class="main-tab" role="tab" data-tab="licitacion" aria-selected="false">
-      <span>Licitaciones</span>
-      <span id="tab-lic-badges"></span>
-    </button>
-    <button type="button" class="main-tab tab-star" role="tab" data-tab="seguimiento" aria-selected="false">
-      <span class="tab-star-ico">★</span>
-      <span>Seguimiento</span>
-      <span id="tab-seg-badges"></span>
-    </button>
-    <button type="button" class="main-tab" role="tab" data-tab="cerradas" aria-selected="false">
-      <span>Cerradas (7d)</span>
-      <span id="tab-hist-badges"></span>
-    </button>
-  </nav>
 </header>
 
 <div class="app-container">
   <div id="api-alert-slot"></div>
 
-  <!-- Barra interna contextual de la pestaña activa -->
-  <section class="panel-toolbar" id="panel-toolbar" aria-label="Controles de pestaña"></section>
+  <!-- Contenedor principal estilo carpeta con pestañas físicas -->
+  <div class="folder-shell">
+    <nav class="main-tabs-wrap" id="main-tabs" role="tablist" aria-label="Secciones principales">
+      <button type="button" class="main-tab" role="tab" data-tab="compra_agil" aria-selected="true">
+        <span>Compra Ágil</span>
+        <span id="tab-ca-badges"></span>
+      </button>
+      <button type="button" class="main-tab" role="tab" data-tab="licitacion" aria-selected="false">
+        <span>Licitaciones</span>
+        <span id="tab-lic-badges"></span>
+      </button>
+      <button type="button" class="main-tab tab-star" role="tab" data-tab="seguimiento" aria-selected="false">
+        <span class="tab-star-ico">★</span>
+        <span>Seguimiento</span>
+        <span id="tab-seg-badges"></span>
+      </button>
+      <button type="button" class="main-tab" role="tab" data-tab="cerradas" aria-selected="false">
+        <span>Cerradas (7d)</span>
+        <span id="tab-hist-badges"></span>
+      </button>
+    </nav>
 
-  <!-- Contenido exclusivo de la pestaña activa -->
-  <main id="panel-contenido"></main>
+    <div class="folder-body">
+      <!-- Barra interna contextual de la pestaña activa -->
+      <section class="panel-toolbar" id="panel-toolbar" aria-label="Controles de pestaña"></section>
 
-  <!-- Compras sin detalle (solo relevante en Compra Ágil) -->
-  <details class="expander-box" id="nd" hidden>
-    <summary></summary>
-    <ul></ul>
-  </details>
+      <!-- Contenido exclusivo de la pestaña activa -->
+      <main id="panel-contenido"></main>
+
+      <!-- Compras sin detalle (solo relevante en Compra Ágil) -->
+      <details class="expander-box" id="nd" hidden>
+        <summary></summary>
+        <ul></ul>
+      </details>
+    </div>
+  </div>
 
   <footer>
     <div>
