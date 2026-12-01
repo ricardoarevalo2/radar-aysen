@@ -1,61 +1,121 @@
 <!doctype html>
 <!--
   PLANTILLA DEL REPORTE — Radar de Oportunidades de Negocio (Compra Ágil + Licitaciones Públicas)
-  Arquitectura visual "Bandeja de Entrada vs. Ya Revisadas" para triaje rápido en 2 minutos.
+  Paneles con pestañas dedicadas (Compra Ágil | Licitaciones | ★ Seguimiento | Cerradas 7d),
+  columnas fijas alineadas, tema Claro limpio por defecto con interruptor Oscuro y Drawer rápido.
 -->
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#0D121B">
+  <meta name="theme-color" content="#F4F6FA">
   <title>Radar de Oportunidades</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      /* Escala de profundidad: fondo -> archivo apagado -> controles -> bandeja viva */
-      --bg: #0D121B;
-      --surface-recessed: #121824;
-      --surface: #161E2C;
-      --surface-inbox: #1B2537;
-      --surface-inbox-hover: #212E44;
-      --surface-hover: #1B2435;
-      --surface-input: #111722;
-      --surface-pill: #222D40;
+    /* ── Tema Claro Limpio (por defecto — alta legibilidad de texto administrativo) ── */
+    :root, html[data-theme="light"] {
+      --bg: #F3F5F9;
+      --surface: #FFFFFF;
+      --surface-soft: #F8FAFC;
+      --surface-hover: #F1F5F9;
+      --surface-recessed: #FAFBFD;
+      --surface-zebra: #F8FAFC;
+      --surface-input: #FFFFFF;
+      --surface-pill: #EEF2F7;
+      --surface-topbar: rgba(255, 255, 255, 0.92);
+
+      --border-soft: #EAEFF5;
+      --border: #DCE3ED;
+      --border-strong: #C5D0DF;
+
+      --text-bright: #0B1220;
+      --text-solid: #1E293B;
+      --text-main: #334155;
+      --text-secondary: #52627A;
+      --text-recessed: #475569;
+      --text-muted: #7B8BA3;
+
+      --sky: #0284C7;
+      --sky-soft: #E0F2FE;
+      --sky-border: #7DD3FC;
+
+      --amber: #B45309;
+      --amber-star: #D97706;
+      --amber-soft: #FEF3C7;
+      --amber-border: #FCD34D;
+
+      --rose: #E11D48;
+      --rose-soft: #FFE4E6;
+      --rose-border: #FDA4AF;
+
+      --emerald: #047857;
+      --emerald-soft: #D1FAE5;
+      --emerald-border: #6EE7B7;
+
+      --indigo: #4338CA;
+      --indigo-soft: #EEF2FF;
+      --indigo-border: #C7D2FE;
+
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-inbox: 0 4px 14px rgba(2, 132, 199, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-drawer: -16px 0 44px rgba(15, 23, 42, 0.16);
+      --backdrop: rgba(15, 23, 42, 0.35);
+
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    /* ── Tema Oscuro Pizarra (opcional con interruptor) ── */
+    html[data-theme="dark"] {
+      --bg: #0E131D;
+      --surface: #151C29;
+      --surface-soft: #121824;
+      --surface-hover: #1C2537;
+      --surface-recessed: #121823;
+      --surface-zebra: #141B27;
+      --surface-input: #101621;
+      --surface-pill: #1F293B;
+      --surface-topbar: rgba(14, 19, 29, 0.92);
 
       --border-soft: rgba(148, 163, 184, 0.09);
-      --border: rgba(148, 163, 184, 0.14);
-      --border-strong: rgba(148, 163, 184, 0.25);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
 
-      /* Escala tipográfica con contraste real entre Bandeja (viva) y Revisadas (serena) */
       --text-bright: #FFFFFF;
       --text-solid: #F1F5F9;
       --text-main: #CBD5E1;
       --text-secondary: #94A3B8;
-      --text-recessed: #8A99B0;
+      --text-recessed: #94A3B8;
       --text-muted: #64748B;
 
-      /* Señales semánticas estrictas */
       --sky: #38BDF8;
-      --sky-soft: rgba(56, 189, 248, 0.12);
-      --sky-border: rgba(56, 189, 248, 0.34);
+      --sky-soft: rgba(56, 189, 248, 0.13);
+      --sky-border: rgba(56, 189, 248, 0.35);
 
       --amber: #FBBF24;
+      --amber-star: #FBBF24;
       --amber-soft: rgba(251, 191, 36, 0.13);
-      --amber-border: rgba(251, 191, 36, 0.36);
+      --amber-border: rgba(251, 191, 36, 0.35);
 
       --rose: #FB7185;
       --rose-soft: rgba(251, 113, 133, 0.15);
-      --rose-border: rgba(251, 113, 133, 0.42);
+      --rose-border: rgba(251, 113, 133, 0.38);
 
       --emerald: #34D399;
       --emerald-soft: rgba(52, 211, 153, 0.12);
       --emerald-border: rgba(52, 211, 153, 0.32);
 
-      --radius: 13px;
-      --radius-sm: 8px;
+      --indigo: #A5B4FC;
+      --indigo-soft: rgba(129, 140, 248, 0.14);
+      --indigo-border: rgba(129, 140, 248, 0.32);
+
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-inbox: 0 8px 24px rgba(0, 0, 0, 0.32);
+      --shadow-drawer: -18px 0 48px rgba(0, 0, 0, 0.55);
+      --backdrop: rgba(6, 9, 15, 0.65);
     }
 
     * { box-sizing: border-box; }
@@ -69,24 +129,25 @@
       line-height: 1.48;
       padding-bottom: 72px;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.18s ease, color 0.18s ease;
     }
     body.drawer-open { overflow: hidden; }
     .mono { font-family: "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
 
     /* ── Barra Superior ── */
     .top-bar {
-      background: rgba(13, 18, 27, 0.9);
+      background: var(--surface-topbar);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 30;
-      padding: 10px 20px;
     }
-    .top-bar-inner {
-      max-width: 1100px;
+    .top-bar-head {
+      max-width: 1180px;
       margin: 0 auto;
+      padding: 11px 20px 8px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -101,9 +162,9 @@
       flex-wrap: wrap;
     }
     .brand-mark {
-      width: 26px;
-      height: 26px;
-      border-radius: 7px;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
       background: var(--sky-soft);
       border: 1px solid var(--sky-border);
       color: var(--sky);
@@ -112,15 +173,17 @@
       justify-content: center;
       flex: none;
     }
-    .brand-title {
-      font-size: 14.5px;
-      font-weight: 800;
-      color: var(--text-bright);
-      letter-spacing: -0.02em;
-    }
+    .brand-title { font-size: 15px; font-weight: 800; color: var(--text-bright); letter-spacing: -0.02em; }
     .brand-sep { color: var(--text-muted); font-size: 12px; }
-    .brand-company { font-size: 13px; font-weight: 700; color: var(--text-solid); }
+    .brand-company { font-size: 13.5px; font-weight: 700; color: var(--text-solid); }
     .brand-region { font-size: 12px; color: var(--text-muted); }
+
+    .top-bar-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
     .status-indicator {
       display: inline-flex;
       align-items: center;
@@ -130,13 +193,107 @@
       white-space: nowrap;
     }
     .status-indicator b { color: var(--text-secondary); font-weight: 600; }
-    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--emerald); flex: none; }
-    .live-dot.old { background: var(--amber); }
+    .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); flex: none; }
+    .live-dot.old { background: var(--amber-star); }
+
+    .theme-toggle {
+      height: 28px;
+      padding: 0 10px;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.14s;
+    }
+    .theme-toggle:hover { border-color: var(--border-strong); color: var(--text-bright); background: var(--surface-hover); }
+
+    /* ── Navegación Principal por Pestañas Reales ── */
+    .main-tabs-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: flex-end;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .main-tabs-wrap::-webkit-scrollbar { display: none; }
+
+    .main-tab {
+      appearance: none;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: transparent;
+      border: 0;
+      border-bottom: 2.5px solid transparent;
+      padding: 10px 16px 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: color 0.14s, border-color 0.14s, background 0.14s;
+      border-radius: 8px 8px 0 0;
+      margin-bottom: -1px;
+    }
+    .main-tab:hover {
+      color: var(--text-bright);
+      background: var(--surface-hover);
+    }
+    .main-tab[aria-selected="true"] {
+      color: var(--text-bright);
+      border-bottom-color: var(--sky);
+      background: transparent;
+    }
+    .main-tab.tab-star[aria-selected="true"] {
+      border-bottom-color: var(--amber-star);
+      color: var(--text-bright);
+    }
+    .tab-star-ico { color: var(--amber-star); font-size: 14px; }
+
+    /* Contadores en pestañas */
+    .tab-badge-new {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1.5px 7px;
+      border-radius: 9999px;
+      background: var(--sky-soft);
+      color: var(--sky);
+      border: 1px solid var(--sky-border);
+    }
+    .tab-badge-urg {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--rose);
+      flex: none;
+    }
+    .tab-badge-total {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 9999px;
+      background: var(--surface-pill);
+      color: var(--text-muted);
+    }
+    .main-tab[aria-selected="true"] .tab-badge-total { color: var(--text-secondary); }
 
     /* ── Contenedor Principal ── */
     .app-container {
-      max-width: 1100px;
-      margin: 14px auto 0;
+      max-width: 1180px;
+      margin: 18px auto 0;
       padding: 0 20px;
     }
 
@@ -145,118 +302,31 @@
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin: 0 0 12px;
-      padding: 9px 14px;
+      margin: 0 0 14px;
+      padding: 10px 14px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--amber-border);
       background: var(--amber-soft);
       color: var(--text-solid);
       font-size: 12.5px;
     }
-    .alert-banner .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); flex: none; }
+    .alert-banner .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--amber-star); flex: none; }
 
-    /* ── Dock Unificado de Navegación y Filtros ── */
-    .control-dock {
+    /* ── Barra de Herramientas Interna de cada Pestaña ── */
+    .panel-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding: 10px 14px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      margin-bottom: 18px;
-      overflow: hidden;
+      box-shadow: var(--shadow-card);
     }
-    .dock-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      padding: 8px 12px;
-    }
-    .dock-row + .dock-row {
-      border-top: 1px solid var(--border-soft);
-      background: rgba(13, 18, 27, 0.32);
-    }
-
-    .pill-nav {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      flex-wrap: wrap;
-    }
-    .nav-pill {
-      appearance: none;
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--text-secondary);
-      background: transparent;
-      border: 1px solid transparent;
-      border-radius: 9999px;
-      padding: 5px 11px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: background 0.14s, color 0.14s, border-color 0.14s;
-      white-space: nowrap;
-    }
-    .nav-pill:hover { color: var(--text-bright); background: rgba(148, 163, 184, 0.08); }
-    .nav-pill[aria-pressed="true"] {
-      background: var(--surface-pill);
-      color: var(--text-bright);
-      border-color: var(--border-strong);
-    }
-    .pill-n {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text-muted);
-    }
-    .nav-pill[aria-pressed="true"] .pill-n { color: var(--text-solid); }
-
-    .nav-pill.p-unread .sig-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); flex: none; }
-    .nav-pill.p-unread.has-n .sig-dot { background: var(--sky); box-shadow: 0 0 8px rgba(56, 189, 248, 0.7); }
-    .nav-pill.p-unread.has-n { color: var(--text-solid); }
-    .nav-pill.p-unread.has-n .pill-n { color: var(--sky); }
-    .nav-pill.p-unread.has-n[aria-pressed="true"] { background: var(--sky-soft); border-color: var(--sky-border); color: var(--text-bright); }
-
-    .nav-pill.p-urgent.has-n { color: var(--rose); }
-    .nav-pill.p-urgent.has-n .pill-n { color: var(--rose); }
-    .nav-pill.p-urgent.has-n[aria-pressed="true"] { background: var(--rose-soft); border-color: var(--rose-border); }
-
-    .nav-pill.p-star .star-ico { color: var(--amber); }
-    .nav-pill.p-star[aria-pressed="true"] { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
-    .nav-pill.p-star[aria-pressed="true"] .pill-n { color: var(--amber); }
-
-    .dock-right {
-      margin-left: auto;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .btn-ghost {
-      height: 28px;
-      padding: 0 10px;
-      border-radius: 7px;
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 600;
-      background: transparent;
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.14s;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .btn-ghost:hover { color: var(--text-bright); border-color: var(--border-strong); background: var(--surface-hover); }
-    .dest-msg { font-size: 11.5px; color: var(--emerald); font-weight: 600; }
-
     .search-field {
-      flex: 1 1 210px;
+      flex: 1 1 220px;
       position: relative;
       display: flex;
       align-items: center;
@@ -264,63 +334,70 @@
     .search-field svg { position: absolute; left: 10px; color: var(--text-muted); pointer-events: none; }
     .search-field input {
       width: 100%;
-      height: 31px;
-      padding: 0 10px 0 30px;
+      height: 33px;
+      padding: 0 10px 0 32px;
       background: var(--surface-input);
       border: 1px solid var(--border);
-      border-radius: 7px;
+      border-radius: var(--radius-sm);
       font-family: inherit;
       font-size: 12.5px;
       color: var(--text-bright);
       outline: none;
     }
-    .search-field input:focus { border-color: var(--sky-border); }
+    .search-field input:focus { border-color: var(--sky); box-shadow: 0 0 0 3px var(--sky-soft); }
     .search-field input::placeholder { color: var(--text-muted); }
 
-    .segmented {
+    .sub-pills {
       display: inline-flex;
-      background: var(--surface-input);
-      padding: 2px;
+      background: var(--surface-soft);
+      padding: 2.5px;
       border: 1px solid var(--border);
-      border-radius: 7px;
+      border-radius: var(--radius-sm);
       gap: 2px;
     }
-    .seg-btn {
+    .sub-pill {
       border: 0;
       background: transparent;
       font-family: inherit;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--text-secondary);
-      padding: 4px 8px;
-      border-radius: 5px;
+      padding: 4.5px 10px;
+      border-radius: 6px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 5px;
       white-space: nowrap;
+      transition: all 0.13s;
     }
-    .seg-btn:hover { color: var(--text-bright); }
-    .seg-btn[aria-pressed="true"] { background: var(--surface-pill); color: var(--text-bright); }
-    .seg-btn .seg-n { font-family: "JetBrains Mono", monospace; font-size: 10.5px; color: var(--text-muted); }
+    .sub-pill:hover { color: var(--text-bright); }
+    .sub-pill[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--text-bright);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+    .sub-pill.urg-pill.has-n { color: var(--rose); }
+    .sub-pill.urg-pill.has-n[aria-pressed="true"] { background: var(--rose-soft); color: var(--rose); }
+    .sub-pill .n { font-family: "JetBrains Mono", monospace; font-size: 10.5px; opacity: 0.78; }
 
     .order-select {
-      height: 31px;
-      padding: 0 26px 0 9px;
+      height: 33px;
+      padding: 0 26px 0 10px;
       background: var(--surface-input) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 8px center;
       border: 1px solid var(--border);
-      border-radius: 7px;
+      border-radius: var(--radius-sm);
       font-family: inherit;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 600;
-      color: var(--text-secondary);
+      color: var(--text-main);
       cursor: pointer;
       outline: none;
       appearance: none;
     }
-    .order-select:hover { color: var(--text-bright); border-color: var(--border-strong); }
+    .order-select:hover { border-color: var(--border-strong); }
 
-    .quick-toggles {
+    .toolbar-right {
       display: inline-flex;
       align-items: center;
       gap: 10px;
@@ -331,69 +408,74 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 500;
-      color: var(--text-muted);
+      color: var(--text-secondary);
       cursor: pointer;
       user-select: none;
       white-space: nowrap;
     }
-    .toggle-chip:hover { color: var(--text-secondary); }
-    .toggle-chip input { accent-color: var(--sky); width: 13px; height: 13px; margin: 0; }
+    .toggle-chip input { accent-color: var(--sky); width: 14px; height: 14px; margin: 0; }
+
+    .btn-ghost {
+      height: 30px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--surface);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.13s;
+    }
+    .btn-ghost:hover { border-color: var(--border-strong); background: var(--surface-hover); color: var(--text-bright); }
+    .dest-msg { font-size: 12px; color: var(--emerald); font-weight: 600; }
 
     /* ═══════════════════════════════════════════════════════════
-       ZONA 1: BANDEJA DE ENTRADA (SIN REVISAR — PROTAGONISMO REAL)
+       ZONA 1: NUEVAS POR REVISAR (TARJETAS SEPARADAS Y CLARAS)
        ═══════════════════════════════════════════════════════════ */
-    .inbox-deck {
-      background: var(--surface-inbox);
-      border: 1px solid var(--sky-border);
-      border-radius: var(--radius);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(56, 189, 248, 0.16);
-      overflow: hidden;
-      margin-bottom: 26px;
-    }
-    .inbox-deck-head {
+    .inbox-section { margin-bottom: 24px; }
+    .inbox-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 11px 16px;
-      background: linear-gradient(90deg, rgba(56, 189, 248, 0.14) 0%, rgba(56, 189, 248, 0.03) 65%, transparent 100%);
-      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
-    }
-    .inbox-head-left {
-      display: flex;
-      align-items: center;
       gap: 10px;
       flex-wrap: wrap;
+      margin-bottom: 10px;
+      padding: 0 2px;
     }
-    .inbox-pulse {
+    .inbox-header-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+    .inbox-dot {
       width: 9px;
       height: 9px;
       border-radius: 50%;
       background: var(--sky);
-      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.18), 0 0 10px var(--sky);
+      box-shadow: 0 0 0 3px var(--sky-soft);
       flex: none;
     }
-    .inbox-heading {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--text-bright);
-      letter-spacing: -0.01em;
-    }
-    .inbox-sub {
-      font-size: 12px;
-      color: var(--text-secondary);
-    }
-    .btn-inbox-clear {
-      height: 28px;
-      padding: 0 11px;
-      border-radius: 7px;
+    .inbox-title { font-size: 14px; font-weight: 800; color: var(--text-bright); letter-spacing: -0.01em; }
+    .inbox-sub { font-size: 12px; color: var(--text-secondary); }
+
+    .btn-clear-inbox {
+      height: 29px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
       font-family: inherit;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
-      background: rgba(13, 18, 27, 0.55);
+      background: var(--sky-soft);
       color: var(--sky);
       border: 1px solid var(--sky-border);
       cursor: pointer;
@@ -401,46 +483,62 @@
       align-items: center;
       gap: 5px;
       transition: all 0.14s;
-      white-space: nowrap;
     }
-    .btn-inbox-clear:hover { background: var(--sky); color: #0B111B; }
+    .btn-clear-inbox:hover { background: var(--sky); color: #FFFFFF; border-color: var(--sky); }
 
-    .inbox-footer-hint {
+    /* Lista de tarjetas independientes con aire real entre cada oportunidad nueva */
+    .inbox-cards {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 9px 16px;
-      background: rgba(13, 18, 27, 0.35);
-      border-top: 1px solid var(--border-soft);
-      font-size: 12px;
-      color: var(--text-secondary);
+      flex-direction: column;
+      gap: 9px;
     }
 
-    /* Estado explícito: Bandeja al día ("Inbox Zero") */
-    .inbox-zero-banner {
+    .inbox-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--sky);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-inbox);
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+    }
+    .inbox-card:hover {
+      border-color: var(--sky-border);
+      border-left-color: var(--sky);
+      background: var(--surface-soft);
+      transform: translateY(-1px);
+    }
+    .inbox-card.peeked {
+      border-left-color: var(--border-strong);
+      box-shadow: var(--shadow-card);
+      opacity: 0.92;
+    }
+    .inbox-card.active-in-drawer {
+      border-color: var(--sky);
+      box-shadow: 0 0 0 2px var(--sky-soft);
+    }
+
+    /* Estado explícito: Al día */
+    .inbox-zero {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      padding: 13px 16px;
-      margin-bottom: 24px;
+      padding: 12px 16px;
+      margin-bottom: 22px;
       border-radius: var(--radius);
-      background: linear-gradient(90deg, rgba(52, 211, 153, 0.10) 0%, rgba(22, 30, 44, 0.72) 55%);
+      background: var(--surface);
       border: 1px solid var(--emerald-border);
+      box-shadow: var(--shadow-card);
     }
-    .iz-left {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-    .iz-check {
+    .iz-left { display: flex; align-items: center; gap: 10px; }
+    .iz-icon {
       width: 26px;
       height: 26px;
       border-radius: 50%;
       background: var(--emerald-soft);
-      border: 1px solid var(--emerald-border);
       color: var(--emerald);
       display: flex;
       align-items: center;
@@ -448,272 +546,211 @@
       flex: none;
     }
     .iz-title { font-size: 13.5px; font-weight: 700; color: var(--text-bright); }
-    .iz-sub { font-size: 12px; color: var(--text-secondary); margin-top: 1px; }
-    .iz-right { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .iz-sub { font-size: 12px; color: var(--text-secondary); }
 
     /* ═══════════════════════════════════════════════════════════
-       ZONA 2: YA REVISADAS / ARCHIVO ACTIVO (PLANO SERENO APAGADO)
+       ZONA 2: TABLA ALINEADA POR COLUMNAS FIJAS (ESCANEADO VERTICAL)
        ═══════════════════════════════════════════════════════════ */
-    .group-section { margin-bottom: 22px; }
-    .group-header {
+    .section-block { margin-bottom: 24px; }
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 9px 2px;
       font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+    .section-head::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    .section-count { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--text-secondary); }
+
+    .table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .table-card.recessed {
+      background: var(--surface-recessed);
+    }
+
+    /* Encabezados de columnas alineadas */
+    .col-header {
+      display: grid;
+      align-items: center;
+      gap: 14px;
+      padding: 8px 16px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-muted);
-      margin: 0 0 9px 2px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
-    .group-header::after { content: ""; flex: 1; height: 1px; background: var(--border-soft); }
-    .group-count {
+
+    /* Grids de columnas específicas por pestaña (alineación vertical estricta) */
+    .grid-ca { grid-template-columns: 122px minmax(0, 1fr) 195px 112px 132px; }
+    .grid-lic { grid-template-columns: 122px 54px minmax(0, 1fr) 195px 112px 132px; }
+    .grid-seg { grid-template-columns: 132px minmax(0, 1fr) 185px 110px 170px; }
+    .grid-hist { grid-template-columns: 112px 62px minmax(0, 1fr) 195px 112px 46px; }
+
+    /* Filas con separadores claros y zebra suave */
+    .data-row {
+      display: grid;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border-soft);
+      cursor: pointer;
+      transition: background 0.12s ease;
+    }
+    .data-row:nth-child(even) { background: var(--surface-zebra); }
+    .data-row:last-child { border-bottom: 0; }
+    .data-row:hover { background: var(--surface-hover); }
+    .data-row.active-in-drawer {
+      background: var(--sky-soft) !important;
+      box-shadow: inset 3px 0 0 var(--sky);
+    }
+    .data-row.is-discarded { opacity: 0.48; }
+    .data-row.is-discarded .cell-title { text-decoration: line-through; color: var(--text-muted); }
+
+    /* Atenuación serena en Ya revisadas para no competir con Nuevas */
+    .table-card.recessed .cell-title { color: var(--text-recessed); font-weight: 600; }
+    .table-card.recessed .data-row:hover .cell-title { color: var(--text-bright); }
+    .table-card.recessed .cell-monto { color: var(--text-secondary); font-weight: 600; }
+
+    /* Grid interno idéntico dentro de las tarjetas de Inbox */
+    .inbox-card .inbox-grid {
+      display: grid;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* Celdas */
+    .cell-cierre {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+    .cierre-badge {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface-pill);
+      color: var(--text-solid);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .cierre-badge.urg-red {
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-color: var(--rose-border);
+    }
+    .cierre-badge.closed {
+      background: transparent;
+      color: var(--text-muted);
+      border-color: var(--border);
+    }
+    .cierre-fecha {
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .cell-tipo { display: flex; align-items: center; }
+    .type-pill {
       font-family: "JetBrains Mono", monospace;
       font-size: 10.5px;
       font-weight: 700;
-      color: var(--text-secondary);
-    }
-
-    .items-list {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-    /* Contenedor específico para las YA revisadas: visualmente en segundo plano */
-    .items-list.reviewed-list {
-      background: var(--surface-recessed);
-      border-color: var(--border-soft);
-    }
-
-    /* ═══════════════════════════════════════════════════════════
-       FILA DE OPORTUNIDAD EN 3 NIVELES + TRIAJE EN 1 CLIC
-       ═══════════════════════════════════════════════════════════ */
-    .opp-row {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      align-items: flex-start;
-      gap: 16px;
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--border-soft);
-      cursor: pointer;
-      transition: background 0.13s ease, border-color 0.13s ease;
-      position: relative;
-    }
-    .opp-row:last-child { border-bottom: 0; }
-    .opp-row:hover { background: var(--surface-hover); }
-
-    /* Estilo elevado dentro de la Bandeja (Sin revisar) */
-    .opp-row.tier-inbox {
-      padding: 15px 18px;
-      background: transparent;
-      border-bottom-color: rgba(148, 163, 184, 0.13);
-      box-shadow: inset 3px 0 0 var(--sky);
-    }
-    .opp-row.tier-inbox:hover { background: var(--surface-inbox-hover); }
-    .opp-row.tier-inbox.peeked {
-      box-shadow: inset 3px 0 0 rgba(56, 189, 248, 0.32);
-      background: rgba(13, 18, 27, 0.18);
-    }
-    .opp-row.tier-inbox.peeked .opp-title { color: #DCE5F2; font-weight: 600; }
-    .opp-row.tier-inbox.peeked .opp-monto { color: #DCE5F2; }
-    .peek-tag {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 600;
-      padding: 1px 6px;
-      border-radius: 4px;
-      background: rgba(148, 163, 184, 0.12);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
+      padding: 2px 6.5px;
+      border-radius: 5px;
       white-space: nowrap;
-      flex: none;
-      margin-top: 2px;
     }
+    .type-pill.ca { background: var(--sky-soft); color: var(--sky); border: 1px solid var(--sky-border); }
+    .type-pill.lic { background: var(--indigo-soft); color: var(--indigo); border: 1px solid var(--indigo-border); }
 
-    /* Estilo apagado y compacto en Ya revisadas (no compite con la bandeja) */
-    .opp-row.tier-reviewed {
-      padding: 11px 16px;
-      background: transparent;
-    }
-    .opp-row.tier-reviewed:hover { background: rgba(27, 36, 53, 0.72); }
-    .opp-row.tier-reviewed .opp-title {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--text-recessed);
-    }
-    .opp-row.tier-reviewed:hover .opp-title { color: var(--text-solid); }
-    .opp-row.tier-reviewed .opp-monto {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-recessed);
-    }
-    .opp-row.tier-reviewed .opp-org { color: #7E8FA6; font-weight: 500; }
-    .opp-row.tier-reviewed .opp-piden { color: var(--text-muted); }
-    .opp-row.tier-reviewed .mec-tag { opacity: 0.72; }
-    .opp-row.tier-reviewed .cierre-pill:not(.urg-red) {
-      background: transparent;
-      border-color: var(--border-soft);
-      color: var(--text-muted);
-    }
-
-    .opp-row.active-in-drawer {
-      background: rgba(56, 189, 248, 0.09) !important;
-      box-shadow: inset 3px 0 0 var(--sky) !important;
-    }
-    .opp-row.is-discarded { opacity: 0.42; }
-    .opp-row.is-discarded .opp-title { text-decoration: line-through; color: var(--text-muted); }
-
-    /* Cuerpo izquierdo: 3 niveles claros */
-    .opp-main { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
-
-    /* Nivel 1: Título protagonista */
-    .opp-lvl1 {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      min-width: 0;
-    }
-    .opp-title {
-      font-size: 15px;
+    .cell-main { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+    .title-line { display: flex; align-items: flex-start; gap: 7px; min-width: 0; }
+    .cell-title {
+      font-size: 14px;
       font-weight: 700;
       color: var(--text-bright);
-      line-height: 1.36;
-      letter-spacing: -0.01em;
+      line-height: 1.35;
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
-    .rubro-dot {
-      display: inline-block;
+    .inbox-card .cell-title { font-size: 14.5px; }
+    .tag-mini {
       font-size: 10px;
       font-weight: 700;
-      padding: 1px 6px;
+      padding: 1.5px 6px;
       border-radius: 4px;
-      background: var(--emerald-soft);
-      color: var(--emerald);
-      border: 1px solid var(--emerald-border);
       white-space: nowrap;
       flex: none;
       margin-top: 2px;
     }
+    .tag-mini.rubro { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
+    .tag-mini.peek { background: var(--surface-pill); color: var(--text-secondary); border: 1px solid var(--border); }
 
-    /* Nivel 2: Contexto (mecanismo + organismo + plazo/urgencia) */
-    .opp-lvl2 {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+    .cell-piden {
       font-size: 12px;
-      color: var(--text-secondary);
-    }
-    .mec-tag {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 1px 5.5px;
-      border-radius: 4px;
-      letter-spacing: 0.02em;
-      flex: none;
-    }
-    .mec-tag.ca {
-      background: rgba(148, 163, 184, 0.11);
-      color: var(--text-main);
-      border: 1px solid rgba(148, 163, 184, 0.22);
-    }
-    .mec-tag.lic {
-      background: rgba(251, 191, 36, 0.09);
-      color: #DFC07A;
-      border: 1px solid rgba(251, 191, 36, 0.26);
-    }
-    .opp-org { color: var(--text-main); font-weight: 600; }
-    .opp-dot-sep { color: var(--text-muted); }
-    .opp-meta-quiet { color: var(--text-muted); font-size: 11.5px; }
-
-    .cierre-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: "JetBrains Mono", monospace;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 1.5px 7px;
-      border-radius: 5px;
-      background: rgba(148, 163, 184, 0.09);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      white-space: nowrap;
-    }
-    .cierre-pill.urg-red {
-      background: var(--rose-soft);
-      color: var(--rose);
-      border-color: var(--rose-border);
-      font-weight: 700;
-    }
-    .cierre-pill.closed {
-      background: transparent;
-      color: var(--text-muted);
-      border-color: var(--border-soft);
-    }
-
-    /* Nivel 3: Vista previa de qué están comprando */
-    .opp-lvl3 {
-      font-size: 12px;
-      color: var(--text-secondary);
-      line-height: 1.4;
-      display: flex;
-      align-items: baseline;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .opp-piden {
       color: var(--text-secondary);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      max-width: 100%;
     }
-    .tier-inbox .opp-piden { color: #B0C0D6; }
-    .opp-piden strong { color: var(--text-muted); font-weight: 600; }
-    .opp-motivo { color: var(--text-muted); font-size: 11.5px; }
+    .cell-piden strong { color: var(--text-muted); font-weight: 600; }
 
-    .opp-note-line {
+    .cell-note {
       font-size: 12px;
       font-style: italic;
       color: var(--amber);
-      opacity: 0.9;
       line-height: 1.35;
     }
-    .opp-adj-line { font-size: 11.5px; color: var(--text-secondary); }
-    .opp-adj-line b { color: var(--text-solid); font-weight: 600; }
+    .cell-adj { font-size: 11.5px; color: var(--text-secondary); }
+    .cell-adj b { color: var(--text-solid); }
 
-    /* Columna derecha: Monto + Acciones directas de triaje en 1 clic */
-    .opp-side {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 8px;
-      flex: none;
+    .cell-org { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+    .org-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
-    .opp-side-top {
-      display: flex;
-      align-items: center;
-      gap: 10px;
+    .org-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
-    .opp-monto {
+
+    .cell-monto-wrap { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+    .cell-monto {
       font-family: "JetBrains Mono", monospace;
-      font-size: 15px;
-      font-weight: 800;
+      font-size: 13.5px;
+      font-weight: 700;
       color: var(--text-bright);
-      letter-spacing: -0.02em;
       white-space: nowrap;
     }
+    .cell-ofertas { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
 
-    /* Botonera táctil de triaje (Vista / Seguimiento / Descartar) */
-    .triage-actions {
-      display: inline-flex;
+    /* Acciones en columna derecha */
+    .cell-actions {
+      display: flex;
       align-items: center;
+      justify-content: flex-end;
       gap: 4px;
     }
     .act-btn {
@@ -722,10 +759,10 @@
       padding: 0 7px;
       border-radius: 7px;
       border: 1px solid var(--border);
-      background: rgba(13, 18, 27, 0.45);
+      background: var(--surface);
       color: var(--text-secondary);
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
@@ -735,19 +772,18 @@
       transition: all 0.13s;
       white-space: nowrap;
     }
-    .act-btn:hover { color: var(--text-bright); border-color: var(--border-strong); background: var(--surface-pill); }
+    .act-btn:hover { border-color: var(--border-strong); color: var(--text-bright); background: var(--surface-hover); }
     .act-btn.act-seen:hover { color: var(--emerald); border-color: var(--emerald-border); background: var(--emerald-soft); }
     .act-btn.act-unseen:hover { color: var(--sky); border-color: var(--sky-border); background: var(--sky-soft); }
-    .act-btn.act-star { font-size: 15px; padding: 0; width: 28px; }
-    .act-btn.act-star:hover { color: var(--amber); border-color: var(--amber-border); background: var(--amber-soft); }
-    .act-btn.act-star[aria-pressed="true"] { color: var(--amber); border-color: var(--amber-border); background: var(--amber-soft); }
-    .act-btn.act-dismiss { padding: 0; width: 28px; }
+    .act-btn.act-star { width: 28px; padding: 0; font-size: 15px; }
+    .act-btn.act-star:hover { color: var(--amber-star); border-color: var(--amber-border); background: var(--amber-soft); }
+    .act-btn.act-star[aria-pressed="true"] { color: var(--amber-star); border-color: var(--amber-border); background: var(--amber-soft); }
+    .act-btn.act-dismiss { width: 28px; padding: 0; }
     .act-btn.act-dismiss:hover { color: var(--rose); border-color: var(--rose-border); background: var(--rose-soft); }
 
-    /* En filas ya revisadas, acciones más discretas hasta hacer hover */
-    .opp-row.tier-reviewed .triage-actions { opacity: 0.52; transition: opacity 0.13s; }
-    .opp-row.tier-reviewed:hover .triage-actions,
-    .opp-row.tier-reviewed:focus-within .triage-actions { opacity: 1; }
+    .table-card.recessed .cell-actions { opacity: 0.6; transition: opacity 0.13s; }
+    .table-card.recessed .data-row:hover .cell-actions,
+    .table-card.recessed .data-row:focus-within .cell-actions { opacity: 1; }
 
     /* Píldora cíclica de etapa en ★ Seguimiento */
     .stage-pill {
@@ -755,100 +791,80 @@
       font-family: inherit;
       font-size: 11px;
       font-weight: 700;
-      padding: 3px 10px;
+      padding: 4px 10px;
       border-radius: 9999px;
       border: 1px solid var(--border-strong);
-      background: var(--surface-input);
+      background: var(--surface-soft);
       color: var(--text-secondary);
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.13s;
     }
-    .stage-pill:hover { border-color: var(--text-main); color: var(--text-bright); }
+    .stage-pill:hover { border-color: var(--text-solid); color: var(--text-bright); }
     .stage-pill.et-preparando { border-color: var(--amber-border); color: var(--amber); background: var(--amber-soft); }
     .stage-pill.et-postulada { border-color: var(--emerald-border); color: var(--emerald); background: var(--emerald-soft); }
     .stage-pill.et-seguimiento { border-color: var(--sky-border); color: var(--sky); background: var(--sky-soft); }
 
-    .posibles-collapsed-bar {
+    .posibles-hint {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       padding: 10px 15px;
-      background: var(--surface-recessed);
-      border: 1px dashed var(--border);
+      margin-top: 10px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
       border-radius: var(--radius);
-      color: var(--text-muted);
+      color: var(--text-secondary);
       font-size: 12px;
       cursor: pointer;
       width: 100%;
       font-family: inherit;
       text-align: left;
-      transition: background 0.13s, color 0.13s;
-      margin-bottom: 18px;
     }
-    .posibles-collapsed-bar:hover { background: var(--surface); color: var(--text-solid); }
+    .posibles-hint:hover { background: var(--surface-hover); color: var(--text-bright); }
 
-    /* ── Historial de cerradas y Pendientes ── */
+    .empty-shelf {
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      padding: 38px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    /* Pendientes sin detalle */
     details.expander-box {
-      margin-top: 18px;
-      background: var(--surface-recessed);
-      border: 1px solid var(--border-soft);
+      margin-top: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
     }
     details.expander-box > summary {
       cursor: pointer;
       list-style: none;
-      padding: 11px 16px;
+      padding: 10px 16px;
       display: flex;
       align-items: center;
       gap: 8px;
       font-size: 12px;
       font-weight: 700;
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
     details.expander-box > summary::-webkit-details-marker { display: none; }
-    details.expander-box > summary:hover { background: var(--surface); color: var(--text-solid); }
-    details.expander-box > summary::after { content: '▾'; margin-left: auto; color: var(--text-muted); transition: transform .15s; }
-    details.expander-box[open] > summary { border-bottom: 1px solid var(--border-soft); color: var(--text-solid); }
-    details.expander-box[open] > summary::after { transform: rotate(180deg); }
-    details.expander-box .items-list { border: 0; border-radius: 0; }
-    details.expander-box ul { padding: 10px 16px; list-style: none; margin: 0; display: grid; gap: 7px; }
+    details.expander-box > summary::after { content: '▾'; margin-left: auto; color: var(--text-muted); }
+    details.expander-box ul { padding: 10px 16px; list-style: none; margin: 0; display: grid; gap: 6px; border-top: 1px solid var(--border-soft); }
     details.expander-box li { font-size: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
     .deal-code { font-family: "JetBrains Mono", monospace; font-weight: 600; color: var(--sky); text-decoration: none; }
     .deal-code:hover { text-decoration: underline; }
-
-    .empty-shelf {
-      background: var(--surface-recessed);
-      border: 1px dashed var(--border);
-      border-radius: var(--radius);
-      padding: 36px 20px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 13px;
-    }
-
-    /* ── Insignias dentro del Drawer ── */
-    .badge-pill {
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 5px;
-      white-space: nowrap;
-      border: 1px solid var(--border-strong);
-      background: var(--surface-pill);
-      color: var(--text-secondary);
-    }
-    .badge-pill.st-activa { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald-border); }
-    .badge-pill.st-adj { background: var(--sky-soft); color: var(--sky); border-color: var(--sky-border); }
-    .badge-pill.st-eval { background: var(--amber-soft); color: var(--amber); border-color: var(--amber-border); }
-    .badge-pill.st-cancel { background: var(--rose-soft); color: var(--rose); border-color: var(--rose-border); }
 
     /* ── Panel Lateral Deslizante (Drawer) ── */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(6, 9, 15, 0.65);
+      background: var(--backdrop);
       backdrop-filter: blur(3px);
       -webkit-backdrop-filter: blur(3px);
       z-index: 60;
@@ -863,10 +879,10 @@
       top: 0;
       right: 0;
       bottom: 0;
-      width: min(620px, 100vw);
-      background: #131A26;
-      border-left: 1px solid var(--border-strong);
-      box-shadow: -18px 0 48px rgba(0, 0, 0, 0.5);
+      width: min(630px, 100vw);
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      box-shadow: var(--shadow-drawer);
       z-index: 70;
       display: flex;
       flex-direction: column;
@@ -878,16 +894,10 @@
     .drawer-head {
       padding: 16px 20px 14px;
       border-bottom: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--surface-soft);
       flex: none;
     }
-    .drawer-head-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
+    .drawer-head-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
     .drawer-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .drawer-nav { display: inline-flex; align-items: center; gap: 4px; flex: none; }
     .icon-btn {
@@ -895,7 +905,7 @@
       height: 29px;
       border-radius: 7px;
       border: 1px solid var(--border);
-      background: var(--surface-input);
+      background: var(--surface);
       color: var(--text-secondary);
       cursor: pointer;
       display: inline-flex;
@@ -905,6 +915,21 @@
     }
     .icon-btn:hover:not(:disabled) { color: var(--text-bright); border-color: var(--border-strong); background: var(--surface-hover); }
     .icon-btn:disabled { opacity: 0.3; cursor: default; }
+
+    .badge-pill {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--surface-pill);
+      color: var(--text-secondary);
+    }
+    .badge-pill.st-activa { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald-border); }
+    .badge-pill.st-adj { background: var(--sky-soft); color: var(--sky); border-color: var(--sky-border); }
+    .badge-pill.st-eval { background: var(--amber-soft); color: var(--amber); border-color: var(--amber-border); }
+    .badge-pill.st-cancel { background: var(--rose-soft); color: var(--rose); border-color: var(--rose-border); }
 
     .drawer-title { font-size: 16px; font-weight: 800; color: var(--text-bright); line-height: 1.35; margin: 0 0 6px; }
     .drawer-org { font-size: 12.5px; color: var(--text-secondary); }
@@ -919,7 +944,7 @@
       gap: 16px;
     }
     .drawer-kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .dkpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; }
+    .dkpi { background: var(--surface-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; }
     .dkpi-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 3px; }
     .dkpi-val { font-size: 14.5px; font-weight: 800; color: var(--text-bright); }
     .dkpi-val.urg-red { color: var(--rose); }
@@ -937,7 +962,7 @@
       justify-content: space-between;
     }
     .d-desc-box {
-      background: var(--surface);
+      background: var(--surface-soft);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       padding: 12px 14px;
@@ -949,7 +974,7 @@
     }
 
     .d-track-box {
-      background: rgba(251, 191, 36, 0.06);
+      background: var(--amber-soft);
       border: 1px solid var(--amber-border);
       border-radius: var(--radius-sm);
       padding: 12px 14px;
@@ -959,39 +984,35 @@
     }
     .d-track-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
     .stage-select {
-      height: 30px;
+      height: 31px;
       padding: 0 26px 0 9px;
       border-radius: 6px;
       font-family: inherit;
       font-size: 12px;
       font-weight: 700;
       border: 1px solid var(--border-strong);
-      background: var(--surface-input) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 7px center;
+      background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 7px center;
       color: var(--text-solid);
       cursor: pointer;
       outline: none;
       appearance: none;
     }
-    .stage-select.et-preparando { border-color: var(--amber-border); color: var(--amber); }
-    .stage-select.et-postulada { border-color: var(--emerald-border); color: var(--emerald); }
-    .stage-select.et-seguimiento { border-color: var(--sky-border); color: var(--sky); }
     .note-input {
       flex: 1 1 220px;
-      height: 30px;
+      height: 31px;
       padding: 0 10px;
       border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--surface-input);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
       color: var(--text-bright);
       font-family: inherit;
       font-size: 12.5px;
       outline: none;
     }
-    .note-input:focus { border-color: var(--amber); }
-    .note-input::placeholder { color: var(--text-muted); }
+    .note-input:focus { border-color: var(--amber-star); }
 
     .adj-banner {
-      padding: 8px 12px;
+      padding: 9px 12px;
       border-radius: var(--radius-sm);
       background: var(--sky-soft);
       border: 1px solid var(--sky-border);
@@ -1008,14 +1029,14 @@
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--text-muted);
-      background: var(--surface-input);
+      background: var(--surface-soft);
       padding: 8px 10px;
       border-bottom: 1px solid var(--border);
       white-space: nowrap;
     }
     .items-table td { padding: 9px 10px; border-bottom: 1px solid var(--border-soft); vertical-align: top; color: var(--text-main); }
     .items-table tr:last-child td { border-bottom: 0; }
-    .items-table tr.rubro-match td { background: rgba(52, 211, 153, 0.06); }
+    .items-table tr.rubro-match td { background: var(--emerald-soft); }
     .items-table .td-qty { font-family: "JetBrains Mono", monospace; font-weight: 700; color: var(--sky); white-space: nowrap; }
     .items-table .td-code { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--text-secondary); white-space: nowrap; }
     .items-table tr.rubro-match .td-code { color: var(--emerald); font-weight: 700; }
@@ -1025,7 +1046,7 @@
     .drawer-foot {
       padding: 12px 20px;
       border-top: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--surface-soft);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1042,8 +1063,8 @@
       font-size: 12px;
       font-weight: 700;
       border: 1px solid var(--border-strong);
-      background: var(--surface-pill);
-      color: var(--text-bright);
+      background: var(--surface);
+      color: var(--text-solid);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -1051,18 +1072,18 @@
       text-decoration: none;
       white-space: nowrap;
     }
-    .d-btn:hover { background: var(--surface-inbox-hover); }
+    .d-btn:hover { background: var(--surface-hover); color: var(--text-bright); }
     .d-btn.star-active { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
     .d-btn.seen-active { background: var(--emerald-soft); border-color: var(--emerald-border); color: var(--emerald); }
     .d-btn.disc-active { background: var(--rose-soft); border-color: var(--rose-border); color: var(--rose); }
-    .d-btn.portal-btn { background: transparent; border-color: var(--border-strong); color: var(--sky); }
-    .d-btn.portal-btn:hover { border-color: var(--sky); background: var(--sky-soft); }
+    .d-btn.portal-btn { border-color: var(--sky-border); color: var(--sky); background: var(--sky-soft); }
+    .d-btn.portal-btn:hover { background: var(--sky); color: #FFFFFF; }
 
     /* ── Footer ── */
     footer {
       margin-top: 32px;
       padding-top: 18px;
-      border-top: 1px solid var(--border-soft);
+      border-top: 1px solid var(--border);
       font-size: 12px;
       color: var(--text-muted);
       display: grid;
@@ -1070,30 +1091,27 @@
     }
     .rubros-stream { display: flex; flex-wrap: wrap; gap: 6px; }
     .rubro-capsule {
-      background: var(--surface-recessed);
-      border: 1px solid var(--border-soft);
-      padding: 2px 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
       border-radius: 5px;
-      color: var(--text-muted);
+      color: var(--text-secondary);
       font-size: 11px;
     }
-    .rubro-capsule .k { font-family: "JetBrains Mono", monospace; margin-right: 4px; color: var(--text-secondary); }
+    .rubro-capsule .k { font-family: "JetBrains Mono", monospace; margin-right: 4px; color: var(--sky); font-weight: 600; }
 
-    /* ── Adaptabilidad ── */
-    @media (max-width: 760px) {
-      .opp-row, .opp-row.tier-inbox, .opp-row.tier-reviewed {
+    /* ── Adaptabilidad Móvil / Tablet ── */
+    @media (max-width: 920px) {
+      .col-header { display: none; }
+      .grid-ca, .grid-lic, .grid-seg, .grid-hist {
         grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 13px 14px;
+        gap: 8px;
       }
-      .opp-side {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        width: 100%;
-      }
-      .opp-row.tier-reviewed .triage-actions { opacity: 0.9; }
-      .quick-toggles, .dock-right { margin-left: 0; }
+      .cell-cierre { flex-direction: row; align-items: center; gap: 8px; }
+      .cell-monto-wrap { align-items: flex-start; text-align: left; flex-direction: row; gap: 8px; }
+      .cell-actions { justify-content: flex-start; }
+      .table-card.recessed .cell-actions { opacity: 1; }
+      .toolbar-right { margin-left: 0; }
       .drawer-kpis { grid-template-columns: 1fr; }
     }
   </style>
@@ -1101,78 +1119,57 @@
 <body>
 
 <header class="top-bar">
-  <div class="top-bar-inner">
+  <div class="top-bar-head">
     <div class="brand-meta">
       <div class="brand-mark" aria-hidden="true">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.4" y2="5.6"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.4" y2="5.6"/></svg>
       </div>
       <span class="brand-title">Radar de Oportunidades</span>
       <span class="brand-sep" id="emp-sep" hidden>·</span>
       <span class="brand-company" id="empresa" hidden></span>
-      <span class="brand-region">· Compra Ágil y Licitaciones · <span id="region">Región de Aysén</span></span>
+      <span class="brand-region">· <span id="region">Región de Aysén</span></span>
     </div>
-    <div class="status-indicator">
-      <span class="live-dot"></span>
-      <span>Revisado <b id="hace">—</b> · <span id="fecha">—</span></span>
+    <div class="top-bar-right">
+      <div class="status-indicator">
+        <span class="live-dot"></span>
+        <span>Revisado <b id="hace">—</b> · <span id="fecha">—</span></span>
+      </div>
+      <button type="button" class="theme-toggle" id="btn-tema" title="Cambiar entre tema claro y oscuro">☾ Oscuro</button>
     </div>
   </div>
+
+  <!-- Navegación Principal por Pestañas Reales -->
+  <nav class="main-tabs-wrap" id="main-tabs" role="tablist" aria-label="Secciones principales">
+    <button type="button" class="main-tab" role="tab" data-tab="compra_agil" aria-selected="true">
+      <span>Compra Ágil</span>
+      <span id="tab-ca-badges"></span>
+    </button>
+    <button type="button" class="main-tab" role="tab" data-tab="licitacion" aria-selected="false">
+      <span>Licitaciones</span>
+      <span id="tab-lic-badges"></span>
+    </button>
+    <button type="button" class="main-tab tab-star" role="tab" data-tab="seguimiento" aria-selected="false">
+      <span class="tab-star-ico">★</span>
+      <span>Seguimiento</span>
+      <span id="tab-seg-badges"></span>
+    </button>
+    <button type="button" class="main-tab" role="tab" data-tab="cerradas" aria-selected="false">
+      <span>Cerradas (7d)</span>
+      <span id="tab-hist-badges"></span>
+    </button>
+  </nav>
 </header>
 
 <div class="app-container">
   <div id="api-alert-slot"></div>
 
-  <!-- Controles unificados -->
-  <section class="control-dock" aria-label="Filtros y búsqueda">
-    <div class="dock-row">
-      <div class="pill-nav" id="tabs-filtro" role="group" aria-label="Vistas rápidas">
-        <button type="button" class="nav-pill" data-f="todas">Bandeja <span class="pill-n" id="k-todas">0</span></button>
-        <button type="button" class="nav-pill p-unread" id="pill-sinrev" data-f="sin_revisar"><span class="sig-dot"></span>Sin revisar <span class="pill-n" id="k-sinrev">0</span></button>
-        <button type="button" class="nav-pill p-urgent" id="pill-urg24" data-f="urgentes">Cierran &lt; 24h <span class="pill-n" id="k-urg24">0</span></button>
-        <button type="button" class="nav-pill p-star" data-f="destacadas"><span class="star-ico">★</span>Seguimiento <span class="pill-n" id="k-dest">0</span></button>
-        <button type="button" class="nav-pill" data-f="rubro">Tus rubros <span class="pill-n" id="k-rubro">0</span></button>
-      </div>
-      <div class="dock-right" id="dock-actions"></div>
-    </div>
+  <!-- Barra interna contextual de la pestaña activa -->
+  <section class="panel-toolbar" id="panel-toolbar" aria-label="Controles de pestaña"></section>
 
-    <div class="dock-row">
-      <div class="search-field">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-        <input id="q" type="search" placeholder="Buscar organismo, título, ítem o código..." autocomplete="off">
-      </div>
+  <!-- Contenido exclusivo de la pestaña activa -->
+  <main id="panel-contenido"></main>
 
-      <div class="segmented" id="tabs-mecanismo" role="group" aria-label="Mecanismo">
-        <button type="button" class="seg-btn" data-m="todos">Todos <span class="seg-n" id="m-todos">0</span></button>
-        <button type="button" class="seg-btn" data-m="compra_agil">Compra Ágil <span class="seg-n" id="m-ca">0</span></button>
-        <button type="button" class="seg-btn" data-m="licitacion">Licitaciones <span class="seg-n" id="m-lic">0</span></button>
-      </div>
-
-      <select id="orden" class="order-select" aria-label="Ordenar">
-        <option value="cierre">Por cierre</option>
-        <option value="monto">Por monto</option>
-        <option value="recientes">Más recientes</option>
-      </select>
-
-      <div class="quick-toggles">
-        <label class="toggle-chip" title="Mostrar coincidencias por palabras clave">
-          <input id="mostrar-posibles" type="checkbox"> Posibles (<span id="k-pos">0</span>)
-        </label>
-        <label class="toggle-chip" title="Incluir oportunidades que ya descartaste">
-          <input id="mostrar-descartadas" type="checkbox"> Descartadas (<span id="c-desc">0</span>)
-        </label>
-      </div>
-    </div>
-  </section>
-
-  <!-- Zona Principal: Bandeja de Entrada (viva) + Ya revisadas (recedida) / Tablero ★ Seguimiento -->
-  <main id="lista"></main>
-
-  <!-- Historial de cerradas últimos 7 días -->
-  <details class="expander-box" id="historial-sec" hidden>
-    <summary><span>Historial de cerradas (últimos 7 días)</span> <span class="group-count" id="c-hist">0</span></summary>
-    <div class="items-list reviewed-list" id="historial-lista"></div>
-  </details>
-
-  <!-- Compras sin detalle -->
+  <!-- Compras sin detalle (solo relevante en Compra Ágil) -->
   <details class="expander-box" id="nd" hidden>
     <summary></summary>
     <ul></ul>
@@ -1227,8 +1224,25 @@ const ICON = {
   ext: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
   x: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
   check: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>',
-  undo: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>'
+  undo: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>',
+  search: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>'
 };
+
+// ── Tema Claro / Oscuro (claro por defecto) ──
+let tema = 'light';
+try {
+  const tSaved = localStorage.getItem('radar_tema');
+  if (tSaved === 'dark' || tSaved === 'light') tema = tSaved;
+} catch (e) {}
+
+function aplicarTema() {
+  document.documentElement.setAttribute('data-theme', tema);
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) metaTheme.setAttribute('content', tema === 'dark' ? '#0E131D' : '#F3F5F9');
+  const btn = $('#btn-tema');
+  if (btn) btn.textContent = tema === 'dark' ? '☀ Claro' : '☾ Oscuro';
+}
+aplicarTema();
 
 // ── Persistencia 100% compatible con claves existentes ──
 let estado = {};
@@ -1253,30 +1267,28 @@ try { destacadas = JSON.parse(localStorage.getItem(K_DEST) || '{}') || {}; } cat
 if (typeof destacadas !== 'object' || Array.isArray(destacadas)) destacadas = {};
 const guardarDestacadas = () => { try { localStorage.setItem(K_DEST, JSON.stringify(destacadas)) } catch (e) {} };
 
+// ── Estado de pestaña y filtros internos ──
+let tabActiva = 'compra_agil';
+try {
+  const tb = localStorage.getItem('radar_tab_v3');
+  if (['compra_agil', 'licitacion', 'seguimiento', 'cerradas'].includes(tb)) tabActiva = tb;
+} catch (e) {}
+
+let subFiltro = 'todas'; // 'todas' | 'rubro' | 'urgentes'
+let mecSecundario = 'todos'; // para Seguimiento y Cerradas: 'todos' | 'compra_agil' | 'licitacion'
+let ordenActual = 'cierre';
+let busqueda = '';
 let mostrarPosibles = false;
 try { mostrarPosibles = localStorage.getItem('radar_mostrar_posibles') === '1'; } catch (e) {}
 let mostrarDescartadas = false;
 try { mostrarDescartadas = localStorage.getItem('radar_mostrar_descartadas') === '1'; } catch (e) {}
-
-let filtro = 'todas';
-try {
-  const fSaved = localStorage.getItem('radar_filtro_v2') || localStorage.getItem('radar_filtro') || 'todas';
-  if (fSaved === 'posible') { filtro = 'todas'; mostrarPosibles = true; }
-  else if (['todas', 'sin_revisar', 'urgentes', 'destacadas', 'rubro'].includes(fSaved)) filtro = fSaved;
-} catch (e) {}
-
-let mecanismo = 'todos';
-try {
-  const mSaved = localStorage.getItem('radar_mecanismo') || 'todos';
-  if (['todos', 'compra_agil', 'licitacion'].includes(mSaved)) mecanismo = mSaved;
-} catch (e) {}
 
 let destMsg = '';
 let drawerCodigo = null;
 let listaVisibleCodigos = [];
 const abiertasEnSesion = new Set();
 
-// ── Normalización de fuentes ──
+// ── Normalización de datos ──
 function normCompraAgil(f) {
   return {
     ...f,
@@ -1328,9 +1340,48 @@ function buscarOportunidad(cod) {
     || null;
 }
 
-// ── Reglas de triaje ──
+// ── Limpieza visual de texto administrativo (sin tocar los datos guardados) ──
+const SIGLAS = new Set([
+  'SEC','APS','FRIL','EPP','TIC','TICS','LED','TV','UF','UTM','SLEP','UAYSEN',
+  'CESFAM','MOP','GORE','IP','N90','L1','L2','LE','LP','LQ','LR','TE1','II','III',
+  'IV','VI','VII','VIII','IX','XI','XII','RM','MINSAL','IND','JUNAEB','SERNATUR','DIDECO','SECPLAC','SPA'
+]);
+const MINUSCULAS = new Set(['de','del','la','las','el','los','y','e','o','u','en','para','por','con','sin','a','al','un','una']);
+
+function suavizarTitulo(str) {
+  const s = String(str || '').replace(/\s+/g, ' ').trim();
+  if (!s) return '';
+  const letras = s.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, '');
+  const mayus = s.replace(/[^A-ZÁÉÍÓÚÑ]/g, '');
+  // Solo suaviza si > 70% está en MAYÚSCULAS
+  if (!letras.length || (mayus.length / letras.length) < 0.72) return s;
+  return s.split(' ').map((pal, idx) => {
+    const clean = pal.replace(/[^A-Za-zÁÉÍÓÚÑ0-9]/g, '');
+    if (SIGLAS.has(clean.toUpperCase()) || /^[A-Z0-9]{2,}-\d+/.test(pal)) return pal.toUpperCase();
+    const low = pal.toLowerCase();
+    if (idx > 0 && MINUSCULAS.has(low)) return low;
+    return low.charAt(0).toUpperCase() + low.slice(1);
+  }).join(' ');
+}
+
+function acortarOrganismo(str) {
+  let s = String(str || '').replace(/\s+/g, ' ').trim();
+  if (!s) return 'Sin organismo';
+  s = suavizarTitulo(s);
+  s = s
+    .replace(/^Ilustre Municipalidad de /i, 'Mun. de ')
+    .replace(/^I\.?\s*Municipalidad de /i, 'Mun. de ')
+    .replace(/^Municipalidad de /i, 'Mun. de ')
+    .replace(/^Servicio Local de Educaci[oó]n P[uú]blica\s*/i, 'SLEP ')
+    .replace(/^Servicio de Salud Ays[eé]n.*$/i, 'Servicio de Salud Aysén')
+    .replace(/^Centro de Salud Familiar\s*/i, 'CESFAM ')
+    .replace(/^Fundaci[oó]n Educacional Para el Desar+ollo Integral de la Ni[ñn]ez$/i, 'Fundación Integra')
+    .replace(/^Direcci[oó]n Regional de /i, 'Dir. Reg. ');
+  return s;
+}
+
+// ── Reglas de triaje y sesión ──
 function esDescartada(cod) { return estado[cod] === 'descartada'; }
-function esVista(cod) { return cod in vistas; }
 function esVistaConfirmada(cod) { return (cod in vistas) && !abiertasEnSesion.has(cod); }
 function esSinRevisar(f) {
   if (destacadas[f.codigo] || estado[f.codigo]) return false;
@@ -1411,14 +1462,7 @@ function sincronizarDestacadas() {
 
     if (activosMap.has(cod)) {
       const f = activosMap.get(cod);
-      destacadas[cod] = {
-        ...snap,
-        ...crearSnapshot(f, false),
-        etapa: etapaKeep,
-        nota: notaKeep,
-        guardada_iso: snap.guardada_iso || ahoraIso,
-        ultima_sync_iso: ahoraIso,
-      };
+      destacadas[cod] = { ...snap, ...crearSnapshot(f, false), etapa: etapaKeep, nota: notaKeep, guardada_iso: snap.guardada_iso || ahoraIso, ultima_sync_iso: ahoraIso };
       cambio = true;
     } else if (histMap.has(cod)) {
       const h = histMap.get(cod);
@@ -1521,7 +1565,7 @@ function exportarDestacadas() {
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 200);
   destMsg = `✓ Exportadas ${Object.keys(destacadas).length}`;
-  pintarAccionesDock();
+  pintarToolbar();
 }
 
 function importarDestacadas(archivo) {
@@ -1554,13 +1598,13 @@ function importarDestacadas(archivo) {
       refrescarTodo();
     } catch (err) {
       destMsg = '⚠️ JSON inválido';
-      pintarAccionesDock();
+      pintarToolbar();
     }
   };
   reader.readAsText(archivo);
 }
 
-// ── Formato de tiempo, ítems y etiquetas ──
+// ── Tiempo y resúmenes ──
 function reloj(iso) {
   const t = Date.parse(iso);
   if (isNaN(t)) return { corto: '—', largo: 'Sin fecha', d: '', cls: '', vencida: false };
@@ -1571,9 +1615,9 @@ function reloj(iso) {
   const fecha = mismo(d, hoy) ? 'hoy ' + hora : mismo(d, man) ? 'mañana ' + hora : DIAS[d.getDay()] + ' ' + d.getDate() + '/' + (d.getMonth()+1) + ' ' + hora;
   if (h < 0) return { corto: 'Cerrada', largo: 'Cerrada', d: fecha, cls: 'closed', vencida: true };
   let corto, largo;
-  if (h < 1) { const m = Math.max(1, Math.round(h * 60)); corto = m + 'm'; largo = m + ' min'; }
-  else if (h < 48) { const hr = Math.round(h); corto = hr + 'h'; largo = hr + (hr === 1 ? ' hora' : ' horas'); }
-  else { const ds = Math.round(h / 24); corto = ds + 'd'; largo = ds + (ds === 1 ? ' día' : ' días'); }
+  if (h < 1) { const m = Math.max(1, Math.round(h * 60)); corto = m + ' min'; largo = m + ' min'; }
+  else if (h < 48) { const hr = Math.round(h); corto = hr + ' h'; largo = hr + (hr === 1 ? ' hora' : ' horas'); }
+  else { const ds = Math.round(h / 24); corto = ds + ' días'; largo = ds + (ds === 1 ? ' día' : ' días'); }
   const cls = h < 24 ? 'urg-red' : '';
   return { corto, largo, d: fecha, cls, vencida: false };
 }
@@ -1584,7 +1628,7 @@ function resumenProductos(productos) {
   for (const p of productos) {
     const nombreRaw = String((p && p[1]) || (p && p[3]) || '').replace(/\s+/g, ' ').trim();
     if (!nombreRaw) continue;
-    const nombre = nombreRaw.length > 46 ? nombreRaw.slice(0, 45).trimEnd() + '…' : nombreRaw;
+    const nombre = nombreRaw.length > 42 ? nombreRaw.slice(0, 41).trimEnd() + '…' : nombreRaw;
     const cantRaw = p[2];
     let cantStr = '';
     if (cantRaw != null && cantRaw !== '') {
@@ -1595,16 +1639,14 @@ function resumenProductos(productos) {
   }
   if (!limpios.length) return '';
   const mostrados = limpios.slice(0, 2).join(', ');
-  const extra = limpios.length > 2 ? ` +${limpios.length - 2} más` : '';
-  return mostrados + extra;
+  return mostrados + (limpios.length > 2 ? ` +${limpios.length - 2} más` : '');
 }
 
-function etiquetaMecanismoFila(f) {
-  if (f.mecanismo === 'licitacion') {
-    const t = (f.tipo_licitacion || 'LIC').trim().toUpperCase();
-    return `<span class="mec-tag lic" title="Licitación Pública (${esc(t)})">${esc(t)}</span>`;
-  }
-  return '<span class="mec-tag ca" title="Compra Ágil">CA</span>';
+function claseEtapa(etapa) {
+  if (etapa === 'Preparando oferta') return 'et-preparando';
+  if (etapa === 'Postulada') return 'et-postulada';
+  if (etapa === 'Solo seguimiento') return 'et-seguimiento';
+  return '';
 }
 
 function badgeEstadoDrawer(est) {
@@ -1617,398 +1659,510 @@ function badgeEstadoDrawer(est) {
   return `<span class="badge-pill">${esc(s)}</span>`;
 }
 
-function claseEtapa(etapa) {
-  if (etapa === 'Preparando oferta') return 'et-preparando';
-  if (etapa === 'Postulada') return 'et-postulada';
-  if (etapa === 'Solo seguimiento') return 'et-seguimiento';
-  return '';
-}
-
-// ── Renderizado de fila con 3 niveles + acciones directas de triaje ──
-function filaHTML(f, opciones) {
-  const opts = opciones || {};
-  const tier = opts.tier || 'normal'; // 'inbox' | 'reviewed' | 'destacada' | 'historial'
-  const esInbox = tier === 'inbox';
-  const esReviewed = tier === 'reviewed' || tier === 'historial';
-  const esDest = tier === 'destacada';
-  const esHist = tier === 'historial';
-
-  const r = reloj(f.cierre_iso);
-  const esStar = Boolean(destacadas[f.codigo]);
-  const desc = esDescartada(f.codigo);
-  const esLic = f.mecanismo === 'licitacion';
-  const esRubro = f.tipo === 'OPORTUNIDAD';
-
-  const esPeeked = esInbox && abiertasEnSesion.has(f.codigo);
-
-  const cls = [
-    'opp-row',
-    esInbox ? 'tier-inbox' : (esReviewed ? 'tier-reviewed' : ''),
-    esPeeked ? 'peeked' : '',
-    desc && !esDest ? 'is-discarded' : '',
-    drawerCodigo === f.codigo ? 'active-in-drawer' : '',
-  ].filter(Boolean).join(' ');
-
-  // Nivel 2: Mecanismo + Organismo + Plazo de cierre + ofertas/comuna
-  const cierreTxt = r.vencida ? `Cerró ${r.d}` : `${r.corto} · ${r.d}`;
-  const extraCtx = esLic
-    ? (f.comuna ? `<span class="opp-dot-sep">·</span><span class="opp-meta-quiet">${esc(f.comuna)}</span>` : '')
-    : `<span class="opp-dot-sep">·</span><span class="opp-meta-quiet">${f.ofertas || 0} of.</span>`;
-
-  // Nivel 3: Vista previa de qué están comprando (productos) + motivo discreto
-  const piden = resumenProductos(f.productos);
-  const motivo = (f.motivos || []).slice(0, 2).join(', ');
-  let lvl3 = '';
-  if (piden || motivo) {
-    lvl3 = `<div class="opp-lvl3">
-      ${piden ? `<span class="opp-piden"><strong>Piden:</strong> ${esc(piden)}</span>` : ''}
-      ${motivo ? `<span class="opp-motivo">${piden ? '· ' : ''}${esc(motivo)}</span>` : ''}
-    </div>`;
-  }
-
-  const notaHTML = (esDest && f.nota && f.nota.trim())
-    ? `<div class="opp-note-line">“${esc(f.nota.trim())}”</div>`
-    : '';
-
-  const adjHTML = ((esDest || esHist) && (f.adj_nombre || f.adj_monto))
-    ? `<div class="opp-adj-line">Adjudicada a <b>${esc(f.adj_nombre || 'Informado')}</b>${f.adj_monto ? ' · ' + fmtMonto(f.adj_monto, f.moneda) : ''}</div>`
-    : '';
-
-  // Acciones directas de triaje en 1 clic
-  let accionesHTML = '';
-  if (esDest) {
-    const etapaActual = ETAPAS.includes(f.etapa) ? f.etapa : 'Por revisar';
-    accionesHTML = `<div class="triage-actions">
-      <button type="button" class="stage-pill ${claseEtapa(etapaActual)}" data-cycle-etapa="${esc(f.codigo)}" title="Clic para avanzar a la siguiente etapa">${esc(etapaActual)}</button>
-      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="true" title="Quitar de Seguimiento" aria-label="Quitar de Seguimiento">★</button>
-    </div>`;
-  } else if (esHist) {
-    accionesHTML = `<div class="triage-actions">
-      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Seguimiento' : 'Guardar en Seguimiento'}" aria-label="Seguimiento">${esStar ? '★' : '☆'}</button>
-    </div>`;
-  } else if (esInbox) {
-    accionesHTML = `<div class="triage-actions">
-      <button type="button" class="act-btn act-seen" data-seen="1" title="Marcar como revisada (sacar de la bandeja)">${ICON.check} Vista</button>
-      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="${esStar}" title="Guardar en ★ Seguimiento" aria-label="Seguimiento">${esStar ? '★' : '☆'}</button>
-      <button type="button" class="act-btn act-dismiss" data-dismiss="1" title="Descartar" aria-label="Descartar">${ICON.x}</button>
-    </div>`;
-  } else {
-    // Ya revisada: permite devolver a Sin revisar, destacar o descartar
-    accionesHTML = `<div class="triage-actions">
-      <button type="button" class="act-btn act-unseen" data-unseen="1" title="Volver a marcar como Sin revisar" aria-label="Volver a sin revisar">${ICON.undo}</button>
-      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Seguimiento' : 'Guardar en Seguimiento'}" aria-label="Seguimiento">${esStar ? '★' : '☆'}</button>
-      <button type="button" class="act-btn act-dismiss" data-dismiss="1" title="${desc ? 'Restaurar' : 'Descartar'}" aria-label="Descartar">${ICON.x}</button>
-    </div>`;
-  }
-
-  return `<article class="${cls}" data-cod="${esc(f.codigo)}">
-    <div class="opp-main">
-      <div class="opp-lvl1">
-        <div class="opp-title">${esc(f.nombre)}</div>
-        ${esPeeked ? '<span class="peek-tag">Vistazo rápido</span>' : ''}
-        ${esInbox && esRubro ? '<span class="rubro-dot">Tu rubro</span>' : ''}
-      </div>
-      <div class="opp-lvl2">
-        ${etiquetaMecanismoFila(f)}
-        <span class="opp-org">${esc(f.organismo || 'Organismo no informado')}</span>
-        <span class="cierre-pill ${r.cls}">${esc(cierreTxt)}</span>
-        ${extraCtx}
-      </div>
-      ${lvl3}
-      ${notaHTML}
-      ${adjHTML}
-    </div>
-    <div class="opp-side">
-      <div class="opp-side-top">
-        <span class="opp-monto">${fmtMonto(f.monto, f.moneda)}</span>
-      </div>
-      ${accionesHTML}
-    </div>
-  </article>`;
-}
-
-// ── Contadores y Dock ──
-function actualizarContadores() {
-  const todas = todasActivas();
-  const porMec = todas.filter(f => mecanismo === 'todos' || f.mecanismo === mecanismo);
-  const noDesc = porMec.filter(f => !esDescartada(f.codigo));
-  const sinRev = noDesc.filter(esSinRevisar);
-  const urg24 = noDesc.filter(cierraEn24h);
-  const rubros = noDesc.filter(f => f.tipo === 'OPORTUNIDAD');
-  const posibles = noDesc.filter(f => f.tipo === 'POSIBLE');
-  const descN = porMec.filter(f => esDescartada(f.codigo)).length;
-
-  $('#k-todas').textContent = noDesc.length;
-  $('#k-sinrev').textContent = sinRev.length;
-  $('#pill-sinrev').classList.toggle('has-n', sinRev.length > 0);
-  $('#k-urg24').textContent = urg24.length;
-  $('#pill-urg24').classList.toggle('has-n', urg24.length > 0);
-  $('#k-dest').textContent = Object.keys(destacadas).length;
-  $('#k-rubro').textContent = rubros.length;
-  $('#k-pos').textContent = posibles.length;
-  $('#c-desc').textContent = descN;
-
-  const activasNoDesc = todas.filter(f => !esDescartada(f.codigo));
-  $('#m-todos').textContent = activasNoDesc.length;
-  $('#m-ca').textContent = activasNoDesc.filter(f => f.mecanismo === 'compra_agil').length;
-  $('#m-lic').textContent = activasNoDesc.filter(f => f.mecanismo === 'licitacion').length;
-
-  document.querySelectorAll('#tabs-filtro .nav-pill').forEach(b => {
-    b.setAttribute('aria-pressed', b.dataset.f === filtro);
-  });
-  document.querySelectorAll('#tabs-mecanismo .seg-btn').forEach(b => {
-    b.setAttribute('aria-pressed', b.dataset.m === mecanismo);
-  });
-  pintarAccionesDock();
-}
-
-function pintarAccionesDock() {
-  const slot = $('#dock-actions');
-  if (filtro === 'destacadas') {
-    slot.innerHTML = `
-      ${destMsg ? `<span class="dest-msg">${esc(destMsg)}</span>` : ''}
-      <button type="button" class="btn-ghost" id="btn-export-dest">Exportar JSON</button>
-      <button type="button" class="btn-ghost" id="btn-import-dest">Importar JSON</button>
-      <input type="file" id="input-import-dest" accept=".json,application/json" hidden>
-    `;
-    $('#btn-export-dest').onclick = exportarDestacadas;
-    const inp = $('#input-import-dest');
-    $('#btn-import-dest').onclick = () => inp.click();
-    inp.onchange = e => { if (e.target.files && e.target.files[0]) importarDestacadas(e.target.files[0]); inp.value = ''; };
-    return;
-  }
-  slot.innerHTML = '';
-}
-
-function ordenarLista(arr, orden) {
+// ── Ordenamiento ──
+function ordenarInbox(arr) {
   const copia = arr.slice();
-  if (orden === 'monto') return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
-  if (orden === 'recientes') return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
-  // Por defecto: rubros directos antes que posibles cuando empatan en urgencia, ordenado por cierre más próximo
+  if (ordenActual === 'monto') return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
+  if (ordenActual === 'recientes') return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
   return copia.sort((a, b) => {
-    const urgA = cierraEn24h(a) ? 0 : 1, urgB = cierraEn24h(b) ? 0 : 1;
-    if (urgA !== urgB) return urgA - urgB;
+    const uA = cierraEn24h(a) ? 0 : 1, uB = cierraEn24h(b) ? 0 : 1;
+    if (uA !== uB) return uA - uB;
     const tA = a.tipo === 'OPORTUNIDAD' ? 0 : 1, tB = b.tipo === 'OPORTUNIDAD' ? 0 : 1;
     if (tA !== tB) return tA - tB;
     return (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999');
   });
 }
 
-function ordenarRevisadas(arr, orden) {
+function ordenarRevisadas(arr) {
   const copia = arr.slice();
-  if (orden === 'monto') return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
-  if (orden === 'recientes') return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
-  // En modo por defecto, prioriza arriba las revisadas más recientemente (vistas[cod] descendente)
+  if (ordenActual === 'monto') return copia.sort((a, b) => (Number(b.monto) || 0) - (Number(a.monto) || 0));
+  if (ordenActual === 'recientes') return copia.sort((a, b) => (b.publicacion_iso || '').localeCompare(a.publicacion_iso || ''));
   return copia.sort((a, b) => {
-    const va = Number(vistas[a.codigo]) || 0;
-    const vb = Number(vistas[b.codigo]) || 0;
+    const va = Number(vistas[a.codigo]) || 0, vb = Number(vistas[b.codigo]) || 0;
     if (vb !== va) return vb - va;
     return (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999');
   });
 }
 
-function bloqueBandejaEntrada(sinRevVisibles, sinRevPosOcultas, totalRevisadas, orden) {
-  const ordInbox = ordenarLista(sinRevVisibles, orden);
-  if (ordInbox.length > 0) {
-    const nRub = ordInbox.filter(f => f.tipo === 'OPORTUNIDAD').length;
-    const nPos = ordInbox.length - nRub;
-    const desglose = [
-      nRub ? `${nRub} en tus rubros` : '',
-      nPos ? `${nPos} posible${nPos === 1 ? '' : 's'}` : '',
-    ].filter(Boolean).join(' · ');
+// ── 1. Pestañas principales con contadores de nuevas y alerta <24h ──
+function pintarPestanas() {
+  const caAct = caFilas.filter(f => !esDescartada(f.codigo));
+  const caNuevas = caAct.filter(esSinRevisar).length;
+  const caUrg = caAct.some(cierraEn24h);
 
-    const footerPos = sinRevPosOcultas > 0
-      ? `<div class="inbox-footer-hint">
-          <span>Además hay <b>${sinRevPosOcultas} posible${sinRevPosOcultas === 1 ? '' : 's'} sin revisar</b> por palabra clave.</span>
-          <button type="button" class="btn-ghost" data-activar-posibles="1">Mostrar posibles</button>
-        </div>`
-      : '';
+  const licAct = licFilas.filter(f => !esDescartada(f.codigo));
+  const licNuevas = licAct.filter(esSinRevisar).length;
+  const licUrg = licAct.some(cierraEn24h);
 
-    return `<section class="inbox-deck" aria-label="Bandeja de entrada sin revisar">
-      <div class="inbox-deck-head">
-        <div class="inbox-head-left">
-          <span class="inbox-pulse"></span>
-          <span class="inbox-heading">${ordInbox.length} ${ordInbox.length === 1 ? 'oportunidad nueva por revisar' : 'oportunidades nuevas por revisar'}</span>
-          ${desglose ? `<span class="inbox-sub">${desglose}</span>` : ''}
-        </div>
-        <button type="button" class="btn-inbox-clear" id="btn-marcar-todas-vistas">${ICON.check} Marcar todas como revisadas</button>
-      </div>
-      <div>${ordInbox.map(f => filaHTML(f, { tier: 'inbox' })).join('')}</div>
-      ${footerPos}
-    </section>`;
-  }
+  const segN = Object.keys(destacadas).length;
+  const segUrg = Object.values(destacadas).some(f => categoriaDestacada(f) === 'abiertas' && cierraEn24h(f));
+  const histN = todoHistorial().length;
 
-  // Estado claro e inmediato de "Estás al día"
-  const extraPos = sinRevPosOcultas > 0
-    ? `<button type="button" class="btn-ghost" data-activar-posibles="1">Ver ${sinRevPosOcultas} posible${sinRevPosOcultas === 1 ? '' : 's'} sin revisar</button>`
-    : '';
-  const sub = totalRevisadas
-    ? `${totalRevisadas} oportunidad${totalRevisadas === 1 ? '' : 'es'} abierta${totalRevisadas === 1 ? '' : 's'} ya revisada${totalRevisadas === 1 ? '' : 's'} debajo`
-    : 'Sin novedades pendientes en este filtro';
-  return `<section class="inbox-zero-banner" aria-label="Estado de revisión">
-    <div class="iz-left">
-      <span class="iz-check">${ICON.check}</span>
-      <div>
-        <div class="iz-title">Estás al día — sin novedades por revisar</div>
-        <div class="iz-sub">${sub}</div>
-      </div>
-    </div>
-    <div class="iz-right">${extraPos}</div>
-  </section>`;
+  $('#tab-ca-badges').innerHTML =
+    (caNuevas > 0 ? `<span class="tab-badge-new">${caNuevas} ${caNuevas === 1 ? 'nueva' : 'nuevas'}</span>` : `<span class="tab-badge-total">${caAct.length}</span>`) +
+    (caUrg ? '<span class="tab-badge-urg" title="Hay compras cerrando en < 24h"></span>' : '');
+
+  $('#tab-lic-badges').innerHTML =
+    (licNuevas > 0 ? `<span class="tab-badge-new">${licNuevas} ${licNuevas === 1 ? 'nueva' : 'nuevas'}</span>` : `<span class="tab-badge-total">${licAct.length}</span>`) +
+    (licUrg ? '<span class="tab-badge-urg" title="Hay licitaciones cerrando en < 24h"></span>' : '');
+
+  $('#tab-seg-badges').innerHTML =
+    `<span class="tab-badge-total">${segN}</span>` +
+    (segUrg ? '<span class="tab-badge-urg" title="Hay destacadas cerrando en < 24h"></span>' : '');
+
+  $('#tab-hist-badges').innerHTML = `<span class="tab-badge-total">${histN}</span>`;
+
+  document.querySelectorAll('#main-tabs .main-tab').forEach(btn => {
+    btn.setAttribute('aria-selected', btn.dataset.tab === tabActiva);
+  });
 }
 
-function pintar() {
-  const q = $('#q').value.trim().toLowerCase();
-  const orden = $('#orden').value;
-  const out = $('#lista');
+// ── 2. Barra de herramientas propia de cada pestaña ──
+function pintarToolbar() {
+  const tb = $('#panel-toolbar');
+  if (tabActiva === 'compra_agil' || tabActiva === 'licitacion') {
+    const fuente = tabActiva === 'compra_agil' ? caFilas : licFilas;
+    const noDesc = fuente.filter(f => !esDescartada(f.codigo));
+    const nRub = noDesc.filter(f => f.tipo === 'OPORTUNIDAD').length;
+    const nPos = noDesc.filter(f => f.tipo === 'POSIBLE').length;
+    const nUrg = noDesc.filter(cierraEn24h).length;
+    const nDesc = fuente.filter(f => esDescartada(f.codigo)).length;
+    const placeholder = tabActiva === 'compra_agil' ? 'Buscar en Compra Ágil...' : 'Buscar en Licitaciones...';
 
-  const coincideTexto = f => !q || [
+    tb.innerHTML = `
+      <div class="search-field">
+        ${ICON.search}
+        <input id="q" type="search" value="${esc(busqueda)}" placeholder="${placeholder}" autocomplete="off">
+      </div>
+      <div class="sub-pills" role="group" aria-label="Filtro rápido">
+        <button type="button" class="sub-pill" data-sf="todas" aria-pressed="${subFiltro === 'todas'}">Todas <span class="n">${noDesc.length}</span></button>
+        <button type="button" class="sub-pill" data-sf="rubro" aria-pressed="${subFiltro === 'rubro'}">Tus rubros <span class="n">${nRub}</span></button>
+        <button type="button" class="sub-pill urg-pill${nUrg ? ' has-n' : ''}" data-sf="urgentes" aria-pressed="${subFiltro === 'urgentes'}">Cierran &lt; 24h <span class="n">${nUrg}</span></button>
+      </div>
+      <select id="orden" class="order-select" aria-label="Ordenar">
+        <option value="cierre"${ordenActual === 'cierre' ? ' selected' : ''}>Por cierre / recientes</option>
+        <option value="monto"${ordenActual === 'monto' ? ' selected' : ''}>Mayor monto</option>
+        <option value="recientes"${ordenActual === 'recientes' ? ' selected' : ''}>Publicación reciente</option>
+      </select>
+      <div class="toolbar-right">
+        <label class="toggle-chip" title="Mostrar coincidencias por palabra clave">
+          <input id="chk-pos" type="checkbox"${mostrarPosibles ? ' checked' : ''}> Posibles (${nPos})
+        </label>
+        <label class="toggle-chip" title="Incluir descartadas">
+          <input id="chk-desc" type="checkbox"${mostrarDescartadas ? ' checked' : ''}> Descartadas (${nDesc})
+        </label>
+      </div>
+    `;
+  } else {
+    const esSeg = tabActiva === 'seguimiento';
+    const placeholder = esSeg ? 'Buscar en ★ Seguimiento (título, nota, organismo)...' : 'Buscar en cerradas últimos 7 días...';
+    tb.innerHTML = `
+      <div class="search-field">
+        ${ICON.search}
+        <input id="q" type="search" value="${esc(busqueda)}" placeholder="${placeholder}" autocomplete="off">
+      </div>
+      <div class="sub-pills" role="group" aria-label="Tipo">
+        <button type="button" class="sub-pill" data-ms="todos" aria-pressed="${mecSecundario === 'todos'}">Todas</button>
+        <button type="button" class="sub-pill" data-ms="compra_agil" aria-pressed="${mecSecundario === 'compra_agil'}">Compra Ágil</button>
+        <button type="button" class="sub-pill" data-ms="licitacion" aria-pressed="${mecSecundario === 'licitacion'}">Licitaciones</button>
+      </div>
+      ${esSeg ? `<div class="toolbar-right">
+        ${destMsg ? `<span class="dest-msg">${esc(destMsg)}</span>` : ''}
+        <button type="button" class="btn-ghost" id="btn-export-dest">Exportar JSON</button>
+        <button type="button" class="btn-ghost" id="btn-import-dest">Importar JSON</button>
+        <input type="file" id="input-import-dest" accept=".json,application/json" hidden>
+      </div>` : ''}
+    `;
+  }
+
+  // Enlazar eventos del toolbar
+  const qEl = $('#q');
+  if (qEl) {
+    qEl.addEventListener('input', e => {
+      busqueda = e.target.value;
+      pintarContenido();
+    });
+  }
+  tb.querySelectorAll('button[data-sf]').forEach(b => b.addEventListener('click', () => {
+    subFiltro = b.dataset.sf;
+    pintarToolbar();
+    pintarContenido();
+  }));
+  tb.querySelectorAll('button[data-ms]').forEach(b => b.addEventListener('click', () => {
+    mecSecundario = b.dataset.ms;
+    pintarToolbar();
+    pintarContenido();
+  }));
+  const ordEl = $('#orden');
+  if (ordEl) ordEl.addEventListener('change', e => { ordenActual = e.target.value; pintarContenido(); });
+  const chkPos = $('#chk-pos');
+  if (chkPos) chkPos.addEventListener('change', e => {
+    mostrarPosibles = e.target.checked;
+    try { localStorage.setItem('radar_mostrar_posibles', mostrarPosibles ? '1' : '0'); } catch (err) {}
+    pintarContenido();
+  });
+  const chkDesc = $('#chk-desc');
+  if (chkDesc) chkDesc.addEventListener('change', e => {
+    mostrarDescartadas = e.target.checked;
+    try { localStorage.setItem('radar_mostrar_descartadas', mostrarDescartadas ? '1' : '0'); } catch (err) {}
+    pintarContenido();
+  });
+  const bExp = $('#btn-export-dest'), bImp = $('#btn-import-dest'), inp = $('#input-import-dest');
+  if (bExp) bExp.onclick = exportarDestacadas;
+  if (bImp && inp) {
+    bImp.onclick = () => inp.click();
+    inp.onchange = e => { if (e.target.files && e.target.files[0]) importarDestacadas(e.target.files[0]); inp.value = ''; };
+  }
+}
+
+// ── 3. Renderizado de celdas y filas específicas por pestaña ──
+function celdaAcciones(f, modo) {
+  const esStar = Boolean(destacadas[f.codigo]);
+  const desc = esDescartada(f.codigo);
+  if (modo === 'inbox') {
+    return `<div class="cell-actions">
+      <button type="button" class="act-btn act-seen" data-seen="1" title="Marcar revisada y bajar">${ICON.check} Vista</button>
+      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="${esStar}" title="Guardar en ★ Seguimiento">${esStar ? '★' : '☆'}</button>
+      <button type="button" class="act-btn act-dismiss" data-dismiss="1" title="Descartar">${ICON.x}</button>
+    </div>`;
+  }
+  if (modo === 'reviewed') {
+    return `<div class="cell-actions">
+      <button type="button" class="act-btn act-unseen" data-unseen="1" title="Volver a Nuevas por revisar">${ICON.undo}</button>
+      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Seguimiento' : 'Guardar en Seguimiento'}">${esStar ? '★' : '☆'}</button>
+      <button type="button" class="act-btn act-dismiss" data-dismiss="1" title="${desc ? 'Restaurar' : 'Descartar'}">${ICON.x}</button>
+    </div>`;
+  }
+  if (modo === 'seg') {
+    const etapa = ETAPAS.includes(f.etapa) ? f.etapa : 'Por revisar';
+    return `<div class="cell-actions">
+      <button type="button" class="stage-pill ${claseEtapa(etapa)}" data-cycle-etapa="${esc(f.codigo)}" title="Clic para cambiar etapa">${esc(etapa)}</button>
+      <button type="button" class="act-btn act-star" data-star="1" aria-pressed="true" title="Quitar de Seguimiento">★</button>
+    </div>`;
+  }
+  // historial
+  return `<div class="cell-actions">
+    <button type="button" class="act-btn act-star" data-star="1" aria-pressed="${esStar}" title="${esStar ? 'Quitar de Seguimiento' : 'Guardar en Seguimiento'}">${esStar ? '★' : '☆'}</button>
+  </div>`;
+}
+
+function filaCompraAgil(f, modo) {
+  const r = reloj(f.cierre_iso);
+  const esInbox = modo === 'inbox';
+  const esPeeked = esInbox && abiertasEnSesion.has(f.codigo);
+  const desc = esDescartada(f.codigo);
+  const piden = resumenProductos(f.productos);
+  const tituloLimpio = suavizarTitulo(f.nombre);
+  const orgCorto = acortarOrganismo(f.organismo);
+
+  const inner = `
+    <div class="cell-cierre">
+      <span class="cierre-badge ${r.cls}">${esc(r.corto)}</span>
+      <span class="cierre-fecha">${esc(r.d)}</span>
+    </div>
+    <div class="cell-main">
+      <div class="title-line">
+        <div class="cell-title" title="${esc(f.nombre)}">${esc(tituloLimpio)}</div>
+        ${esPeeked ? '<span class="tag-mini peek">Vistazo rápido</span>' : ''}
+        ${esInbox && f.tipo === 'OPORTUNIDAD' ? '<span class="tag-mini rubro">Tu rubro</span>' : ''}
+      </div>
+      ${piden ? `<div class="cell-piden"><strong>Piden:</strong> ${esc(piden)}</div>` : ''}
+    </div>
+    <div class="cell-org" title="${esc(f.organismo)}">
+      <span class="org-name">${esc(orgCorto)}</span>
+      <span class="org-sub">${esc(f.unidad || f.codigo)}</span>
+    </div>
+    <div class="cell-monto-wrap">
+      <span class="cell-monto">${fmtMonto(f.monto, 'CLP')}</span>
+      <span class="cell-ofertas">${f.ofertas || 0} ofertas*</span>
+    </div>
+    ${celdaAcciones(f, modo)}
+  `;
+
+  if (esInbox) {
+    return `<article class="inbox-card${esPeeked ? ' peeked' : ''}${drawerCodigo === f.codigo ? ' active-in-drawer' : ''}" data-cod="${esc(f.codigo)}">
+      <div class="inbox-grid grid-ca">${inner}</div>
+    </article>`;
+  }
+  return `<article class="data-row grid-ca${desc ? ' is-discarded' : ''}${drawerCodigo === f.codigo ? ' active-in-drawer' : ''}" data-cod="${esc(f.codigo)}">${inner}</article>`;
+}
+
+function filaLicitacion(f, modo) {
+  const r = reloj(f.cierre_iso);
+  const esInbox = modo === 'inbox';
+  const esPeeked = esInbox && abiertasEnSesion.has(f.codigo);
+  const desc = esDescartada(f.codigo);
+  const piden = resumenProductos(f.productos);
+  const tituloLimpio = suavizarTitulo(f.nombre);
+  const orgCorto = acortarOrganismo(f.organismo);
+  const tipoLic = (f.tipo_licitacion || 'LIC').toUpperCase();
+
+  const inner = `
+    <div class="cell-cierre">
+      <span class="cierre-badge ${r.cls}">${esc(r.corto)}</span>
+      <span class="cierre-fecha">${esc(r.d)}</span>
+    </div>
+    <div class="cell-tipo"><span class="type-pill lic">${esc(tipoLic)}</span></div>
+    <div class="cell-main">
+      <div class="title-line">
+        <div class="cell-title" title="${esc(f.nombre)}">${esc(tituloLimpio)}</div>
+        ${esPeeked ? '<span class="tag-mini peek">Vistazo rápido</span>' : ''}
+        ${esInbox && f.tipo === 'OPORTUNIDAD' ? '<span class="tag-mini rubro">Tu rubro</span>' : ''}
+      </div>
+      ${piden ? `<div class="cell-piden"><strong>Piden:</strong> ${esc(piden)}</div>` : ''}
+    </div>
+    <div class="cell-org" title="${esc(f.organismo)}">
+      <span class="org-name">${esc(orgCorto)}</span>
+      <span class="org-sub">${esc(f.comuna || f.unidad || f.codigo)}</span>
+    </div>
+    <div class="cell-monto-wrap">
+      <span class="cell-monto">${fmtMonto(f.monto, f.moneda)}</span>
+      <span class="cell-ofertas">${esc(f.codigo)}</span>
+    </div>
+    ${celdaAcciones(f, modo)}
+  `;
+
+  if (esInbox) {
+    return `<article class="inbox-card${esPeeked ? ' peeked' : ''}${drawerCodigo === f.codigo ? ' active-in-drawer' : ''}" data-cod="${esc(f.codigo)}">
+      <div class="inbox-grid grid-lic">${inner}</div>
+    </article>`;
+  }
+  return `<article class="data-row grid-lic${desc ? ' is-discarded' : ''}${drawerCodigo === f.codigo ? ' active-in-drawer' : ''}" data-cod="${esc(f.codigo)}">${inner}</article>`;
+}
+
+function filaSeguimiento(f) {
+  const r = reloj(f.cierre_iso);
+  const esLic = f.mecanismo === 'licitacion';
+  const tipoTag = esLic
+    ? `<span class="type-pill lic">${esc((f.tipo_licitacion || 'LIC').toUpperCase())}</span>`
+    : '<span class="type-pill ca">CA</span>';
+  const tituloLimpio = suavizarTitulo(f.nombre);
+  const orgCorto = acortarOrganismo(f.organismo);
+  const notaHTML = f.nota && f.nota.trim() ? `<div class="cell-note">“${esc(f.nota.trim())}”</div>` : '';
+  const adjHTML = (f.adj_nombre || f.adj_monto)
+    ? `<div class="cell-adj">Adjudicada a <b>${esc(f.adj_nombre || 'Informado')}</b>${f.adj_monto ? ' · ' + fmtMonto(f.adj_monto, f.moneda) : ''}</div>`
+    : '';
+
+  return `<article class="data-row grid-seg${drawerCodigo === f.codigo ? ' active-in-drawer' : ''}" data-cod="${esc(f.codigo)}">
+    <div class="cell-cierre">
+      <span class="cierre-badge ${r.cls}">${esc(r.vencida ? (f.estado_actual || 'Cerrada') : r.corto)}</span>
+      <span class="cierre-fecha">${esc(r.d)}</span>
+    </div>
+    <div class="cell-main">
+      <div class="title-line">
+        ${tipoTag}
+        <div class="cell-title" title="${esc(f.nombre)}">${esc(tituloLimpio)}</div>
+      </div>
+      ${notaHTML}
+      ${adjHTML}
+    </div>
+    <div class="cell-org" title="${esc(f.organismo)}">
+      <span class="org-name">${esc(orgCorto)}</span>
+      <span class="org-sub">${esc(f.codigo)}</span>
+    </div>
+    <div class="cell-monto-wrap">
+      <span class="cell-monto">${fmtMonto(f.monto, f.moneda)}</span>
+    </div>
+    ${celdaAcciones(f, 'seg')}
+  </article>`;
+}
+
+function filaHistorial(h) {
+  const r = reloj(h.cierre_iso);
+  const esLic = h.mecanismo === 'licitacion';
+  const tipoTag = esLic
+    ? `<span class="type-pill lic">${esc((h.tipo_licitacion || 'LIC').toUpperCase())}</span>`
+    : '<span class="type-pill ca">CA</span>';
+  const est = resolverEstadoReal(h, true);
+  const adjHTML = (h.adj_nombre || h.adj_monto)
+    ? `<div class="cell-adj">Adjudicada a <b>${esc(h.adj_nombre || 'Informado')}</b>${h.adj_monto ? ' · ' + fmtMonto(h.adj_monto, h.moneda) : ''}</div>`
+    : `<div class="cell-adj">${esc(est)}</div>`;
+
+  return `<article class="data-row grid-hist${drawerCodigo === h.codigo ? ' active-in-drawer' : ''}" data-cod="${esc(h.codigo)}">
+    <div class="cell-cierre">
+      <span class="cierre-badge closed">${esc(est === 'Cerrada en evaluación' ? 'Cerrada' : est)}</span>
+      <span class="cierre-fecha">${esc(r.d)}</span>
+    </div>
+    <div class="cell-tipo">${tipoTag}</div>
+    <div class="cell-main">
+      <div class="cell-title" title="${esc(h.nombre)}">${esc(suavizarTitulo(h.nombre))}</div>
+      ${adjHTML}
+    </div>
+    <div class="cell-org" title="${esc(h.organismo)}">
+      <span class="org-name">${esc(acortarOrganismo(h.organismo))}</span>
+      <span class="org-sub">${esc(h.codigo)}</span>
+    </div>
+    <div class="cell-monto-wrap">
+      <span class="cell-monto">${fmtMonto(h.monto, h.moneda)}</span>
+    </div>
+    ${celdaAcciones(h, 'hist')}
+  </article>`;
+}
+
+// ── 4. Renderizado del Panel Activo ──
+function coincideTexto(f) {
+  const q = busqueda.trim().toLowerCase();
+  if (!q) return true;
+  return [
     f.codigo, f.nombre, f.organismo, f.unidad, f.comuna, f.tipo_licitacion,
     f.descripcion, f.adj_nombre, f.nota, f.etapa,
     ...(f.motivos || []), ...((f.productos || []).flat())
   ].join(' ').toLowerCase().includes(q);
-  const coincideMec = f => mecanismo === 'todos' || f.mecanismo === mecanismo;
+}
 
-  // ── 3. Tablero ★ Seguimiento ──
-  if (filtro === 'destacadas') {
-    const items = Object.values(destacadas).filter(f => coincideMec(f) && coincideTexto(f));
-    if (!items.length) {
-      listaVisibleCodigos = [];
-      const vacio = Object.keys(destacadas).length
-        ? 'Ninguna oportunidad en seguimiento coincide con tu búsqueda.'
-        : 'Aún no tienes oportunidades en seguimiento. Presiona ☆ en cualquier fila o dentro del panel lateral para guardarla aquí.';
-      out.innerHTML = `<div class="empty-shelf">${vacio}</div>`;
+function pintarContenido() {
+  const out = $('#panel-contenido');
+  const ndBox = $('#nd');
+  if (ndBox) ndBox.hidden = !(tabActiva === 'compra_agil' && D.pendientes && D.pendientes.length);
+
+  // ── PESTAÑA: COMPRA ÁGIL o LICITACIONES ──
+  if (tabActiva === 'compra_agil' || tabActiva === 'licitacion') {
+    const esLic = tabActiva === 'licitacion';
+    const fuente = esLic ? licFilas : caFilas;
+    const renderRow = esLic ? filaLicitacion : filaCompraAgil;
+
+    let base = fuente.filter(f => (mostrarDescartadas || !esDescartada(f.codigo)) && coincideTexto(f));
+    if (subFiltro === 'rubro') base = base.filter(f => f.tipo === 'OPORTUNIDAD');
+    else if (subFiltro === 'urgentes') base = base.filter(cierraEn24h);
+
+    const incluirPos = mostrarPosibles || Boolean(busqueda.trim()) || subFiltro === 'urgentes';
+    const todasNuevas = base.filter(esSinRevisar);
+    const nuevasVis = incluirPos ? todasNuevas : todasNuevas.filter(f => f.tipo === 'OPORTUNIDAD');
+    const nuevasPosOcultas = incluirPos ? 0 : todasNuevas.filter(f => f.tipo !== 'OPORTUNIDAD').length;
+
+    const todasRev = base.filter(f => !esSinRevisar(f));
+    const revVis = incluirPos ? todasRev : todasRev.filter(f => f.tipo === 'OPORTUNIDAD');
+    const revPosOcultas = incluirPos ? 0 : todasRev.filter(f => f.tipo !== 'OPORTUNIDAD').length;
+
+    const ordNuevas = ordenarInbox(nuevasVis);
+    const ordRev = ordenarRevisadas(revVis);
+    listaVisibleCodigos = [...ordNuevas, ...ordRev].map(f => f.codigo);
+
+    if (esLic && !licData && !licFilas.length) {
+      out.innerHTML = `<div class="empty-shelf">Aún no se cargan licitaciones para este perfil (si abriste el archivo local con <code>file://</code>, el navegador bloquea <code>licitaciones.json</code>; en GitHub Pages o con servidor local se cargan automáticamente).</div>`;
       return;
     }
 
-    const abiertas = items.filter(f => categoriaDestacada(f) === 'abiertas')
-      .sort((a, b) => (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999'));
-    const evaluacion = items.filter(f => categoriaDestacada(f) === 'evaluacion')
-      .sort((a, b) => (b.cierre_iso || '').localeCompare(a.cierre_iso || ''));
-    const resueltas = items.filter(f => categoriaDestacada(f) === 'resueltas')
-      .sort((a, b) => (b.adj_iso || b.cierre_iso || '').localeCompare(a.adj_iso || a.cierre_iso || ''));
+    let html = '';
 
-    listaVisibleCodigos = [...abiertas, ...evaluacion, ...resueltas].map(x => x.codigo);
+    // Zona 1: Nuevas por revisar (tarjetas separadas) o banner "Al día"
+    if (ordNuevas.length) {
+      const nRub = ordNuevas.filter(f => f.tipo === 'OPORTUNIDAD').length;
+      const nPos = ordNuevas.length - nRub;
+      const desglose = [nRub ? `${nRub} en tus rubros` : '', nPos ? `${nPos} posible${nPos === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · ');
+      html += `<section class="inbox-section">
+        <div class="inbox-header">
+          <div class="inbox-header-left">
+            <span class="inbox-dot"></span>
+            <span class="inbox-title">${ordNuevas.length} ${ordNuevas.length === 1 ? 'nueva por revisar' : 'nuevas por revisar'}</span>
+            ${desglose ? `<span class="inbox-sub">${desglose}</span>` : ''}
+          </div>
+          <button type="button" class="btn-clear-inbox" id="btn-marcar-todas">${ICON.check} Marcar todas como revisadas</button>
+        </div>
+        <div class="inbox-cards">${ordNuevas.map(f => renderRow(f, 'inbox')).join('')}</div>
+        ${nuevasPosOcultas ? `<button type="button" class="posibles-hint" data-activar-pos="1"><span>+ ${nuevasPosOcultas} posible${nuevasPosOcultas === 1 ? '' : 's'} nueva${nuevasPosOcultas === 1 ? '' : 's'} por palabra clave</span><span>Mostrar ▾</span></button>` : ''}
+      </section>`;
+    } else if (!busqueda.trim() && subFiltro !== 'urgentes') {
+      html += `<section class="inbox-zero">
+        <div class="iz-left">
+          <span class="iz-icon">${ICON.check}</span>
+          <div>
+            <div class="iz-title">Estás al día en ${esLic ? 'Licitaciones' : 'Compra Ágil'}</div>
+            <div class="iz-sub">${ordRev.length ? `${ordRev.length} abierta${ordRev.length === 1 ? '' : 's'} ya revisada${ordRev.length === 1 ? '' : 's'} debajo` : 'Sin oportunidades abiertas pendientes en este filtro'}</div>
+          </div>
+        </div>
+        ${nuevasPosOcultas ? `<button type="button" class="btn-ghost" data-activar-pos="1">Ver ${nuevasPosOcultas} posible${nuevasPosOcultas === 1 ? '' : 's'} nueva${nuevasPosOcultas === 1 ? '' : 's'}</button>` : ''}
+      </section>`;
+    }
 
+    // Zona 2: Ya revisadas en tabla limpia con columnas fijas alineadas
+    if (ordRev.length) {
+      const headerCols = esLic
+        ? `<div class="col-header grid-lic"><span>Cierre</span><span>Tipo</span><span>Oportunidad y qué piden</span><span>Organismo / Comuna</span><span style="text-align:right">Monto est.</span><span style="text-align:right">Acciones</span></div>`
+        : `<div class="col-header grid-ca"><span>Cierre</span><span>Oportunidad y qué piden</span><span>Organismo</span><span style="text-align:right">Monto / Of.</span><span style="text-align:right">Acciones</span></div>`;
+
+      html += `<section class="section-block">
+        <div class="section-head"><span>Ya revisadas · siguen abiertas</span> <span class="section-count">${ordRev.length}</span></div>
+        <div class="table-card recessed">
+          ${headerCols}
+          <div>${ordRev.map(f => renderRow(f, 'reviewed')).join('')}</div>
+        </div>
+      </section>`;
+    } else if (!ordNuevas.length && (busqueda.trim() || subFiltro === 'urgentes')) {
+      html += `<div class="empty-shelf">${busqueda.trim() ? `Nada coincide con “${esc(busqueda.trim())}”.` : 'No hay oportunidades cerrando en las próximas 24 horas en esta pestaña.'}</div>`;
+    }
+
+    if (revPosOcultas > 0) {
+      html += `<button type="button" class="posibles-hint" data-activar-pos="1">
+        <span>+ ${revPosOcultas} posibles por palabra clave ya revisadas</span>
+        <span>Mostrar ▾</span>
+      </button>`;
+    }
+
+    out.innerHTML = html;
+
+    const bTodas = $('#btn-marcar-todas');
+    if (bTodas) bTodas.onclick = () => {
+      const ahora = Date.now();
+      ordNuevas.forEach(f => { abiertasEnSesion.delete(f.codigo); vistas[f.codigo] = ahora; });
+      guardarVistas();
+      refrescarTodo();
+    };
+    out.querySelectorAll('[data-activar-pos]').forEach(btn => btn.onclick = () => {
+      mostrarPosibles = true;
+      try { localStorage.setItem('radar_mostrar_posibles', '1'); } catch (e) {}
+      refrescarTodo();
+    });
+    return;
+  }
+
+  // ── PESTAÑA: ★ SEGUIMIENTO ──
+  if (tabActiva === 'seguimiento') {
+    const items = Object.values(destacadas).filter(f =>
+      (mecSecundario === 'todos' || f.mecanismo === mecSecundario) && coincideTexto(f)
+    );
+    if (!items.length) {
+      listaVisibleCodigos = [];
+      out.innerHTML = `<div class="empty-shelf">${Object.keys(destacadas).length ? 'Ninguna destacada coincide con el filtro.' : 'Aún no tienes oportunidades en ★ Seguimiento. Marca ☆ en cualquier compra ágil, licitación o cerrada para seguirla aquí.'}</div>`;
+      return;
+    }
+
+    const abiertas = items.filter(f => categoriaDestacada(f) === 'abiertas').sort((a, b) => (a.cierre_iso || '9999').localeCompare(b.cierre_iso || '9999'));
+    const evals = items.filter(f => categoriaDestacada(f) === 'evaluacion').sort((a, b) => (b.cierre_iso || '').localeCompare(a.cierre_iso || ''));
+    const resueltas = items.filter(f => categoriaDestacada(f) === 'resueltas').sort((a, b) => (b.adj_iso || b.cierre_iso || '').localeCompare(a.adj_iso || a.cierre_iso || ''));
+    listaVisibleCodigos = [...abiertas, ...evals, ...resueltas].map(x => x.codigo);
+
+    const headerSeg = `<div class="col-header grid-seg"><span>Cierre / Estado</span><span>Oportunidad y nota</span><span>Organismo</span><span style="text-align:right">Monto</span><span style="text-align:right">Etapa</span></div>`;
     let html = '';
     if (abiertas.length) {
-      html += `<section class="group-section">
-        <div class="group-header">Abiertas <span class="group-count">${abiertas.length}</span></div>
-        <div class="items-list">${abiertas.map(f => filaHTML(f, { tier: 'destacada' })).join('')}</div>
-      </section>`;
+      html += `<section class="section-block"><div class="section-head"><span>Abiertas</span> <span class="section-count">${abiertas.length}</span></div><div class="table-card">${headerSeg}<div>${abiertas.map(filaSeguimiento).join('')}</div></div></section>`;
     }
-    if (evaluacion.length) {
-      html += `<section class="group-section">
-        <div class="group-header">Cerradas en evaluación <span class="group-count">${evaluacion.length}</span></div>
-        <div class="items-list">${evaluacion.map(f => filaHTML(f, { tier: 'destacada' })).join('')}</div>
-      </section>`;
+    if (evals.length) {
+      html += `<section class="section-block"><div class="section-head"><span>Cerradas en evaluación</span> <span class="section-count">${evals.length}</span></div><div class="table-card">${headerSeg}<div>${evals.map(filaSeguimiento).join('')}</div></div></section>`;
     }
     if (resueltas.length) {
-      html += `<section class="group-section">
-        <div class="group-header">Adjudicadas / Desiertas <span class="group-count">${resueltas.length}</span></div>
-        <div class="items-list reviewed-list">${resueltas.map(f => filaHTML(f, { tier: 'destacada' })).join('')}</div>
-      </section>`;
+      html += `<section class="section-block"><div class="section-head"><span>Adjudicadas / Desiertas</span> <span class="section-count">${resueltas.length}</span></div><div class="table-card recessed">${headerSeg}<div>${resueltas.map(filaSeguimiento).join('')}</div></div></section>`;
     }
     out.innerHTML = html;
     return;
   }
 
-  // ── Base filtrada de oportunidades activas ──
-  let base = todasActivas().filter(f =>
-    coincideMec(f) &&
-    (mostrarDescartadas || !esDescartada(f.codigo)) &&
-    coincideTexto(f)
+  // ── PESTAÑA: CERRADAS (7 DÍAS) ──
+  const hist = todoHistorial().filter(h =>
+    (mecSecundario === 'todos' || h.mecanismo === mecSecundario) && coincideTexto(h)
   );
-
-  if (filtro === 'urgentes') base = base.filter(cierraEn24h);
-  else if (filtro === 'rubro') base = base.filter(f => f.tipo === 'OPORTUNIDAD');
-  else if (filtro === 'sin_revisar') base = base.filter(esSinRevisar);
-
-  // Separación clara entre Bandeja (Sin revisar) y Archivo activo (Ya revisadas)
-  const incluirPos = mostrarPosibles || Boolean(q) || filtro === 'sin_revisar' || filtro === 'urgentes';
-  const todasSinRev = base.filter(esSinRevisar);
-  const sinRevVisibles = incluirPos ? todasSinRev : todasSinRev.filter(f => f.tipo === 'OPORTUNIDAD');
-  const sinRevPosOcultas = incluirPos ? 0 : todasSinRev.filter(f => f.tipo !== 'OPORTUNIDAD').length;
-
-  const todasRevisadas = base.filter(f => !esSinRevisar(f));
-  const revVisibles = incluirPos ? todasRevisadas : todasRevisadas.filter(f => f.tipo === 'OPORTUNIDAD');
-  const revPosOcultas = incluirPos ? 0 : todasRevisadas.filter(f => f.tipo !== 'OPORTUNIDAD').length;
-
-  const ordInbox = ordenarLista(sinRevVisibles, orden);
-  const ordRev = ordenarRevisadas(revVisibles, orden);
-
-  // Vista solo "Sin revisar"
-  if (filtro === 'sin_revisar') {
-    listaVisibleCodigos = ordInbox.map(f => f.codigo);
-    out.innerHTML = bloqueBandejaEntrada(ordInbox, 0, 0, orden);
-    enlazarBotonesBandeja(ordInbox);
+  listaVisibleCodigos = hist.map(h => h.codigo);
+  if (!hist.length) {
+    out.innerHTML = `<div class="empty-shelf">No hay compras o licitaciones cerradas registradas en los últimos 7 días con este filtro.</div>`;
     return;
   }
-
-  // Si búsqueda o filtro urgente no arrojó nada
-  if (!base.length) {
-    listaVisibleCodigos = [];
-    const msgVacio = q
-      ? `Nada coincide con “${esc(q)}”.`
-      : filtro === 'urgentes'
-        ? 'No hay oportunidades cerrando en las próximas 24 horas.'
-        : 'No hay oportunidades abiertas en esta vista.';
-    out.innerHTML = `<div class="empty-shelf">${msgVacio}</div>`;
-    return;
-  }
-
-  listaVisibleCodigos = [...ordInbox, ...ordRev].map(f => f.codigo);
-
-  let html = bloqueBandejaEntrada(ordInbox, sinRevPosOcultas, ordRev.length, orden);
-
-  if (ordRev.length) {
-    html += `<section class="group-section" aria-label="Oportunidades ya revisadas">
-      <div class="group-header">Ya revisadas · siguen abiertas <span class="group-count">${ordRev.length}</span></div>
-      <div class="items-list reviewed-list">${ordRev.map(f => filaHTML(f, { tier: 'reviewed' })).join('')}</div>
-    </section>`;
-  }
-
-  if (revPosOcultas > 0) {
-    html += `<button type="button" class="posibles-collapsed-bar" data-activar-posibles="1">
-      <span>+ ${revPosOcultas} posibles por palabra clave ya revisadas</span>
-      <span>Mostrar ▾</span>
-    </button>`;
-  }
-
-  out.innerHTML = html;
-  enlazarBotonesBandeja(ordInbox);
-}
-
-function enlazarBotonesBandeja(ordInbox) {
-  const bTodas = $('#btn-marcar-todas-vistas');
-  if (bTodas) {
-    bTodas.onclick = () => {
-      const ahora = Date.now();
-      ordInbox.forEach(f => {
-        abiertasEnSesion.delete(f.codigo);
-        vistas[f.codigo] = ahora;
-      });
-      guardarVistas();
-      refrescarTodo();
-    };
-  }
-  document.querySelectorAll('[data-activar-posibles]').forEach(btn => {
-    btn.onclick = () => {
-      mostrarPosibles = true;
-      $('#mostrar-posibles').checked = true;
-      try { localStorage.setItem('radar_mostrar_posibles', '1'); } catch (e) {}
-      pintar();
-    };
-  });
-}
-
-function pintarHistorial() {
-  const sec = $('#historial-sec');
-  const hist = todoHistorial().filter(h => mecanismo === 'todos' || h.mecanismo === mecanismo);
-  if (!hist.length) { sec.hidden = true; return; }
-  sec.hidden = false;
-  $('#c-hist').textContent = hist.length;
-  $('#historial-lista').innerHTML = hist.map(h => filaHTML(h, { tier: 'historial' })).join('');
+  const headerHist = `<div class="col-header grid-hist"><span>Estado / Cerró</span><span>Tipo</span><span>Oportunidad y adjudicación</span><span>Organismo</span><span style="text-align:right">Monto</span><span style="text-align:right">★</span></div>`;
+  out.innerHTML = `<section class="section-block">
+    <div class="table-card recessed">
+      ${headerHist}
+      <div>${hist.map(filaHistorial).join('')}</div>
+    </div>
+  </section>`;
 }
 
 // ── Panel Lateral Deslizante (Drawer) ──
@@ -2017,8 +2171,6 @@ function abrirDrawer(cod) {
   if (!item) return;
   drawerCodigo = cod;
 
-  // Registra la lectura en vistas, pero mantiene la fila en la bandeja superior
-  // durante la sesión actual (abiertasEnSesion) para evitar que salte al cerrarla.
   if (!(cod in vistas) && !destacadas[cod] && !estado[cod]) {
     abiertasEnSesion.add(cod);
     vistas[cod] = Date.now();
@@ -2031,9 +2183,8 @@ function abrirDrawer(cod) {
   $('#drawer').setAttribute('aria-hidden', 'false');
   document.body.classList.add('drawer-open');
 
-  actualizarContadores();
-  pintar();
-  pintarHistorial();
+  pintarPestanas();
+  pintarContenido();
 }
 
 function cerrarDrawer() {
@@ -2042,7 +2193,7 @@ function cerrarDrawer() {
   $('#drawer').classList.remove('open');
   $('#drawer').setAttribute('aria-hidden', 'true');
   document.body.classList.remove('drawer-open');
-  document.querySelectorAll('.opp-row.active-in-drawer').forEach(el => el.classList.remove('active-in-drawer'));
+  document.querySelectorAll('.active-in-drawer').forEach(el => el.classList.remove('active-in-drawer'));
 }
 
 function navegarDrawer(delta) {
@@ -2064,9 +2215,9 @@ function renderizarDrawer(f) {
 
   const mecLbl = esLic ? `Licitación ${f.tipo_licitacion || ''}`.trim() : 'Compra Ágil';
   $('#drawer-badges').innerHTML = [
-    `<span class="badge-pill">${esc(mecLbl)}</span>`,
+    `<span class="type-pill ${esLic ? 'lic' : 'ca'}">${esc(mecLbl)}</span>`,
     badgeEstadoDrawer(estReal),
-    `<span class="mono" style="font-size:11.5px;color:var(--sky);">${esc(f.codigo)}</span>`,
+    `<span class="mono" style="font-size:11.5px;color:var(--sky);font-weight:700;">${esc(f.codigo)}</span>`,
   ].join('');
 
   $('#drawer-title').textContent = f.nombre || f.codigo;
@@ -2083,7 +2234,7 @@ function renderizarDrawer(f) {
     trackDrawer = `<div class="d-track-box">
       <div class="d-section-label" style="margin:0;color:var(--amber);">★ Seguimiento personal</div>
       <div class="d-track-row">
-        <select class="stage-select ${claseEtapa(etapa)}" id="drawer-etapa">${optsEt}</select>
+        <select class="stage-select" id="drawer-etapa">${optsEt}</select>
         <input class="note-input" id="drawer-nota" type="text" value="${esc(snap.nota || '')}" placeholder="Agregar nota personal breve..." maxlength="160">
       </div>
     </div>`;
@@ -2094,7 +2245,7 @@ function renderizarDrawer(f) {
     : '';
 
   const motivosHTML = (f.motivos || []).length
-    ? `<div><div class="d-section-label">Coincidencia (${f.tipo === 'OPORTUNIDAD' ? 'Rubro ONU' : 'Palabra clave'})</div><div style="font-size:12.5px;color:var(--text-solid);">${esc(f.motivos.join(' · '))}</div></div>`
+    ? `<div><div class="d-section-label">Coincidencia (${f.tipo === 'OPORTUNIDAD' ? 'Rubro ONU' : 'Palabra clave'})</div><div style="font-size:12.5px;color:var(--text-solid);font-weight:600;">${esc(f.motivos.join(' · '))}</div></div>`
     : '';
 
   const descTexto = f.sin_detalle
@@ -2166,19 +2317,8 @@ function renderizarDrawer(f) {
   `;
 
   const dEtapa = $('#drawer-etapa'), dNota = $('#drawer-nota');
-  if (dEtapa) {
-    dEtapa.onchange = () => {
-      actualizarSeguimiento(f.codigo, 'etapa', dEtapa.value);
-      dEtapa.className = 'stage-select ' + claseEtapa(dEtapa.value);
-      pintar();
-    };
-  }
-  if (dNota) {
-    dNota.oninput = () => {
-      actualizarSeguimiento(f.codigo, 'nota', dNota.value);
-      if (filtro === 'destacadas') pintar();
-    };
-  }
+  if (dEtapa) dEtapa.onchange = () => { actualizarSeguimiento(f.codigo, 'etapa', dEtapa.value); if (tabActiva === 'seguimiento') pintarContenido(); };
+  if (dNota) dNota.oninput = () => { actualizarSeguimiento(f.codigo, 'nota', dNota.value); if (tabActiva === 'seguimiento') pintarContenido(); };
 
   const extraCA = !esLic
     ? `<a class="btn-ghost" href="https://compra-agil.mercadopublico.cl/resumen-cotizacion/${encodeURIComponent(f.codigo)}" target="_blank" rel="noopener" title="Requiere sesión iniciada">Compra Ágil ${ICON.ext}</a>`
@@ -2187,12 +2327,12 @@ function renderizarDrawer(f) {
   $('#drawer-foot').innerHTML = `
     <div class="drawer-foot-left">
       <button type="button" class="d-btn${esStar ? ' star-active' : ''}" id="d-btn-star">${esStar ? '★ Quitar destacada' : '☆ Destacar'}</button>
-      <button type="button" class="d-btn${vistaConf ? ' seen-active' : ''}" id="d-btn-vista" title="${vistaConf ? 'Clic para volver a marcar como No vista' : 'Confirmar como revisada y mover a Ya revisadas'}">${ICON.check} ${vistaConf ? 'Vista' : 'Marcar vista'}</button>
+      <button type="button" class="d-btn${vistaConf ? ' seen-active' : ''}" id="d-btn-vista" title="${vistaConf ? 'Clic para volver a marcar como No vista' : 'Confirmar como revisada y bajar'}">${ICON.check} ${vistaConf ? 'Vista' : 'Marcar vista'}</button>
       <button type="button" class="d-btn${desc ? ' disc-active' : ''}" id="d-btn-desc">${ICON.x} ${desc ? 'Descartada' : 'Descartar'}</button>
     </div>
     <div class="drawer-foot-right">
       ${extraCA}
-      <a class="d-btn portal-btn" href="${esc(f.link)}" target="_blank" rel="noopener">Abrir ficha en Mercado Público ${ICON.ext}</a>
+      <a class="d-btn portal-btn" href="${esc(f.link)}" target="_blank" rel="noopener">Abrir ficha oficial ${ICON.ext}</a>
     </div>
   `;
 
@@ -2202,92 +2342,48 @@ function renderizarDrawer(f) {
 }
 
 function refrescarTodo() {
-  actualizarContadores();
-  pintar();
-  pintarHistorial();
+  pintarPestanas();
+  pintarToolbar();
+  pintarContenido();
   if (drawerCodigo) {
     const act = buscarOportunidad(drawerCodigo);
     if (act) renderizarDrawer(act);
   }
 }
 
-// ── Eventos ──
-document.querySelectorAll('#tabs-filtro .nav-pill').forEach(btn => {
+// ── Eventos Globales ──
+$('#btn-tema').addEventListener('click', () => {
+  tema = tema === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('radar_tema', tema); } catch (e) {}
+  aplicarTema();
+});
+
+document.querySelectorAll('#main-tabs .main-tab').forEach(btn => {
   btn.addEventListener('click', () => {
-    filtro = btn.dataset.f;
+    tabActiva = btn.dataset.tab;
+    subFiltro = 'todas';
+    busqueda = '';
     destMsg = '';
-    try { localStorage.setItem('radar_filtro_v2', filtro); } catch (e) {}
+    try { localStorage.setItem('radar_tab_v3', tabActiva); } catch (e) {}
     refrescarTodo();
   });
 });
 
-document.querySelectorAll('#tabs-mecanismo .seg-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    mecanismo = btn.dataset.m;
-    try { localStorage.setItem('radar_mecanismo', mecanismo); } catch (e) {}
-    refrescarTodo();
-  });
-});
-
-$('#q').addEventListener('input', pintar);
-$('#orden').addEventListener('change', pintar);
-
-$('#mostrar-posibles').checked = mostrarPosibles;
-$('#mostrar-posibles').addEventListener('change', e => {
-  mostrarPosibles = e.target.checked;
-  try { localStorage.setItem('radar_mostrar_posibles', mostrarPosibles ? '1' : '0'); } catch (err) {}
-  pintar();
-});
-
-$('#mostrar-descartadas').checked = mostrarDescartadas;
-$('#mostrar-descartadas').addEventListener('change', e => {
-  mostrarDescartadas = e.target.checked;
-  try { localStorage.setItem('radar_mostrar_descartadas', mostrarDescartadas ? '1' : '0'); } catch (err) {}
-  pintar();
-});
-
-function manejarClickLista(e) {
+$('#panel-contenido').addEventListener('click', e => {
   const seenBtn = e.target.closest('button[data-seen]');
-  if (seenBtn) {
-    e.stopPropagation();
-    const row = seenBtn.closest('.opp-row');
-    if (row) toggleVista(row.dataset.cod, true);
-    return;
-  }
+  if (seenBtn) { e.stopPropagation(); const r = seenBtn.closest('[data-cod]'); if (r) toggleVista(r.dataset.cod, true); return; }
   const unseenBtn = e.target.closest('button[data-unseen]');
-  if (unseenBtn) {
-    e.stopPropagation();
-    const row = unseenBtn.closest('.opp-row');
-    if (row) toggleVista(row.dataset.cod, false);
-    return;
-  }
+  if (unseenBtn) { e.stopPropagation(); const r = unseenBtn.closest('[data-cod]'); if (r) toggleVista(r.dataset.cod, false); return; }
   const starBtn = e.target.closest('button[data-star]');
-  if (starBtn) {
-    e.stopPropagation();
-    const row = starBtn.closest('.opp-row');
-    if (row) toggleDestacada(row.dataset.cod);
-    return;
-  }
+  if (starBtn) { e.stopPropagation(); const r = starBtn.closest('[data-cod]'); if (r) toggleDestacada(r.dataset.cod); return; }
   const stageBtn = e.target.closest('button[data-cycle-etapa]');
-  if (stageBtn) {
-    e.stopPropagation();
-    avanzarEtapa(stageBtn.dataset.cycleEtapa);
-    return;
-  }
+  if (stageBtn) { e.stopPropagation(); avanzarEtapa(stageBtn.dataset.cycleEtapa); return; }
   const dismissBtn = e.target.closest('button[data-dismiss]');
-  if (dismissBtn) {
-    e.stopPropagation();
-    const row = dismissBtn.closest('.opp-row');
-    if (row) toggleDescartada(row.dataset.cod);
-    return;
-  }
+  if (dismissBtn) { e.stopPropagation(); const r = dismissBtn.closest('[data-cod]'); if (r) toggleDescartada(r.dataset.cod); return; }
   if (e.target.closest('button, a, select, input, label')) return;
-  const row = e.target.closest('.opp-row');
+  const row = e.target.closest('[data-cod]');
   if (row && row.dataset.cod) abrirDrawer(row.dataset.cod);
-}
-
-$('#lista').addEventListener('click', manejarClickLista);
-$('#historial-lista').addEventListener('click', manejarClickLista);
+});
 
 $('#drawer-close').onclick = cerrarDrawer;
 $('#drawer-backdrop').onclick = cerrarDrawer;
@@ -2327,7 +2423,6 @@ document.addEventListener('keydown', e => {
 
   if (D.pendientes && D.pendientes.length) {
     const n = D.pendientes.length;
-    $('#nd').hidden = false;
     $('#nd summary').textContent = `${n} ${n === 1 ? 'compra abierta' : 'compras abiertas'} sin detalle en Mercado Público — evaluadas por su título`;
     $('#nd ul').innerHTML = D.pendientes.map(p => `<li><a class="deal-code" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.codigo)}</a><span>${esc(p.nombre)}</span><span style="color:var(--text-muted)">${esc(p.organismo)}</span></li>`).join('');
   }
@@ -2353,7 +2448,7 @@ function cargarLicitaciones() {
 sincronizarDestacadas();
 refrescarTodo();
 cargarLicitaciones();
-setInterval(() => { actualizarContadores(); pintar(); }, 60000);
+setInterval(() => { pintarPestanas(); pintarContenido(); }, 60000);
 </script>
 </body>
 </html>
