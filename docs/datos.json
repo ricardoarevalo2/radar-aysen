@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T12:00:30.808903-03:00",
+ "actualizado": "2026-12-02T13:00:28.452144-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 226,
+ "total_region": 229,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Fotógrafos y camarógrafos"
-   ],
-   "nueva": false,
-   "codigo": "2494-331-COT26",
-   "nombre": "Contratación Servicio Cabina Fotográfica - Barrio arturo PRat - Programa Recuperación de Barrios",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
-   "monto": 150000,
-   "cierre_iso": "2026-12-02T12:00:00-03:00",
-   "publicacion": "30-11 17:37",
-   "publicacion_iso": "2026-11-30T17:37:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82131604",
-     "Estudio fotográfico",
-     1,
-     "servicio de cabina fotográfica por un período de 2 horas. REVISAR EL DOCUMENTO O BASES QUE SE ENCUENTRAN ADJUNTAS. POR FAVOR REVISAR."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-331-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere contratar el servicio de cabina fotográfica por un período de 2 horas, para la Fiesta Familiar de navidad del Barrio Arturo Prat, a realizarse el día 12 de diciembre. LOS DETALLES SE ENCUENTRAN EN EL DOCUMENTO ADJUNTO. POR FAVOR REVISAR.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -290,7 +261,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1057062-583-COT26",
    "nombre": "Material de difusión y merchandising institucional_FCA 112 (2527, 2530, 2626)",
    "organismo": "UNIVERSIDAD DE AYSEN",
@@ -476,6 +447,108 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Publicidad en medios no impresos"
+   ],
+   "nueva": true,
+   "codigo": "1057062-584-COT26",
+   "nombre": "Gestión de medios para Escuela de Verano 2027_URY 2593_FISABS 2596",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 2500000,
+   "cierre_iso": "2026-12-03T13:00:00-03:00",
+   "publicacion": "02-12 12:52",
+   "publicacion_iso": "2026-12-02T12:52:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101504",
+     "Publicidad en periódicos",
+     14,
+     "SERVICIO 6: Banner web full color en diario Regional. Se solicita la publicación de un banner en un diario de circulación regional, (región de Aysén) formato rectangular alargado, que este se encuentre visible en la página del diario y te conecte a las inscripciones de la Escuela de Verano, la publicación debe estar publicada desde el 28 de diciembre al 10 de enero. Según especificaciones adjuntas."
+    ],
+    [
+     "82101601",
+     "Publicidad en radio",
+     15,
+     "SERVICIO 1: Mensajes en Radio con cobertura Regional, 3 mensajes diarios desde el 04 al 08 de enero de 2027.\nSegún especificaciones adjuntas."
+    ],
+    [
+     "82101601",
+     "Publicidad en radio",
+     26,
+     "SERVICIO 2: Menciones en vivo en radio de la ciudad de Coyhaique que cuente con una programación para un público joven y adulto.\nDos menciones en vivo desde el 14 al 18 de diciembre y dos menciones en vivo desde el 04 al 11 de enero del 2027, con una duración mínima de 15 segundos.\nSegún especificaciones adjuntas."
+    ],
+    [
+     "82101601",
+     "Publicidad en radio",
+     39,
+     "SERVICIO 3: Spot Radiales de 30 segundos en Radio con frecuencia en la ciudad de Coyhaique, cuyo público sea joven, y adulto joven.\nSpot radiales con una duración de 30 segundos transmitidos en 3 frecuencias diarias, dos en la mañana y uno en la tarde, desde 14 al 18 de diciembre y desde el 04 al 11 de enero del 2027. \nSegún especificaciones adjuntas."
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     1,
+     "SERVICIO 4: Publicidad en Redes Sociales: Se solicita pagar en redes sociales como Instagram y Facebook el contenido de la Escuela de Verano de la Universidad de Aysén, se espera esta inversión ascienda a un monto de $200.000.\nSegún especificaciones adjuntas."
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     18,
+     "SERVICIO 5: Publicidad en Canal de Internet. El canal donde sea publicada la escuela de Verano debe tener domicilio en Coyhaique y contar con al menos 100.000 seguidores en Facebook y más de 30.000 seguidores en Instagram, se debe hacer mención en los programas en vivo que este tenga. Según especificaciones adjuntas."
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     42,
+     "SERVICIO 7: Post digital en medio Regional, Diario o televisión. Se solicita la publicación de tres post diarios en redes sociales de algún medio de comunicación masivo de la región de Aysén, estos deben ser publicados en horarios diferentes y despertar el interés de los consumidores de esos medios de comunicación, las publicaciones se deben realizar del 28 de diciembre al 10 de enero. Según especificaciones adjuntas."
+    ],
+    [
+     "82101603",
+     "Publicidad en Internet",
+     33,
+     "SERVICIO 8: Publicación en redes sociales de tres influencer de la Región de Aysén. Se espera la contratación de al menos tres influencer conocidos en la región de Aysén y que residan en la Capital Regional. Se espera que los influencer desde el 02 al 12 de enero en ese lapso puedan hablar de la Escuela de Verano\nSegún especificaciones adjuntas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-584-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se solicita servicio de Difusión Escuela de Verano 2027 de la Universidad de Aysén. La productora, empresa o persona natural debe preocuparse de la realización y desarrollo de las actividades indicadas en el archivo adjunto. Oferta debe contemplar todo gasto para la prestación del servicio. Adjuntar especificaciones técnicas de lo ofertado.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión",
+    "publicidad",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "613-45-COT26",
+   "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI MINVU XI REGION",
+   "monto": 412896,
+   "cierre_iso": "2026-12-03T13:00:00-03:00",
+   "publicacion": "02-12 12:14",
+   "publicacion_iso": "2026-12-02T12:14:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101507",
+     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
+     1,
+     "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
+   "sin_detalle": false,
+   "descripcion": "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "difusión"
@@ -521,7 +594,7 @@
    "motivos": [
     "Publicidad en medios no impresos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1092-110-COT26",
    "nombre": "SIC 488 SIRE 486 Artículos para actividades de educación y difusión DEPRIF GORE",
    "organismo": "CORP NACIONAL FORESTAL",
@@ -566,6 +639,47 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1092-110-COT26",
    "sin_detalle": false,
    "descripcion": "Contratar la producción y difusión de contenidos audiovisuales que comuniquen a la comunidad los objetivos, acciones y resultados del proyecto. El servicio comprende una cápsula animada, cuatro cápsulas de terreno, cinco testimonios de beneficiarios, sus adaptaciones y recortes, y la difusión en televisión y redes sociales dirigida al público de la Región de Aysén (Ver especificaciones técnicas adjuntas)",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1195-645-COT26",
+   "nombre": "REPARACION CAMIONETA TDRH-35 Y KGVW-15",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "Ilustre Municipalidad de Coyhaique",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-03T15:00:00-03:00",
+   "publicacion": "02-12 12:49",
+   "publicacion_iso": "2026-12-02T12:49:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26112004",
+     "Kits de reparación del embrague",
+     1,
+     "CAMBIO DE DISCO DE EMBRAGUE CAMIONETA KGVW-15 (SE ADJUNTA PADRON)"
+    ],
+    [
+     "44102303",
+     "Prensas para sellar",
+     1,
+     "CAMBIO DE PRENSA Y RADAMINETO DE EMPUJE DE CAMIONETA KGVW-35 (SE ADJUNTA PADRON)"
+    ],
+    [
+     "73171503",
+     "Servicios de fabricación de herramientas eléctricas",
+     1,
+     "-SE REQUIERE REVICION Y REPARACION DE SISTEMA ELECTRICO COMPLEMENTARIO DE CAMIONETA DE EMERGENCIA TDRH-35, INCLUYENDO COMANDO RADIO, SISTEMA ELECTRICO DE FOCOS DE EMERGENCIA Y CAJA DE RADIO DE EMERGENCIA. (SE ADJUNTA PADRON)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-645-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIRE REALIZAR POR URGENCIAS MANTENCION ELECTRONICA A SISTEMA DE EMERGENCIA DE CAMIONETA PATENTE TDRH-35 Y SE REQUIERE CAMBIO DE DISCO DE EMBRAGUE, PRENSA Y RADAMINETO DE EMPUJE DE CAMIONETA KGVW-35. SE DARA PRIORIDAD A PROVEEDOR LOCAL.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -716,6 +830,37 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales",
+    "radio",
+    "streaming"
+   ],
+   "nueva": true,
+   "codigo": "4733-575-COT26",
+   "nombre": " SERVICIO DE PLATAFORMA STREAMING Y TRANSMISION MULTICANAL POR 12 MESES",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "monto": 600000,
+   "cierre_iso": "2026-12-04T12:00:00-03:00",
+   "publicacion": "02-12 12:22",
+   "publicacion_iso": "2026-12-02T12:22:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "43232915",
+     "Software de interconectividad de plataformas",
+     1,
+     "SUSCRIPCIÓN ANUAL PLATAFORMA DE STREAMING MULTICANAL"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4733-575-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere contratar por un periodo de 12 meses una plataforma de streaming profesional para realización y transmisión simultanea de actividades de la radio la voz del ciprés y otros contenidos audiovisuales institucionales a través de Facebook, YouTube e Instagram permitiendo el uso de múltiples cámaras, invitados, gráficos y otras fuentes de videos, \"Suscripción Restream anual plataforma de streaming multicanal\" debe ser la versión PRO (Professional) adjuntar cotización",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Servicios de televisión"
@@ -775,6 +920,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2494-331-COT26",
+   "nombre": "Contratación Servicio Cabina Fotográfica - Barrio arturo PRat - Programa Recuperación de Barrios",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 150000,
+   "cierre_iso": "2026-12-02T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Fotógrafos y camarógrafos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-331-COT26",
+   "primera_vista_iso": "2026-11-30T18:00:26-03:00",
+   "removida_iso": "2026-12-02T13:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1058-COT26",
    "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén",
@@ -1733,45 +1896,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2495-697-COT26",
    "primera_vista_iso": "2026-11-23T18:00:25-03:00",
    "removida_iso": "2026-11-25T16:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-702-COT26",
-   "nombre": "FLAYERS CENTRO DE LAS MUJERES",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 400000,
-   "cierre_iso": "2026-11-25T12:39:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusion",
-    "difusión",
-    "publicidad",
-    "publicitarios"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-702-COT26",
-   "primera_vista_iso": "2026-11-24T13:00:34-03:00",
-   "removida_iso": "2026-11-25T14:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2713-1474-COT26",
-   "nombre": "Servicio de producción y desarrollo de la actividad “One Song \" - DIDECO - Cultura -  1542",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "monto": 700000,
-   "cierre_iso": "2026-11-25T12:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1474-COT26",
-   "primera_vista_iso": "2026-11-24T13:00:34-03:00",
-   "removida_iso": "2026-11-25T14:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

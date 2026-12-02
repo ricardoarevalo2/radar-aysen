@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T12:00:30.808903-03:00",
+ "actualizado": "2026-12-02T13:00:28.452144-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 226,
+ "total_region": 229,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1412,7 +1412,7 @@
    "motivos": [
     "generador"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3540-325-COT26",
    "nombre": "Reptos, bateria e Insumos para Generador Kolvo",
    "organismo": "Ejercito de Chile",
@@ -2334,42 +2334,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-612-COT26",
    "primera_vista_iso": "2026-11-24T14:00:31-03:00",
-   "removida_iso": "2026-11-25T14:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3797-553-COT26",
-   "nombre": "INSUMOS LABORES FAENAMIENTO CFA",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 2500000,
-   "cierre_iso": "2026-11-25T12:45:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "certificación sec"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-553-COT26",
-   "primera_vista_iso": "2026-11-24T13:00:34-03:00",
-   "removida_iso": "2026-11-25T14:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1182705-230-COT26",
-   "nombre": " ADQUISICION DE FUNGIBLES PARA INSTALACION ELECTRICA, FOLIO N°238",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "monto": 117000,
-   "cierre_iso": "2026-11-25T12:04:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-230-COT26",
-   "primera_vista_iso": "2026-11-23T13:00:25-03:00",
    "removida_iso": "2026-11-25T14:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
