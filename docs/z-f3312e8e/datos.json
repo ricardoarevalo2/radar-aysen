@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T07:00:27.959866-03:00",
+ "actualizado": "2026-12-02T08:00:29.179201-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 229,
+ "total_region": 228,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,107 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "553153-21-COT26",
-   "nombre": "Materiales de construcción",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-   "unidad": "Orasmi 114-O",
-   "monto": 950000,
-   "cierre_iso": "2026-12-02T07:56:00-03:00",
-   "publicacion": "25-11 14:35",
-   "publicacion_iso": "2026-11-25T14:35:00-03:00",
-   "ofertas": 2,
-   "productos": [
-    [
-     "30141502",
-     "Colchas aislantes",
-     1,
-     "Membrana hidrofuga de 75 m2"
-    ],
-    [
-     "30152003",
-     "Murallas de fibrocemento",
-     2,
-     "Planchas de fibrocemento similar o equivalente a simplísima de 1.20x2.40 x 6mm"
-    ],
-    [
-     "31162810",
-     "Empalmes o placas de unión",
-     1,
-     "Caja de empalme 7010"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     10,
-     "Abrazaderas caddy 20 mm"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     2,
-     "Cabezas de servicio 20 mm"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     3,
-     "Prensas de retención plásticas"
-    ],
-    [
-     "31231302",
-     "Tubería de cobre",
-     3,
-     "Tubería IMC de 20 mm"
-    ],
-    [
-     "31231302",
-     "Tubería de cobre",
-     1,
-     "Barra de cobre"
-    ],
-    [
-     "39121435",
-     "Hilos o cables de conexión",
-     80,
-     "Cable concéntrico 2x6"
-    ],
-    [
-     "40142306",
-     "Asientos de tubería",
-     1,
-     "Cámara de registro PVC de 160 mm"
-    ],
-    [
-     "40142317",
-     "Codo de tubería",
-     3,
-     "Conectores HUB IMC de 20 mm"
-    ],
-    [
-     "52152105",
-     "Mamaderas o accesorios",
-     18,
-     "Planchas de yeso cartón de 1,2x2.4x10 mm"
-    ],
-    [
-     "52152105",
-     "Mamaderas o accesorios",
-     6,
-     "Planchas de terciado ranurado de 1.20x2.40x9mm"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=553153-21-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere cotizar materiales de construcción para beneficiarios del fondo ORASMI, con entrega en la Delegación Presidencial, ubicada en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -1610,6 +1509,24 @@
  ],
  "historial": [
   {
+   "codigo": "553153-21-COT26",
+   "nombre": "Materiales de construcción",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "monto": 950000,
+   "cierre_iso": "2026-12-02T07:56:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=553153-21-COT26",
+   "primera_vista_iso": "2026-11-25T15:00:23-03:00",
+   "removida_iso": "2026-12-02T08:00:29-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "2494-327-COT26",
    "nombre": "SERVICIO ELÉCTRICO TRABAJOS NAVIDAD",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -1880,7 +1797,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-513-COT26",
    "primera_vista_iso": "2026-11-25T15:00:23-03:00",
    "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1898,7 +1815,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-21-COT26",
    "primera_vista_iso": "2026-11-25T16:00:27-03:00",
    "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1934,7 +1851,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3949-319-COT26",
    "primera_vista_iso": "2026-11-25T15:00:23-03:00",
    "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -2099,7 +2016,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4644-164-COT26",
    "primera_vista_iso": "2026-11-25T14:00:24-03:00",
    "removida_iso": "2026-11-26T15:00:29-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
