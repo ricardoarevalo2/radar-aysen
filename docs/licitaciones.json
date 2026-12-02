@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T09:05:26.584371-03:00",
+ "actualizado": "2026-12-02T10:04:00.886895-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4582,
- "total_aysen": 76,
+ "total_chile": 4587,
+ "total_aysen": 77,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -228,6 +228,40 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-99-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1195-39-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "SERVICIO DE PRODUCCION ANIVERSARIO EL CLARO 2026",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "Ilustre Municipalidad de Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "02-12 09:32",
+   "publicacion_iso": "2026-12-02T09:32:03.800000-03:00",
+   "cierre": "09-12 15:01",
+   "cierre_iso": "2026-12-09T15:01:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Ilustre Municipalidad de Coyhaique, a través de la Dirección de Desarrollo Comunitario DIDECO, llama a Licitación Pública para la « Servicio de Producción de Eventos Aniversario de Localidad Rural El Claro 2026 », a objeto de seleccionar al proveedor que, de acuerdo a las presentes bases de licitación, deberá desarrollar las actividades necesarias para la correcta ejecución del servicio solicitado, de acuerdo a las disposiciones legales vigentes sobre la materia. Este documento regirá la presente licitación pública en todos sus aspectos, en especial, el llamado a propuesta pública, la apertura de las ofertas, la evaluación técnica, la adjudicación, etc., como, asimismo, el contrato que se genere como consecuencia de ésta.\r\nLa Fiesta de Aniversario de El Claro se desarrollará el día 12 de diciembre de 2026 en la localidad de El Claro, de acuerdo con las características y requerimientos que se describen en el numeral segundo de las bases técnicas.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "SERVICIO DE PRODUCCION DE EVENTOS ANIVERSARIO DE LOCALIDAD RURAL EL CLARO 2026"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1195-39-L126"
   },
   {
    "mecanismo": "licitacion",
