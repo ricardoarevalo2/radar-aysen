@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T14:00:29.812292-03:00",
+ "actualizado": "2026-12-02T15:00:36.825606-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 227,
+ "total_region": 223,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "marketing",
-    "publicidad"
-   ],
-   "nueva": false,
-   "codigo": "2713-1486-COT26",
-   "nombre": "Comunicaciones Sol.1513 .",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "monto": 600000,
-   "cierre_iso": "2026-12-02T14:07:00-03:00",
-   "publicacion": "30-11 10:12",
-   "publicacion_iso": "2026-11-30T10:12:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "60105409",
-     "Materiales educativos de publicidad y marketing de marca",
-     6,
-     "LETRERO TELA PVC Blackout segun especificaciones tecnicas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1486-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquisición de Letreo tela pvc Blackout según detalle, las ofertas deberán: incluir la totalidad de los productos solicitados, ajustarse al presupuesto disponible , el oferente asumirá COSTO DE TRANSPORTE, hasta Aysén(no desglosarlo como ítem aparte), debe incluir ficha técnica e indicar plazo de entrega se contará desde el dia habíl subsiguiente al envio o/c. Ofertas que no cumplan con lo anterior serán rechazadas.Oferta debe presentar cotizacion con la especificaciones solicitadas.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -861,6 +831,35 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "nueva": true,
+   "codigo": "868-126-COT26",
+   "nombre": "07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "unidad": "Gobierno Regional de Aysen - XI Región",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-04T13:00:00-03:00",
+   "publicacion": "02-12 14:22",
+   "publicacion_iso": "2026-12-02T14:22:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "52161520",
+     "Micrófonos",
+     1,
+     "El Gobierno Regional de Aysén, requiere la adquisición de insumos y accesorios audiovisuales 07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-126-COT26",
+   "sin_detalle": false,
+   "descripcion": "El Gobierno Regional de Aysén, requiere la adquisición de insumos y accesorios audiovisuales 07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Servicios de televisión"
@@ -920,6 +919,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2713-1486-COT26",
+   "nombre": "Comunicaciones Sol.1513 .",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "monto": 600000,
+   "cierre_iso": "2026-12-02T14:07:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "marketing",
+    "publicidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1486-COT26",
+   "primera_vista_iso": "2026-11-30T11:00:27-03:00",
+   "removida_iso": "2026-12-02T15:00:36-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "2494-331-COT26",
    "nombre": "Contratación Servicio Cabina Fotográfica - Barrio arturo PRat - Programa Recuperación de Barrios",
@@ -1858,43 +1876,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1425-COT26",
    "primera_vista_iso": "2026-11-18T13:00:27-03:00",
-   "removida_iso": "2026-11-25T16:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1260270-1-COT26",
-   "nombre": " CONTRATACIÓN DE SERVICIOS DE PUBLICACIÓN, SANEAMIENTOS D.L. N° 2695/79",
-   "organismo": "Seremi Bienes Nacionales Región Aysén",
-   "monto": 471410,
-   "cierre_iso": "2026-11-25T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "avisos",
-    "publicidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1260270-1-COT26",
-   "primera_vista_iso": "2026-11-17T17:00:24-03:00",
-   "removida_iso": "2026-11-25T16:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-697-COT26",
-   "nombre": "CONTRATACIÓN ARMADO Y DESARMADO CARPA PARA FERIA INCLUSIVA DE LA OAD 2026",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 1900000,
-   "cierre_iso": "2026-11-25T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-697-COT26",
-   "primera_vista_iso": "2026-11-23T18:00:25-03:00",
    "removida_iso": "2026-11-25T16:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,

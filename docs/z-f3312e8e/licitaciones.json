@@ -1,56 +1,9 @@
 {
- "actualizado": "2026-12-02T14:04:08.917601-03:00",
+ "actualizado": "2026-12-02T15:06:40.068361-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4695,
- "total_aysen": 77,
+ "total_chile": 4635,
+ "total_aysen": 75,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad",
-    "electricista"
-   ],
-   "nueva": false,
-   "codigo": "1274667-29-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "JJA-3 AUXILIARES MANTENCION APS AYSEN 2027",
-   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
-   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
-   "comuna": "Aysén",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 29811492.0,
-   "moneda": "CLP",
-   "publicacion": "",
-   "publicacion_iso": "",
-   "cierre": "02-12 15:00",
-   "cierre_iso": "2026-12-02T15:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE 3 COMPRAS DE SERVICIOS PARA CUBRIR REQUERIMIENTOS SOLICITADOS A MANTENCION APS DE PUERTO AYSEN DURANTE EL AÑO 2027, EN LAS AREAS DE GASFITERIA ,ELECTRICIDAD Y AREAS VERDES MAS OTROS REQUERIMIENTOS.",
-   "productos": [
-    [
-     "80111601",
-     "Personal administrativo temporal",
-     12.0,
-     "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN DE GASFITERIA Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE."
-    ],
-    [
-     "80111601",
-     "Personal administrativo temporal",
-     12.0,
-     "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN ELECTRICISTA Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICCIEMBRE 2027 INCLUSIVE."
-    ],
-    [
-     "80111601",
-     "Personal administrativo temporal",
-     12.0,
-     "SE REQUIERE COMPRA DE SERVICIO DE AUXILIAR MANTENCIÓN AREAS VERDES Y OTROS REQUERIMIENTOS PARA ESTABLECIMIENTOS APS AYSEN DESDE EL 01 ENERO 2027 Y HASTA EL 31 DICIEMBRE 2027 INCLUSIVE.\t12\tMes"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-29-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "POSIBLE",
@@ -296,6 +249,28 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "1274667-29-LE26",
+   "nombre": "JJA-3 AUXILIARES MANTENCION APS AYSEN 2027",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "monto": 29811492.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad",
+    "electricista"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-29-LE26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-02T15:06:40-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LP",
