@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T16:00:36.731572-03:00",
+ "actualizado": "2026-12-02T17:00:31.460413-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 221,
+ "total_region": 224,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4609-338-COT26",
-   "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-02T16:11:00-03:00",
-   "publicacion": "30-11 15:17",
-   "publicacion_iso": "2026-11-30T15:17:00-03:00",
-   "ofertas": 2,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "SERVICIO DE PRODUCCION TECNICA Y ARTISTICA FERIA PRODUCTIVA LOCAL, CHILE CHICO 2026 (Detalle en TDR adjunto)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION SERVICIO PRODUCCION EVENTO",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -889,6 +860,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4609-338-COT26",
+   "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-02T16:11:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
+   "primera_vista_iso": "2026-11-30T16:00:23-03:00",
+   "removida_iso": "2026-12-02T17:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-123-COT26",
    "nombre": "SERVICIO DE OPERACIÓN TECNICA PARA LA TRANSMISIÓN EN VIVO DE LAS SESIONES PLENARIAS Y TRABAJO DE COMISIONES DEL CONSEJO REGIONAL DE AYSÉN",
@@ -1811,24 +1800,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1201-215-COT26",
    "primera_vista_iso": "2026-11-24T18:00:25-03:00",
-   "removida_iso": "2026-11-25T18:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-696-COT26",
-   "nombre": "Produccion de 2 sesiones de baños de bosque",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 300000,
-   "cierre_iso": "2026-11-25T17:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-696-COT26",
-   "primera_vista_iso": "2026-11-23T17:00:24-03:00",
    "removida_iso": "2026-11-25T18:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
