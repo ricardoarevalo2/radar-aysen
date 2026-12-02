@@ -1,43 +1,9 @@
 {
- "actualizado": "2026-12-02T15:06:40.068361-03:00",
+ "actualizado": "2026-12-02T16:07:22.555755-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4635,
- "total_aysen": 75,
+ "total_chile": 4618,
+ "total_aysen": 74,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "instalaciones eléctricas"
-   ],
-   "nueva": false,
-   "codigo": "3791-92-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "Construcción Sede Nuevo Horizonte de Puerto Cisnes",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "unidad": "Finanzas · Cisnes",
-   "comuna": "Cisnes",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 321857000.0,
-   "moneda": "CLP",
-   "publicacion": "27-10 09:44",
-   "publicacion_iso": "2026-10-27T09:44:00-03:00",
-   "cierre": "02-12 15:30",
-   "cierre_iso": "2026-12-02T15:30:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "El Proyecto considera construcción de una sede social de 181,3 m², que incluye sede comunitaria de 71,7 m² (salón principal, cocina, baño universal y bodega), patio cubierto de 72 m², ruta accesible de 14,5 m² y terraza posterior de 23,1 m². en fundaciones de hormigón, estructura mixta de acero y madera y  revestimientos exteriores en madera e interiores de contrachapado; cubierta traslúcida continua; instalaciones eléctricas, de agua potable y alcantarillado, entre otras.",
-   "productos": [
-    [
-     "72131502",
-     "Construcción de casas",
-     1.0,
-     "Licitación para la contratación de las obras del proyecto “Construcción Sede Junta de Vecinos Nuevo Horizonte de Puerto Cisnes, Comuna de Cisnes, código BIP 40075028-0\", según lo indican los antecedentes anexados"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-92-LP26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "POSIBLE",
@@ -249,6 +215,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LP",
+   "codigo": "3791-92-LP26",
+   "nombre": "Construcción Sede Nuevo Horizonte de Puerto Cisnes",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "monto": 321857000.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-02T15:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "instalaciones eléctricas"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-92-LP26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-02T16:07:22-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LE",

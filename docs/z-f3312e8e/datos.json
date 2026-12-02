@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T15:00:36.825606-03:00",
+ "actualizado": "2026-12-02T16:00:36.731572-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 223,
+ "total_region": 221,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,401 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios",
-    "Cajas y accesorios eléctricos",
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "3765-398-COT26",
-   "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "unidad": "Hospital Doctor  Leopoldo Ortega Rodríguez",
-   "monto": 2000000,
-   "cierre_iso": "2026-12-02T15:00:00-03:00",
-   "publicacion": "01-12 14:56",
-   "publicacion_iso": "2026-12-01T14:56:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26121613",
-     "Cable aislado o forrado",
-     1,
-     "ROLLO CABLE CORDON ELECTRICO 3 X 1,5 (100 METROS)"
-    ],
-    [
-     "26121634",
-     "Cable de cobre",
-     50,
-     "PRENSA ESTOPA PG-11"
-    ],
-    [
-     "27111704",
-     "Enchufes",
-     10,
-     "ENCHUFE EMBUTIDO ARMADO SIMPLE 2P+T 10 A"
-    ],
-    [
-     "30101504",
-     "Ángulos de acero",
-     3,
-     "ANGULO LAMINADO 20 X 20 X 2MM X 6 METROS"
-    ],
-    [
-     "31151609",
-     "Eslabones de cadena",
-     50,
-     "CADENA 3,5MM (ESLABÓN)"
-    ],
-    [
-     "31161504",
-     "Tornillos para metales",
-     200,
-     "TORNILLO CABEZA LENTEJA 8 X 1.5/8 PUNTA BROCA"
-    ],
-    [
-     "31161504",
-     "Tornillos para metales",
-     200,
-     "TORNILLO CABEZA LENTEJA 8 X 1 PUNTA BROCA"
-    ],
-    [
-     "31161807",
-     "Golillas planas",
-     100,
-     "GOLILLA PLANA 3/16"
-    ],
-    [
-     "31161807",
-     "Golillas planas",
-     100,
-     "GOLILLA PLANA 5/16"
-    ],
-    [
-     "31162305",
-     "Abrazaderas de montaje",
-     50,
-     "ABRAZADERA TIPO CADDY 25 MM"
-    ],
-    [
-     "31162305",
-     "Abrazaderas de montaje",
-     50,
-     "ABRAZADERA METALICA TIPO OMEGA 20 MM"
-    ],
-    [
-     "31211507",
-     "Pinturas en aerosol",
-     4,
-     "PINTURA SPRAY COLOR GRIS"
-    ],
-    [
-     "31231310",
-     "Tubería de acero",
-     20,
-     "TUBERIA CONDUIT RIGIDA GALVANIZADA 20MM X 3 MTS"
-    ],
-    [
-     "39111505",
-     "Iluminación empotrada",
-     50,
-     "TUBOS LED T8 DE 18W, 120CM"
-    ],
-    [
-     "39111505",
-     "Iluminación empotrada",
-     10,
-     "HALÓGENO LED 100W"
-    ],
-    [
-     "39111706",
-     "Luces de emergencia o estroboscópicas",
-     4,
-     "LAMPARA DE EMERGENCIA LED 2 FOCOS"
-    ],
-    [
-     "39121205",
-     "Canaletas para cables",
-     20,
-     "CANALETA ELECTRICA CON ADHESIVO PVC 40X16X2MTS"
-    ],
-    [
-     "39121303",
-     "Cajas eléctricas",
-     5,
-     "CAJAS GALVANIZADAS A-11 100X100X65 CON TAPA"
-    ],
-    [
-     "39121303",
-     "Cajas eléctricas",
-     10,
-     "CAJA PLASTICA CHUQUI PARA TUBERIA Y CANALETA"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     2,
-     "INTERRUPTOR AUTOMATICO DE 10 A 250 V"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     2,
-     "INTERRUPTOR AUTOMATICO DE 16 A 250 V"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     10,
-     "TAPA PLASTICA CIEGA BLANCA (ELECTRICA)"
-    ],
-    [
-     "39121431",
-     "Conectores estancos de cables",
-     3,
-     "EQUIPO ESTANCO DOBLE LED 2X18W 120CM"
-    ],
-    [
-     "40141705",
-     "Caños",
-     50,
-     "COPLAS TUBERIA EMT 20MM"
-    ],
-    [
-     "40141705",
-     "Caños",
-     50,
-     "TERMINAL EMT LEC 20MM"
-    ],
-    [
-     "40142317",
-     "Codo de tubería",
-     20,
-     "CODO 90° CONDUIT GALVANIZADO 20MM"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3765-398-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE MATERIALES DE ELECTRICOS PARA EFECTUAR MANTENIMIENTO CORRECTIVO DE LAS LUCES DE EMERGENCIA Y LUMINARIAS DEL ESTABLECIMIENTO",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "1294237-67-COT26",
-   "nombre": "Insumos de librería, arte, manualidades y costura, Programa Rehabilitación integral.",
-   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
-   "unidad": "ID 1294237 - Centro Comunal CCS",
-   "monto": 476467,
-   "cierre_iso": "2026-12-02T15:00:00-03:00",
-   "publicacion": "30-11 16:29",
-   "publicacion_iso": "2026-11-30T16:29:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "11151703",
-     "Hilo de poliéster",
-     2,
-     "Hilo nylon poliamida 200 gr negro"
-    ],
-    [
-     "20121302",
-     "Flotadores",
-     10,
-     "Tubos de espuma EPE/EVA \"Tallarín flotador\" 1.50 m"
-    ],
-    [
-     "25172604",
-     "Espejos de vehículo",
-     1,
-     "Espejo de sobremesa con soporte 40x30 cm"
-    ],
-    [
-     "31201523",
-     "Cinta para de tela",
-     10,
-     "Tela crea cruda de algodón"
-    ],
-    [
-     "31211705",
-     "Barniza de laca",
-     6,
-     "Barniz craquelador de 1 paso (80 ml)"
-    ],
-    [
-     "31211705",
-     "Barniza de laca",
-     10,
-     "Barniz base agua alto brillo 100 ml"
-    ],
-    [
-     "31371201",
-     "Compuestos densos para moldear",
-     10,
-     "Pasta para modelar secado al aire 250 gr"
-    ],
-    [
-     "39121310",
-     "Cajas de uso general",
-     10,
-     "Cajas de madera MDF con tapa 10x10 cm"
-    ],
-    [
-     "39121310",
-     "Cajas de uso general",
-     10,
-     "Porta té madera MDF 10x15 cm"
-    ],
-    [
-     "39121310",
-     "Cajas de uso general",
-     10,
-     "Caja MDF con tapa 15x15 cm"
-    ],
-    [
-     "39121310",
-     "Cajas de uso general",
-     10,
-     "Servilletero MDF manualidades"
-    ],
-    [
-     "44121708",
-     "Marcadores",
-     2,
-     "Set de 24 marcadores permanentes punta fina"
-    ],
-    [
-     "49201609",
-     "Bandas de resistencia",
-     1,
-     "Bandas elásticas caucho 6 cm diámetro (bolsa 250 gr)"
-    ],
-    [
-     "52151706",
-     "Palillos",
-     1,
-     "Juego palillos chinos o Mikado"
-    ],
-    [
-     "53112002",
-     "cordones de calzados",
-     1,
-     "Cordón elástico 1,5mm negro"
-    ],
-    [
-     "53141615",
-     "Agujas de tejedor",
-     6,
-     "Aguja mágica intercambiable (3 grosores)"
-    ],
-    [
-     "53141626",
-     "Bastidores de bordado",
-     6,
-     "Bastidor circular de madera 8\" / 20 cm"
-    ],
-    [
-     "55121606",
-     "Etiquetas autoadhesivas",
-     1,
-     "500 etiquetas autoadhesivas de 6x4 cm"
-    ],
-    [
-     "60105704",
-     "Barras de pegamento libres de ácido",
-     6,
-     "Cola fría escolar (1 litro)"
-    ],
-    [
-     "60121112",
-     "Cartón piedra",
-     10,
-     "Cartón piedra 6 pliegos dimensionado"
-    ],
-    [
-     "60121236",
-     "Pinceles",
-     40,
-     "Pinceles redondos, (10 ) N°4, (10) N°6, (10) N°12 y (10) N°16"
-    ],
-    [
-     "60121238",
-     "Frasco de pintura",
-     12,
-     "Frascos pintura acrílica 250 ml. \n\n(02 )rojo, (02) amarillo, (02) azul, (02) negro, (04) blanco."
-    ],
-    [
-     "60123001",
-     "Figuras de goma Eva",
-     10,
-     "Goma EVA de colores lisa (planchas surtidas)"
-    ],
-    [
-     "60124317",
-     "Masa de modelado",
-     4,
-     "Plasticina o masa moldeable Potes de 4 colores"
-    ],
-    [
-     "60124503",
-     "Accesorios de escultura",
-     10,
-     "Figura yeso/ziña corazón con flor 10x10 cm"
-    ],
-    [
-     "60124503",
-     "Accesorios de escultura",
-     10,
-     "Figura yeso/ziña pájaro 10x10 cm"
-    ],
-    [
-     "60124503",
-     "Accesorios de escultura",
-     10,
-     "Figura yeso/ziña corazón con alas 10x10 cm"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-67-COT26",
-   "sin_detalle": false,
-   "descripcion": "Reposición y adquisición de insumos necesarios para la correcta ejecución del programa de rehabilitación integral. \n\nRequisito excluyente: Junto con su oferta en el portal, debe adjuntar obligatoriamente:\n\n• Cotización formal adicional.\n• Imágenes referenciales de los productos.\n• Fichas o especificaciones técnicas.\n\nLas ofertas que no incluyan estos respaldos quedarán fuera de evaluación.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios"
-   ],
-   "nueva": true,
-   "codigo": "1233615-1059-COT26",
-   "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 302470,
-   "cierre_iso": "2026-12-02T15:49:00-03:00",
-   "publicacion": "30-11 10:22",
-   "publicacion_iso": "2026-11-30T10:22:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "26121636",
-     "Cables de alimentación",
-     1,
-     "insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral, de acuerdo a requerimiento adjunto a la presente compra (debe llenar el formulario N°1)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se solicita la adquisición de insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1352,6 +957,292 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "553153-22-COT26",
+   "nombre": "Materiales de construcción",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "unidad": "Orasmi 114-O",
+   "monto": 1233397,
+   "cierre_iso": "2026-12-03T18:00:00-03:00",
+   "publicacion": "02-12 15:51",
+   "publicacion_iso": "2026-12-02T15:51:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "11121610",
+     "Maderas duras",
+     18,
+     "Planchas de yeso cartón de 1,2x2.4x10 mm"
+    ],
+    [
+     "11121610",
+     "Maderas duras",
+     6,
+     "Planchas de terciado ranurado de 1.20x2.40x9mm"
+    ],
+    [
+     "30141502",
+     "Colchas aislantes",
+     1,
+     "Membrana hidrofuga de 75 m2"
+    ],
+    [
+     "30152003",
+     "Murallas de fibrocemento",
+     2,
+     "Planchas de fibrocemento similar o equivalente a simplísima de 1.20x2.40 x 6mm"
+    ],
+    [
+     "31162810",
+     "Empalmes o placas de unión",
+     1,
+     "Caja de empalme 7010"
+    ],
+    [
+     "31162906",
+     "Abrazaderas de manguera o tubo",
+     10,
+     "Abrazaderas caddy 20 mm"
+    ],
+    [
+     "31162906",
+     "Abrazaderas de manguera o tubo",
+     2,
+     "Cabezas de servicio 20 mm"
+    ],
+    [
+     "31162906",
+     "Abrazaderas de manguera o tubo",
+     3,
+     "Prensas de retención plásticas de 2,4 o de 2,5"
+    ],
+    [
+     "31231302",
+     "Tubería de cobre",
+     3,
+     "Tubería IMC de 20 mm"
+    ],
+    [
+     "31231302",
+     "Tubería de cobre",
+     1,
+     "Barra de cobre"
+    ],
+    [
+     "39121435",
+     "Hilos o cables de conexión",
+     80,
+     "Cable concéntrico 2x6"
+    ],
+    [
+     "40142306",
+     "Asientos de tubería",
+     1,
+     "Cámara de registro PVC de 160 mm"
+    ],
+    [
+     "40142317",
+     "Codo de tubería",
+     3,
+     "Conectores HUB IMC de 20 mm"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=553153-22-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere cotizar materiales de construcción para beneficiarios del fondo ORASMI, con entrega en la Delegación Presidencial, ubicada en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "nueva": false,
+   "codigo": "1294237-67-COT26",
+   "nombre": "Insumos de librería, arte, manualidades y costura, Programa Rehabilitación integral.",
+   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
+   "unidad": "ID 1294237 - Centro Comunal CCS",
+   "monto": 476467,
+   "cierre_iso": "2026-12-04T13:30:00-03:00",
+   "publicacion": "30-11 16:29",
+   "publicacion_iso": "2026-11-30T16:29:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "11151703",
+     "Hilo de poliéster",
+     2,
+     "Hilo nylon poliamida 200 gr negro"
+    ],
+    [
+     "20121302",
+     "Flotadores",
+     10,
+     "Tubos de espuma EPE/EVA \"Tallarín flotador\" 1.50 m"
+    ],
+    [
+     "25172604",
+     "Espejos de vehículo",
+     1,
+     "Espejo de sobremesa con soporte 40x30 cm"
+    ],
+    [
+     "31201523",
+     "Cinta para de tela",
+     10,
+     "Tela crea cruda de algodón"
+    ],
+    [
+     "31211705",
+     "Barniza de laca",
+     6,
+     "Barniz craquelador de 1 paso (80 ml)"
+    ],
+    [
+     "31211705",
+     "Barniza de laca",
+     10,
+     "Barniz base agua alto brillo 100 ml"
+    ],
+    [
+     "31371201",
+     "Compuestos densos para moldear",
+     10,
+     "Pasta para modelar secado al aire 250 gr"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Cajas de madera MDF con tapa 10x10 cm"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Porta té madera MDF 10x15 cm"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Caja MDF con tapa 15x15 cm"
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     10,
+     "Servilletero MDF manualidades"
+    ],
+    [
+     "44121708",
+     "Marcadores",
+     2,
+     "Set de 24 marcadores permanentes punta fina"
+    ],
+    [
+     "49201609",
+     "Bandas de resistencia",
+     1,
+     "Bandas elásticas caucho 6 cm diámetro (bolsa 250 gr)"
+    ],
+    [
+     "52151706",
+     "Palillos",
+     1,
+     "Juego palillos chinos o Mikado"
+    ],
+    [
+     "53112002",
+     "cordones de calzados",
+     1,
+     "Cordón elástico 1,5mm negro"
+    ],
+    [
+     "53141615",
+     "Agujas de tejedor",
+     6,
+     "Aguja mágica intercambiable (3 grosores)"
+    ],
+    [
+     "53141626",
+     "Bastidores de bordado",
+     6,
+     "Bastidor circular de madera 8\" / 20 cm"
+    ],
+    [
+     "55121606",
+     "Etiquetas autoadhesivas",
+     1,
+     "500 etiquetas autoadhesivas de 6x4 cm"
+    ],
+    [
+     "60105704",
+     "Barras de pegamento libres de ácido",
+     6,
+     "Cola fría escolar (1 litro)"
+    ],
+    [
+     "60121112",
+     "Cartón piedra",
+     10,
+     "Cartón piedra 6 pliegos dimensionado"
+    ],
+    [
+     "60121236",
+     "Pinceles",
+     40,
+     "Pinceles redondos, (10 ) N°4, (10) N°6, (10) N°12 y (10) N°16"
+    ],
+    [
+     "60121238",
+     "Frasco de pintura",
+     12,
+     "Frascos pintura acrílica 250 ml. \n\n(02 )rojo, (02) amarillo, (02) azul, (02) negro, (04) blanco."
+    ],
+    [
+     "60123001",
+     "Figuras de goma Eva",
+     10,
+     "Goma EVA de colores lisa (planchas surtidas)"
+    ],
+    [
+     "60124317",
+     "Masa de modelado",
+     4,
+     "Plasticina o masa moldeable Potes de 4 colores"
+    ],
+    [
+     "60124503",
+     "Accesorios de escultura",
+     10,
+     "Figura yeso/ziña corazón con flor 10x10 cm"
+    ],
+    [
+     "60124503",
+     "Accesorios de escultura",
+     10,
+     "Figura yeso/ziña pájaro 10x10 cm"
+    ],
+    [
+     "60124503",
+     "Accesorios de escultura",
+     10,
+     "Figura yeso/ziña corazón con alas 10x10 cm"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-67-COT26",
+   "sin_detalle": false,
+   "descripcion": "Reposición y adquisición de insumos necesarios para la correcta ejecución del programa de rehabilitación integral. \n\nRequisito excluyente: Junto con su oferta en el portal, debe adjuntar obligatoriamente:\n\n• Cotización formal adicional.\n• Imágenes referenciales de los productos.\n• Fichas o especificaciones técnicas.\n\nLas ofertas que no incluyan estos respaldos quedarán fuera de evaluación.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
    "nueva": true,
@@ -1609,6 +1500,44 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1059-COT26",
+   "nombre": "DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 302470,
+   "cierre_iso": "2026-12-02T15:49:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26",
+   "primera_vista_iso": "2026-11-30T11:00:27-03:00",
+   "removida_iso": "2026-12-02T16:00:36-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "3765-398-COT26",
+   "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-02T15:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios",
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3765-398-COT26",
+   "primera_vista_iso": "2026-12-01T15:00:28-03:00",
+   "removida_iso": "2026-12-02T16:00:36-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3950-765-COT26",
    "nombre": "MEJORAS EN SISTEMA DE CLIMATIZACION Y AGUA CALIENTE EN ISALAS HUICHAS",
