@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T11:00:31.564531-03:00",
+ "actualizado": "2026-12-02T12:00:30.808903-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 227,
+ "total_region": 226,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "3950-765-COT26",
-   "nombre": "MEJORAS EN SISTEMA DE CLIMATIZACION Y AGUA CALIENTE EN ISALAS HUICHAS",
-   "organismo": "DIRECCION SALUD RURAL",
-   "unidad": "Dirección de Salud Rural",
-   "monto": 4500000,
-   "cierre_iso": "2026-12-02T11:00:00-03:00",
-   "publicacion": "01-12 10:51",
-   "publicacion_iso": "2026-12-01T10:51:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     1,
-     "MEJORA EN SISTEMA DE CLIMATIZACION Y AGUA CALIENTE EN POSTAS DE ISLAS HUICHAS SE ADJUNTAN ESPECIFICACIONE TECNICAS."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3950-765-COT26",
-   "sin_detalle": false,
-   "descripcion": "INCLUIR GASTOS OPERACIONALES EN COTIZACION\nCERTIFICACION SEC",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1604,6 +1575,24 @@
  ],
  "historial": [
   {
+   "codigo": "3950-765-COT26",
+   "nombre": "MEJORAS EN SISTEMA DE CLIMATIZACION Y AGUA CALIENTE EN ISALAS HUICHAS",
+   "organismo": "DIRECCION SALUD RURAL",
+   "monto": 4500000,
+   "cierre_iso": "2026-12-02T11:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3950-765-COT26",
+   "primera_vista_iso": "2026-12-01T11:00:28-03:00",
+   "removida_iso": "2026-12-02T12:00:30-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1233615-1058-COT26",
    "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -2381,24 +2370,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-230-COT26",
    "primera_vista_iso": "2026-11-23T13:00:25-03:00",
-   "removida_iso": "2026-11-25T14:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3950-758-COT26",
-   "nombre": "articulos para vacunatorio",
-   "organismo": "DIRECCION SALUD RURAL",
-   "monto": 1000000,
-   "cierre_iso": "2026-11-25T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3950-758-COT26",
-   "primera_vista_iso": "2026-11-24T12:00:25-03:00",
    "removida_iso": "2026-11-25T14:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
