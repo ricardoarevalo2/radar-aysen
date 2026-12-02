@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T17:00:31.460413-03:00",
+ "actualizado": "2026-12-02T18:00:27.409952-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 224,
+ "total_region": 235,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,78 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos",
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "4644-169-COT26",
-   "nombre": "Insumos náuticos para embarcación LM GLACIARES SIC 409 SIRE 417",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "unidad": "XI Región - Oficina Provincial Aysen",
-   "monto": 420000,
-   "cierre_iso": "2026-12-02T17:00:00-03:00",
-   "publicacion": "01-12 14:01",
-   "publicacion_iso": "2026-12-01T14:01:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "31231104",
-     "Bronce en barra labrada",
-     2,
-     "Ojo bronce M10"
-    ],
-    [
-     "39111518",
-     "Luz de mano o de extensión",
-     1,
-     "Luz navegación mediana negra todo horizonte"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     5,
-     "Luz de emergencia para chalecos salvavidas"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     2,
-     "Luz de navegación bicolor"
-    ],
-    [
-     "39121411",
-     "Cajas de Bornes para fusibles",
-     1,
-     "Flanche bornes bateria reforzado negativo"
-    ],
-    [
-     "39121411",
-     "Cajas de Bornes para fusibles",
-     1,
-     "Flanche bornes bateria reforzado positivo"
-    ],
-    [
-     "42171917",
-     "Estuches o bolsas de primeros auxilios para los servicios médicos de urgencias o accesorios",
-     1,
-     "Botiquín para embarcación N°4"
-    ],
-    [
-     "46171602",
-     "Bocina de seguridad",
-     1,
-     "Bocina para embarcación inoxidable 12V"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4644-169-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquirir insumos náuticos destinados a mantener las condiciones de seguridad y operatividad de la embarcación LM GLACIARES, utilizada en labores operativas, de fiscalización, patrullaje y apoyo logístico en el Parque Nacional Laguna San Rafael",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -512,7 +440,7 @@
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1092-111-COT26",
    "nombre": "SIC 486 SIRE 482 Materiales y útiles de aseo DEPRIF",
    "organismo": "CORP NACIONAL FORESTAL",
@@ -922,6 +850,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere cotizar los insumos detallados en el presente cotizador. Oferente deberá indicar productos con detalles técnicos, valor unitario y total por productos con impuestos incluidos, datos de contacto y plazo de entrega en días hábiles. Los productos deberán entregarse directamente en dependencias de la UAysén, Eusebio Lillo 667, Coyhaique (no en empresas de transporte).Se podría seleccionar oferta con menor plazo de entrega en días hábiles, siempre que cumpla con las EETT y presupuesto.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "2495-735-COT26",
+   "nombre": "RECAMBIO DE CALEFONT PROGRAMA RESIDENCIA TRANSITORIA.",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
+   "monto": 120000,
+   "cierre_iso": "2026-12-03T17:22:00-03:00",
+   "publicacion": "01-12 16:03",
+   "publicacion_iso": "2026-12-01T16:03:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Recambio de calefont 13 litros programa residencia transitoria."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-735-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se solicita el servicio de recambio de calefont para dependencias Programa Residencia Transitoria. Se debe contar con todos los materiales correspondientes para la ejecucion del servicio. Se solicita que el servicio sea realizado de manera inmediata una vez enviada la OC por lo que se priorizara proveedor local. El proveedor debe contar con certificacion SEC.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1584,6 +1541,137 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Suministros y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "1403-546-COT26",
+   "nombre": "MATERIALES Y ÚTILES DE ASEO PARA SERVICIO DE ALIMENTACIÓN DEL C.E.T. DE VALLE VERDE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-04T15:00:00-03:00",
+   "publicacion": "02-12 17:50",
+   "publicacion_iso": "2026-12-02T17:50:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "12141901",
+     "Cloro Cl",
+     15,
+     "Cloro Clorinda o similar bidón de 5 litros"
+    ],
+    [
+     "12141901",
+     "Cloro Cl",
+     60,
+     "Cloro gel formato 900 ml."
+    ],
+    [
+     "12161902",
+     "Detergentes surfactantes",
+     24,
+     "Lavalozas concentrado bidón 5 litros"
+    ],
+    [
+     "12161902",
+     "Detergentes surfactantes",
+     36,
+     "Detergente ropa en polvo formato 800 gramos."
+    ],
+    [
+     "14111703",
+     "Toallas de papel",
+     5,
+     "Toalla Interfoliada caja de 18 paquetes 200 unidades."
+    ],
+    [
+     "39121719",
+     "Protectores",
+     2,
+     "Cofias desechables formato caja de 1000 unidades"
+    ],
+    [
+     "42131606",
+     "Mascarillas de aislamiento o quirófano para el personal sanitario",
+     14,
+     "Mascarillas desechables formato caja de 50 unidades."
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     6,
+     "Guantes de latex caja de 50 pares talla L sin talco."
+    ],
+    [
+     "47121701",
+     "Bolsas de basura",
+     30,
+     "Bolsas de basura (medidas 80x120 cm) paquete 10 unidades"
+    ],
+    [
+     "47121701",
+     "Bolsas de basura",
+     30,
+     "Bolsa de basura 70x90 cm. paquete 20 unidades."
+    ],
+    [
+     "47131602",
+     "Paños de limpieza absorbente",
+     50,
+     "Paños absorbentes amarillos tipo virutex o similar (medidas mínimas 35x35 cm.)"
+    ],
+    [
+     "47131602",
+     "Paños de limpieza absorbente",
+     50,
+     "Trapero algodón con ojal 40x60cm."
+    ],
+    [
+     "47131603",
+     "Esponjas",
+     100,
+     "Esponja amarilla cuadrada para lavar lozas"
+    ],
+    [
+     "47131611",
+     "Palas para basura",
+     6,
+     "Pala para basura plástica con mango de al menos 70 cm."
+    ],
+    [
+     "47131615",
+     "Escobillones",
+     10,
+     "Escobillon tradicional fibra media."
+    ],
+    [
+     "47131805",
+     "Limpiadores de uso general",
+     60,
+     "Limpiador en crema multiuso tipo cif (mínimo 450 ml.)"
+    ],
+    [
+     "47131805",
+     "Limpiadores de uso general",
+     15,
+     "Limpia pisos liquido poet o similar bidón 5 listros."
+    ],
+    [
+     "53131608",
+     "Jabones",
+     15,
+     "Jabón hipoalergénico formato bidón 5 litros"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-546-COT26",
+   "sin_detalle": false,
+   "descripcion": "ADQUISICIÓN DE MATERIALES Y ÚTILES DE ASEO PARA SERVICIO DE ALIMENTACIÓN DEL C.E.T. DE VALLE VERDE",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Materiales de física de electricidad"
    ],
    "nueva": true,
@@ -1807,18 +1895,19 @@
  ],
  "historial": [
   {
-   "codigo": "2495-735-COT26",
-   "nombre": "RECAMBIO DE CALEFONT PROGRAMA RESIDENCIA TRANSITORIA.",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 120000,
-   "cierre_iso": "2026-12-02T16:05:00-03:00",
+   "codigo": "4644-169-COT26",
+   "nombre": "Insumos náuticos para embarcación LM GLACIARES SIC 409 SIRE 417",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "monto": 420000,
+   "cierre_iso": "2026-12-02T17:00:00-03:00",
    "tipo": "OPORTUNIDAD",
    "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
    ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-735-COT26",
-   "primera_vista_iso": "2026-12-01T17:00:29-03:00",
-   "removida_iso": "2026-12-02T17:00:31-03:00",
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4644-169-COT26",
+   "primera_vista_iso": "2026-12-01T15:00:28-03:00",
+   "removida_iso": "2026-12-02T18:00:27-03:00",
    "estado_api": null,
    "adj_nombre": null,
    "adj_monto": null,
@@ -2370,7 +2459,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3950-764-COT26",
    "primera_vista_iso": "2026-11-25T17:00:28-03:00",
    "removida_iso": "2026-11-27T10:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null

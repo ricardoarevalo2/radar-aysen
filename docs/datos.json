@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T17:00:31.460413-03:00",
+ "actualizado": "2026-12-02T18:00:27.409952-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 224,
+ "total_region": 235,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -826,6 +826,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-33-COT26",
    "sin_detalle": false,
    "descripcion": "Este servicio es para poder contar con contenido informativo, educativo y recreativo par los jóvenes \nque se encuentra en los centros.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "1426103-35-COT26",
+   "nombre": "Adquisición de material gráfico para comunicaciones de la  Dirección Regional de Aysén ",
+   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+   "unidad": "DIRECCIÓN REGIONAL DE AYSÉN",
+   "monto": 386550,
+   "cierre_iso": "2026-12-09T09:00:00-03:00",
+   "publicacion": "02-12 17:50",
+   "publicacion_iso": "2026-12-02T17:50:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "55101520",
+     "Hojas o Folletos de Instrucciones",
+     1,
+     "Cuadro y folletería según ETA adjuntas con las especificaciones solicitadas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-35-COT26",
+   "sin_detalle": false,
+   "descripcion": "La adquisición de este material gráfico busca fortalecer la identidad visual y apoyar la comunicación y difusión contribuyendo a la identidad y lineamientos del Servicio Nacional de Reinserción Social Juvenil.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1783,24 +1812,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=886182-277-COT26",
    "primera_vista_iso": "2026-11-24T11:00:26-03:00",
    "removida_iso": "2026-11-26T09:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1201-215-COT26",
-   "nombre": "SERVICIO DE SONIDO – AMPLIFICACIÓN - ANIMACIÓN  EVENTOS SUB10 – SUB12 – JUVENIL JUEGOS DEPORTIVOS ESCOLARES 2026",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-   "monto": 4700000,
-   "cierre_iso": "2026-11-25T17:31:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-215-COT26",
-   "primera_vista_iso": "2026-11-24T18:00:25-03:00",
-   "removida_iso": "2026-11-25T18:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
