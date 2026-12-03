@@ -1,67 +1,9 @@
 {
- "actualizado": "2026-12-03T12:07:30.592342-03:00",
+ "actualizado": "2026-12-03T13:06:40.315744-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4720,
- "total_aysen": 79,
+ "total_chile": 4744,
+ "total_aysen": 78,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Publicidad en medios no impresos"
-   ],
-   "nueva": false,
-   "codigo": "4610-96-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "Convenio de Servicio de Medios de Comunicación",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Secplac · Chile Chico",
-   "comuna": "Chile Chico",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "publicacion": "23-11 17:13",
-   "publicacion_iso": "2026-11-23T17:13:52.993000-03:00",
-   "cierre": "03-12 13:00",
-   "cierre_iso": "2026-12-03T13:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "La I. Municipalidad de Chile Chico requiere fortalecer la visibilidad y posicionamiento del municipio a nivel regional mediante la difusión estratégica de sus actividades culturales, sociales y de gestión. Para ello, se busca contratar un convenio de servicios de difusión televisiva, campaña digital, diseño gráfico y producción de contenidos visuales, prensa escritadigital y difusión radial local.",
-   "productos": [
-    [
-     "82101602",
-     "Publicidad en televisión",
-     12.0,
-     "Servicio de medios de comunicación para difusión de gestión municipal en canal televisivo regional por 12 meses"
-    ],
-    [
-     "82101603",
-     "Publicidad en Internet",
-     12.0,
-     "Servicio de medios de comunicación para difusión de la gestión municipal en Redes Sociales por 12 meses"
-    ],
-    [
-     "82141501",
-     "Servicios de diagramación y diseño gráfico",
-     12.0,
-     "Servicio de diseño gráfico, línea gráfica institucional y contenidos visuales por 12 meses"
-    ],
-    [
-     "82101504",
-     "Publicidad en periódicos",
-     12.0,
-     "Servicio de medios de comunicación para difusión de gestión municipal en medio regional de prensa escrita y digital por 12 meses"
-    ],
-    [
-     "82101601",
-     "Publicidad en radio",
-     24.0,
-     "Servicio de medios de comunicación para difusión de gestión municipal en radio local y comunitaria por 24 meses"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-96-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -333,6 +275,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "4610-96-LE26",
+   "nombre": "Convenio de Servicio de Medios de Comunicación",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": null,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-03T13:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Publicidad en medios no impresos"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-96-LE26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-03T13:06:40-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LE",
