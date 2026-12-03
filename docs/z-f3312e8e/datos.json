@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T11:00:27.704687-03:00",
+ "actualizado": "2026-12-03T12:00:30.159095-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 231,
+ "total_region": 239,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1402,7 +1402,7 @@
    "motivos": [
     "Materiales de física de electricidad"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1344158-29-COT26",
    "nombre": "Mantención correctiva de Generador Marca: Green Power; Modelo: GP33- CF COYHAIQUE ALTO",
    "organismo": "Unidad de Pasos fronterizos",
@@ -1423,6 +1423,185 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-29-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZAR; 01 Mantención correctiva de Generador Marca: Green Power; Modelo: GP33, que considere adquisición e instalación de 16 taques hidráulicos; con garantía 06 meses- CF COYHAIQUE ALTO, disponibilidad inmediata y el trabajo deberá realizarse en 03 días de generada la Orden de Compra.!! TODO CONFORME A FORMULARIO ADJUNTO¡¡",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Suministros y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "1403-548-COT26",
+   "nombre": "COMPRA DE UTILES DE ASEO CDPC DE CHILE CHICO",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 2500000,
+   "cierre_iso": "2026-12-04T16:00:00-03:00",
+   "publicacion": "03-12 11:24",
+   "publicacion_iso": "2026-12-03T11:24:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "10191509",
+     "Insecticidas",
+     20,
+     "INSECTICIDA AEROSOL CASA Y JARDIN 400 CC"
+    ],
+    [
+     "12141901",
+     "Cloro Cl",
+     50,
+     "CLORO CONCENTRADO BOTELLA 5% 4000 ML"
+    ],
+    [
+     "12161803",
+     "Aerosoles",
+     20,
+     "AEROSOL AMBIENTAL DESINFECTANTE LYSOFORM ORIGINAL 360 ML"
+    ],
+    [
+     "12161902",
+     "Detergentes surfactantes",
+     10,
+     "LAVALOZA CONCENTRADO DESINFECTANTE 17% BIDON 5000 ML"
+    ],
+    [
+     "12161902",
+     "Detergentes surfactantes",
+     50,
+     "DETERGENTE EN POLVO OMO MATIC 400 G"
+    ],
+    [
+     "12181501",
+     "Ceras sintéticas",
+     20,
+     "CERA LIQUIDA ROJA 900CC"
+    ],
+    [
+     "12181501",
+     "Ceras sintéticas",
+     20,
+     "CERA LIQUIDA INCOLORA 900CC"
+    ],
+    [
+     "14111703",
+     "Toallas de papel",
+     108,
+     "TOALLA DE PAPEL INTERFOLIADA DOBLE HOJA 200 HOJAS"
+    ],
+    [
+     "39121719",
+     "Protectores",
+     40,
+     "COFIA X 100UNID."
+    ],
+    [
+     "42131606",
+     "Mascarillas de aislamiento o quirófano para el personal sanitario",
+     30,
+     "CAJA DE MASCARILLAS X 100UNID"
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     10,
+     "CAJA GUANTES LATEX TAMAÑO L X 100 UNID."
+    ],
+    [
+     "46181504",
+     "Guantes protectores",
+     20,
+     "GUANTES DE LIMPIEZA MULTIUSO TALLA L"
+    ],
+    [
+     "47121701",
+     "Bolsas de basura",
+     20,
+     "BOLSA DE BASURA 50X55 PAQUETE X 20 UNIDADES"
+    ],
+    [
+     "47121701",
+     "Bolsas de basura",
+     20,
+     "BOLSA DE BASURA 70X90 PAQUETE X 10 UNIDADES"
+    ],
+    [
+     "47121701",
+     "Bolsas de basura",
+     30,
+     "BOLSA DE BASURA SUPERIOR 110X120"
+    ],
+    [
+     "47131602",
+     "Paños de limpieza absorbente",
+     50,
+     "TRAPERO REUTILIZABLE MICROFIBRA 50X60"
+    ],
+    [
+     "47131603",
+     "Esponjas",
+     50,
+     "ESPONJA  ACANALADA C/FIBRA ABRASIVA PACK 3 UNIDADES"
+    ],
+    [
+     "47131611",
+     "Palas para basura",
+     7,
+     "PALA DE ASEO CON MANGO 90 CM"
+    ],
+    [
+     "47131615",
+     "Escobillones",
+     20,
+     "ESCOBILLON MANGO METALICO"
+    ],
+    [
+     "47131805",
+     "Limpiadores de uso general",
+     10,
+     "LIMPIADOR LIQUIDO LAVANDA MULTIUSO BIDON 5 LITROS"
+    ],
+    [
+     "47131805",
+     "Limpiadores de uso general",
+     30,
+     "LIMPIADOR CREMA TIPO CIF LIMON BOTELLA 750 ML"
+    ],
+    [
+     "47131806",
+     "Barniz o ceras de muebles",
+     20,
+     "LUSTRAMUEBLES LAVANDA 500 ML"
+    ],
+    [
+     "47131816",
+     "Desodorantes",
+     20,
+     "DESODORANTE AMBIENTAL TIPO POETT LAVANDA AEROSOL 360 CC"
+    ],
+    [
+     "47131821",
+     "Compuestos desengrasantes",
+     30,
+     "DESENGRASANTE COCINA TIPO CIF C/PULVERIZADOR 500 ML"
+    ],
+    [
+     "52151506",
+     "Contenedores de comida domésticos de usar y tirar",
+     4,
+     "CONTENEDOR DE BASURA CON TAPA 120 LITROS"
+    ],
+    [
+     "53131608",
+     "Jabones",
+     20,
+     "JABON DESINFECTANTE  ANTIBACTERIAL LIQUIDO BOTELLA 1000 ML"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-548-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9 - SE REQUIERE LA ADQUISICIÓN DE UTILES DE ASEOS PARA EL SERVICIO DE ALIMENTACION Y UNIDAD DEL CDP DE CHILE CHICO. SERAN VALIDAS LAS OFERTAS POR LA TOTALIDAD DE LOS PRODUCTOS SOLICITADOS Y LAS OFERTAS NO DEBERAN SUPERAR EL MONTO ESTIMADO DE LO CONTRARIO SERAN INADMISIBLE.  ENVÍO A DIRECCIÓN REQUERIDA. PORCENTAJES DE EVALUACIÓN EN REQUERIMIENTO ADMINISTRATIVO ADJUNTO.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -2183,7 +2362,7 @@
    "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "418-1930-COT26",
    "nombre": "COHM-SERVICIO DE MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN.",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
@@ -3031,42 +3210,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-562-COT26",
    "primera_vista_iso": "2026-11-25T14:00:24-03:00",
    "removida_iso": "2026-11-26T14:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2182-96-COT26",
-   "nombre": "BANCO DE BATERIAS PARA UPS",
-   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
-   "monto": 890000,
-   "cierre_iso": "2026-11-26T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2182-96-COT26",
-   "primera_vista_iso": "2026-11-25T12:00:29-03:00",
-   "removida_iso": "2026-11-26T13:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3950-761-COT26",
-   "nombre": "MATERIAL PARA REHABILITACION",
-   "organismo": "DIRECCION SALUD RURAL",
-   "monto": 500000,
-   "cierre_iso": "2026-11-26T11:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3950-761-COT26",
-   "primera_vista_iso": "2026-11-25T12:00:29-03:00",
-   "removida_iso": "2026-11-26T12:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
