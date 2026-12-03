@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T20:00:28.899729-03:00",
+ "actualizado": "2026-12-02T21:00:29.317676-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 235,
+ "total_region": 236,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1542,6 +1542,533 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "alargador"
+   ],
+   "nueva": true,
+   "codigo": "1057062-586-COT26",
+   "nombre": "Adquisición insumos varios de salud (FISABS N°1872 + FISABS N°2479 )",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 7280000,
+   "cierre_iso": "2026-12-04T16:00:00-03:00",
+   "publicacion": "02-12 20:27",
+   "publicacion_iso": "2026-12-02T20:27:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "11121802",
+     "Algodón",
+     2,
+     "Algodón hidrófilo prensado absorbente marca Cranberry o equivalente rollo de 1 kilo c/u - total: 2 kilos \n[FISABS 2479, URY 23991]"
+    ],
+    [
+     "12191601",
+     "Solventes de alcohol",
+     10,
+     "Toallitas con Alcohol\nIsopropílico 70% -Antisepsia de Piel Pre-Punción en Sachet\nEstéril Individual o equivalente [FISABS 2479, URY 23991]"
+    ],
+    [
+     "12352104",
+     "Alcoholes o sus sustitutos",
+     4,
+     "Alcohol desnaturalizado 70% 250ml. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "31163102",
+     "Férula",
+     10,
+     "FERULA DIGITAL ALUMINIO ADULTO 2 CM  [FISABS 2479, URY 23991]"
+    ],
+    [
+     "31201616",
+     "Adhesivos líquidos",
+     2,
+     "2 bidones de Látex natural líquido, 5 litros c/bidón, Meister o equivalente  [FISABS 1872, URY 2457]"
+    ],
+    [
+     "40151607",
+     "Compresores refrigerantes",
+     4,
+     "Gelpack/comprensa para Frio-Calor Para Golpes Y Lesiones 250 Gr. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "41104115",
+     "Contenedores de recogida con filtro de suero",
+     1000,
+     "Cloruro De Sodio 0,9% 20ml formato Ampolla, Biosano o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "41112213",
+     "Termómetros de mano",
+     3,
+     "Termómetro digital - Punta Flexible  [FISABS 2479, URY 23991]"
+    ],
+    [
+     "41114501",
+     "Dinamómetros",
+     2,
+     "Dinamómetro digital de mano, 5 posiciones de manilla para distintos tamaños de mano.\nMedición en Kg y libras [FISABS 1872, URY 2457]"
+    ],
+    [
+     "41114509",
+     "Tensiómetros",
+     1,
+     "Esfigmomanómetro Aneroide\nProfesional - Riester Exacta o equivalente en calidad del producto [FISABS 2479, URY 23991]"
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     200,
+     "Tiras reactivas para examen de glucosa, Prodigy o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     200,
+     "Lancetas individuales para punción capilar, marca Prodigy 28G o equivalente, compatibles\ncon dispositivos de punción correspondientes. Presentación en cajas de 100 unidades o\nformato equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     1,
+     "Glucómetro ACCU-CHEK INSTAND\ncon lancetero o equivalente en calidad del producto [FISABS 2479, URY 23991]"
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     1,
+     "1 CAJA X50 unidades de Tiras reactivas, MARCA ACCU-CHEK\nINSTANT (glucómetro) o equivalente en calidad del producto [FISABS 2479, URY 23991]"
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     1,
+     "1 caja de 200 Lancetas Accu-Chek® Softclix  (Instant y Guide Me) o equivalente en calidad del producto [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42131601",
+     "Delantales o pecheras para el personal sanitario",
+     700,
+     "Pechera plástica con mangas y ojal para pulgar, impermeable apto para riesgos físicos y/o\nquímicos, color celeste (no aplica color blanco) [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42131701",
+     "Cobertores para cirugía",
+     3,
+     "Cobertor para cama clínica 1,5 plaza blanco (no aplica otro color)[FISABS 1872, URY 2457]"
+    ],
+    [
+     "42131702",
+     "Batas quirúrgicas",
+     8,
+     "Camisa/bata para pacientes, blanca, de tela con amarras atrás [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42132105",
+     "Sábanas de hospital",
+     3,
+     "3 SET/Juego de cama clínica 1,5 plaza, color blanco u otro equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42132203",
+     "Guantes médicos de examen o para usos no quirúrgicos",
+     3,
+     "Guantes de procedimiento NITRILO talla S caja x 50 pares c/u = total de cajas: 3 -Presentación de producto en formato individual o en caja equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42132203",
+     "Guantes médicos de examen o para usos no quirúrgicos",
+     5,
+     "Guantes de procedimiento NITRILO talla M caja x 50 pares c/u = total de cajas:5. Presentación de producto en formato individual o en caja equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42132203",
+     "Guantes médicos de examen o para usos no quirúrgicos",
+     5,
+     "Guantes de procedimiento NITRILO talla L caja x 50 pares c/u = total de cajas:5. Presentación de producto en formato individual o en caja equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     4,
+     "Cajas de guantes quirúrgico estéril libre de látex talla 6,5 caja x 50 pares c/u [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     4,
+     "Cajas de guante quirúrgico estéril libre de látex talla 7,5 caja x 50 pares c/u [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42142523",
+     "Agujas hipodérmicas",
+     200,
+     "Aguja hipodermica 21 G X1 1/2 -Presentación en formato individual o en caja equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42142531",
+     "Contenedores, carros o accesorios para el desecho de agujas, cuchillas y otros objetos punzantes",
+     10,
+     "Caja de Cartón para Cortopunzantes, TAMAÑO talla S, medio litro o equivalente [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42142609",
+     "Jeringas médicas con aguja",
+     200,
+     "Jeringa 10 ml Luer Lock 21G con Aguja Cranberry o equivalente. Presentación de producto en formato individual o en caja equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42143102",
+     "Dispositivos uterinos o accesorios",
+     2,
+     "Histerómetro recto 32 cm x unidad [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42143507",
+     "Tapones de oídos médicos",
+     8,
+     "8 caja de Tapones de Oído Nexcare™ o equivalente en características – Desechables – Cónico con 4 Pares en cada caja [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42171701",
+     "Mantas de rescate o de urgencia",
+     12,
+     "Manta Aluminizada de Emergencia [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42181608",
+     "Accesorios de instrumental de medición de la tensión arterial",
+     25,
+     "Alargador arterial LUER macho–macho 150 cm. o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42181608",
+     "Accesorios de instrumental de medición de la tensión arterial",
+     25,
+     "Alargador venoso simple macho-hembra 25 cm. o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42181709",
+     "Papel de registro de electrocardiografía (ECG)",
+     20,
+     "Papel para electrocardiógrafo 210 mm × 20 mt , se requiere por unidad, 20 rollos [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42181709",
+     "Papel de registro de electrocardiografía (ECG)",
+     20,
+     "Papel para electrocardiógrafo 6,0 cm x 30 mt , se requiere por unidad, 20 rollos [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42181801",
+     "Unidades de oxímetros de pulso",
+     3,
+     "Oxímetro de pulso [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42182702",
+     "Cintas métricas médicas",
+     10,
+     "Cinta métrica (huincha 1-2 m) cefálica SECA 212 o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42183026",
+     "Oftalmodinamómetros",
+     2,
+     "Tabla de Snellen para evaluación de agudeza visual, desde distancias de 3 a 6 metros o\nequivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42192211",
+     "Tablas para el movimiento de pacientes o accesorios",
+     2,
+     "Tabla corta para RCP [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42221609",
+     "Juegos de administración de tubos arteriales o intravenosos",
+     50,
+     "Set administración de soluciones con bureta, graduada de 100 cc y 150 cc. [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42241801",
+     "Productos blandos ortopédicos para el brazo",
+     4,
+     "Cabestrillo adulto. Cabestrillo de malla, color Azúl Marino con broche O EQUIVALENTE. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42251617",
+     "Cojines de asiento terapéuticos o accesorios",
+     4,
+     "Cojín separador de piernas forrado x unidad [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42251703",
+     "Escaleras de entrenamiento para rehabilitación o terapia",
+     2,
+     "Escabel Clínico Antideslizante 2\nPeldaños [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42271915",
+     "Accesorios de traqueotomía",
+     10,
+     "Filtro para cánula de TQT, libre de látex y DEHP, conector universal 15 mm, puerto de oxígeno\ny aspiración, esterilizado en óxido de etileno, ISO 9360-2 o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42281808",
+     "Papeles u hojas de esterilización",
+     2,
+     "Rollos de papel grado médico tubular termosellante para esterilización, sin fuelle. Se\nrequiere un ancho de 25 cm, con largo de rollo de 100 o 200 metros, o formato equivalente\ndisponible que cumpla con las EETT [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42291609",
+     "Pinzas quirúrgicas",
+     4,
+     "Pinza Bozzeman curva 26 cm. o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42291609",
+     "Pinzas quirúrgicas",
+     10,
+     "Pinza quirúrgica 14 cm con dientes (1×2) [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42291614",
+     "Tijeras quirúrgicas",
+     10,
+     "Tijera Mayo quirúrgica curva 14 cm (Roma/Roma) o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42291614",
+     "Tijeras quirúrgicas",
+     2,
+     "Tijera quirúrgica standard punta\nroma-roma Mide 14 cm. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42292603",
+     "Sondas o directores quirúrgicos",
+     2,
+     "Sonda Sengstaken N°21 Fr. o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42295407",
+     "Máscaras de paciente para uso quirúrgico",
+     10,
+     "Mascarillas quirúrgica 3 pliegues c/elástico caja x 50 UNIDADES C/U[FISABS 2479, URY 23991]"
+    ],
+    [
+     "42301506",
+     "Estetoscopios de auriculares duales",
+     1,
+     "Fonendoscopio Riester Anestophon o equivalente alta gama [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311505",
+     "Vendas o vendajes para uso general",
+     400,
+     "Parche curita rectangular. Presentación en formato de caja x 100 unidades o formato menor equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311506",
+     "Vendas o apósitos compresores",
+     10,
+     "Venda triangular en diferentes partes del cuerpo, doblada, extendida, utilizada como\ncabestrillo; medidas referenciales: 96 x 96 x 136 cm o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42311511",
+     "Vendas de gasa",
+     200,
+     "200 UNIDADES DE Gasas no tejida estéril sobre 5x5.Estructura y Composición • Material: Comúnmente fabricada de una mezcla de poliéster y viscosa (o rayón), libre de aglutinantes químicos o equivalente. Presentación de producto en formato de cajas de 50 o más unidades o formato equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311511",
+     "Vendas de gasa",
+     200,
+     "Empaque que contiene 2 gasas no tejida estéril sobre 10x10. Presentación de producto en formato de cajas de 50 o más unidades o formato equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311511",
+     "Vendas de gasa",
+     25,
+     "Tegaderm + Pad 3M – Apósito Estéril Transparente con\nAlmohadilla Absorbente 9x10,5. Presentación de producto en formato de caja de 25 o menor unidades o formato equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311511",
+     "Vendas de gasa",
+     20,
+     "Vendas elásticas marca elastomull 10cm.x 4t. o equivalente. Presentación de producto en formato de cajas de 50 o más unidades o formato equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311511",
+     "Vendas de gasa",
+     80,
+     "Vendas elásticas marca elastomull\n10cm.x 4t. o equivalente, Presentación de producto en formato de cajas de 20 o más unidades o formato equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311511",
+     "Vendas de gasa",
+     10,
+     "Venda cohesiva tipo coban 10 cm. Las vendas cohesivas autoadherentes de 10 cm de ancho y\n4,5 m de largo (estirado) o equivalente.[FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311532",
+     "Apósitos secos",
+     100,
+     "Apósito de Gasa no tejida + Algodon Esteril 10x10 Cm.  [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42311708",
+     "Cintas adhesivas médicas y quirúrgicas para el uso general",
+     200,
+     "200 unidades (no cajas) de Apósitos adhesivos estériles o Parche Curita Estéril para cubrir y proteger heridas menores,\nmarca Curaplast o equivalente. Presentación de producto en cajas de 100 unidades o\nformato equivalente para completar la cantidad solicitada [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42311708",
+     "Cintas adhesivas médicas y quirúrgicas para el uso general",
+     24,
+     "Tela adhesiva microporosa 2,5 cm y\n5 cm x 9.1mt.  Cranberry o equivalente [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311708",
+     "Cintas adhesivas médicas y quirúrgicas para el uso general",
+     12,
+     "Tela adhesiva microporosa 5 cm x 9.1mt. Presentación de producto en formato de caja x 6 unidades o formato superior equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42311903",
+     "Drenaje médico de incisión",
+     4,
+     "Drenaje S sotecno medical o equivalente de aspiración continua 400 ml. c/u [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42311903",
+     "Drenaje médico de incisión",
+     4,
+     "Drenaje tipo redón drenofast o equivalente. Equipo base de 200 CC. c/u [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura de ácido poliglicólico calibre 2/0, con aguja. Presentación en cajas de 36 unidades o\nformato equivalente. Se requiere un total de 144 unidades individuales [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura de Nylon Monofilamento 2/0 con aguja. Presentación en cajas de 36 unidades o\nformato equivalente. Se requiere un total de 144 unidades individuales [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura de Nylon Monofilamento 3/0 con aguja. Presentación en cajas de 36 unidades o\nformato equivalente. Se requiere un total de 144 unidades individuales [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42312201",
+     "Sutura",
+     20,
+     "20 unidades de Monofilamento [FISABS 1872, URY 2457]"
+    ],
+    [
+     "42312201",
+     "Sutura",
+     30,
+     "30 sobres de Sutura cutánea steri strip 3M 6 MM x 7,5 MM. 3m R1541 o equivalente. Presentación de producto en formato individual o en caja equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "42312312",
+     "Bandejas de cuidado o limpieza cutáneos",
+     20,
+     "Kit de Curación Desechable Estéril diseñado para facilitar\nprocedimientos de curación de heridas simples y complejas,\nincluyendo la limpieza, desinfección y retiro de puntos\nquirúrgicos. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "46181809",
+     "Parches para el ojo",
+     30,
+     "Parche ocular adulto. Presentación de producto en formato de caja de 30 unidades o formatos equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "49221506",
+     "Colchonetas",
+     6,
+     "Colchoneta deportiva densidad 80 (100 × 50 × 5 cm) x unidad [FISABS 1872, URY 2457]"
+    ],
+    [
+     "51102702",
+     "Agua destilada para irrigación",
+     20,
+     "Agua Bidestilada en Matraz 1000 ml. c/ unidad  [FISABS 1872, URY 2457]"
+    ],
+    [
+     "51102702",
+     "Agua destilada para irrigación",
+     100,
+     "Agua bidestilada 10 ml.  Presentación de producto en formato de caja de 50 o 100 unidades o formatos equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "51191602",
+     "Electrolitos de cloruro de sodio",
+     100,
+     "Suero fisiológico 10 ml o equivalente. Presentación de producto en formato de caja de 50 unidades o formatos equivalente para completar la totalidad de unidades solicitadas. [FISABS 2479, URY 23991]"
+    ],
+    [
+     "53102306",
+     "Pañales para adultos",
+     1,
+     "Pañal adulto talla XG,1 paquete x 8 unidades [FISABS 1872, URY 2457]"
+    ],
+    [
+     "53102707",
+     "Delantal de doctor",
+     2,
+     "2 Delantales clínico de tela largo unisex blanco, talla M  [FISABS 1872, URY 2457]"
+    ],
+    [
+     "53102707",
+     "Delantal de doctor",
+     2,
+     "2 Delantales clínico de tela largo unisex blanco, talla L [FISABS 1872, URY 2457]"
+    ],
+    [
+     "53102707",
+     "Delantal de doctor",
+     2,
+     "2 Delantales clínico de tela largo unisex blanco, talla xL[FISABS 1872, URY 2457]"
+    ],
+    [
+     "53121501",
+     "Bolsos",
+     2,
+     "Bolso de rescate mediano azul, medidas 33cm ancho, 21cm alto, 24cm profundidad; o\nequivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "53131614",
+     "Productos para el cuidado de los pies",
+     2,
+     "Talco 200 gr. hipoalergénico x unidad [FISABS 1872, URY 2457]"
+    ],
+    [
+     "73101702",
+     "Servicios de producción de vacunas, sueros o antibióticos",
+     1000,
+     "Suero fisiológico 0,9% 10 ml Biosano o equivalente [FISABS 1872, URY 2457]"
+    ],
+    [
+     "76121901",
+     "Eliminación de residuos médicos",
+     20,
+     "Bolsas Amarillas para Residuos\nEspeciales REAS , medidas 50x70 cm. o equivalente [FISABS 2479, URY 23991]"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-586-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir insumos, materiales y equipamiento varios de salud, según EETT. Oferentes deberán\npresentar y adjuntar una cotización detallada que incluya ficha técnica o mayor descripción de producto/s para acreditar el\ncumplimiento del requerimiento. Indicar plazo de entrega en días hábiles, valores con IVA y flete incluido hasta Eusebio\nLillo N°667, Coyhaique. Se podría privilegiar el menor plazo de entrega entre ofertas siempre que cumpla con todo los insumos\nrequeridos.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "eléctricos"
    ],
    "nueva": false,
@@ -2007,7 +2534,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4778-421-COT26",
    "primera_vista_iso": "2026-11-25T18:00:25-03:00",
    "removida_iso": "2026-11-29T18:00:25-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -2300,7 +2827,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1746-278-COT26",
    "primera_vista_iso": "2026-11-25T17:00:28-03:00",
    "removida_iso": "2026-11-27T12:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -2336,7 +2863,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-624-COT26",
    "primera_vista_iso": "2026-11-26T10:00:24-03:00",
    "removida_iso": "2026-11-27T10:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
