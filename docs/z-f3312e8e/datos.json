@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T15:00:28.465702-03:00",
+ "actualizado": "2026-12-03T16:00:30.959403-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 243,
+ "total_region": 239,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1192,7 +1192,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4609-343-COT26",
    "nombre": "MANTENIMIENTO EQ. CALDERA Y AUTOCLAVE",
    "organismo": "I MUNICIPALIDAD DE CHILE CHICO",

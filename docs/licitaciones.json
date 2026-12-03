@@ -1,43 +1,9 @@
 {
- "actualizado": "2026-12-03T15:06:55.438920-03:00",
+ "actualizado": "2026-12-03T16:07:19.352322-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4677,
- "total_aysen": 79,
+ "total_chile": 4635,
+ "total_aysen": 76,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4144-24-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "unidad": "Finanzas · Lago Verde",
-   "comuna": "Lago Verde",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "publicacion": "",
-   "publicacion_iso": "",
-   "cierre": "03-12 15:35",
-   "cierre_iso": "2026-12-03T15:35:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "El objetivo principal de esta licitación Pública es contratar una producción integral de amplificación, sonido, iluminación, pantalla led junto con presentación artística,\r\npara actividad municipal en la comuna de Lago Verde, conforme a las especificaciones técnicas mínimas exigidas en estas Bases.\r\nEl servicio comprende el transporte, montaje, operación técnica durante toda la jornada, pruebas de sonido y desmontaje completo de los equipos, además de la gestión, traslado y presentación en vivo de la agrupación artística requerida",
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1.0,
-     "SERVICIO DE PRODUCCION PARA EVENTO  ANIVERSARIO n°90 LOCALIDAD DE LAGO VERDE. COMUNA DE LAGO VERDE"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4144-24-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -275,6 +241,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "4144-24-LE26",
+   "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "monto": null,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-03T15:35:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4144-24-LE26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-03T16:07:19-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LE",

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T15:00:28.465702-03:00",
+ "actualizado": "2026-12-03T16:00:30.959403-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 243,
+ "total_region": 239,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,47 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "1195-645-COT26",
-   "nombre": "REPARACION CAMIONETA TDRH-35 Y KGVW-15",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "Ilustre Municipalidad de Coyhaique",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-03T15:00:00-03:00",
-   "publicacion": "02-12 12:49",
-   "publicacion_iso": "2026-12-02T12:49:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26112004",
-     "Kits de reparación del embrague",
-     1,
-     "CAMBIO DE DISCO DE EMBRAGUE CAMIONETA KGVW-15 (SE ADJUNTA PADRON)"
-    ],
-    [
-     "44102303",
-     "Prensas para sellar",
-     1,
-     "CAMBIO DE PRENSA Y RADAMINETO DE EMPUJE DE CAMIONETA KGVW-35 (SE ADJUNTA PADRON)"
-    ],
-    [
-     "73171503",
-     "Servicios de fabricación de herramientas eléctricas",
-     1,
-     "-SE REQUIERE REVICION Y REPARACION DE SISTEMA ELECTRICO COMPLEMENTARIO DE CAMIONETA DE EMERGENCIA TDRH-35, INCLUYENDO COMANDO RADIO, SISTEMA ELECTRICO DE FOCOS DE EMERGENCIA Y CAJA DE RADIO DE EMERGENCIA. (SE ADJUNTA PADRON)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-645-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIRE REALIZAR POR URGENCIAS MANTENCION ELECTRONICA A SISTEMA DE EMERGENCIA DE CAMIONETA PATENTE TDRH-35 Y SE REQUIERE CAMBIO DE DISCO DE EMBRAGUE, PRENSA Y RADAMINETO DE EMPUJE DE CAMIONETA KGVW-35. SE DARA PRIORIDAD A PROVEEDOR LOCAL.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -237,7 +196,7 @@
    "motivos": [
     "audiovisuales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "868-126-COT26",
    "nombre": "07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
    "organismo": "GOBIERNO REGIONAL DE AYSEN",
@@ -305,6 +264,53 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-553-COT26",
    "sin_detalle": false,
    "descripcion": "E1O2RT9, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 03 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "1294237-70-COT26",
+   "nombre": "Servicio de impresion, plisado y corte programa Salud Mental",
+   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
+   "unidad": "ID 1294237 - Centro Comunal CCS",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-06T20:00:00-03:00",
+   "publicacion": "03-12 15:12",
+   "publicacion_iso": "2026-12-03T15:12:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     1000,
+     "Servicio de impresión de 1.000 dípticos publicitarios e informativos en tamaño carta abierto (21,59 x 27,94 cm) y media carta cerrado (13,97 x 21,59 cm aprox.), impresos en tiro y retiro (4/4) a full color en alta resolución sobre papel opalina lisa blanca de 200 g, con terminación de plisado (hendido) al centro para evitar quebraduras y entregados debidamente doblados. El diseño será proporcionado por el mandante en formato PDF listo para imprenta. DIPTICO ADJUNTO."
+    ],
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     1000,
+     "Servicio de impresión y corte recto de tarjetas (formato 9 x 5 cm), impresas por ambas caras en tiro y retiro (4/4) a full color en alta resolución sobre papel opalina lisa blanca de 240 g, con terminación de corte recto a medida y entregadas en cajas o paquetes ordenados. El diseño será proporcionado por el mandante en formato PDF listo para imprenta. PLAN DE SEGURIDAD ADJUNTO."
+    ],
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     996,
+     "Servicio de impresión de 996 afiches cuadrados en total, correspondientes a 6 diseños distintos (166 unidades por cada diseño), en formato de 20 x 20 cm, impresos por una cara en tiro (4/0) a full color en alta resolución sobre papel opalina lisa blanca de 200 g, con terminación de corte recto a medida y entregados debidamente separados por diseño. El diseño será proporcionado por el mandante en formato PDF listo para imprenta. MITOS Y REALIDAD SUICIDIO ADJUNTO."
+    ],
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     2000,
+     "Servicio de impresión de 2.000 afiches en total en tamaño media carta (13,97 x 21,59 cm), correspondientes a 2 diseños distintos (1.000 unidades por cada diseño), impresos por una cara en tiro (4/0) a full color en alta resolución sobre papel opalina lisa blanca de 200 g, con terminación de corte recto a medida y entregados debidamente separados por diseño. Los archivos serán proporcionados por el mandante en formato PDF listos para imprenta. AFICHE ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-70-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio de impresión, plisado y corte recto conforme a las especificaciones técnicas detalladas en cada ítem de esta solicitud. Es requisito obligatorio adjuntar una cotización formal que indique el plazo de entrega (el cual no podrá superar los 5 días hábiles) e incluya el costo de despacho en la comuna de Coyhaique dentro del valor total ofertado.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -426,6 +432,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1195-645-COT26",
+   "nombre": "REPARACION CAMIONETA TDRH-35 Y KGVW-15",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-03T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-645-COT26",
+   "primera_vista_iso": "2026-12-02T13:00:28-03:00",
+   "removida_iso": "2026-12-03T16:00:30-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1092-110-COT26",
    "nombre": "SIC 488 SIRE 486 Artículos para actividades de educación y difusión DEPRIF GORE",
@@ -1292,42 +1316,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1092-99-COT26",
    "primera_vista_iso": "2026-11-24T16:00:27-03:00",
    "removida_iso": "2026-11-26T18:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1746-273-COT26",
-   "nombre": "IMPRESO DE LIBRO DE PREVENCIÓN Y CONTROL DE HANTAVIRUS (567 DSP)",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "monto": 1000000,
-   "cierre_iso": "2026-11-26T16:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-273-COT26",
-   "primera_vista_iso": "2026-11-25T15:00:23-03:00",
-   "removida_iso": "2026-11-26T16:10:36-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1182705-237-COT26",
-   "nombre": "ADQUISICION DE PIOCHAS LOGO INSTITUCIONAL CFT DE LA REGION DE AYSEN, FOLIO°245",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "monto": 385000,
-   "cierre_iso": "2026-11-26T15:20:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicitaria"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-237-COT26",
-   "primera_vista_iso": "2026-11-25T16:00:27-03:00",
-   "removida_iso": "2026-11-26T16:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
