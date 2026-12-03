@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T14:00:27.202618-03:00",
+ "actualizado": "2026-12-03T15:00:28.465702-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 240,
+ "total_region": 243,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,100 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": false,
-   "codigo": "2042-448-COT26",
-   "nombre": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental.",
-   "organismo": "I MUNICIPALIDAD DE TORTEL",
-   "unidad": "Ilustre Municipalidad de Tortel",
-   "monto": 2088450,
-   "cierre_iso": "2026-12-03T14:00:00-03:00",
-   "publicacion": "26-11 12:45",
-   "publicacion_iso": "2026-11-26T12:45:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "55101501",
-     "Cartas, mapas o atlas",
-     200,
-     "Trípticos con corte troquelado con diseño, según solicitud adjunta"
-    ],
-    [
-     "55121607",
-     "Calcomanías",
-     150,
-     "calcomanías PVC, debe proporcionar 4 diseños para las calcomanías, según solicitud adjunta"
-    ],
-    [
-     "55121715",
-     "Banderas o accesorios",
-     150,
-     "Bolsas de Crea cruda, estampados con diseño de biodiversidad local, según solicitud adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental. según solicitud adjunta.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Publicidad en medios no impresos"
-   ],
-   "nueva": false,
-   "codigo": "1092-110-COT26",
-   "nombre": "SIC 488 SIRE 486 Artículos para actividades de educación y difusión DEPRIF GORE",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "unidad": "XI Región - Oficina Regional de Aysén",
-   "monto": 6000000,
-   "cierre_iso": "2026-12-03T14:30:00-03:00",
-   "publicacion": "01-12 12:21",
-   "publicacion_iso": "2026-12-01T12:21:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101603",
-     "Publicidad en Internet",
-     1,
-     "Animación 2D y adaptación vertical (Ver especificaciones técnicas adjuntas)"
-    ],
-    [
-     "82101603",
-     "Publicidad en Internet",
-     4,
-     "Cápsulas de terreno y adaptaciones (Ver especificaciones técnicas adjuntas)"
-    ],
-    [
-     "82101603",
-     "Publicidad en Internet",
-     5,
-     "Testimonios (Ver especificaciones técnicas adjuntas)"
-    ],
-    [
-     "82101603",
-     "Publicidad en Internet",
-     1,
-     "Ocho recortes verticales (Ver especificaciones técnicas adjuntas)"
-    ],
-    [
-     "82101603",
-     "Publicidad en Internet",
-     1,
-     "Televisión, redes sociales y difusión complementaria ofrecida (Ver especificaciones técnicas adjuntas)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-110-COT26",
-   "sin_detalle": false,
-   "descripcion": "Contratar la producción y difusión de contenidos audiovisuales que comuniquen a la comunidad los objetivos, acciones y resultados del proyecto. El servicio comprende una cápsula animada, cuatro cápsulas de terreno, cinco testimonios de beneficiarios, sus adaptaciones y recortes, y la difusión en televisión y redes sociales dirigida al público de la Región de Aysén (Ver especificaciones técnicas adjuntas)",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -356,6 +262,53 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1403-553-COT26",
+   "nombre": "COMPRA DE TÓNER PARA ÁREAS TÉCNICAS REGIONALES",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 1300000,
+   "cierre_iso": "2026-12-04T15:40:00-03:00",
+   "publicacion": "03-12 14:38",
+   "publicacion_iso": "2026-12-03T14:38:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "44103103",
+     "Tóner",
+     5,
+     "TONER A 105 HP"
+    ],
+    [
+     "44103103",
+     "Tóner",
+     2,
+     "TONER A 104 HP"
+    ],
+    [
+     "44103103",
+     "Tóner",
+     3,
+     "TONER A 151 HP"
+    ],
+    [
+     "44103103",
+     "Tóner",
+     3,
+     "TONER A 80A HP"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-553-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 03 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Servicios de televisión"
@@ -473,6 +426,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1092-110-COT26",
+   "nombre": "SIC 488 SIRE 486 Artículos para actividades de educación y difusión DEPRIF GORE",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "monto": 6000000,
+   "cierre_iso": "2026-12-03T14:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Publicidad en medios no impresos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-110-COT26",
+   "primera_vista_iso": "2026-12-01T13:00:28-03:00",
+   "removida_iso": "2026-12-03T15:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "2042-448-COT26",
+   "nombre": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental.",
+   "organismo": "I MUNICIPALIDAD DE TORTEL",
+   "monto": 2088450,
+   "cierre_iso": "2026-12-03T14:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
+   "primera_vista_iso": "2026-11-26T13:00:24-03:00",
+   "removida_iso": "2026-12-03T15:00:28-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-584-COT26",
    "nombre": "Gestión de medios para Escuela de Verano 2027_URY 2593_FISABS 2596",
@@ -869,7 +858,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-527-COT26",
    "primera_vista_iso": "2026-11-26T18:00:27-03:00",
    "removida_iso": "2026-11-28T19:00:26-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1014,7 +1003,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-567-COT26",
    "primera_vista_iso": "2026-11-26T18:00:27-03:00",
    "removida_iso": "2026-11-27T19:00:26-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
