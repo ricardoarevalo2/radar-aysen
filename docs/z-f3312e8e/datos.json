@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T13:00:30.421195-03:00",
+ "actualizado": "2026-12-03T14:00:27.202618-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 238,
+ "total_region": 240,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,50 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "enchufe",
-    "iluminación",
-    "instalación eléctrica",
-    "red eléctrica"
-   ],
-   "nueva": false,
-   "codigo": "886182-287-COT26",
-   "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Universidad de Aysen",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-03T13:15:00-03:00",
-   "publicacion": "01-12 13:18",
-   "publicacion_iso": "2026-12-01T13:18:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80111618",
-     "Servicios temporales de construcción",
-     1,
-     "Fabricación e instalación de bodega exterior en Campus Lillo, UAysén, ubicado en Eusebio Lillo N° 667. Debe ser de dimensiones aproximadas 2,30 m de ancho x 8,00 m de largo. Incluye estructura, piso, tabiquería, revestimiento exterior, aislación, cubierta, canal de aguas lluvias, puerta, instalación eléctrica y modificación de red eléctrica y dirección de aguas lluvias. Mayor información en especificaciones técnicas adjuntas."
-    ],
-    [
-     "80111618",
-     "Servicios temporales de construcción",
-     1,
-     "Fabricación e instalación de bodega exterior modular en Campus Lillo, UAysén, ubicado en Eusebio Lillo N° 667. Debe ser de dimensiones aproximadas 1,20 m de ancho x 2,40 m de largo. Incluye piso de terciado de 18 mm, tabiquería Metalcon o equivalente, revestimiento exterior Internit de 5 mm o equivalente, una repisa de 0,60 x 2,40 m, una puerta de 0,70 m y cubierta de zinc acanalado. Mayor información en especificaciones técnicas adjuntas."
-    ],
-    [
-     "80111618",
-     "Servicios temporales de construcción",
-     1,
-     "Provisión e instalación de tabique vidriado tipo mampara termopanel, color antracita, línea 700 o equivalente, en Campus Errázuriz, ubicado en Errázuriz N° 532. Incluye mampara con puerta y ventana, tabique superior de Metalcon o equivalente, revestimiento de volcanita y pintura, instalación de enchufe doble y centro de iluminación. Dimensiones y demás características según especificaciones técnicas e imágenes referenciales adjuntas. Mayor información en especificaciones técnicas adjuntas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere servicio integral de fabricación e instalación de dos bodegas exteriores en Campus Lillo y una mampara vidriada en termopanel en Campus Errázuriz. Modalidad llave en mano, incluyendo materiales, mano de obra y modificaciones de aguas lluvias, según EETT adjuntas. Se priorizará el menor plazo de entrega, siempre que la oferta cumpla con todas las EETT y se ajuste al presupuesto disponible.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -2484,6 +2440,27 @@
  ],
  "historial": [
   {
+   "codigo": "886182-287-COT26",
+   "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-03T13:15:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "enchufe",
+    "iluminación",
+    "instalación eléctrica",
+    "red eléctrica"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
+   "primera_vista_iso": "2026-12-01T14:00:31-03:00",
+   "removida_iso": "2026-12-03T14:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1233615-1054-COT26",
    "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -3156,24 +3133,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-113-COT26",
    "primera_vista_iso": "2026-11-24T15:00:24-03:00",
    "removida_iso": "2026-11-26T18:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4644-164-COT26",
-   "nombre": " MATERIAL DE FAENA III REMESA GORE MAÑIHUALES, SIC:514 SIRE:477",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "monto": 5600000,
-   "cierre_iso": "2026-11-26T14:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Interruptores, controles y relés"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4644-164-COT26",
-   "primera_vista_iso": "2026-11-25T14:00:24-03:00",
-   "removida_iso": "2026-11-26T15:00:29-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
