@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T16:00:30.959403-03:00",
+ "actualizado": "2026-12-03T17:00:28.202163-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 239,
+ "total_region": 242,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,197 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": false,
-   "codigo": "1092-111-COT26",
-   "nombre": "SIC 486 SIRE 482 Materiales y útiles de aseo DEPRIF",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "unidad": "XI Región - Oficina Regional de Aysén",
-   "monto": 4451250,
-   "cierre_iso": "2026-12-03T16:00:00-03:00",
-   "publicacion": "01-12 17:13",
-   "publicacion_iso": "2026-12-01T17:13:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "10191506",
-     "Raticidas",
-     12,
-     "Raticida pellet 50g equivalente a klerat"
-    ],
-    [
-     "10191509",
-     "Insecticidas",
-     30,
-     "Insecticida todo insecto 390cc"
-    ],
-    [
-     "14111703",
-     "Toallas de papel",
-     176,
-     "Toalla interfoliada blanca universal 250 hojas"
-    ],
-    [
-     "14111703",
-     "Toallas de papel",
-     15,
-     "Toallitas desinfectantes multiuso 90u limón equivalente a virutex"
-    ],
-    [
-     "14111704",
-     "Papel higiénico",
-     20,
-     "Papel higiénico jumbo 6 x 500m"
-    ],
-    [
-     "23151601",
-     "Sopladores o secadores",
-     1,
-     "Soplador de Aire Inalámbrico Eléctrico 130.000 RPM equivalente a FRESMOL"
-    ],
-    [
-     "24111503",
-     "Bolsas de plástico",
-     70,
-     "Bolsa basura 50 x 70 clásica 10u"
-    ],
-    [
-     "24111503",
-     "Bolsas de plástico",
-     40,
-     "Bolsa basura 110 x 120 clásica 5u"
-    ],
-    [
-     "42132205",
-     "Guantes quirúrgicos",
-     30,
-     "Guantes nitrilo azul sin polvo M caja 100u"
-    ],
-    [
-     "42132205",
-     "Guantes quirúrgicos",
-     50,
-     "Guante multiuso amarillo M (par)"
-    ],
-    [
-     "47121605",
-     "Limpiadores de suelo",
-     30,
-     "Cloro tradicional limón 5l"
-    ],
-    [
-     "47121605",
-     "Limpiadores de suelo",
-     15,
-     "Limpiador de piso flotante lavanda 900 ml"
-    ],
-    [
-     "47121806",
-     "Escurridor de trapero",
-     30,
-     "Trapero algodón doble 50 x 50"
-    ],
-    [
-     "47131502",
-     "Paños de limpieza",
-     40,
-     "Paño microfibra azul  x 5u"
-    ],
-    [
-     "47131603",
-     "Esponjas",
-     70,
-     "Esponja acanalada clasica 3 + 1 unidades equivalente a virutex"
-    ],
-    [
-     "47131603",
-     "Esponjas",
-     20,
-     "Esponja orotex mediana equivalente a virutex"
-    ],
-    [
-     "47131615",
-     "Escobillones",
-     30,
-     "Escobillón básico"
-    ],
-    [
-     "47131704",
-     "Jabón de uso público o expendedoras de loción",
-     20,
-     "Jabón liquido manzana 5l"
-    ],
-    [
-     "47131803",
-     "Desinfectantes domésticos",
-     70,
-     "Limpiador desinfectante vainilla 5l"
-    ],
-    [
-     "47131803",
-     "Desinfectantes domésticos",
-     15,
-     "Antibacterial gatillo nanoparticulas cobre 500ml"
-    ],
-    [
-     "47131803",
-     "Desinfectantes domésticos",
-     40,
-     "Pastilla estanque WC x 3  equivalente a virutex"
-    ],
-    [
-     "47131805",
-     "Limpiadores de uso general",
-     50,
-     "Limpiador en crema bioactive limon 750g  equivalente a CIF"
-    ],
-    [
-     "47131805",
-     "Limpiadores de uso general",
-     7,
-     "Kit de limpieza 3 en 1 200ml"
-    ],
-    [
-     "52152203",
-     "Escobilla con dispensador de jabón",
-     10,
-     "Escobilla limpia sanitario con base equivalente a Virutex"
-    ],
-    [
-     "53131606",
-     "Desodorantes",
-     50,
-     "Desodorante aromático 225 cc frescura cítrica"
-    ],
-    [
-     "53131628",
-     "Shampoo",
-     6,
-     "Shampoo neutro floral 5l"
-    ],
-    [
-     "73101613",
-     "Servicios de producción de disolventes, glicoles o detergentes",
-     20,
-     "Lavalozas concentrado limón 5l"
-    ],
-    [
-     "73101613",
-     "Servicios de producción de disolventes, glicoles o detergentes",
-     18,
-     "Detergente matic 5l"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-111-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Corporación Nacional Forestal por medio del Departamento de Protección Contra Incendios Forestales Región de Aysén, requiere la adquisición de Materiales y útiles de aseo, destinados al abastecimiento de las Brigadas de Región de Aysén. No se cancela costos asociados al flete. (Ver especificaciones técnicas adjuntas).",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -471,7 +280,7 @@
    "motivos": [
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "553153-22-COT26",
    "nombre": "Materiales de construcción",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
@@ -2409,6 +2218,35 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "868-131-COT26",
+   "nombre": "“SERVICIO DE LIMPIEZA, SANITIZACIÓN Y MANTENCIÓN DE ESTANQUES DE AGUA EN EDIFICIO DEL GOBIERNO REGIONAL DE AYSÉN “.",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "unidad": "Gobierno Regional de Aysen - XI Región",
+   "monto": 1600000,
+   "cierre_iso": "2026-12-10T12:00:00-03:00",
+   "publicacion": "03-12 16:54",
+   "publicacion_iso": "2026-12-03T16:54:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Según Cotización Adjunta"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-131-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio de limpieza y desinfección de propiedad ubicada en Ejercito 405, Coyhaique. El servicio debe incluir:\n•Limpieza y sanitización de estanque de acumulación de agua potable; Reparación de rebalse existente de estanque; Mantención base soporte bombas; Aseo y limpieza de sala de bombas",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "eléctrico"
@@ -2439,6 +2277,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1092-111-COT26",
+   "nombre": "SIC 486 SIRE 482 Materiales y útiles de aseo DEPRIF",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "monto": 4451250,
+   "cierre_iso": "2026-12-03T16:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-111-COT26",
+   "primera_vista_iso": "2026-12-01T18:00:25-03:00",
+   "removida_iso": "2026-12-03T17:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "886182-287-COT26",
    "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
@@ -3115,24 +2971,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3950-764-COT26",
    "primera_vista_iso": "2026-11-25T17:00:28-03:00",
    "removida_iso": "2026-11-27T10:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "868-113-COT26",
-   "nombre": "HORNO ELECTRICO DE 60 LITROS, POTENCIA DE 2200W- FRIGOBAR SALA DE LACTANCIA, CAPACIDAD DESEADA MINIMO 40L MAXIMO 70L",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "monto": 250000,
-   "cierre_iso": "2026-11-26T17:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-113-COT26",
-   "primera_vista_iso": "2026-11-24T15:00:24-03:00",
-   "removida_iso": "2026-11-26T18:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
