@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T08:00:29.545505-03:00",
+ "actualizado": "2026-12-03T09:00:29.626588-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 233,
+ "total_region": 231,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,64 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "1905-90-COT26",
-   "nombre": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique",
-   "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICAC",
-   "unidad": "Dirección Regional XI Región",
-   "monto": 6000000,
-   "cierre_iso": "2026-12-03T08:01:00-03:00",
-   "publicacion": "19-11 17:28",
-   "publicacion_iso": "2026-11-19T17:28:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     1,
-     "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1905-90-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1054-COT26",
-   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 238000,
-   "cierre_iso": "2026-12-03T08:51:00-03:00",
-   "publicacion": "27-11 15:08",
-   "publicacion_iso": "2026-11-27T15:08:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     1,
-     "Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP, SEGUN DETALLE ADJUNTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26",
-   "sin_detalle": false,
-   "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -2263,6 +2205,42 @@
  ],
  "historial": [
   {
+   "codigo": "1233615-1054-COT26",
+   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 238000,
+   "cierre_iso": "2026-12-03T08:51:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26",
+   "primera_vista_iso": "2026-11-27T16:08:41-03:00",
+   "removida_iso": "2026-12-03T09:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1905-90-COT26",
+   "nombre": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique",
+   "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICAC",
+   "monto": 6000000,
+   "cierre_iso": "2026-12-03T08:01:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1905-90-COT26",
+   "primera_vista_iso": "2026-11-19T18:00:24-03:00",
+   "removida_iso": "2026-12-03T09:00:29-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "2713-1484-COT26",
    "nombre": "Servicio de producción de evento: Campeonato deportivo de Kin Ball –Folio 1525 Programa PROMOS 2026 - Folio ",
    "organismo": "I MUNICIPALIDAD DE AYSEN",
@@ -3007,42 +2985,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1206-COT26",
    "primera_vista_iso": "2026-11-23T13:00:25-03:00",
    "removida_iso": "2026-11-26T12:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1201-214-COT26",
-   "nombre": "SER. CIO DE TELE VIGILANCIA Y SEGURIDAD",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-   "monto": 2000000,
-   "cierre_iso": "2026-11-26T09:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-214-COT26",
-   "primera_vista_iso": "2026-11-24T10:00:30-03:00",
-   "removida_iso": "2026-11-26T10:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "930039-41-COT26",
-   "nombre": " MANTENIMIENTO PREVENTIVO DE EQUIPOS DE CLIMATIZACIÓN",
-   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
-   "monto": 5000000,
-   "cierre_iso": "2026-11-26T09:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=930039-41-COT26",
-   "primera_vista_iso": "2026-11-24T12:00:25-03:00",
-   "removida_iso": "2026-11-26T10:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
