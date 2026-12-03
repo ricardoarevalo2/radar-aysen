@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T09:04:11.366113-03:00",
+ "actualizado": "2026-12-03T10:05:19.123204-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4699,
- "total_aysen": 75,
+ "total_chile": 4691,
+ "total_aysen": 77,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -212,6 +212,42 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos",
+    "iluminación",
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "3791-108-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Reposición Alumbrado Público Sector Norte de Puerto Puyuhuapi",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas · Cisnes",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 196540292.0,
+   "moneda": "CLP",
+   "publicacion": "03-12 09:40",
+   "publicacion_iso": "2026-12-03T09:40:39.533000-03:00",
+   "cierre": "04-01 15:30",
+   "cierre_iso": "2027-01-04T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Se trata del recambio de las 60 luminarias viales por luminarias LED de 100 W; reposición de los postes de 10 metros en mal estado con sus brazos; recambio de las cámaras tipo C destruidas o en mal estado, y otras obras, cuyo fin es mejorar la calidad de iluminación de la salida norte de Puerto Puyuhuapi, por la Ruta 7, de acuerdo a lo señalado en Bases y demás documentos de licitación.",
+   "productos": [
+    [
+     "39111603",
+     "Alumbrado público",
+     1.0,
+     "Licitación para la contratación de las obras del proyecto 'Reposición de Alumbrado Público Sector Norte de Puerto Puyuhuapi, Comuna de Cisnes, código ID 11202250704-C', según lo indican los antecedentes anexados."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-108-LP26"
   }
  ],
  "historial": [

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T09:04:11.366113-03:00",
+ "actualizado": "2026-12-03T10:05:19.123204-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4699,
- "total_aysen": 75,
+ "total_chile": 4691,
+ "total_aysen": 77,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -136,7 +136,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1195-39-L126",
    "tipo_licitacion": "L1",
    "nombre": "SERVICIO DE PRODUCCION ANIVERSARIO EL CLARO 2026",
