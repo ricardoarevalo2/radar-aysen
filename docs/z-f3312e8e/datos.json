@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-03T18:00:26.188476-03:00",
+ "actualizado": "2026-12-03T19:00:29.100277-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 236,
+ "total_region": 228,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,107 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "553153-22-COT26",
-   "nombre": "Materiales de construcción",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-   "unidad": "Orasmi 114-O",
-   "monto": 1233397,
-   "cierre_iso": "2026-12-03T18:00:00-03:00",
-   "publicacion": "02-12 15:51",
-   "publicacion_iso": "2026-12-02T15:51:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "11121610",
-     "Maderas duras",
-     18,
-     "Planchas de yeso cartón de 1,2x2.4x10 mm"
-    ],
-    [
-     "11121610",
-     "Maderas duras",
-     6,
-     "Planchas de terciado ranurado de 1.20x2.40x9mm"
-    ],
-    [
-     "30141502",
-     "Colchas aislantes",
-     1,
-     "Membrana hidrofuga de 75 m2"
-    ],
-    [
-     "30152003",
-     "Murallas de fibrocemento",
-     2,
-     "Planchas de fibrocemento similar o equivalente a simplísima de 1.20x2.40 x 6mm"
-    ],
-    [
-     "31162810",
-     "Empalmes o placas de unión",
-     1,
-     "Caja de empalme 7010"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     10,
-     "Abrazaderas caddy 20 mm"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     2,
-     "Cabezas de servicio 20 mm"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     3,
-     "Prensas de retención plásticas de 2,4 o de 2,5"
-    ],
-    [
-     "31231302",
-     "Tubería de cobre",
-     3,
-     "Tubería IMC de 20 mm"
-    ],
-    [
-     "31231302",
-     "Tubería de cobre",
-     1,
-     "Barra de cobre"
-    ],
-    [
-     "39121435",
-     "Hilos o cables de conexión",
-     80,
-     "Cable concéntrico 2x6"
-    ],
-    [
-     "40142306",
-     "Asientos de tubería",
-     1,
-     "Cámara de registro PVC de 160 mm"
-    ],
-    [
-     "40142317",
-     "Codo de tubería",
-     3,
-     "Conectores HUB IMC de 20 mm"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=553153-22-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere cotizar materiales de construcción para beneficiarios del fondo ORASMI, con entrega en la Delegación Presidencial, ubicada en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -780,7 +679,7 @@
    "motivos": [
     "Suministros y accesorios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1403-546-COT26",
    "nombre": "MATERIALES Y ÚTILES DE ASEO PARA SERVICIO DE ALIMENTACIÓN DEL C.E.T. DE VALLE VERDE",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -1673,6 +1572,36 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "generador",
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "2495-736-COT26",
+   "nombre": "Servicio de camión pluma para traslado de torretas y generador, y suministro de petróleo ida y vuelta Coyhaique- Villa Ortega",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-04T18:15:00-03:00",
+   "publicacion": "03-12 18:03",
+   "publicacion_iso": "2026-12-03T18:03:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "78121601",
+     "Servicios de flete",
+     1,
+     "Se requiere contratar un camión pluma para el traslado de 2 torretas de iluminación y un generador de 1.600 a 2.000 kg, además de la provisión de 100 litros de petróleo para el generador. El sábado en la mañana se deben retirar las torretas desde Veterinaria Comunitaria, el generador desde el Gimnasio Regional y el petróleo, para trasladar todo al campo de jineteadas de Villa Ortega. El lunes en la mañana se deberán retirar y devolver los equipos a sus lugares de origen."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-736-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere contratar un camión pluma para el traslado de 2 torretas de iluminación y un generador de 1.600 a 2.000 kg, además de la provisión de 100 litros de petróleo para el generador. El sábado en la mañana se deben retirar las torretas desde Veterinaria Comunitaria, el generador desde el Gimnasio Regional y el petróleo, para trasladar todo al campo de jineteadas de Villa Ortega. El lunes en la mañana se deberán retirar y devolver los equipos a sus lugares de origen.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "eléctrico"
    ],
    "nueva": false,
@@ -2021,6 +1950,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "553153-22-COT26",
+   "nombre": "Materiales de construcción",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "monto": 1233397,
+   "cierre_iso": "2026-12-03T18:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=553153-22-COT26",
+   "primera_vista_iso": "2026-12-02T16:00:36-03:00",
+   "removida_iso": "2026-12-03T19:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "2495-735-COT26",
    "nombre": "RECAMBIO DE CALEFONT PROGRAMA RESIDENCIA TRANSITORIA.",
