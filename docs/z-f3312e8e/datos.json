@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T19:00:29.100277-03:00",
+ "actualizado": "2026-12-03T20:00:40.354516-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 228,
@@ -1596,6 +1596,38 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2495-736-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere contratar un camión pluma para el traslado de 2 torretas de iluminación y un generador de 1.600 a 2.000 kg, además de la provisión de 100 litros de petróleo para el generador. El sábado en la mañana se deben retirar las torretas desde Veterinaria Comunitaria, el generador desde el Gimnasio Regional y el petróleo, para trasladar todo al campo de jineteadas de Villa Ortega. El lunes en la mañana se deberán retirar y devolver los equipos a sus lugares de origen.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado",
+    "eléctrico",
+    "instalaciones eléctricas",
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "4066-591-COT26",
+   "nombre": "SERVICIO DE MANTENCIÓN Y ADECUACIÓN DE INSTALACIONES ELÉCTRICAS EN EL GIMNASIO IND DE PUERTO INGENIERO IBÁÑEZ",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO",
+   "monto": 728700,
+   "cierre_iso": "2026-12-04T19:05:00-03:00",
+   "publicacion": "03-12 19:01",
+   "publicacion_iso": "2026-12-03T19:01:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "42191701",
+     "Servicio eléctrico o de gas médico",
+     1,
+     "SERVICIO INTEGRAL QUE EJECUTE LAS ADECUACIONES ELÉCTRICAS DESCRITAS EN EL GIMNASIO IND DE PUERTO IBÁÑEZ, CON MATERIALES NUEVOS Y APTOS PARA EL USO, A CARGO DE PERSONAL CON FORMACIÓN TÉCNICA O PROFESIONAL RELACIONADA CON EL ÁREA ELÉCTRICA, SEGUN TERMINOS DE REFERENCIA ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-591-COT26",
+   "sin_detalle": false,
+   "descripcion": "LA ILUSTRE MUNICIPALIDAD DE RÍO IBÁÑEZ, A TRAVÉS DE LA UNIDAD REQUIRENTE, REQUIERE CONTRATAR LA EJECUCIÓN DE TRABAJOS DE MANTENCIÓN Y ADECUACIÓN ELÉCTRICA EXCLUSIVAMENTE EN EL GIMNASIO IND DE PUERTO INGENIERO IBÁÑEZ. EL SERVICIO BUSCA CORREGIR LA INTERCONEXIÓN NO DESEADA ENTRE EL ALUMBRADO Y EL EQUIPO DE AIRE ACONDICIONADO, RENOVAR OCHO LUMINARIAS INTERIORES Y REALIZAR DOS ADECUACIONES ELÉCTRICAS ADICIONALES, TODAS UBICADAS DENTRO DE ESTE MISMO RECINTO.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
