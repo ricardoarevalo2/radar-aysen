@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T10:38:45.114538-03:00",
+ "actualizado": "2026-12-03T11:00:27.704687-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 231,
@@ -667,6 +667,47 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
    "sin_detalle": false,
    "descripcion": "SE SOLICITA LA ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE, DEPENDIENTE DE LA ZONA DE BIENESTAR COYHAIQUE\n\nSE SOLICITA LLENAR EL ANEXO QUE SE ADJUNTA (DECLARACION JURADA SIMPLE) PARA LOS OFERENTES POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACION",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "1521-104-COT26",
+   "nombre": "Materiales de Oficina",
+   "organismo": "Departamento Provincial de Coyhaique",
+   "unidad": "Departamento Provincial de Coyhaique",
+   "monto": 120000,
+   "cierre_iso": "2026-12-04T11:00:00-03:00",
+   "publicacion": "03-12 10:58",
+   "publicacion_iso": "2026-12-03T10:58:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121409",
+     "Conectores de cables eléctricos",
+     1,
+     "1 alargador para escritorio 4 tomas + 2 USB"
+    ],
+    [
+     "44111905",
+     "Pizarras para plumón y accesorios",
+     5,
+     "5 pizarras 20*30 cm (app)"
+    ],
+    [
+     "60121524",
+     "Bolígrafos de gel",
+     3,
+     "3 cajas de lapices gel 0.5 mm Azul"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1521-104-COT26",
+   "sin_detalle": false,
+   "descripcion": "Materiales de Oficina",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1944,35 +1985,6 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
-    "eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "868-122-COT26",
-   "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-04T17:00:00-03:00",
-   "publicacion": "27-11 16:05",
-   "publicacion_iso": "2026-11-27T16:05:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26111601",
-     "Generadores diesel",
-     1,
-     "Según cotización Adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para 02 generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje, desmontaje, instalación, conexión y puesta en marcha de tres (03) UPS de 10 kVA, monofásicas y trifásicas, en dependencias del edificio del Gobierno Regional.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
     "eléctrico"
    ],
    "nueva": false,
@@ -3054,24 +3066,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=3950-761-COT26",
    "primera_vista_iso": "2026-11-25T12:00:29-03:00",
-   "removida_iso": "2026-11-26T12:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3791-1206-COT26",
-   "nombre": "MATERIALES AYUDA ASISTENICAL ",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "monto": 210250,
-   "cierre_iso": "2026-11-26T11:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Suministros y accesorios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3791-1206-COT26",
-   "primera_vista_iso": "2026-11-23T13:00:25-03:00",
    "removida_iso": "2026-11-26T12:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
