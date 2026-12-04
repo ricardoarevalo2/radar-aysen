@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T18:00:26.583419-03:00",
+ "actualizado": "2026-12-04T19:00:30.196258-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 205,
+ "total_region": 202,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador",
-    "iluminación"
-   ],
-   "nueva": true,
-   "codigo": "2495-736-COT26",
-   "nombre": "Servicio de camión pluma para traslado de torretas y generador, y suministro de petróleo ida y vuelta Coyhaique- Villa Ortega",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
-   "monto": 1500000,
-   "cierre_iso": "2026-12-04T18:15:00-03:00",
-   "publicacion": "03-12 18:03",
-   "publicacion_iso": "2026-12-03T18:03:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "78121601",
-     "Servicios de flete",
-     1,
-     "Se requiere contratar un camión pluma para el traslado de 2 torretas de iluminación y un generador de 1.600 a 2.000 kg, además de la provisión de 100 litros de petróleo para el generador. El sábado en la mañana se deben retirar las torretas desde Veterinaria Comunitaria, el generador desde el Gimnasio Regional y el petróleo, para trasladar todo al campo de jineteadas de Villa Ortega. El lunes en la mañana se deberán retirar y devolver los equipos a sus lugares de origen."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-736-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere contratar un camión pluma para el traslado de 2 torretas de iluminación y un generador de 1.600 a 2.000 kg, además de la provisión de 100 litros de petróleo para el generador. El sábado en la mañana se deben retirar las torretas desde Veterinaria Comunitaria, el generador desde el Gimnasio Regional y el petróleo, para trasladar todo al campo de jineteadas de Villa Ortega. El lunes en la mañana se deberán retirar y devolver los equipos a sus lugares de origen.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -690,6 +660,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2495-736-COT26",
+   "nombre": "Servicio de camión pluma para traslado de torretas y generador, y suministro de petróleo ida y vuelta Coyhaique- Villa Ortega",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-04T18:15:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador",
+    "iluminación"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-736-COT26",
+   "primera_vista_iso": "2026-12-03T19:00:29-03:00",
+   "removida_iso": "2026-12-04T19:00:30-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-122-COT26",
    "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.",
@@ -1345,24 +1334,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-555-COT26",
    "primera_vista_iso": "2026-11-24T11:00:26-03:00",
    "removida_iso": "2026-11-28T08:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "5575-162-COT26",
-   "nombre": "Purificador de aire portátil con filtro HEPA, carbón activado y sensor de partículas PM1.",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 404000,
-   "cierre_iso": "2026-11-27T19:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "transformador"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=5575-162-COT26",
-   "primera_vista_iso": "2026-11-26T19:00:24-03:00",
-   "removida_iso": "2026-11-27T20:00:29-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
