@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T12:09:20.918536-03:00",
+ "actualizado": "2026-12-04T13:07:23.860665-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4736,
- "total_aysen": 84,
+ "total_chile": 4799,
+ "total_aysen": 86,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -234,6 +234,42 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-108-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos",
+    "iluminación",
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "1197594-23-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "EXTENSIÓN ALUMBRADO PÚBLICO VECINAL COCHRANE",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "SECPLA · Cochrane",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 178509649.0,
+   "moneda": "CLP",
+   "publicacion": "04-12 12:16",
+   "publicacion_iso": "2026-12-04T12:16:05.513000-03:00",
+   "cierre": "04-01 17:41",
+   "cierre_iso": "2027-01-04T17:41:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El presente  proyecto contempla la provisión e instalación de alumbrado público en los sectores Cementerio - Cerro la Virgen - Camino Vecinal Millacura, por lo que deberá considerar, el suministro e instalación de postes de hormigón, luminarias, brazos galvanizados, tirantes, red aérea, cajas de polímero, empalmes, equipos de control, protecciones, subestaciones, transformadores y en general cada uno de los materiales, equipamiento técnico y trámites necesarios para la completa ejecución y final puesta en marcha del proyecto en la totalidad del tramo planteado. \r\nLas luminarias a instalar deberán ser de acuerdo con los estándares técnicos de eficiencia energética y en cumpliendo con la normativa vigente, muy especialmente con el D.S. N°01 que Norma emisión de luminosidad, del Ministerio de Medio Ambiente norma 1% y 7%, y contarán con un sistema de control para la regulación de su funcionamiento",
+   "productos": [
+    [
+     "39111603",
+     "Alumbrado público",
+     1.0,
+     "El presente  proyecto contempla la provisión e instalación de alumbrado público en los sectores Cementerio - Cerro la Virgen - Camino Vecinal Millacura, por lo que deberá considerar, el suministro e instalación de postes de hormigón, luminarias, brazos ga"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-23-LP26"
   }
  ],
  "historial": [
