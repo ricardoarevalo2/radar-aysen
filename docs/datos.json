@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T09:00:27.657842-03:00",
+ "actualizado": "2026-12-04T10:00:29.532534-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 215,
+ "total_region": 217,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,64 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "4609-340-COT26",
-   "nombre": "PENDON DE ESCRITORIO",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 52380,
-   "cierre_iso": "2026-12-04T09:00:00-03:00",
-   "publicacion": "01-12 09:52",
-   "publicacion_iso": "2026-12-01T09:52:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101501",
-     "Letreros publicitarios",
-     1,
-     "PENDON DE ESCRITORIO 21 x 30 cm, MATERIAL TELA PVC ALTA RESOLUCION, CON SISTEMA DE ARMADO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-340-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION PENDON DE ESCRITORIO",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "2494-328-COT26",
-   "nombre": "Servicio Circense para un espectáculo a los vecinos y vecinas del Barrio Villa General Bernales - Programa Recuperación de Barrios / MINVU",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
-   "monto": 450000,
-   "cierre_iso": "2026-12-04T09:56:00-03:00",
-   "publicacion": "30-11 12:03",
-   "publicacion_iso": "2026-11-30T12:03:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Espectáculo de circo de aproximadamente 40 minutos que contemple malabares, monociclos, hula hula, equilibrios y actividades participativas con el público. El servicio debe contemplar una instancia artística participativa con el público para que los asistentes puedan interactuar con los elementos del circo. LOS DETALLES Y ESPECIFICACIONES DEL SERVICIO SE ENCUENTRAN EN EL DOCUMENTO ADJUNTO(LAS BASES)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-328-COT26",
-   "sin_detalle": false,
-   "descripcion": "El servicio debe integrar espectáculo de circo de aproximadamente 40 minutos que contemple malabares, monociclos, hula hula, equilibrios y actividades participativas con el público. El servicio debe contemplar una instancia artística participativa con el público para que los asistentes puedan interactuar con los elementos del circo. LOS DETALLES SE ENCUENTRAN EN LAS BASES ADJUNTA.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -211,6 +153,37 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "difusión",
+    "publicidad",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "613-45-COT26",
+   "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI MINVU XI REGION",
+   "monto": 412896,
+   "cierre_iso": "2026-12-05T10:29:00-03:00",
+   "publicacion": "02-12 12:14",
+   "publicacion_iso": "2026-12-02T12:14:00-03:00",
+   "ofertas": 2,
+   "productos": [
+    [
+     "82101507",
+     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
+     1,
+     "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
+   "sin_detalle": false,
+   "descripcion": "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "publicitarios"
    ],
    "nueva": true,
@@ -252,35 +225,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-70-COT26",
    "sin_detalle": false,
    "descripcion": "Servicio de impresión, plisado y corte recto conforme a las especificaciones técnicas detalladas en cada ítem de esta solicitud. Es requisito obligatorio adjuntar una cotización formal que indique el plazo de entrega (el cual no podrá superar los 5 días hábiles) e incluya el costo de despacho en la comuna de Coyhaique dentro del valor total ofertado.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1343644-120-COT26",
-   "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "unidad": "DIDECO",
-   "monto": 632000,
-   "cierre_iso": "2026-12-07T00:44:00-03:00",
-   "publicacion": "01-12 15:15",
-   "publicacion_iso": "2026-12-01T15:15:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinado a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.\n-Decoración y ambientación del escenario\n-Personajes navideños\nSE ADJUNTA PDF CON REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-120-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad. SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -339,6 +283,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-24-COT26",
    "sin_detalle": false,
    "descripcion": "Contratación del servicio integral de producción y difusión de la Rueda de Negocios “Aysén Crece Contigo”, a realizarse el 17 de diciembre de 2026 en Coyhaique. Incluye recinto, alimentación, mobiliario, equipamiento audiovisual, señalética, material gráfico, acreditación, personal de apoyo, animación, difusión y cobertura comunicacional, conforme a las especificaciones técnicas de la minuta de requerimiento adjunta.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": false,
+   "codigo": "1343644-120-COT26",
+   "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "DIDECO",
+   "monto": 632000,
+   "cierre_iso": "2026-12-07T10:00:00-03:00",
+   "publicacion": "01-12 15:15",
+   "publicacion_iso": "2026-12-01T15:15:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinado a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.\n-Decoración y ambientación del escenario\n-Personajes navideños\nSE ADJUNTA PDF CON REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-120-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad. SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -402,6 +375,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2494-328-COT26",
+   "nombre": "Servicio Circense para un espectáculo a los vecinos y vecinas del Barrio Villa General Bernales - Programa Recuperación de Barrios / MINVU",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 450000,
+   "cierre_iso": "2026-12-04T09:56:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-328-COT26",
+   "primera_vista_iso": "2026-11-30T13:00:26-03:00",
+   "removida_iso": "2026-12-04T10:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "4609-340-COT26",
+   "nombre": "PENDON DE ESCRITORIO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 52380,
+   "cierre_iso": "2026-12-04T09:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-340-COT26",
+   "primera_vista_iso": "2026-12-01T10:00:28-03:00",
+   "removida_iso": "2026-12-04T10:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1049-COT26",
    "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
@@ -504,26 +513,6 @@
     "Publicidad en medios no impresos"
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-584-COT26",
-   "primera_vista_iso": "2026-12-02T13:00:28-03:00",
-   "removida_iso": "2026-12-03T14:00:27-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "613-45-COT26",
-   "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "monto": 412896,
-   "cierre_iso": "2026-12-03T13:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión",
-    "publicidad",
-    "publicitarios"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
    "primera_vista_iso": "2026-12-02T13:00:28-03:00",
    "removida_iso": "2026-12-03T14:00:27-03:00",
    "estado_api": null,
