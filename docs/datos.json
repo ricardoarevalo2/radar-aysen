@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T08:00:30.643195-03:00",
+ "actualizado": "2026-12-04T09:00:27.657842-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 218,
+ "total_region": 215,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,65 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1343644-120-COT26",
-   "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "unidad": "DIDECO",
-   "monto": 632000,
-   "cierre_iso": "2026-12-04T08:00:00-03:00",
-   "publicacion": "01-12 15:15",
-   "publicacion_iso": "2026-12-01T15:15:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinado a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.\n-Decoración y ambientación del escenario\n-Personajes navideños\nSE ADJUNTA PDF CON REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-120-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad. SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1049-COT26",
-   "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 400000,
-   "cierre_iso": "2026-12-04T08:21:00-03:00",
-   "publicacion": "27-11 09:12",
-   "publicacion_iso": "2026-11-27T09:12:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "82101507",
-     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
-     6,
-     "Kit de Poste Separador de fila pilar de acero con cinta retráctil azul para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo al requerimiento adjunto a la presente compra"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1049-COT26",
-   "sin_detalle": false,
-   "descripcion": "La adquisición de recursos tiene como finalidad fortalecer los procesos de enseñanza y aprendizaje mediante experiencias prácticas, innovadoras y contextualizadas. Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -317,6 +258,35 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": false,
+   "codigo": "1343644-120-COT26",
+   "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "DIDECO",
+   "monto": 632000,
+   "cierre_iso": "2026-12-07T00:44:00-03:00",
+   "publicacion": "01-12 15:15",
+   "publicacion_iso": "2026-12-01T15:15:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinado a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.\n-Decoración y ambientación del escenario\n-Personajes navideños\nSE ADJUNTA PDF CON REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-120-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad. SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO DEL SERVICIO ADQUIRIR.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Servicios de televisión"
    ],
    "nueva": false,
@@ -432,6 +402,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1049-COT26",
+   "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 400000,
+   "cierre_iso": "2026-12-04T08:21:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1049-COT26",
+   "primera_vista_iso": "2026-11-27T10:00:28-03:00",
+   "removida_iso": "2026-12-04T09:00:27-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4140-116-COT26",
    "nombre": "ADQUISICION DE NEUMATICOS PARA CAMIONETA MUNICIPAL ",
@@ -755,7 +744,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-572-COT26",
    "primera_vista_iso": "2026-11-27T16:08:41-03:00",
    "removida_iso": "2026-12-01T13:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -955,7 +944,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-579-COT26",
    "primera_vista_iso": "2026-11-27T17:00:26-03:00",
    "removida_iso": "2026-11-28T18:00:25-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
