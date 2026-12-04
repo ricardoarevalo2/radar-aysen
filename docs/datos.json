@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T14:00:29.128394-03:00",
+ "actualizado": "2026-12-04T15:00:26.885874-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 213,
+ "total_region": 218,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -124,6 +124,37 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "audiovisual",
+    "difusión",
+    "registro audiovisual"
+   ],
+   "nueva": true,
+   "codigo": "3797-575-COT26",
+   "nombre": "TARJETA DE MEMORIA PROGRAMA OLN",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 100000,
+   "cierre_iso": "2026-12-05T14:30:00-03:00",
+   "publicacion": "04-12 14:08",
+   "publicacion_iso": "2026-12-04T14:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "32101623",
+     "Memoria RDRAM (SDRAM)",
+     1,
+     "Se requiere la adquisición de 1 tarjeta de memoria SDXC SanDisk Extreme PRO de 256 GB, Clase 10, UHS-I, U3 y V30, con velocidad de lectura de hasta 200 MB/s y escritura de hasta 140 MB/s, destinada al almacenamiento y grabación de material audiovisual en resolución 4K.\n\nDEMAS CONCIDERACIONES Y EXIGENCIAS EN DOCUMENTO ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-575-COT26",
+   "sin_detalle": false,
+   "descripcion": "En el marco de las actividades desarrolladas por la Oficina Local de la Niñez, se requiere la adquisición de una tarjeta de memoria que permita el correcto funcionamiento y almacenamiento de la cámara institucional de la OLN. Este insumo es indispensable para el registro audiovisual y fotográfico de actividades territoriales, jornadas de difusión, instancias de participación y acciones de promoción y prevención de derechos de niños, niñas y adolescentes (NNA) de la comuna.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "difusión"
    ],
    "nueva": true,
@@ -147,6 +178,59 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-573-COT26",
    "sin_detalle": false,
    "descripcion": "En el marco de las actividades desarrolladas por la Oficina Local de la Niñez, se requiere la adquisición de un toldo institucional que permita contar con un espacio adecuado para la ejecución de actividades territoriales, jornadas de difusión y acciones de promoción y prevención de derechos de niños, niñas y adolescentes\n El gasto generado por esta compra será imputado de acuerdo con la aprobación de la Resolución Exenta N° 1163, de fecha 27.11.2026.- que autoriza Redistribución presupuestaria",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "nueva": true,
+   "codigo": "3797-576-COT26",
+   "nombre": "COMPUTADORES - DISCO DE MEMORIA ",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 3850000,
+   "cierre_iso": "2026-12-06T15:00:00-03:00",
+   "publicacion": "04-12 14:32",
+   "publicacion_iso": "2026-12-04T14:32:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "43211503",
+     "Notebook, laptop o computador portátil excepto Tablet PC",
+     1,
+     "Notebook: Igual o similar a ASUS ExpertBook B3 o Lenovo, procesador AMD Ryzen 7, Intel Core i7 o Intel Core 7, o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB, puerto de red RJ45 integrado y sistema operativo Windows 11 Pro. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "PC All-in-One Touch: Igual o similar a ASUS, HP o Lenovo, pantalla táctil, procesador Intel Core i5-1335U, AMD Ryzen 5 de rendimiento equivalente o superior, memoria RAM mínima de 8 GB, almacenamiento SSD mínimo de 240 GB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "PC All-in-One: Igual o similar a ASUS Vivo AiO 24 V241, procesador Intel Core i5, AMD Ryzen 5 o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     2,
+     "Disco SSD externo portátil: Igual o similar a Kingston XS1000, con capacidad de almacenamiento de 2 TB. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "Tarjeta de memoria microSD: Igual o similar a SanDisk Extreme PRO, capacidad de 256 GB, Clase 10, U3 y V30, para grabadoras, DJI Osmo Pocket y otros dispositivos audiovisuales.\nCONSIDERAR ANEXO TECNICO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-576-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquirir computadores para fortalecer el desempeño del las Distintas Áreas De la Municipalidad Mejorando la productividad, así mismo los discos y memoria para Comunicacioens e Informatica",
    "en_gracia": false,
    "desaparecida_iso": ""
   },

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T14:00:29.128394-03:00",
+ "actualizado": "2026-12-04T15:00:26.885874-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 213,
+ "total_region": 218,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,41 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "4609-343-COT26",
-   "nombre": "MANTENIMIENTO EQ. CALDERA Y AUTOCLAVE",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 2500000,
-   "cierre_iso": "2026-12-04T14:00:00-03:00",
-   "publicacion": "02-12 14:18",
-   "publicacion_iso": "2026-12-02T14:18:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102302",
-     "Instalación, reparación o mantenimiento de sistemas de calefacción",
-     1,
-     "MANTENCION EQUIPO AUTOCLAVE, TRAMITACION INSTALACION PLACA IDENTIFICADORA."
-    ],
-    [
-     "72102302",
-     "Instalación, reparación o mantenimiento de sistemas de calefacción",
-     3,
-     "INFORMES TECNICOS COMPLETOS PARA NORMALIZACION DE CALDERAS MUNICIPALES."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-343-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION MANTENIMIENTO EQ. CALDERA Y AUTOCLAVE",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1269,6 +1234,64 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1066-COT26",
+   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 238000,
+   "cierre_iso": "2026-12-06T12:00:00-03:00",
+   "publicacion": "04-12 14:08",
+   "publicacion_iso": "2026-12-04T14:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102305",
+     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
+     1,
+     "Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP, SEGUN DETALLE ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1066-COT26",
+   "sin_detalle": false,
+   "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1066-COT26",
+   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 238000,
+   "cierre_iso": "2026-12-06T12:00:00-03:00",
+   "publicacion": "04-12 14:08",
+   "publicacion_iso": "2026-12-04T14:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102305",
+     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
+     1,
+     "Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP, SEGUN DETALLE ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1066-COT26",
+   "sin_detalle": false,
+   "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
    "nueva": true,
@@ -1467,6 +1490,71 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "4778-428-COT26",
+   "nombre": "RELE-SOLICITUDN° 11.304-E. INDUSTRIALES-SE SOLICITA LA COMPRA DEL SERVICIO DE INSTALACIÓN DE UN MEDIDOR DE GAS PARA LA LÍNEA DE ALIMENTACIÓN DE GAS GLP DEL CASINO DE FUNCIONARIOS DEL HRC",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos y Servicios Generales",
+   "monto": 618800,
+   "cierre_iso": "2026-12-07T17:00:00-03:00",
+   "publicacion": "04-12 14:32",
+   "publicacion_iso": "2026-12-04T14:32:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     1,
+     "INSTALACIÓN GABINETE PARA REGULADOR Y MEDIDOR DE GAS."
+    ],
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     2,
+     "RED DE CAÑERÍA TIPO L GAS DE 1\". 2,5 MTS"
+    ],
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     1,
+     "MEDIDOR DE GAS MODELO G-9 DE I\" X I\"."
+    ],
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     1,
+     "INSTALACIÓN DE MEDIDOR A RED EXISTENTE."
+    ],
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     1,
+     "PRUEBA DE HERMITICIDAD EN BAJA PRESIÓN"
+    ],
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     1,
+     "TRABAJO FUERA DE HORARIO."
+    ],
+    [
+     "80131502",
+     "Arriendo de instalaciones comerciales o industriales",
+     1,
+     "INSUMO Y MANO DE OBRA."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-428-COT26",
+   "sin_detalle": false,
+   "descripcion": "Actualmente el Casino de funcionarios del HRC funciona a través d_9Q1na licitación, la cual es adjudicada por alguna empresa externa, la cual provee los servicios de alimentación a los funcionarios del HRC. Dentro de las exigencias de la nueva licitación, se cobrarán a la empresa adjudicada los servicios de agua potable, gas GLP y el consumo eléctrico.\nPor lo anterior, se hace necesaria la instalación de este medidor de gas GLP en la línea de suministro del Casino de funcionarios.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
@@ -1526,6 +1614,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4609-343-COT26",
+   "nombre": "MANTENIMIENTO EQ. CALDERA Y AUTOCLAVE",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 2500000,
+   "cierre_iso": "2026-12-04T14:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-343-COT26",
+   "primera_vista_iso": "2026-12-02T15:00:36-03:00",
+   "removida_iso": "2026-12-04T15:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1294237-67-COT26",
    "nombre": "Insumos de librería, arte, manualidades y costura, Programa Rehabilitación integral.",
@@ -2143,60 +2249,6 @@
     "Gasfitería, calefacción y aire acondicionado"
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-513-COT26",
-   "primera_vista_iso": "2026-11-25T15:00:23-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1538639-21-COT26",
-   "nombre": "Asesoría técnico-regulatoria sobre Sistemas Eléctricos Medianos – Región de Aysén",
-   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "monto": 7200000,
-   "cierre_iso": "2026-11-27T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-21-COT26",
-   "primera_vista_iso": "2026-11-25T16:00:27-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1004-42-COT26",
-   "nombre": "INSTALACIÓN DE 2 EQUIPOS DE AIRE ACONDICIONADO",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "monto": 180000,
-   "cierre_iso": "2026-11-27T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1004-42-COT26",
-   "primera_vista_iso": "2026-11-26T15:00:29-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3949-319-COT26",
-   "nombre": "TUBOS DE LUZ BLANCA FRIA O AMPOLLETA PARA LUPA T 22W DE 6500K ",
-   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
-   "monto": 60000,
-   "cierre_iso": "2026-11-27T14:59:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolleta"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3949-319-COT26",
    "primera_vista_iso": "2026-11-25T15:00:23-03:00",
    "removida_iso": "2026-11-27T16:08:41-03:00",
    "estado_api": "",
