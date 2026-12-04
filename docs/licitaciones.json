@@ -1,43 +1,9 @@
 {
- "actualizado": "2026-12-04T11:04:29.804716-03:00",
+ "actualizado": "2026-12-04T12:09:20.918536-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4720,
- "total_aysen": 80,
+ "total_chile": 4736,
+ "total_aysen": 84,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4610-84-LR26",
-   "tipo_licitacion": "LR",
-   "nombre": "Festival de la Voz Chile Chico 2027",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Secplac · Chile Chico",
-   "comuna": "Chile Chico",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 443037000.0,
-   "moneda": "CLP",
-   "publicacion": "04-11 11:16",
-   "publicacion_iso": "2026-11-04T11:16:42.563000-03:00",
-   "cierre": "04-12 11:30",
-   "cierre_iso": "2026-12-04T11:30:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "La Municipalidad de Chile Chico requiere contratar el servicio de producción técnica y artística para la versión 2027 del “Festival de la Voz”, siendo éste un hito tradicional para la participación comunitaria, favoreciendo la integración familiar, el esparcimiento y la recreación.",
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1.0,
-     "Producción técnica y artística Festival de la Voz, Chile Chico 2027"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-84-LR26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -241,6 +207,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LR",
+   "codigo": "4610-84-LR26",
+   "nombre": "Festival de la Voz Chile Chico 2027",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 443037000.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-04T11:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-84-LR26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-04T12:09:20-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LE",

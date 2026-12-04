@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T11:00:34.374201-03:00",
+ "actualizado": "2026-12-04T12:00:29.630300-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 215,
+ "total_region": 223,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,47 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "1521-104-COT26",
-   "nombre": "Materiales de Oficina",
-   "organismo": "Departamento Provincial de Coyhaique",
-   "unidad": "Departamento Provincial de Coyhaique",
-   "monto": 120000,
-   "cierre_iso": "2026-12-04T11:00:00-03:00",
-   "publicacion": "03-12 10:58",
-   "publicacion_iso": "2026-12-03T10:58:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121409",
-     "Conectores de cables eléctricos",
-     1,
-     "1 alargador para escritorio 4 tomas + 2 USB"
-    ],
-    [
-     "44111905",
-     "Pizarras para plumón y accesorios",
-     5,
-     "5 pizarras 20*30 cm (app)"
-    ],
-    [
-     "60121524",
-     "Bolígrafos de gel",
-     3,
-     "3 cajas de lapices gel 0.5 mm Azul"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1521-104-COT26",
-   "sin_detalle": false,
-   "descripcion": "Materiales de Oficina",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -1730,6 +1689,65 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "ampolletas"
+   ],
+   "nueva": false,
+   "codigo": "838101-44-COT26",
+   "nombre": "ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE",
+   "organismo": "Zona Bienestar \"Coyhaique\" Bienestar Social",
+   "unidad": "División de Bienestar - ZB \"Coyhaique\" BSoc",
+   "monto": 700000,
+   "cierre_iso": "2026-12-05T11:19:00-03:00",
+   "publicacion": "03-12 10:30",
+   "publicacion_iso": "2026-12-03T10:30:00-03:00",
+   "ofertas": 3,
+   "productos": [
+    [
+     "14111704",
+     "Papel higiénico",
+     10,
+     "10 PAQUETES PAPEL HIGIENICO 24X20 MTS"
+    ],
+    [
+     "39101610",
+     "ampolletas de filamento",
+     20,
+     "20 UNIDADES AMPOLLETAS LUZ CALIDA E-27"
+    ],
+    [
+     "47131704",
+     "Jabón de uso público o expendedoras de loción",
+     500,
+     "500 UNIDADES JABON BARRA INDIVIDUAL 20 GRS"
+    ],
+    [
+     "47131705",
+     "Accesorios para urinarios o aseos",
+     20,
+     "20 PAQUETES PASTILLA DE BAÑO 3 UNIDADES"
+    ],
+    [
+     "53131628",
+     "Shampoo",
+     500,
+     "500 UNIDADES SHAMPOO BOTELLA INDIVIDUAL 30 ML"
+    ],
+    [
+     "73101613",
+     "Servicios de producción de disolventes, glicoles o detergentes",
+     10,
+     "10 UNIDADES DETERGENTE LIQUIDO 3 LITROS"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE SOLICITA LA ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE, DEPENDIENTE DE LA ZONA DE BIENESTAR COYHAIQUE\n\nSE SOLICITA LLENAR EL ANEXO QUE SE ADJUNTA (DECLARACION JURADA SIMPLE) PARA LOS OFERENTES POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACION",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "generador"
    ],
    "nueva": false,
@@ -1765,6 +1783,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3540-325-COT26",
    "sin_detalle": false,
    "descripcion": "Indicar plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios. (LEER TÉRMINOS DE REFERENCIA ADJUNTO). Plazo desde emisión orden de compra, presupuesto disponible por ítems o línea, ajustar presupuesto*****",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1065-COT26",
+   "nombre": " DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 302470,
+   "cierre_iso": "2026-12-07T11:30:00-03:00",
+   "publicacion": "04-12 11:33",
+   "publicacion_iso": "2026-12-04T11:33:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26121636",
+     "Cables de alimentación",
+     1,
+     "insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral, de acuerdo a requerimiento adjunto a la presente compra (debe llenar el formulario N°1)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1065-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se solicita la adquisición de insumos, accesorios y equipamiento informático necesarios para garantizar la continuidad operativa, mantención y adecuado funcionamiento de los recursos tecnológicos de la Escuela Litoral Austral.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1864,6 +1911,53 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1005-25-COT26",
+   "nombre": "ADQUISICION EQUIPAMIENTO DE COCINA ",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - XI Región - Provincia Puerto Aysen",
+   "monto": 800000,
+   "cierre_iso": "2026-12-07T16:00:00-03:00",
+   "publicacion": "04-12 11:08",
+   "publicacion_iso": "2026-12-04T11:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "30201606",
+     "Cocinas domésticas",
+     1,
+     "Cocina a gas de acuerdo a especificaciones adjuntas"
+    ],
+    [
+     "52141501",
+     "Refrigeradores domésticos",
+     1,
+     "Regrigerador de acuerdo a especificaciones adjuntas"
+    ],
+    [
+     "52141502",
+     "Hornos microondas domésticos",
+     1,
+     "Horno eléctrico de acuerdo a especificaciones adjuntas"
+    ],
+    [
+     "52141502",
+     "Hornos microondas domésticos",
+     1,
+     "Microondas de acuerdo a especificaciones adjuntas"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Dirección de Vialidad de la Provincia de Aysén (administración directa) requiere adquirir artefactos de equipamiento de cocina destinados a los funcionarios de Conservación por Administración Directa. Esta adquisición responde a la contingencia generada por el cierre del Puente Presidente Ibáñez en la ciudad de Puerto Aysén.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
@@ -1924,18 +2018,18 @@
  ],
  "historial": [
   {
-   "codigo": "838101-44-COT26",
-   "nombre": "ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE",
-   "organismo": "Zona Bienestar \"Coyhaique\" Bienestar Social",
-   "monto": 700000,
-   "cierre_iso": "2026-12-04T10:32:00-03:00",
-   "tipo": "POSIBLE",
+   "codigo": "1521-104-COT26",
+   "nombre": "Materiales de Oficina",
+   "organismo": "Departamento Provincial de Coyhaique",
+   "monto": 120000,
+   "cierre_iso": "2026-12-04T11:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
    "motivos": [
-    "ampolletas"
+    "Conectores, enchufes y terminales"
    ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
-   "primera_vista_iso": "2026-12-03T10:38:45-03:00",
-   "removida_iso": "2026-12-04T11:00:34-03:00",
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1521-104-COT26",
+   "primera_vista_iso": "2026-12-03T11:00:27-03:00",
+   "removida_iso": "2026-12-04T12:00:29-03:00",
    "estado_api": null,
    "adj_nombre": null,
    "adj_monto": null,
@@ -2580,43 +2674,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-630-COT26",
    "primera_vista_iso": "2026-11-26T13:00:24-03:00",
    "removida_iso": "2026-11-27T14:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1312289-5-COT26",
-   "nombre": "Cambio Luminaria SEA Región de Aysén",
-   "organismo": "Servicio de Evaluación Ambiental",
-   "monto": 450000,
-   "cierre_iso": "2026-11-27T12:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "iluminación",
-    "luminaria"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1312289-5-COT26",
-   "primera_vista_iso": "2026-11-25T11:00:24-03:00",
-   "removida_iso": "2026-11-27T13:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1015-COT26",
-   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 425000,
-   "cierre_iso": "2026-11-27T11:07:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "iluminación"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1015-COT26",
-   "primera_vista_iso": "2026-11-19T09:00:33-03:00",
-   "removida_iso": "2026-11-27T12:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
