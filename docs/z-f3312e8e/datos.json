@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T17:00:27.271897-03:00",
+ "actualizado": "2026-12-04T18:00:26.583419-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 205,
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "868-122-COT26",
-   "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-04T17:00:00-03:00",
-   "publicacion": "27-11 16:05",
-   "publicacion_iso": "2026-11-27T16:05:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26111601",
-     "Generadores diesel",
-     1,
-     "Según cotización Adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para 02 generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje, desmontaje, instalación, conexión y puesta en marcha de tres (03) UPS de 10 kVA, monofásicas y trifásicas, en dependencias del edificio del Gobierno Regional.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -664,7 +635,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "868-131-COT26",
    "nombre": "“SERVICIO DE LIMPIEZA, SANITIZACIÓN Y MANTENCIÓN DE ESTANQUES DE AGUA EN EDIFICIO DEL GOBIERNO REGIONAL DE AYSÉN “.",
    "organismo": "GOBIERNO REGIONAL DE AYSEN",
@@ -719,6 +690,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "868-122-COT26",
+   "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DEL EDIFICIO DEL GOBIERNO REGIONAL CALLE EJERCITO N°405”.",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-04T17:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26",
+   "primera_vista_iso": "2026-11-27T17:00:26-03:00",
+   "removida_iso": "2026-12-04T18:00:26-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-586-COT26",
    "nombre": "Adquisición insumos varios de salud (FISABS N°1872 + FISABS N°2479 )",
@@ -1374,24 +1363,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=5575-162-COT26",
    "primera_vista_iso": "2026-11-26T19:00:24-03:00",
    "removida_iso": "2026-11-27T20:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1692-688-COT26",
-   "nombre": "MANTENCION PREVENTIVA Y CORRECTIVAS DE 3 AMBULANCIAS DE LA PSR Y DEL HOSPITAL DE COCHRANE",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE",
-   "monto": 4000000,
-   "cierre_iso": "2026-11-27T17:10:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "interruptor"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1692-688-COT26",
-   "primera_vista_iso": "2026-11-26T18:00:27-03:00",
-   "removida_iso": "2026-11-27T18:00:34-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
