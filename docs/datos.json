@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T15:12:24.849218-03:00",
+ "actualizado": "2026-12-04T16:00:26.196822-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 204,
+ "total_region": 213,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,53 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "1403-553-COT26",
-   "nombre": "COMPRA DE TÓNER PARA ÁREAS TÉCNICAS REGIONALES",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 1300000,
-   "cierre_iso": "2026-12-04T15:40:00-03:00",
-   "publicacion": "03-12 14:38",
-   "publicacion_iso": "2026-12-03T14:38:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "44103103",
-     "Tóner",
-     5,
-     "TONER A 105 HP"
-    ],
-    [
-     "44103103",
-     "Tóner",
-     2,
-     "TONER A 104 HP"
-    ],
-    [
-     "44103103",
-     "Tóner",
-     3,
-     "TONER A 151 HP"
-    ],
-    [
-     "44103103",
-     "Tóner",
-     3,
-     "TONER A 80A HP"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-553-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 03 DÍA HÁBIL DE PLAZO.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -428,6 +381,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-553-COT26",
+   "nombre": "COMPRA DE TÓNER PARA ÁREAS TÉCNICAS REGIONALES",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 1300000,
+   "cierre_iso": "2026-12-04T15:40:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-553-COT26",
+   "primera_vista_iso": "2026-12-03T15:00:28-03:00",
+   "removida_iso": "2026-12-04T16:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-126-COT26",
    "nombre": "07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
@@ -1151,60 +1122,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4144-350-COT26",
    "primera_vista_iso": "2026-11-26T16:10:36-03:00",
    "removida_iso": "2026-11-27T17:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-721-COT26",
-   "nombre": "PRODUCCION NAVIDEÑA",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 7200000,
-   "cierre_iso": "2026-11-27T16:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-721-COT26",
-   "primera_vista_iso": "2026-11-26T16:00:28-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-526-COT26",
-   "nombre": "COMPRA DE IMPLEMENTOS DEPORTIVOS PARA LAS UNIDADES PENALES",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 1000000,
-   "cierre_iso": "2026-11-27T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-526-COT26",
-   "primera_vista_iso": "2026-11-26T16:00:28-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "868-111-COT26",
-   "nombre": "Pódium Interactivo digital ",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "monto": 1771000,
-   "cierre_iso": "2026-11-27T15:30:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisual"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-111-COT26",
-   "primera_vista_iso": "2026-11-24T12:00:25-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

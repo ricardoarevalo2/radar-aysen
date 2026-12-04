@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T15:12:24.849218-03:00",
+ "actualizado": "2026-12-04T16:00:26.196822-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 204,
+ "total_region": 213,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "nueva": false,
-   "codigo": "1344158-29-COT26",
-   "nombre": "Mantención correctiva de Generador Marca: Green Power; Modelo: GP33- CF COYHAIQUE ALTO",
-   "organismo": "Unidad de Pasos fronterizos",
-   "unidad": "Unidad de Pasos fronterizos",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-04T15:30:00-03:00",
-   "publicacion": "02-12 10:23",
-   "publicacion_iso": "2026-12-02T10:23:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60104907",
-     "Generadores portátiles",
-     1,
-     "01 Mantención correctiva de Generador Marca: Green Power; Modelo: GP33, que considere adquisición e instalación de 16 taques hidráulicos; con garantía 06 meses- CF COYHAIQUE ALTO, disponibilidad inmediata y el trabajo deberá realizarse en 03 días de generada la Orden de Compra.!! TODO CONFORME A FORMULARIO ADJUNTO¡¡"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-29-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZAR; 01 Mantención correctiva de Generador Marca: Green Power; Modelo: GP33, que considere adquisición e instalación de 16 taques hidráulicos; con garantía 06 meses- CF COYHAIQUE ALTO, disponibilidad inmediata y el trabajo deberá realizarse en 03 días de generada la Orden de Compra.!! TODO CONFORME A FORMULARIO ADJUNTO¡¡",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1455,6 +1426,24 @@
  ],
  "historial": [
   {
+   "codigo": "1344158-29-COT26",
+   "nombre": "Mantención correctiva de Generador Marca: Green Power; Modelo: GP33- CF COYHAIQUE ALTO",
+   "organismo": "Unidad de Pasos fronterizos",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-04T15:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-29-COT26",
+   "primera_vista_iso": "2026-12-02T11:00:31-03:00",
+   "removida_iso": "2026-12-04T16:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1403-546-COT26",
    "nombre": "MATERIALES Y ÚTILES DE ASEO PARA SERVICIO DE ALIMENTACIÓN DEL C.E.T. DE VALLE VERDE",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -2091,24 +2080,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1016-COT26",
    "primera_vista_iso": "2026-11-19T09:00:33-03:00",
    "removida_iso": "2026-11-27T17:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-513-COT26",
-   "nombre": "SERVICIO DE MANTENCIÓN DE AIRE A CONDICIONADO CON RECARGA DE REFRIGERANTE - CAIS COYHAIQUE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 444763,
-   "cierre_iso": "2026-11-27T15:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-513-COT26",
-   "primera_vista_iso": "2026-11-25T15:00:23-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
