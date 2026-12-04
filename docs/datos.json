@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T15:00:26.885874-03:00",
+ "actualizado": "2026-12-04T15:12:24.849218-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 218,
+ "total_region": 204,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -19,7 +19,7 @@
    "motivos": [
     "radio"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1403-553-COT26",
    "nombre": "COMPRA DE TÓNER PARA ÁREAS TÉCNICAS REGIONALES",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -1204,24 +1204,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-111-COT26",
    "primera_vista_iso": "2026-11-24T12:00:25-03:00",
-   "removida_iso": "2026-11-27T16:08:41-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1017-COT26",
-   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (hidrolavadora y manguera) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 230000,
-   "cierre_iso": "2026-11-27T15:09:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1017-COT26",
-   "primera_vista_iso": "2026-11-19T10:00:24-03:00",
    "removida_iso": "2026-11-27T16:08:41-03:00",
    "estado_api": "",
    "adj_nombre": null,
