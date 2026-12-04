@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T13:00:36.264864-03:00",
+ "actualizado": "2026-12-04T14:00:29.128394-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 222,
+ "total_region": 213,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales"
-   ],
-   "nueva": false,
-   "codigo": "868-126-COT26",
-   "nombre": "07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 1500000,
-   "cierre_iso": "2026-12-04T13:00:00-03:00",
-   "publicacion": "02-12 14:22",
-   "publicacion_iso": "2026-12-02T14:22:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "52161520",
-     "Micrófonos",
-     1,
-     "El Gobierno Regional de Aysén, requiere la adquisición de insumos y accesorios audiovisuales 07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-126-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén, requiere la adquisición de insumos y accesorios audiovisuales 07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -147,6 +118,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
    "sin_detalle": false,
    "descripcion": "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "3797-573-COT26",
+   "nombre": "TOLDO PROGRAMA OLN",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 250000,
+   "cierre_iso": "2026-12-05T14:30:00-03:00",
+   "publicacion": "04-12 13:56",
+   "publicacion_iso": "2026-12-04T13:56:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "30151901",
+     "Toldos",
+     1,
+     "Toldo plegable tipo araña (acordeón) de 3,00 x 3,00 metros (9 m² de cobertura) con estructura metálica de acero reforzado y recubrimiento anticorrosivo (pintura electrostática negra), tubos exteriores de sección cuadrada de al menos 30 x 30 mm y patas telescópicas regulables en 4 niveles de altura con despliegue rápido sin herramientas; debe incluir cubierta superior de lona textil impermeable de alta densidad (poliéster/Oxford).\nDEMAS CONSIDERACIONES DESCRITAS EN DOCUMENTO ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-573-COT26",
+   "sin_detalle": false,
+   "descripcion": "En el marco de las actividades desarrolladas por la Oficina Local de la Niñez, se requiere la adquisición de un toldo institucional que permita contar con un espacio adecuado para la ejecución de actividades territoriales, jornadas de difusión y acciones de promoción y prevención de derechos de niños, niñas y adolescentes\n El gasto generado por esta compra será imputado de acuerdo con la aprobación de la Resolución Exenta N° 1163, de fecha 27.11.2026.- que autoriza Redistribución presupuestaria",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -344,6 +344,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "868-126-COT26",
+   "nombre": "07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-04T13:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-126-COT26",
+   "primera_vista_iso": "2026-12-02T15:00:36-03:00",
+   "removida_iso": "2026-12-04T14:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4733-575-COT26",
    "nombre": " SERVICIO DE PLATAFORMA STREAMING Y TRANSMISION MULTICANAL POR 12 MESES",
