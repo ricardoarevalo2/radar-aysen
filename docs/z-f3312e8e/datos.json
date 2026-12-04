@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T10:00:29.532534-03:00",
+ "actualizado": "2026-12-04T11:00:34.374201-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 217,
+ "total_region": 215,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -20,70 +20,11 @@
  },
  "filas": [
   {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolletas"
-   ],
-   "nueva": true,
-   "codigo": "838101-44-COT26",
-   "nombre": "ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE",
-   "organismo": "Zona Bienestar \"Coyhaique\" Bienestar Social",
-   "unidad": "División de Bienestar - ZB \"Coyhaique\" BSoc",
-   "monto": 700000,
-   "cierre_iso": "2026-12-04T10:32:00-03:00",
-   "publicacion": "03-12 10:30",
-   "publicacion_iso": "2026-12-03T10:30:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "14111704",
-     "Papel higiénico",
-     10,
-     "10 PAQUETES PAPEL HIGIENICO 24X20 MTS"
-    ],
-    [
-     "39101610",
-     "ampolletas de filamento",
-     20,
-     "20 UNIDADES AMPOLLETAS LUZ CALIDA E-27"
-    ],
-    [
-     "47131704",
-     "Jabón de uso público o expendedoras de loción",
-     500,
-     "500 UNIDADES JABON BARRA INDIVIDUAL 20 GRS"
-    ],
-    [
-     "47131705",
-     "Accesorios para urinarios o aseos",
-     20,
-     "20 PAQUETES PASTILLA DE BAÑO 3 UNIDADES"
-    ],
-    [
-     "53131628",
-     "Shampoo",
-     500,
-     "500 UNIDADES SHAMPOO BOTELLA INDIVIDUAL 30 ML"
-    ],
-    [
-     "73101613",
-     "Servicios de producción de disolventes, glicoles o detergentes",
-     10,
-     "10 UNIDADES DETERGENTE LIQUIDO 3 LITROS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE SOLICITA LA ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE, DEPENDIENTE DE LA ZONA DE BIENESTAR COYHAIQUE\n\nSE SOLICITA LLENAR EL ANEXO QUE SE ADJUNTA (DECLARACION JURADA SIMPLE) PARA LOS OFERENTES POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACION",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1521-104-COT26",
    "nombre": "Materiales de Oficina",
    "organismo": "Departamento Provincial de Coyhaique",
@@ -1983,6 +1924,24 @@
  ],
  "historial": [
   {
+   "codigo": "838101-44-COT26",
+   "nombre": "ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE",
+   "organismo": "Zona Bienestar \"Coyhaique\" Bienestar Social",
+   "monto": 700000,
+   "cierre_iso": "2026-12-04T10:32:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolletas"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
+   "primera_vista_iso": "2026-12-03T10:38:45-03:00",
+   "removida_iso": "2026-12-04T11:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "553153-22-COT26",
    "nombre": "Materiales de construcción",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
@@ -2657,24 +2616,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1015-COT26",
    "primera_vista_iso": "2026-11-19T09:00:33-03:00",
-   "removida_iso": "2026-11-27T12:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1746-278-COT26",
-   "nombre": "EQUIPOS DE AIRE ACONDICIONADO PORTÁTIL  FRÍO/CALOR",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "monto": 1600000,
-   "cierre_iso": "2026-11-27T11:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-278-COT26",
-   "primera_vista_iso": "2026-11-25T17:00:28-03:00",
    "removida_iso": "2026-11-27T12:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,

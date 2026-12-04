@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T10:07:01.002207-03:00",
+ "actualizado": "2026-12-04T11:04:29.804716-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4684,
- "total_aysen": 77,
+ "total_chile": 4720,
+ "total_aysen": 80,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -95,6 +95,73 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-98-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolletas",
+    "certificación sec",
+    "eléctricos",
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "3540-85-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "Materias Primas ( (p.2604-2611)",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 454000.0,
+   "moneda": "CLP",
+   "publicacion": "04-12 10:19",
+   "publicacion_iso": "2026-12-04T10:19:13.200000-03:00",
+   "cierre": "16-12 18:33",
+   "cierre_iso": "2026-12-16T18:33:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Sub-Jefatura Zonal CMT “Coyhaique” requiere adquirir materias primas para los Centros de Costos La Tapera y Jefatura Coyhaique, con cargo al convenio vigente., revisar presupuesto para cada Grupo segun Anexo N°1. (Pedidos 2604-2611)",
+   "productos": [
+    [
+     "39101601",
+     "ampolletas halógenas",
+     5.0,
+     "Proyector (focos) LED de 100w, (aproximadamente de 24cm de largo, Ancho 18,5cm y Alto 3cm con un rango de mas o menos 2cm por cada medida)"
+    ],
+    [
+     "31161504",
+     "Tornillos para metales",
+     2.0,
+     "Caja de Tornillos Autoperforante cabeza Hexagonal 5/16\" o 8mm x 1 1/2\" de largo de 100 unidades"
+    ],
+    [
+     "31161504",
+     "Tornillos para metales",
+     20.0,
+     "Caja de tornillos volcanita negro punta fina cabeza Phillips de 6 x 2 1/2\" de 100 unidades por caja"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     10.0,
+     "Ampolletas LED 9W o más, E27 6500K Certificación SEC color de la Luz Blanco Frío Voltaje 220v"
+    ],
+    [
+     "31162004",
+     "Clavos de mampostería",
+     100.0,
+     "Kilos de clavos corrientes de 4\""
+    ],
+    [
+     "40141702",
+     "Grifos",
+     4.0,
+     "Llave de monomando de lavamanos para agua caliente y fria (se adjunta imagen en proceso)"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-85-L126"
   },
   {
    "mecanismo": "licitacion",
