@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T10:00:24.492281-03:00",
+ "actualizado": "2026-12-05T11:00:23.245687-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 181,
+ "total_region": 179,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,37 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión",
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": true,
-   "codigo": "613-45-COT26",
-   "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI MINVU XI REGION",
-   "monto": 412896,
-   "cierre_iso": "2026-12-05T10:29:00-03:00",
-   "publicacion": "02-12 12:14",
-   "publicacion_iso": "2026-12-02T12:14:00-03:00",
-   "ofertas": 2,
-   "productos": [
-    [
-     "82101507",
-     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
-     1,
-     "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
-   "sin_detalle": false,
-   "descripcion": "se requiere adquirir una bandera institucional tipo vela, una tela impresa para panel araña, un mini pendón de sobremesa, un paño ceremonial institucional para la develación de placas conmemorativas y un lienzo institucional de difusión, conforme a las cantidades, dimensiones, especificaciones técnicas y diseños establecidos en la presente solicitud de cotización.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -352,6 +321,26 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "613-45-COT26",
+   "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "monto": 412896,
+   "cierre_iso": "2026-12-05T10:29:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión",
+    "publicidad",
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
+   "primera_vista_iso": "2026-12-02T13:00:28-03:00",
+   "removida_iso": "2026-12-05T11:00:23-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4609-345-COT26",
    "nombre": "SERVICIO PRODUCCION DE EVENTO (Versión 4)",
