@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T13:00:22.540931-03:00",
+ "actualizado": "2026-12-05T14:00:25.720184-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 174,
+ "total_region": 172,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -94,7 +94,7 @@
    "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4140-117-COT26",
    "nombre": "EQUIPO AIRE ACONDICIONADO, DPTO SECPLAN ",
    "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
@@ -1042,26 +1042,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-527-COT26",
    "primera_vista_iso": "2026-11-26T18:00:27-03:00",
    "removida_iso": "2026-11-28T19:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1092-100-COT26",
-   "nombre": " SIC N°464 SIRE N°449 Materiales de construcción DEPRIF",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "monto": 2382419,
-   "cierre_iso": "2026-11-28T13:07:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos",
-    "Conectores, enchufes y terminales",
-    "Interruptores, controles y relés"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-100-COT26",
-   "primera_vista_iso": "2026-11-26T11:00:27-03:00",
-   "removida_iso": "2026-11-28T14:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
