@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T11:00:23.245687-03:00",
+ "actualizado": "2026-12-05T12:00:27.717485-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 179,
+ "total_region": 176,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,65 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolletas"
-   ],
-   "nueva": false,
-   "codigo": "838101-44-COT26",
-   "nombre": "ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE",
-   "organismo": "Zona Bienestar \"Coyhaique\" Bienestar Social",
-   "unidad": "División de Bienestar - ZB \"Coyhaique\" BSoc",
-   "monto": 700000,
-   "cierre_iso": "2026-12-05T11:19:00-03:00",
-   "publicacion": "03-12 10:30",
-   "publicacion_iso": "2026-12-03T10:30:00-03:00",
-   "ofertas": 3,
-   "productos": [
-    [
-     "14111704",
-     "Papel higiénico",
-     10,
-     "10 PAQUETES PAPEL HIGIENICO 24X20 MTS"
-    ],
-    [
-     "39101610",
-     "ampolletas de filamento",
-     20,
-     "20 UNIDADES AMPOLLETAS LUZ CALIDA E-27"
-    ],
-    [
-     "47131704",
-     "Jabón de uso público o expendedoras de loción",
-     500,
-     "500 UNIDADES JABON BARRA INDIVIDUAL 20 GRS"
-    ],
-    [
-     "47131705",
-     "Accesorios para urinarios o aseos",
-     20,
-     "20 PAQUETES PASTILLA DE BAÑO 3 UNIDADES"
-    ],
-    [
-     "53131628",
-     "Shampoo",
-     500,
-     "500 UNIDADES SHAMPOO BOTELLA INDIVIDUAL 30 ML"
-    ],
-    [
-     "73101613",
-     "Servicios de producción de disolventes, glicoles o detergentes",
-     10,
-     "10 UNIDADES DETERGENTE LIQUIDO 3 LITROS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE SOLICITA LA ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE, DEPENDIENTE DE LA ZONA DE BIENESTAR COYHAIQUE\n\nSE SOLICITA LLENAR EL ANEXO QUE SE ADJUNTA (DECLARACION JURADA SIMPLE) PARA LOS OFERENTES POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACION",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -444,6 +385,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "838101-44-COT26",
+   "nombre": "ADQUISICION DE UTILES DE ASEO CASA DE HUESPEDES COYHAIQUE",
+   "organismo": "Zona Bienestar \"Coyhaique\" Bienestar Social",
+   "monto": 700000,
+   "cierre_iso": "2026-12-05T11:19:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolletas"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=838101-44-COT26",
+   "primera_vista_iso": "2026-12-03T10:38:45-03:00",
+   "removida_iso": "2026-12-05T12:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-545-COT26",
    "nombre": "COMPRA DE MATERIALES DE MANTENCIÓN Y REPARACIÓN UNIDAD CDP PUERTO AYSÉN",
@@ -1121,24 +1080,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1041-COT26",
    "primera_vista_iso": "2026-11-23T16:00:27-03:00",
    "removida_iso": "2026-11-28T13:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "734-227-COT26",
-   "nombre": "Materiales para la habilitación de base provisoria de SAMU Aysén",
-   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
-   "monto": 369694,
-   "cierre_iso": "2026-11-28T11:16:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=734-227-COT26",
-   "primera_vista_iso": "2026-11-26T11:00:27-03:00",
-   "removida_iso": "2026-11-28T12:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
