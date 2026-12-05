@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T15:00:25.483245-03:00",
+ "actualizado": "2026-12-05T15:16:15.475658-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 166,
+ "total_region": 163,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -19,7 +19,7 @@
    "motivos": [
     "audiovisuales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3797-576-COT26",
    "nombre": "COMPUTADORES - DISCO DE MEMORIA ",
    "organismo": "I MUNICIPALIDAD DE COCHRANE",
@@ -314,7 +314,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=613-45-COT26",
    "primera_vista_iso": "2026-12-02T13:00:28-03:00",
    "removida_iso": "2026-12-05T11:00:23-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null

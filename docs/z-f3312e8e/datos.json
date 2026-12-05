@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T15:00:25.483245-03:00",
+ "actualizado": "2026-12-05T15:16:15.475658-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 166,
+ "total_region": 163,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -65,7 +65,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1233615-1066-COT26",
    "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -294,7 +294,7 @@
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4778-428-COT26",
    "nombre": "RELE-SOLICITUDN° 11.304-E. INDUSTRIALES-SE SOLICITA LA COMPRA DEL SERVICIO DE INSTALACIÓN DE UN MEDIDOR DE GAS PARA LA LÍNEA DE ALIMENTACIÓN DE GAS GLP DEL CASINO DE FUNCIONARIOS DEL HRC",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
