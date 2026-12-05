@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:00:25.720184-03:00",
+ "actualizado": "2026-12-05T15:00:25.483245-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 172,
+ "total_region": 166,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,66 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisual",
-    "difusión",
-    "registro audiovisual"
-   ],
-   "nueva": true,
-   "codigo": "3797-575-COT26",
-   "nombre": "TARJETA DE MEMORIA PROGRAMA OLN",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 100000,
-   "cierre_iso": "2026-12-05T14:30:00-03:00",
-   "publicacion": "04-12 14:08",
-   "publicacion_iso": "2026-12-04T14:08:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "32101623",
-     "Memoria RDRAM (SDRAM)",
-     1,
-     "Se requiere la adquisición de 1 tarjeta de memoria SDXC SanDisk Extreme PRO de 256 GB, Clase 10, UHS-I, U3 y V30, con velocidad de lectura de hasta 200 MB/s y escritura de hasta 140 MB/s, destinada al almacenamiento y grabación de material audiovisual en resolución 4K.\n\nDEMAS CONCIDERACIONES Y EXIGENCIAS EN DOCUMENTO ADJUNTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-575-COT26",
-   "sin_detalle": false,
-   "descripcion": "En el marco de las actividades desarrolladas por la Oficina Local de la Niñez, se requiere la adquisición de una tarjeta de memoria que permita el correcto funcionamiento y almacenamiento de la cámara institucional de la OLN. Este insumo es indispensable para el registro audiovisual y fotográfico de actividades territoriales, jornadas de difusión, instancias de participación y acciones de promoción y prevención de derechos de niños, niñas y adolescentes (NNA) de la comuna.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": true,
-   "codigo": "3797-573-COT26",
-   "nombre": "TOLDO PROGRAMA OLN",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 250000,
-   "cierre_iso": "2026-12-05T14:30:00-03:00",
-   "publicacion": "04-12 13:56",
-   "publicacion_iso": "2026-12-04T13:56:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "30151901",
-     "Toldos",
-     1,
-     "Toldo plegable tipo araña (acordeón) de 3,00 x 3,00 metros (9 m² de cobertura) con estructura metálica de acero reforzado y recubrimiento anticorrosivo (pintura electrostática negra), tubos exteriores de sección cuadrada de al menos 30 x 30 mm y patas telescópicas regulables en 4 niveles de altura con despliegue rápido sin herramientas; debe incluir cubierta superior de lona textil impermeable de alta densidad (poliéster/Oxford).\nDEMAS CONSIDERACIONES DESCRITAS EN DOCUMENTO ADJUNTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-573-COT26",
-   "sin_detalle": false,
-   "descripcion": "En el marco de las actividades desarrolladas por la Oficina Local de la Niñez, se requiere la adquisición de un toldo institucional que permita contar con un espacio adecuado para la ejecución de actividades territoriales, jornadas de difusión y acciones de promoción y prevención de derechos de niños, niñas y adolescentes\n El gasto generado por esta compra será imputado de acuerdo con la aprobación de la Resolución Exenta N° 1163, de fecha 27.11.2026.- que autoriza Redistribución presupuestaria",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -321,6 +261,44 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-573-COT26",
+   "nombre": "TOLDO PROGRAMA OLN",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 250000,
+   "cierre_iso": "2026-12-05T14:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-573-COT26",
+   "primera_vista_iso": "2026-12-04T14:00:29-03:00",
+   "removida_iso": "2026-12-05T15:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "3797-575-COT26",
+   "nombre": "TARJETA DE MEMORIA PROGRAMA OLN",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 100000,
+   "cierre_iso": "2026-12-05T14:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisual",
+    "difusión",
+    "registro audiovisual"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-575-COT26",
+   "primera_vista_iso": "2026-12-04T15:00:26-03:00",
+   "removida_iso": "2026-12-05T15:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "613-45-COT26",
    "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
@@ -973,24 +951,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-579-COT26",
    "primera_vista_iso": "2026-11-27T17:00:26-03:00",
    "removida_iso": "2026-11-28T18:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1107283-201-COT26",
-   "nombre": "ADQUISICIÓN DE INSUMOS DE OFICINA, INSUMOS DE HIGIENE Y LABORATORIO,",
-   "organismo": "INSTITUTO DE INVESTIGACIONES AGROPECUARIAS",
-   "monto": 2800000,
-   "cierre_iso": "2026-11-28T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1107283-201-COT26",
-   "primera_vista_iso": "2026-11-26T19:00:24-03:00",
-   "removida_iso": "2026-11-28T16:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
