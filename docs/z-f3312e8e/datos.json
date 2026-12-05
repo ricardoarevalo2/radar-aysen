@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T12:00:27.717485-03:00",
+ "actualizado": "2026-12-05T13:00:22.540931-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 176,
+ "total_region": 174,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -123,7 +123,7 @@
    "motivos": [
     "Cables eléctricos y accesorios"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1233615-1065-COT26",
    "nombre": " DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -247,7 +247,7 @@
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1005-25-COT26",
    "nombre": "ADQUISICION EQUIPAMIENTO DE COCINA ",
    "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
@@ -1062,24 +1062,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1092-100-COT26",
    "primera_vista_iso": "2026-11-26T11:00:27-03:00",
    "removida_iso": "2026-11-28T14:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1041-COT26",
-   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación EMTP 29.05, despacho incluido a Chile Chico.",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 7000000,
-   "cierre_iso": "2026-11-28T12:13:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1041-COT26",
-   "primera_vista_iso": "2026-11-23T16:00:27-03:00",
-   "removida_iso": "2026-11-28T13:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
