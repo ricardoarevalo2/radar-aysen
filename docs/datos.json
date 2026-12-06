@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-06T15:02:36.963661-03:00",
+ "actualizado": "2026-12-06T16:00:33.210627-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 142,
+ "total_region": 141,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,59 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales"
-   ],
-   "nueva": false,
-   "codigo": "3797-576-COT26",
-   "nombre": "COMPUTADORES - DISCO DE MEMORIA ",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 3850000,
-   "cierre_iso": "2026-12-06T15:00:00-03:00",
-   "publicacion": "04-12 14:32",
-   "publicacion_iso": "2026-12-04T14:32:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "43211503",
-     "Notebook, laptop o computador portátil excepto Tablet PC",
-     1,
-     "Notebook: Igual o similar a ASUS ExpertBook B3 o Lenovo, procesador AMD Ryzen 7, Intel Core i7 o Intel Core 7, o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB, puerto de red RJ45 integrado y sistema operativo Windows 11 Pro. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     1,
-     "PC All-in-One Touch: Igual o similar a ASUS, HP o Lenovo, pantalla táctil, procesador Intel Core i5-1335U, AMD Ryzen 5 de rendimiento equivalente o superior, memoria RAM mínima de 8 GB, almacenamiento SSD mínimo de 240 GB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     1,
-     "PC All-in-One: Igual o similar a ASUS Vivo AiO 24 V241, procesador Intel Core i5, AMD Ryzen 5 o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     2,
-     "Disco SSD externo portátil: Igual o similar a Kingston XS1000, con capacidad de almacenamiento de 2 TB. Garantía mínima de 1 año.\nCONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     1,
-     "Tarjeta de memoria microSD: Igual o similar a SanDisk Extreme PRO, capacidad de 256 GB, Clase 10, U3 y V30, para grabadoras, DJI Osmo Pocket y otros dispositivos audiovisuales.\nCONSIDERAR ANEXO TECNICO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-576-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquirir computadores para fortalecer el desempeño del las Distintas Áreas De la Municipalidad Mejorando la productividad, así mismo los discos y memoria para Comunicacioens e Informatica",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -328,6 +275,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-576-COT26",
+   "nombre": "COMPUTADORES - DISCO DE MEMORIA ",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 3850000,
+   "cierre_iso": "2026-12-06T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-576-COT26",
+   "primera_vista_iso": "2026-12-04T15:00:26-03:00",
+   "removida_iso": "2026-12-06T16:00:33-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3797-573-COT26",
    "nombre": "TOLDO PROGRAMA OLN",
@@ -927,24 +892,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-580-COT26",
    "primera_vista_iso": "2026-11-27T18:00:34-03:00",
    "removida_iso": "2026-11-29T19:00:33-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1195-635-COT26",
-   "nombre": "Contratación de servicio de caracterización de personaje navideño (Viejo Pascuero)",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 1500000,
-   "cierre_iso": "2026-11-29T16:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-635-COT26",
-   "primera_vista_iso": "2026-11-26T17:00:26-03:00",
-   "removida_iso": "2026-11-29T17:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
