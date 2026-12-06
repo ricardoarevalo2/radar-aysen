@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-06T09:00:24.664829-03:00",
+ "actualizado": "2026-12-06T10:00:27.569882-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 145,
+ "total_region": 147,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -227,6 +227,73 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-35-COT26",
    "sin_detalle": false,
    "descripcion": "La adquisición de este material gráfico busca fortalecer la identidad visual y apoyar la comunicación y difusión contribuyendo a la identidad y lineamientos del Servicio Nacional de Reinserción Social Juvenil.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusion",
+    "publicidad",
+    "publicitaria"
+   ],
+   "nueva": true,
+   "codigo": "4144-362-COT26",
+   "nombre": "Se requiere a adquisicion de pendon y materiales de difusion , Programa Oficina Local de la Niñez",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "unidad": "Finanzas",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-10T09:00:00-03:00",
+   "publicacion": "06-12 09:03",
+   "publicacion_iso": "2026-12-06T09:03:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101502",
+     "Publicidad en carteles",
+     4,
+     "mini pendon roller 30 x 40 cm"
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     100,
+     "volantestamañño 1/2 carta 4/0 color una cara"
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     100,
+     "dipticos tamaño carta 4/4 color en papel couche 170 gms"
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     100,
+     "tripticos tamaño oficio 4/4 color en papel couche 170 gms"
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     25,
+     "afiches tamaño 30 x 40 cm impresos 4/0 color en papel couche 170 gms o papel sintetico"
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     100,
+     "calendario de pared lamia en papel couche 300 gms 37 x 27cm mas taco calendario mes a la vista terminacion fleje metalico"
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     99,
+     "calendarios mafneticos para refrigerador de 7 x 5 cm mas taco"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere a adquisicion de pendon y materiales de difusion , Programa Oficina Local de la Niñez. Se adjuntan terminos de referencia para solictud",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
