@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T13:00:29.728869-03:00",
+ "actualizado": "2026-12-07T14:00:27.621865-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 130,
+ "total_region": 136,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -128,6 +128,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
    "sin_detalle": false,
    "descripcion": "Contar con sets de numeración para la disciplina de ciclismo, con el fin de\nasegurar la correcta identificación de los competidores y el adecuado control\ntécnico durante el desarrollo de los Juegos Deportivos Escolares.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "272-18-COT26",
+   "nombre": "SERVICIO INTEGRAL DE CATERING, PRESENTACIÓN DIGITAL Y EQUIPAMIENTO PARA CEREMONIA DE INAUGURACIÓN DE OBRA DE RIEGO EN CHILE CHICO – SEREMI DE AGRICULTURA DE LA REGIÓN DE AYSÉN",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI XI Región",
+   "monto": 1200000,
+   "cierre_iso": "2026-12-09T16:00:00-03:00",
+   "publicacion": "07-12 13:26",
+   "publicacion_iso": "2026-12-07T13:26:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "1. Servicio de catering para 50 participantes\n2. Elaboración y proyección de presentación digital\n3. Equipamiento de amplificación e implementos para la ceremonia\n4. Montaje y desmontaje"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=272-18-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la Región de Aysén (en adelante, la SEREMI) requiere contratar un servicio integral de catering, elaboración y proyección de una presentación digital y provisión de equipamiento para la ceremonia de inauguración de la obra denominada “Revestimiento del canal de riego extrapredial derivado callejón Velásquez Km 0-1,020 perteneciente a la Comunidad de Aguas Canal Chile Chico”, en el marco del convenio extrapresupuestario suscrito con el GORE",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
