@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T04:00:29-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "553153-21-COT26": {
   "codigo": "553153-21-COT26",
@@ -60,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T04:00:29-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "868-118-COT26": {
   "codigo": "868-118-COT26",
@@ -515,14 +515,14 @@
   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
   "unidad": "H Puerto Aysén",
   "monto": 3100000,
-  "cierre_iso": "2026-12-07T12:00:00-03:00",
+  "cierre_iso": "2026-12-12T13:00:00-03:00",
   "tipo": "OPORTUNIDAD",
   "motivos": [
    "Enfriamiento (aires acondicionados)"
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
   "primera_vista_iso": "2026-12-02T11:00:31-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -711,7 +711,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=868-131-COT26",
   "primera_vista_iso": "2026-12-03T17:00:28-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -799,7 +799,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
   "primera_vista_iso": "2026-12-04T12:00:29-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -862,7 +862,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-428-COT26",
   "primera_vista_iso": "2026-12-04T15:00:26-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -883,7 +883,49 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-93-COT26",
   "primera_vista_iso": "2026-12-07T08:00:28-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "2493-120-COT26": {
+  "codigo": "2493-120-COT26",
+  "nombre": "MANTENCION Y REPARACION DEL GENERADOR ELECTRICO",
+  "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+  "unidad": "DIRECCION DE TRANSITO",
+  "monto": 2000000,
+  "cierre_iso": "2026-12-09T08:00:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Conectores, enchufes y terminales"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=2493-120-COT26",
+  "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "3540-336-COT26": {
+  "codigo": "3540-336-COT26",
+  "nombre": " Reptos, bateria e Insumos para Generador Kolvo",
+  "organismo": "Ejercito de Chile",
+  "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+  "monto": 350000,
+  "cierre_iso": "2026-12-10T12:00:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "generador"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=3540-336-COT26",
+  "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,

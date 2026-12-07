@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T12:00:27.684618-03:00",
+ "actualizado": "2026-12-07T13:00:29.728869-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 126,
+ "total_region": 130,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,6 +14,35 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1403-565-COT26",
+   "nombre": "MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 979132,
+   "cierre_iso": "2026-12-08T13:00:00-03:00",
+   "publicacion": "07-12 12:01",
+   "publicacion_iso": "2026-12-07T12:01:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "25101702",
+     "Vehículos de policía",
+     1,
+     "01 MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263,  BWPK-63"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-565-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -69,6 +98,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
    "sin_detalle": false,
    "descripcion": "Contratación del servicio de producción, organización, coordinación logística y ejecución integral de la Rueda de Negocios «Aysén Crece Contigo 2026», destinada a promover la vinculación empresarial, generar oportunidades comerciales y fortalecer el desarrollo productivo regional, conforme a las especificaciones técnicas y condiciones establecidas en la minuta de requerimiento adjunta.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "1201-233-COT26",
+   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
+   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+   "unidad": "I.N.D. REGION XI",
+   "monto": 400000,
+   "cierre_iso": "2026-12-09T15:00:00-03:00",
+   "publicacion": "07-12 12:05",
+   "publicacion_iso": "2026-12-07T12:05:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101507",
+     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
+     200,
+     "Sets de\nNumeración\nCompetencia\nCiclismo, según TDR adjunta"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
+   "sin_detalle": false,
+   "descripcion": "Contar con sets de numeración para la disciplina de ciclismo, con el fin de\nasegurar la correcta identificación de los competidores y el adecuado control\ntécnico durante el desarrollo de los Juegos Deportivos Escolares.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },

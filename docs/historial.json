@@ -60,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T05:00:32-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "2042-448-COT26": {
   "codigo": "2042-448-COT26",
@@ -81,7 +81,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T05:00:32-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "1233615-1049-COT26": {
   "codigo": "1233615-1049-COT26",
@@ -124,7 +124,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T04:00:29-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "4066-573-COT26": {
   "codigo": "4066-573-COT26",
@@ -145,7 +145,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T05:00:32-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "1233615-1058-COT26": {
   "codigo": "1233615-1058-COT26",
@@ -166,7 +166,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T05:00:32-03:00"
+  "adj_revisado_iso": "2026-12-07T13:00:29-03:00"
  },
  "1403-534-COT26": {
   "codigo": "1403-534-COT26",
@@ -372,7 +372,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-119-COT26",
   "primera_vista_iso": "2026-12-01T11:00:28-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -607,7 +607,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-35-COT26",
   "primera_vista_iso": "2026-12-02T18:00:27-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -779,7 +779,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
   "primera_vista_iso": "2026-12-06T10:00:27-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -800,7 +800,50 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
   "primera_vista_iso": "2026-12-07T12:00:27-03:00",
-  "ultima_activa_iso": "2026-12-07T12:00:27-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1403-565-COT26": {
+  "codigo": "1403-565-COT26",
+  "nombre": "MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63",
+  "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+  "unidad": "Región de Aysén",
+  "monto": 979132,
+  "cierre_iso": "2026-12-08T13:00:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "radio"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1403-565-COT26",
+  "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1201-233-COT26": {
+  "codigo": "1201-233-COT26",
+  "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
+  "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+  "unidad": "I.N.D. REGION XI",
+  "monto": 400000,
+  "cierre_iso": "2026-12-09T15:00:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "publicidad",
+   "publicitarios"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
+  "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+  "ultima_activa_iso": "2026-12-07T13:00:29-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,

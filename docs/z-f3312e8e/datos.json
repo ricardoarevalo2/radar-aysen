@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T12:00:27.684618-03:00",
+ "actualizado": "2026-12-07T13:00:29.728869-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 126,
+ "total_region": 130,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,101 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "nueva": false,
-   "codigo": "418-1930-COT26",
-   "nombre": "COHM-SERVICIO DE MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN.",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
-   "unidad": "H Puerto Aysén",
-   "monto": 3100000,
-   "cierre_iso": "2026-12-07T12:00:00-03:00",
-   "publicacion": "02-12 10:59",
-   "publicacion_iso": "2026-12-02T10:59:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101701",
-     "Aires acondicionados",
-     1,
-     "SE REQUIERE SUMINISTRO E INSTALACION ELECTRICA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "40101701",
-     "Aires acondicionados",
-     1,
-     "SE REQUIERE SUMINISTRO E INSTALACION DE AIRE ACONDICIONADO 24.000 BTU (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     3,
-     "SE REQUIERE ESTRUCTURA TABIQUE (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     3,
-     "SE REQUIERE AISLACION ACUSTICA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     6,
-     "SE REQUIERE REVESTIMIENTO MURO (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE MARCO PUERTA  ALUMINIO BLANCO (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     2,
-     "SE REQUIERE CORNIZA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     6,
-     "SE REQUIERE PINTURA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     5,
-     "SE REQUIERE BARRERA SANITARIA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE INSTALACION PUERTA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE CERRADURA PUERTA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE ASEO Y ENTREGA DE OBRA (Según especificaciones técnicas y Itemizado adjunto)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -258,6 +163,130 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "2493-120-COT26",
+   "nombre": "MANTENCION Y REPARACION DEL GENERADOR ELECTRICO",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DE TRANSITO",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-09T08:00:00-03:00",
+   "publicacion": "07-12 12:49",
+   "publicacion_iso": "2026-12-07T12:49:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26111601",
+     "Generadores diesel",
+     1,
+     "UNA LIMPIEZA DE GENERADOR"
+    ],
+    [
+     "26111601",
+     "Generadores diesel",
+     1,
+     "UNA PUESTA EN MARCHA DEL GENERADOR ELECTRICO"
+    ],
+    [
+     "26111703",
+     "Baterías para vehículos",
+     1,
+     "proveer e intastalacion de bateria V"
+    ],
+    [
+     "39121432",
+     "Terminales eléctricos",
+     1,
+     "UNA MANTENCION DE TABLERO DE TRANSFFERENCIA DEL GENEDADOR ELECTRICO"
+    ],
+    [
+     "40161502",
+     "Filtros de agua",
+     2,
+     "PROVEER E INSTALACION DE (2) FLTROS DE PETROLEO"
+    ],
+    [
+     "40161502",
+     "Filtros de agua",
+     1,
+     "PROEER INSTALACION DE FILTRO DE DESCANTADOR DE AGUA (1)"
+    ],
+    [
+     "40161502",
+     "Filtros de agua",
+     20,
+     "PROEER INSTALACION DE ANTICONGELANTE."
+    ],
+    [
+     "40161504",
+     "Filtros de aceite",
+     1,
+     "PROVEER E INSTALACION DE  FILTRO ACEITE (1)"
+    ],
+    [
+     "40161505",
+     "Filtros de aire",
+     1,
+     "PROVEER E INSTALACION DE FILTRO DE AIRE (ML)"
+    ],
+    [
+     "40161513",
+     "Filtros de combustible",
+     20,
+     "PROVEER E INTALACION DE ACEITE"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2493-120-COT26",
+   "sin_detalle": false,
+   "descripcion": "se requieres contratar los servicios de mantencion y reparacion de generador electrico del terminal de buses prveer instalar una bateriade 24v. filtro de aire filtro de aceite filtro de petroleo fltro de agua  intalar aceite mas matencion del tablero de transferencia limpieza en generador ousta en marcha con materiales incluidos en la cotizacion envir la acreditacion de la a sec",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "3540-336-COT26",
+   "nombre": " Reptos, bateria e Insumos para Generador Kolvo",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "monto": 350000,
+   "cierre_iso": "2026-12-10T12:00:00-03:00",
+   "publicacion": "07-12 12:03",
+   "publicacion_iso": "2026-12-07T12:03:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26111709",
+     "Baterías de níquel-cadmio",
+     1,
+     "Bateria 12V 32 AMP BORNES TIPO TORNILLO, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 100.000. IVA INCLUIDO"
+    ],
+    [
+     "39121608",
+     "Fusibles de clase",
+     1,
+     "Fusible 30A 250V, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 20.000. IVA INCLUIDO"
+    ],
+    [
+     "40151605",
+     "Compresores de motor",
+     1,
+     "MOTOR DE ARRANQUE N°QD114A 12V 1.2KW, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 230.000. IVA INCLUIDO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-336-COT26",
+   "sin_detalle": false,
+   "descripcion": "Indicar plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios. (LEER TÉRMINOS DE REFERENCIA ADJUNTO). Plazo desde emisión orden de compra, presupuesto disponible por ítems o línea, ajustar presupuesto*****",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
    "nueva": false,
@@ -281,6 +310,101 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-131-COT26",
    "sin_detalle": false,
    "descripcion": "Servicio de limpieza y desinfección de propiedad ubicada en Ejercito 405, Coyhaique. El servicio debe incluir:\n•Limpieza y sanitización de estanque de acumulación de agua potable; Reparación de rebalse existente de estanque; Mantención base soporte bombas; Aseo y limpieza de sala de bombas",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "nueva": false,
+   "codigo": "418-1930-COT26",
+   "nombre": "COHM-SERVICIO DE MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "unidad": "H Puerto Aysén",
+   "monto": 3100000,
+   "cierre_iso": "2026-12-12T13:00:00-03:00",
+   "publicacion": "02-12 10:59",
+   "publicacion_iso": "2026-12-02T10:59:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40101701",
+     "Aires acondicionados",
+     1,
+     "SE REQUIERE SUMINISTRO E INSTALACION ELECTRICA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "40101701",
+     "Aires acondicionados",
+     1,
+     "SE REQUIERE SUMINISTRO E INSTALACION DE AIRE ACONDICIONADO 24.000 BTU (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     3,
+     "SE REQUIERE ESTRUCTURA TABIQUE (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     3,
+     "SE REQUIERE AISLACION ACUSTICA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     6,
+     "SE REQUIERE REVESTIMIENTO MURO (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1,
+     "SE REQUIERE MARCO PUERTA  ALUMINIO BLANCO (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     2,
+     "SE REQUIERE CORNIZA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     6,
+     "SE REQUIERE PINTURA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     5,
+     "SE REQUIERE BARRERA SANITARIA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1,
+     "SE REQUIERE INSTALACION PUERTA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1,
+     "SE REQUIERE CERRADURA PUERTA (Según especificaciones técnicas y Itemizado adjunto)"
+    ],
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1,
+     "SE REQUIERE ASEO Y ENTREGA DE OBRA (Según especificaciones técnicas y Itemizado adjunto)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
    "en_gracia": false,
    "desaparecida_iso": ""
   }
