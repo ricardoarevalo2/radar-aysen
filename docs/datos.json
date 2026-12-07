@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-06T20:00:25.491599-03:00",
+ "actualizado": "2026-12-06T21:00:25.605598-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 140,
+ "total_region": 139,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,53 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "1294237-70-COT26",
-   "nombre": "Servicio de impresion, plisado y corte programa Salud Mental",
-   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
-   "unidad": "ID 1294237 - Centro Comunal CCS",
-   "monto": 1000000,
-   "cierre_iso": "2026-12-06T20:00:00-03:00",
-   "publicacion": "03-12 15:12",
-   "publicacion_iso": "2026-12-03T15:12:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82121507",
-     "Impresión de papelería o formularios comerciales",
-     1000,
-     "Servicio de impresión de 1.000 dípticos publicitarios e informativos en tamaño carta abierto (21,59 x 27,94 cm) y media carta cerrado (13,97 x 21,59 cm aprox.), impresos en tiro y retiro (4/4) a full color en alta resolución sobre papel opalina lisa blanca de 200 g, con terminación de plisado (hendido) al centro para evitar quebraduras y entregados debidamente doblados. El diseño será proporcionado por el mandante en formato PDF listo para imprenta. DIPTICO ADJUNTO."
-    ],
-    [
-     "82121507",
-     "Impresión de papelería o formularios comerciales",
-     1000,
-     "Servicio de impresión y corte recto de tarjetas (formato 9 x 5 cm), impresas por ambas caras en tiro y retiro (4/4) a full color en alta resolución sobre papel opalina lisa blanca de 240 g, con terminación de corte recto a medida y entregadas en cajas o paquetes ordenados. El diseño será proporcionado por el mandante en formato PDF listo para imprenta. PLAN DE SEGURIDAD ADJUNTO."
-    ],
-    [
-     "82121507",
-     "Impresión de papelería o formularios comerciales",
-     996,
-     "Servicio de impresión de 996 afiches cuadrados en total, correspondientes a 6 diseños distintos (166 unidades por cada diseño), en formato de 20 x 20 cm, impresos por una cara en tiro (4/0) a full color en alta resolución sobre papel opalina lisa blanca de 200 g, con terminación de corte recto a medida y entregados debidamente separados por diseño. El diseño será proporcionado por el mandante en formato PDF listo para imprenta. MITOS Y REALIDAD SUICIDIO ADJUNTO."
-    ],
-    [
-     "82121507",
-     "Impresión de papelería o formularios comerciales",
-     2000,
-     "Servicio de impresión de 2.000 afiches en total en tamaño media carta (13,97 x 21,59 cm), correspondientes a 2 diseños distintos (1.000 unidades por cada diseño), impresos por una cara en tiro (4/0) a full color en alta resolución sobre papel opalina lisa blanca de 200 g, con terminación de corte recto a medida y entregados debidamente separados por diseño. Los archivos serán proporcionados por el mandante en formato PDF listos para imprenta. AFICHE ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-70-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de impresión, plisado y corte recto conforme a las especificaciones técnicas detalladas en cada ítem de esta solicitud. Es requisito obligatorio adjuntar una cotización formal que indique el plazo de entrega (el cual no podrá superar los 5 días hábiles) e incluya el costo de despacho en la comuna de Coyhaique dentro del valor total ofertado.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -276,6 +229,24 @@
  ],
  "historial": [
   {
+   "codigo": "1294237-70-COT26",
+   "nombre": "Servicio de impresion, plisado y corte programa Salud Mental",
+   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-06T20:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-70-COT26",
+   "primera_vista_iso": "2026-12-03T16:00:30-03:00",
+   "removida_iso": "2026-12-06T21:00:25-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "3797-576-COT26",
    "nombre": "COMPUTADORES - DISCO DE MEMORIA ",
    "organismo": "I MUNICIPALIDAD DE COCHRANE",
@@ -288,7 +259,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-576-COT26",
    "primera_vista_iso": "2026-12-04T15:00:26-03:00",
    "removida_iso": "2026-12-06T16:00:33-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
