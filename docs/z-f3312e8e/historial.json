@@ -401,7 +401,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T02:00:24-03:00"
+  "adj_revisado_iso": "2026-12-07T08:00:28-03:00"
  },
  "3765-398-COT26": {
   "codigo": "3765-398-COT26",
@@ -424,7 +424,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T02:00:24-03:00"
+  "adj_revisado_iso": "2026-12-07T08:00:28-03:00"
  },
  "4644-169-COT26": {
   "codigo": "4644-169-COT26",
@@ -566,7 +566,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
   "primera_vista_iso": "2026-12-02T11:00:31-03:00",
-  "ultima_activa_iso": "2026-12-07T07:00:30-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -677,7 +677,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T02:00:24-03:00"
+  "adj_revisado_iso": "2026-12-07T08:00:28-03:00"
  },
  "838101-44-COT26": {
   "codigo": "838101-44-COT26",
@@ -698,7 +698,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T02:00:24-03:00"
+  "adj_revisado_iso": "2026-12-07T08:00:28-03:00"
  },
  "1521-104-COT26": {
   "codigo": "1521-104-COT26",
@@ -719,7 +719,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-07T02:00:24-03:00"
+  "adj_revisado_iso": "2026-12-07T08:00:28-03:00"
  },
  "1403-548-COT26": {
   "codigo": "1403-548-COT26",
@@ -755,7 +755,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=868-131-COT26",
   "primera_vista_iso": "2026-12-03T17:00:28-03:00",
-  "ultima_activa_iso": "2026-12-07T07:00:30-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -822,7 +822,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1065-COT26",
   "primera_vista_iso": "2026-12-04T12:00:29-03:00",
-  "ultima_activa_iso": "2026-12-07T07:00:30-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -843,7 +843,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
   "primera_vista_iso": "2026-12-04T12:00:29-03:00",
-  "ultima_activa_iso": "2026-12-07T07:00:30-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -864,7 +864,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4140-117-COT26",
   "primera_vista_iso": "2026-12-04T13:00:36-03:00",
-  "ultima_activa_iso": "2026-12-07T07:00:30-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -906,7 +906,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-428-COT26",
   "primera_vista_iso": "2026-12-04T15:00:26-03:00",
-  "ultima_activa_iso": "2026-12-07T07:00:30-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1286962-93-COT26": {
+  "codigo": "1286962-93-COT26",
+  "nombre": "DMH / SOL 150 ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR PARA CENTRO RECREATIVO \"ALCALDE OSCAR CATALAN SANCHEZ\"",
+  "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+  "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+  "monto": 1200000,
+  "cierre_iso": "2026-12-08T10:00:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Materiales de física de energía y electricidad"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-93-COT26",
+  "primera_vista_iso": "2026-12-07T08:00:28-03:00",
+  "ultima_activa_iso": "2026-12-07T08:00:28-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
