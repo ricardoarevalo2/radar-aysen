@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T17:00:31.910646-03:00",
+ "actualizado": "2026-12-07T18:00:26.858980-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 147,
+ "total_region": 158,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -158,6 +158,42 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
    "sin_detalle": false,
    "descripcion": "Contratación del servicio de producción, organización, coordinación logística y ejecución integral de la Rueda de Negocios «Aysén Crece Contigo 2026», destinada a promover la vinculación empresarial, generar oportunidades comerciales y fortalecer el desarrollo productivo regional, conforme a las especificaciones técnicas y condiciones establecidas en la minuta de requerimiento adjunta.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1072-COT26",
+   "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (CAMARA DIGITAL y SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 1278000,
+   "cierre_iso": "2026-12-09T11:00:00-03:00",
+   "publicacion": "07-12 17:34",
+   "publicacion_iso": "2026-12-07T17:34:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "45121504",
+     "Cámaras digitales",
+     1,
+     "Cámara ZV-1F para videoblogs SONY o equivalente, de acuerdo a caracteristicas técnicas detalladas en requerimiento adjunto a la presente compra"
+    ],
+    [
+     "82101507",
+     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
+     6,
+     "Kit de Poste Separador de fila pilar de acero con cinta retráctil azul para Liceo Politécnico A-1 de Puerto Aysén, de acuerdo al requerimiento adjunto a la presente compra"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1072-COT26",
+   "sin_detalle": false,
+   "descripcion": "La adquisición de recursos tiene como finalidad fortalecer los procesos de enseñanza y aprendizaje mediante experiencias prácticas, innovadoras y contextualizadas. Estos implementos permitirán desarrollar competencias tecnológicas, comunicativas, técnicas y laborales, fomentar la creatividad, el trabajo colaborativo y la participación",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
