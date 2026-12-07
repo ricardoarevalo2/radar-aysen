@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T16:00:25.907167-03:00",
+ "actualizado": "2026-12-07T17:00:31.910646-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 137,
+ "total_region": 147,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,53 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": false,
-   "codigo": "1005-25-COT26",
-   "nombre": "ADQUISICION EQUIPAMIENTO DE COCINA ",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Dirección de Vialidad - XI Región - Provincia Puerto Aysen",
-   "monto": 800000,
-   "cierre_iso": "2026-12-07T16:00:00-03:00",
-   "publicacion": "04-12 11:08",
-   "publicacion_iso": "2026-12-04T11:08:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "30201606",
-     "Cocinas domésticas",
-     1,
-     "Cocina a gas de acuerdo a especificaciones adjuntas"
-    ],
-    [
-     "52141501",
-     "Refrigeradores domésticos",
-     1,
-     "Regrigerador de acuerdo a especificaciones adjuntas"
-    ],
-    [
-     "52141502",
-     "Hornos microondas domésticos",
-     1,
-     "Horno eléctrico de acuerdo a especificaciones adjuntas"
-    ],
-    [
-     "52141502",
-     "Hornos microondas domésticos",
-     1,
-     "Microondas de acuerdo a especificaciones adjuntas"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Dirección de Vialidad de la Provincia de Aysén (administración directa) requiere adquirir artefactos de equipamiento de cocina destinados a los funcionarios de Conservación por Administración Directa. Esta adquisición responde a la contingencia generada por el cierre del Puente Presidente Ibáñez en la ciudad de Puerto Aysén.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -351,6 +304,35 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "854-45-COT26",
+   "nombre": "CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE, JUNJI XI.",
+   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
+   "unidad": "Junji - XI Región",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-10T15:00:00-03:00",
+   "publicacion": "07-12 16:23",
+   "publicacion_iso": "2026-12-07T16:23:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121310",
+     "Cajas de uso general",
+     40,
+     "40 CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE, MANILLAS LATERALES. RESISTENTE, MEDIDAS APROX. 40X45X95."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=854-45-COT26",
+   "sin_detalle": false,
+   "descripcion": "CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
    "nueva": false,
@@ -445,6 +427,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1005-25-COT26",
+   "nombre": "ADQUISICION EQUIPAMIENTO DE COCINA ",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "monto": 800000,
+   "cierre_iso": "2026-12-07T16:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
+   "primera_vista_iso": "2026-12-04T12:00:29-03:00",
+   "removida_iso": "2026-12-07T17:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1065-COT26",
    "nombre": " DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
@@ -1044,24 +1044,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2494-327-COT26",
    "primera_vista_iso": "2026-11-30T10:00:39-03:00",
    "removida_iso": "2026-12-01T11:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1494998-32-COT26",
-   "nombre": "SERVICIO DE INSTALACIONES Y MEJORAMIENTO ELÉCTRICO EN EL PARQUE NACIONAL CERRO CASTILLO, DIRECCIÓN REGIONAL DE AYSÉN, CONVENIO SBAP-CONAF.",
-   "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
-   "monto": 1200000,
-   "cierre_iso": "2026-11-30T16:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1494998-32-COT26",
-   "primera_vista_iso": "2026-11-27T17:00:26-03:00",
-   "removida_iso": "2026-11-30T17:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
