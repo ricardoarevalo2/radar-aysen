@@ -1,67 +1,9 @@
 {
- "actualizado": "2026-12-07T15:04:26.077717-03:00",
+ "actualizado": "2026-12-07T16:06:33.851296-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4621,
- "total_aysen": 84,
+ "total_chile": 4384,
+ "total_aysen": 78,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "3791-98-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "L2 Materiales Herramientas y EPP proyecto FRIL Señalética en Raúl Marín",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "unidad": "Finanzas · Cisnes",
-   "comuna": "Cisnes",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "publicacion": "11-11 16:29",
-   "publicacion_iso": "2026-11-11T16:29:00-03:00",
-   "cierre": "07-12 15:30",
-   "cierre_iso": "2026-12-07T15:30:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "Adquisición de Materiales, Herramientas y EPP de proyecto FRIL Construcción Señalética Vial y Espacios Públicos en Puerto Raúl Marín Balmaceda, Segunda Licitación",
-   "productos": [
-    [
-     "30131501",
-     "Bloques de cemento",
-     1.0,
-     "Línea 1: Adoquines, cemento y otros. Hasta $51.895.424.- impuesto incluido, de acuerdo a detalle."
-    ],
-    [
-     "30221010",
-     "Zona de juegos infantiles",
-     1.0,
-     "Linea 2: TRES JUEGOS MODULARES DE MADERA. Hasta: $31.355.370.- Iva Incluido"
-    ],
-    [
-     "30221010",
-     "Zona de juegos infantiles",
-     1.0,
-     "LÍNEA 3: MOBILIARIO URBANO, MÁQUINAS DE EJERCICIO Y SUPERFICIE DE SEGURIDAD. Hasta: $26.305.664.- Iva Incluido"
-    ],
-    [
-     "30102212",
-     "Plancha de cinc",
-     1.0,
-     "LÍNEA 4: CUBIERTA TECHO Y AGUAS LLUVIAS SECTOR MÁQUINAS DE EJERCICIO Hasta: $4.839.492.- Iva Incluido"
-    ],
-    [
-     "72102201",
-     "Instalación o servicio de sistemas de energía eléctrica",
-     1.0,
-     "LÍNEA 5: INSTALACIÓN ELÉCTRICA PLAZOLETAS. Hasta $24.343.663.- Iva Incluido"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-98-LP26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "POSIBLE",
@@ -274,6 +216,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LP",
+   "codigo": "3791-98-LP26",
+   "nombre": "L2 Materiales Herramientas y EPP proyecto FRIL Señalética en Raúl Marín",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "monto": null,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-07T15:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-98-LP26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-07T16:06:33-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "L1",

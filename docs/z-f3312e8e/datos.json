@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T15:00:27.877168-03:00",
+ "actualizado": "2026-12-07T16:00:25.907167-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 141,
+ "total_region": 137,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -157,6 +157,41 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-93-COT26",
    "sin_detalle": false,
    "descripcion": "la adquisición permitirá disponer de una fuente autónoma de energía eléctrica en el Centro Recreativo \"Alcalde Oscar Catalán Sánchez\" facilitando el funcionamiento de equipos eléctricos para las labores operativas asociadas a la administranción del centro",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "1403-500-COT26",
+   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIESEL PARA GRUPO ELECTROGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 292460,
+   "cierre_iso": "2026-12-08T15:45:00-03:00",
+   "publicacion": "01-12 18:55",
+   "publicacion_iso": "2026-12-01T18:55:00-03:00",
+   "ofertas": 2,
+   "productos": [
+    [
+     "15101505",
+     "Diesel",
+     100,
+     "100 LITROS DE PETROLEO DIESEL PARA GENERADOR ESTACIONARIO Y PORTATIL."
+    ],
+    [
+     "15101507",
+     "Bencina",
+     60,
+     "60 LITROS DE BENCINA DE 93 OCTANOS PARA MOTOTRONZADORA, MOTOBOMBA Y EQUIPAMIENTO MENOR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-500-COT26",
+   "sin_detalle": false,
+   "descripcion": "LOS PRODUCTOS DEBEN SER ENTREGADOS EN ARMANDO HERNANDEZ 576, PUERTO AYSEN. FLETE INCLUIDO EN PRECIO OFERTADO. SE DESESTIMARAN OFERTAS VALORADAS EN 0 - 1 PESO. SERAN VALIDAS LAS OFERTAS QUE CUMPLAN CON LA TOTALIDAD DE LOS PRODUCTOS. CRITERIOS: 50% PRECIO, 20% PLAZO DE ENTREGA, 10% SUSTENTABILIDAD Y 20% PROVEEDOR LOCAL. NO SE ACEPTARAN OFERTAS CON ENTREGA IGUAL O SUPERIOR A 4 DIAS HABILES.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -861,24 +896,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26",
    "primera_vista_iso": "2026-11-30T12:00:30-03:00",
-   "removida_iso": "2026-12-02T20:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-500-COT26",
-   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIESEL PARA GRUPO ELECTROGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 292460,
-   "cierre_iso": "2026-12-02T19:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-500-COT26",
-   "primera_vista_iso": "2026-12-01T19:00:27-03:00",
    "removida_iso": "2026-12-02T20:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
