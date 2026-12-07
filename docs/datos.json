@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T11:00:30.214120-03:00",
+ "actualizado": "2026-12-07T12:00:27.684618-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 124,
+ "total_region": 126,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -40,6 +40,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-35-COT26",
    "sin_detalle": false,
    "descripcion": "La adquisición de este material gráfico busca fortalecer la identidad visual y apoyar la comunicación y difusión contribuyendo a la identidad y lineamientos del Servicio Nacional de Reinserción Social Juvenil.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1538639-25-COT26",
+   "nombre": "Servicio de producción integral Rueda de Negocios «Aysén Crece Contigo 2026».",
+   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "unidad": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-09T10:00:00-03:00",
+   "publicacion": "07-12 11:15",
+   "publicacion_iso": "2026-12-07T11:15:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Servicio integral de producción y difusión de la Rueda de Negocios «Aysén Crece Contigo», a realizarse el 17 de diciembre de 2026 en Coyhaique. Incluye recinto, alimentación, mobiliario, equipamiento audiovisual, señalética, material gráfico, personal de apoyo, animación, cobertura comunicacional e informe final, conforme a minuta de requerimiento adjunta. Fecha máxima de ejecución: 21 de diciembre de 2026."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
+   "sin_detalle": false,
+   "descripcion": "Contratación del servicio de producción, organización, coordinación logística y ejecución integral de la Rueda de Negocios «Aysén Crece Contigo 2026», destinada a promover la vinculación empresarial, generar oportunidades comerciales y fortalecer el desarrollo productivo regional, conforme a las especificaciones técnicas y condiciones establecidas en la minuta de requerimiento adjunta.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -757,43 +786,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-573-COT26",
    "primera_vista_iso": "2026-11-27T17:00:26-03:00",
    "removida_iso": "2026-11-30T16:00:23-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "868-120-COT26",
-   "nombre": "SERVICIO DE OPERACIÓN TECNICA PARA LA TRANSMISIÓN EN VIVO DE LAS SESIONES PLENARIAS Y TRABAJO DE COMISIONES DEL CONSEJO REGIONAL DE AYSÉN ",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "monto": 3712800,
-   "cierre_iso": "2026-11-30T12:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales",
-    "transmisión en vivo"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-120-COT26",
-   "primera_vista_iso": "2026-11-27T14:00:26-03:00",
-   "removida_iso": "2026-11-30T13:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4609-336-COT26",
-   "nombre": "SERVICIO DE PRODUCCION EVENTO",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "monto": 7200000,
-   "cierre_iso": "2026-11-30T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-336-COT26",
-   "primera_vista_iso": "2026-11-27T16:08:41-03:00",
-   "removida_iso": "2026-11-30T13:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

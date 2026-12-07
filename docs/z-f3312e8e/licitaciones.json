@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T11:03:27.364016-03:00",
+ "actualizado": "2026-12-07T12:04:14.896631-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4898,
- "total_aysen": 85,
+ "total_chile": 4933,
+ "total_aysen": 87,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -236,6 +236,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-23-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos",
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "3791-110-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Reposición Alumbrado Salida Norte de Puerto Cisnes",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas · Cisnes",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 45727648.0,
+   "moneda": "CLP",
+   "publicacion": "07-12 11:24",
+   "publicacion_iso": "2026-12-07T11:24:56.497000-03:00",
+   "cierre": "07-01 15:30",
+   "cierre_iso": "2027-01-07T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Licitación para la contratación de las obras del proyecto 'Reposición de Alumbrado Público salida Norte de Puerto Cisnes, Comuna de Cisnes, código ID 11202250708-C', según lo indican los antecedentes anexados.",
+   "productos": [
+    [
+     "39111603",
+     "Alumbrado público",
+     1.0,
+     "Licitación para la contratación de las obras del proyecto 'Reposición de Alumbrado Público Salida Norte de Puerto Cisnes, Comuna de Cisnes, código ID 11202250708-C', según lo indican los antecedentes anexados."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-110-LE26"
   }
  ],
  "historial": [
