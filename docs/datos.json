@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T18:00:26.858980-03:00",
+ "actualizado": "2026-12-07T19:00:37.530165-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 158,
+ "total_region": 165,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -100,6 +100,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-573-COT26",
    "sin_detalle": false,
    "descripcion": "En el marco de las actividades desarrolladas por la Oficina Local de la Niñez, se requiere la adquisición de un toldo institucional que permita contar con un espacio adecuado para la ejecución de actividades territoriales, jornadas de difusión y acciones de promoción y prevención de derechos de niños, niñas y adolescentes\n El gasto generado por esta compra será imputado de acuerdo con la aprobación de la Resolución Exenta N° 1163, de fecha 27.11.2026.- que autoriza Redistribución presupuestaria",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "3797-580-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN DE CONFITERÍA",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 600000,
+   "cierre_iso": "2026-12-08T19:00:00-03:00",
+   "publicacion": "07-12 18:08",
+   "publicacion_iso": "2026-12-07T18:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "48111102",
+     "Máquinas de chicles, caramelos o novedades para niños",
+     1,
+     "SERVICIO INTEGRAL DE PRODUCCIÓN DE CONFITERÍA, QUE CONTEMPLE LA PROVISIÓN Y FUNCIONAMIENTO DE MÓDULOS CON PRODUCTOS DESCRITOS EN LAS EETT ADJUNTAS.\nEL SERVICIO DEBERÁ INCLUIR INSUMOS, EQUIPAMIENTO, PERSONAL DE ATENCIÓN Y OPERACIÓN, TRASLADO, INSTALACIÓN, MONTAJE Y DESMONTAJE, GARANTIZANDO LAS CONDICIONES DE FUNCIONAMIENTO, HIGIENE Y SEGURIDAD NECESARIAS PARA EL DESARROLLO DE LA ACTIVIDAD."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-580-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de insumos alimenticios destinados al desarrollo de una actividad de promoción y difusión de los derechos de niños, niñas y adolescentes, organizada por la Oficina Local de la Niñez de Cochrane, a realizarse el día 11 de diciembre de 2026, en el marco de la conmemoración del Día Universal de la Infancia. Esta iniciativa busca fomentar la participación de niños, niñas, adolescentes y sus familias, mediante espacios recreativos, educativos y de sensibilización comunitaria. El presente",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
