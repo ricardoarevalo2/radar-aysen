@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-07T06:00:28.519290-03:00",
+ "actualizado": "2026-12-07T07:00:30.588049-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 139,
+ "total_region": 138,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios de televisión"
-   ],
-   "nueva": false,
-   "codigo": "1426103-33-COT26",
-   "nombre": "Servicio de Televisión por cable o IP para los centros IP-IRC y LAE IP Coyhaique ",
-   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
-   "unidad": "DIRECCIÓN REGIONAL DE AYSÉN",
-   "monto": 5000000,
-   "cierre_iso": "2026-12-07T06:43:00-03:00",
-   "publicacion": "23-11 17:16",
-   "publicacion_iso": "2026-11-23T17:16:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "83111801",
-     "Servicios de televisión por cable",
-     12,
-     "Servicio mensual de televisión por cable o IP, según ETA adjuntos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-33-COT26",
-   "sin_detalle": false,
-   "descripcion": "Este servicio es para poder contar con contenido informativo, educativo y recreativo par los jóvenes \nque se encuentra en los centros.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -228,6 +199,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1426103-33-COT26",
+   "nombre": "Servicio de Televisión por cable o IP para los centros IP-IRC y LAE IP Coyhaique ",
+   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-07T06:43:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios de televisión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-33-COT26",
+   "primera_vista_iso": "2026-11-23T18:00:25-03:00",
+   "removida_iso": "2026-12-07T07:00:30-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1294237-70-COT26",
    "nombre": "Servicio de impresion, plisado y corte programa Salud Mental",
