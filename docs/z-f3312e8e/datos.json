@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T10:00:33.269413-03:00",
+ "actualizado": "2026-12-08T11:00:32.692967-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 163,
+ "total_region": 160,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de energía y electricidad"
-   ],
-   "nueva": false,
-   "codigo": "1286962-93-COT26",
-   "nombre": "DMH / SOL 150 ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR PARA CENTRO RECREATIVO \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "monto": 1200000,
-   "cierre_iso": "2026-12-08T10:00:00-03:00",
-   "publicacion": "07-12 07:55",
-   "publicacion_iso": "2026-12-07T07:55:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60104701",
-     "Dispositivos de energía solar",
-     1,
-     "ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR FOTOVOLTAICO DE 220 W BLUETTI Elite 100 + 220w PARA CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\", DE ACUERDO A REQUERIMIENTO ADJUNTO A LA PRESENTE COMPRA"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-93-COT26",
-   "sin_detalle": false,
-   "descripcion": "la adquisición permitirá disponer de una fuente autónoma de energía eléctrica en el Centro Recreativo \"Alcalde Oscar Catalán Sánchez\" facilitando el funcionamiento de equipos eléctricos para las labores operativas asociadas a la administranción del centro",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -535,6 +506,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1286962-93-COT26",
+   "nombre": "DMH / SOL 150 ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR PARA CENTRO RECREATIVO \"ALCALDE OSCAR CATALAN SANCHEZ\"",
+   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "monto": 1200000,
+   "cierre_iso": "2026-12-08T10:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de energía y electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-93-COT26",
+   "primera_vista_iso": "2026-12-07T08:00:28-03:00",
+   "removida_iso": "2026-12-08T11:00:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4778-428-COT26",
    "nombre": "RELE-SOLICITUDN° 11.304-E. INDUSTRIALES-SE SOLICITA LA COMPRA DEL SERVICIO DE INSTALACIÓN DE UN MEDIDOR DE GAS PARA LA LÍNEA DE ALIMENTACIÓN DE GAS GLP DEL CASINO DE FUNCIONARIOS DEL HRC",
