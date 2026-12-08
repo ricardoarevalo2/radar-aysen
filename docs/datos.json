@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T12:00:27.157678-03:00",
+ "actualizado": "2026-12-08T13:00:38.711330-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 158,
+ "total_region": 156,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -19,7 +19,7 @@
    "motivos": [
     "radio"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1403-565-COT26",
    "nombre": "MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -232,7 +232,7 @@
     "publicidad",
     "publicitarios"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1201-233-COT26",
    "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
    "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",

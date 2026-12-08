@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T12:00:27.157678-03:00",
+ "actualizado": "2026-12-08T13:00:38.711330-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 158,
+ "total_region": 156,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -88,7 +88,7 @@
    "motivos": [
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2493-120-COT26",
    "nombre": "MANTENCION Y REPARACION DEL GENERADOR ELECTRICO",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -315,7 +315,7 @@
    "motivos": [
     "generador"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3540-336-COT26",
    "nombre": " Reptos, bateria e Insumos para Generador Kolvo",
    "organismo": "Ejercito de Chile",
@@ -1123,24 +1123,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=553153-21-COT26",
    "primera_vista_iso": "2026-11-25T15:00:23-03:00",
    "removida_iso": "2026-12-02T08:07:08-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "911089-110-COT26",
-   "nombre": "ADQUISICION DEL SERVICIO PARA CONSTRUCCION DE PORTON ELECTRICO VEHICULAR Y CIERRE PERIMETRAL EN LA POBLACION DE SUBOFICIALES EN LA LOCALIDAD DE COCHRANE",
-   "organismo": "",
-   "monto": null,
-   "cierre_iso": "",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=911089-110-COT26",
-   "primera_vista_iso": "2026-12-01T12:00:29-03:00",
-   "removida_iso": "2026-12-05T08:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
