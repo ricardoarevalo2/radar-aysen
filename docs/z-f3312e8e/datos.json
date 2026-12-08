@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T18:00:32.494975-03:00",
+ "actualizado": "2026-12-08T18:28:40.574178-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 146,
+ "total_region": 140,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "2494-348-COT26",
-   "nombre": "materiales electricos para kioskos navideños",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
-   "monto": 5800000,
-   "cierre_iso": "2026-12-08T18:00:00-03:00",
-   "publicacion": "07-12 17:41",
-   "publicacion_iso": "2026-12-07T17:41:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "se requieren adquirir materiales electricos para kioskos navideños\n500\tMTS\tCORDON 3 X 2,5 MM\n320\tMTS\tCORDON 3 X 4 MM\n100\tUNIDAD\tTERMINAL FERRUL 2.5 MM \n100\tUNIDAD\tTERMINAL FERRUL 4 MM \n10\tUNIDAD\tPRENSA ESTOPA 4 MM\n70\tUNIDAD\tCAJAS DE DERIVACION C/ CONOS\n10\tUNIDAD\tCINTAS AISLANTE 3M\n5\tUNIDAD\tCAJAS DE TORNILLOS DE 1\"\n1\tUNIDAD\tTIMER 10 AMPERES\n1\tUNIDAD\tCONTACTOR TRIFASICO 40 AMPERES\n1\tUNIDAD\tBOTONERA ON / OFF 16 AMP\nse dará prioridad a proveedores regionales, se requiere entrega inmediata"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-348-COT26",
-   "sin_detalle": false,
-   "descripcion": "se requieren adquirir materiales electricos para kioskos navideños\n500\tMTS\tCORDON 3 X 2,5 MM\n320\tMTS\tCORDON 3 X 4 MM\n100\tUNIDAD\tTERMINAL FERRUL 2.5 MM \n100\tUNIDAD\tTERMINAL FERRUL 4 MM \n10\tUNIDAD\tPRENSA ESTOPA 4 MM\n70\tUNIDAD\tCAJAS DE DERIVACION C/ CONOS\n10\tUNIDAD\tCINTAS AISLANTE 3M\n5\tUNIDAD\tCAJAS DE TORNILLOS DE 1\"\n1\tUNIDAD\tTIMER 10 AMPERES\n1\tUNIDAD\tCONTACTOR TRIFASICO 40 AMPERES\n1\tUNIDAD\tBOTONERA ON / OFF 16 AMP\nse dará prioridad a proveedores regionales, se requiere entrega inmediata",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -471,6 +442,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2494-348-COT26",
+   "nombre": "materiales electricos para kioskos navideños",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 5800000,
+   "cierre_iso": "2026-12-08T18:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2494-348-COT26",
+   "primera_vista_iso": "2026-12-07T18:00:26-03:00",
+   "removida_iso": "2026-12-08T18:28:40-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-500-COT26",
    "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIESEL PARA GRUPO ELECTROGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
