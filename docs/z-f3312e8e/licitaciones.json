@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T15:03:05.874041-03:00",
+ "actualizado": "2026-12-08T16:02:40.241281-03:00",
  "empresa": "Zeus Electricidad",
  "total_chile": 4371,
  "total_aysen": 80,
@@ -339,27 +339,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-29-LE26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-02T15:06:40-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LP",
-   "codigo": "2713-209-LP26",
-   "nombre": "SERVICIO DE PRODUCCION EVENTO ANIVERSARIO AYSEN",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "monto": null,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-01T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "iluminación"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-209-LP26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-01T15:03:49-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,
