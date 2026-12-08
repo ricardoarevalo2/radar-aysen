@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T19:00:28.118539-03:00",
+ "actualizado": "2026-12-08T20:00:29.356526-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 139,
+ "total_region": 136,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": true,
-   "codigo": "3797-580-COT26",
-   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN DE CONFITERÍA",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 600000,
-   "cierre_iso": "2026-12-08T19:00:00-03:00",
-   "publicacion": "07-12 18:08",
-   "publicacion_iso": "2026-12-07T18:08:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "48111102",
-     "Máquinas de chicles, caramelos o novedades para niños",
-     1,
-     "SERVICIO INTEGRAL DE PRODUCCIÓN DE CONFITERÍA, QUE CONTEMPLE LA PROVISIÓN Y FUNCIONAMIENTO DE MÓDULOS CON PRODUCTOS DESCRITOS EN LAS EETT ADJUNTAS.\nEL SERVICIO DEBERÁ INCLUIR INSUMOS, EQUIPAMIENTO, PERSONAL DE ATENCIÓN Y OPERACIÓN, TRASLADO, INSTALACIÓN, MONTAJE Y DESMONTAJE, GARANTIZANDO LAS CONDICIONES DE FUNCIONAMIENTO, HIGIENE Y SEGURIDAD NECESARIAS PARA EL DESARROLLO DE LA ACTIVIDAD."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-580-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquisición de insumos alimenticios destinados al desarrollo de una actividad de promoción y difusión de los derechos de niños, niñas y adolescentes, organizada por la Oficina Local de la Niñez de Cochrane, a realizarse el día 11 de diciembre de 2026, en el marco de la conmemoración del Día Universal de la Infancia. Esta iniciativa busca fomentar la participación de niños, niñas, adolescentes y sus familias, mediante espacios recreativos, educativos y de sensibilización comunitaria. El presente",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -294,6 +265,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-580-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN DE CONFITERÍA",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 600000,
+   "cierre_iso": "2026-12-08T19:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-580-COT26",
+   "primera_vista_iso": "2026-12-07T19:00:37-03:00",
+   "removida_iso": "2026-12-08T20:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3797-573-COT26",
    "nombre": "TOLDO PROGRAMA OLN",
