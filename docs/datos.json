@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T13:00:38.711330-03:00",
+ "actualizado": "2026-12-08T14:00:28.692578-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 156,
+ "total_region": 155,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "1403-565-COT26",
-   "nombre": "MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 979132,
-   "cierre_iso": "2026-12-08T13:00:00-03:00",
-   "publicacion": "07-12 12:01",
-   "publicacion_iso": "2026-12-07T12:01:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "25101702",
-     "Vehículos de policía",
-     1,
-     "01 MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263,  BWPK-63"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-565-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -261,7 +232,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "272-18-COT26",
    "nombre": "SERVICIO INTEGRAL DE CATERING, PRESENTACIÓN DIGITAL Y EQUIPAMIENTO PARA CEREMONIA DE INAUGURACIÓN DE OBRA DE RIEGO EN CHILE CHICO – SEREMI DE AGRICULTURA DE LA REGIÓN DE AYSÉN",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
@@ -383,6 +354,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-565-COT26",
+   "nombre": "MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 979132,
+   "cierre_iso": "2026-12-08T13:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-565-COT26",
+   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+   "removida_iso": "2026-12-08T14:00:28-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1343644-120-COT26",
    "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
