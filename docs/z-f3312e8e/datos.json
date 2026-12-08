@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T17:00:29.230070-03:00",
+ "actualizado": "2026-12-08T18:00:32.494975-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 148,
+ "total_region": 146,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -24,7 +24,7 @@
    "motivos": [
     "Cajas y accesorios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2494-348-COT26",
    "nombre": "materiales electricos para kioskos navideños",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -138,7 +138,7 @@
     "eléctrico",
     "enchufe"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1428275-69-COT26",
    "nombre": "ADQUISICIÓN DE INSUMOS Y HERRAMIENTAS PARA MANTENCIONES",
    "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
@@ -251,7 +251,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1233615-1066-COT26",
    "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -350,7 +350,7 @@
    "motivos": [
     "Cajas y accesorios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "854-45-COT26",
    "nombre": "CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE, JUNJI XI.",
    "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
