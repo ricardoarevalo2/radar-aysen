@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T11:00:31.190670-03:00",
+ "actualizado": "2026-12-09T12:00:27.988704-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 118,
+ "total_region": 133,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,121 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "alargador",
-    "eléctrico",
-    "enchufe"
-   ],
-   "nueva": false,
-   "codigo": "1428275-69-COT26",
-   "nombre": "ADQUISICIÓN DE INSUMOS Y HERRAMIENTAS PARA MANTENCIONES",
-   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
-   "unidad": "DIRECCIÓN REGIONAL DE AYSEN",
-   "monto": 700000,
-   "cierre_iso": "2026-12-09T11:30:00-03:00",
-   "publicacion": "07-12 17:53",
-   "publicacion_iso": "2026-12-07T17:53:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     4,
-     "04 Cintas Asfáltica tapagoteras multiuso 2.5m Sellado de\ntechos."
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     5,
-     "Cintas doble faz transferible 12mm 50m."
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     2,
-     "02 Tablas pino dimensionado verde 1x6 3,2m"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     5,
-     "05 Adhesivo Blanco 446gr. Resistente al agua, secado rápido,\ncompatible con todos los materiales. Montaje profesional.\nRendimiento 300 g/m aprox. Presentación en cartucho. (tipo\nNo más clavo)"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     5,
-     "05 Anclaje tipo mariposa 3/16”x3 (pack 2 unidades) para\nobjetos pesados."
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "Alargador eléctrico de 20 metros de largo3 conductores\ncon enchufe y toma corriente, 250V – 10ª máx 2500W,\nproducto certificado SEC"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "Pack de 02 pulpos elásticos planos de sujeción carga 100 cms"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 Kit maletín de brocas y puntas 83 piezas\n\n*ver documento adjunto*"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 Caja contenedora de herramientas 45lts. O más, medidas\nmínimas 30x36x70, con manilla, y pestillos metálicos, material\nplástico, con ruedas resistentes. Con perforación para poner\ncandado o cierre de seguridad"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "Serrucho carpintero 22”, Materia: acero templado, dientes\ncon triple filo, mango ergonómico"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 Set kit juego de alicates 3 piezas: Alicate universal 8”,\nAlicate punta larga 6” y alicate diagonal 6"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 Juego de 14 llaves punta corona con caja de dados 40\npiezas *ver documento adjunto*"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 T Desatornillador inalámbrico de 21v + 2 Baterías +\nAccesorios + Maleta, debe incluir lo del documento adjunto"
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 Amperímetro digital de pinza 400A alta precisión, medición\nAC/DC, medición de capacitancia, de diodo y de corriente AC,\ndiseño portátil, medidas 17x12x12, pantalla LCD, perrilla\nselección, botones funcionales y entradas para puntas de\nprueba aisladas, debe incluir estuche."
-    ],
-    [
-     "24111507",
-     "Bolsas de herramientas",
-     1,
-     "01 Escalera tipo articulada, 4 cuerpos, 3 peldaños por cuerpo,\nresistencia 150kg., altura máxima 350cms. Ancho 40cm,\nAluminio, Transformable en escalerilla, andamio o escalera\nrecta."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-69-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Servicio Nacional del Patrimonio Cultural Región de Aysén requiere la “ADQUISICIÓN DE INSUMOS Y HERRAMIENTAS PARA MANTENCIONES”, con el fin de disponer de insumos y herramientas necesarios para realizar trabajos de mantención, reparación y mejoramientos de la Biblioteca Regional de Aysén, conforme al detalle del documento adjunto.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -189,6 +74,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-93-COT26",
    "sin_detalle": false,
    "descripcion": "la adquisición permitirá disponer de una fuente autónoma de energía eléctrica en el Centro Recreativo \"Alcalde Oscar Catalán Sánchez\" facilitando el funcionamiento de equipos eléctricos para las labores operativas asociadas a la administranción del centro",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "grupo electrógeno"
+   ],
+   "nueva": true,
+   "codigo": "1403-576-COT26",
+   "nombre": "MANTENCIÓN PREVENTIVA DE GRUPO ELECTROGENO DEL CDP DE PUERTO AYSEN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 2368100,
+   "cierre_iso": "2026-12-10T11:30:00-03:00",
+   "publicacion": "09-12 11:02",
+   "publicacion_iso": "2026-12-09T11:02:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "25202004",
+     "Sistemas de grupo electrógeno de pista (APU)",
+     1,
+     "MANTENCIÓN PREVENTIVA DE GRUPO ELECTROGENO DEL CDP DE PUERTO AYSEN, GENSA GS110-C, POTENCIA NOMINAL 100 KVA, SERVICIO INTEGRAL CON MANO DE OBRA, REPUESTOS, INSUMOS, PRUEBAS E INFORME TÉCNICO. MAYOR INFORMACIÓN EN DOCUMENTO ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-576-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9 - MANTENCIÓN PREVENTIVA DE GRUPO ELECTROGENO DEL CDP DE PUERTO AYSEN. CRITERIOS DE EVALUACIÓN: PRECIO 68% - PLAZO DE ENTREGA / EJECUCIÓN DEL SERVICIO 10% -GARANTÍA 10% - EXPERIENCIA EN EL RUBRO 10% - SUSTENTABILIDAD 2%",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -321,6 +235,121 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador",
+    "eléctrico",
+    "enchufe"
+   ],
+   "nueva": false,
+   "codigo": "1428275-69-COT26",
+   "nombre": "ADQUISICIÓN DE INSUMOS Y HERRAMIENTAS PARA MANTENCIONES",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "unidad": "DIRECCIÓN REGIONAL DE AYSEN",
+   "monto": 700000,
+   "cierre_iso": "2026-12-11T05:06:00-03:00",
+   "publicacion": "07-12 17:53",
+   "publicacion_iso": "2026-12-07T17:53:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     4,
+     "04 Cintas Asfáltica tapagoteras multiuso 2.5m Sellado de\ntechos."
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     5,
+     "Cintas doble faz transferible 12mm 50m."
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     2,
+     "02 Tablas pino dimensionado verde 1x6 3,2m"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     5,
+     "05 Adhesivo Blanco 446gr. Resistente al agua, secado rápido,\ncompatible con todos los materiales. Montaje profesional.\nRendimiento 300 g/m aprox. Presentación en cartucho. (tipo\nNo más clavo)"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     5,
+     "05 Anclaje tipo mariposa 3/16”x3 (pack 2 unidades) para\nobjetos pesados."
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "Alargador eléctrico de 20 metros de largo3 conductores\ncon enchufe y toma corriente, 250V – 10ª máx 2500W,\nproducto certificado SEC"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "Pack de 02 pulpos elásticos planos de sujeción carga 100 cms"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 Kit maletín de brocas y puntas 83 piezas\n\n*ver documento adjunto*"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 Caja contenedora de herramientas 45lts. O más, medidas\nmínimas 30x36x70, con manilla, y pestillos metálicos, material\nplástico, con ruedas resistentes. Con perforación para poner\ncandado o cierre de seguridad"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "Serrucho carpintero 22”, Materia: acero templado, dientes\ncon triple filo, mango ergonómico"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 Set kit juego de alicates 3 piezas: Alicate universal 8”,\nAlicate punta larga 6” y alicate diagonal 6"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 Juego de 14 llaves punta corona con caja de dados 40\npiezas *ver documento adjunto*"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 T Desatornillador inalámbrico de 21v + 2 Baterías +\nAccesorios + Maleta, debe incluir lo del documento adjunto"
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 Amperímetro digital de pinza 400A alta precisión, medición\nAC/DC, medición de capacitancia, de diodo y de corriente AC,\ndiseño portátil, medidas 17x12x12, pantalla LCD, perrilla\nselección, botones funcionales y entradas para puntas de\nprueba aisladas, debe incluir estuche."
+    ],
+    [
+     "24111507",
+     "Bolsas de herramientas",
+     1,
+     "01 Escalera tipo articulada, 4 cuerpos, 3 peldaños por cuerpo,\nresistencia 150kg., altura máxima 350cms. Ancho 40cm,\nAluminio, Transformable en escalerilla, andamio o escalera\nrecta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-69-COT26",
+   "sin_detalle": false,
+   "descripcion": "El Servicio Nacional del Patrimonio Cultural Región de Aysén requiere la “ADQUISICIÓN DE INSUMOS Y HERRAMIENTAS PARA MANTENCIONES”, con el fin de disponer de insumos y herramientas necesarios para realizar trabajos de mantención, reparación y mejoramientos de la Biblioteca Regional de Aysén, conforme al detalle del documento adjunto.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Enfriamiento (aires acondicionados)"
@@ -346,6 +375,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=734-237-COT26",
    "sin_detalle": false,
    "descripcion": "Adquisición Equipo Aire Acondicionado Tipo Cassette 48.000BTU, según se detalla en especificaciones técnicas adjuntas.\nDirección de entrega: SAMU,21 de mayo N°1526, Coyhaique.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "868-133-COT26",
+   "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DE EDIFICIOS DEL GOBIERNO REGIONAL”.",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "unidad": "Gobierno Regional de Aysen - XI Región",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-11T13:00:00-03:00",
+   "publicacion": "09-12 11:26",
+   "publicacion_iso": "2026-12-09T11:26:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26111605",
+     "Generadores térmicos",
+     2,
+     "según cotización adjunta"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
+   "sin_detalle": false,
+   "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para dos (02) generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje de 1 UPS e instalación de 1 UPS nueva cuarto piso, ambas de 10 KVA;  Desmontaje e instalación de 01 UPS trifásica de 10 KVA., propiedad del Gobierno Regional de Aysén, en dependencias de edificios del Gobierno Regional",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
