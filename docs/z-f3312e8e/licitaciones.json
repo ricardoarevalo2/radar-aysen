@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T15:04:01.873880-03:00",
+ "actualizado": "2026-12-09T16:07:00.304236-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4339,
- "total_aysen": 75,
+ "total_chile": 4180,
+ "total_aysen": 74,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -317,28 +317,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-92-LP26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-02T16:07:22-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LE",
-   "codigo": "1274667-29-LE26",
-   "nombre": "JJA-3 AUXILIARES MANTENCION APS AYSEN 2027",
-   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
-   "monto": 29811492.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-02T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad",
-    "electricista"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-29-LE26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-02T15:06:40-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T15:00:27.220897-03:00",
+ "actualizado": "2026-12-09T16:00:37.643823-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 146,
+ "total_region": 156,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "1201-233-COT26",
-   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-   "unidad": "I.N.D. REGION XI",
-   "monto": 400000,
-   "cierre_iso": "2026-12-09T15:00:00-03:00",
-   "publicacion": "07-12 12:05",
-   "publicacion_iso": "2026-12-07T12:05:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101507",
-     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
-     200,
-     "Sets de\nNumeración\nCompetencia\nCiclismo, según TDR adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
-   "sin_detalle": false,
-   "descripcion": "Contar con sets de numeración para la disciplina de ciclismo, con el fin de\nasegurar la correcta identificación de los competidores y el adecuado control\ntécnico durante el desarrollo de los Juegos Deportivos Escolares.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -229,6 +199,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1201-233-COT26",
+   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
+   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+   "monto": 400000,
+   "cierre_iso": "2026-12-09T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
+   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+   "removida_iso": "2026-12-09T16:00:37-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1072-COT26",
    "nombre": "DMH SOL-2026-02150 Recursos para el aprendizaje e innovación (CAMARA DIGITAL y SEPARADORES) para Liceo Politécnico A-1 de Puerto Aysén",
