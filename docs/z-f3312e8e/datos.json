@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T08:00:26.737286-03:00",
+ "actualizado": "2026-12-09T09:00:35.463552-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 136,
+ "total_region": 129,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,89 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "2493-120-COT26",
-   "nombre": "MANTENCION Y REPARACION DEL GENERADOR ELECTRICO",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DE TRANSITO",
-   "monto": 2000000,
-   "cierre_iso": "2026-12-09T08:00:00-03:00",
-   "publicacion": "07-12 12:49",
-   "publicacion_iso": "2026-12-07T12:49:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26111601",
-     "Generadores diesel",
-     1,
-     "UNA LIMPIEZA DE GENERADOR"
-    ],
-    [
-     "26111601",
-     "Generadores diesel",
-     1,
-     "UNA PUESTA EN MARCHA DEL GENERADOR ELECTRICO"
-    ],
-    [
-     "26111703",
-     "Baterías para vehículos",
-     1,
-     "proveer e intastalacion de bateria V"
-    ],
-    [
-     "39121432",
-     "Terminales eléctricos",
-     1,
-     "UNA MANTENCION DE TABLERO DE TRANSFFERENCIA DEL GENEDADOR ELECTRICO"
-    ],
-    [
-     "40161502",
-     "Filtros de agua",
-     2,
-     "PROVEER E INSTALACION DE (2) FLTROS DE PETROLEO"
-    ],
-    [
-     "40161502",
-     "Filtros de agua",
-     1,
-     "PROEER INSTALACION DE FILTRO DE DESCANTADOR DE AGUA (1)"
-    ],
-    [
-     "40161502",
-     "Filtros de agua",
-     20,
-     "PROEER INSTALACION DE ANTICONGELANTE."
-    ],
-    [
-     "40161504",
-     "Filtros de aceite",
-     1,
-     "PROVEER E INSTALACION DE  FILTRO ACEITE (1)"
-    ],
-    [
-     "40161505",
-     "Filtros de aire",
-     1,
-     "PROVEER E INSTALACION DE FILTRO DE AIRE (ML)"
-    ],
-    [
-     "40161513",
-     "Filtros de combustible",
-     20,
-     "PROVEER E INTALACION DE ACEITE"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2493-120-COT26",
-   "sin_detalle": false,
-   "descripcion": "se requieres contratar los servicios de mantencion y reparacion de generador electrico del terminal de buses prveer instalar una bateriade 24v. filtro de aire filtro de aceite filtro de petroleo fltro de agua  intalar aceite mas matencion del tablero de transferencia limpieza en generador ousta en marcha con materiales incluidos en la cotizacion envir la acreditacion de la a sec",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -471,6 +388,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2493-120-COT26",
+   "nombre": "MANTENCION Y REPARACION DEL GENERADOR ELECTRICO",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-09T08:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2493-120-COT26",
+   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+   "removida_iso": "2026-12-09T09:00:35-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "2494-348-COT26",
    "nombre": "materiales electricos para kioskos navideños",
