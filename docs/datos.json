@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T18:00:29.143091-03:00",
+ "actualizado": "2026-12-09T19:00:25.799005-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 173,
@@ -136,6 +136,53 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
    "sin_detalle": false,
    "descripcion": "E1O2RT9, MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE AYSÉN Y CON 01 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Comunicación social y de masas"
+   ],
+   "nueva": true,
+   "codigo": "1079689-611-COT26",
+   "nombre": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES",
+   "organismo": "SECCIÓN COMPRAS XI ZONA",
+   "unidad": "SEC DE COMP ZONA AYSÉN DEL GRAL CARL IBAÑ DEL CAMP",
+   "monto": 3719000,
+   "cierre_iso": "2026-12-11T10:00:00-03:00",
+   "publicacion": "09-12 18:48",
+   "publicacion_iso": "2026-12-09T18:48:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     1,
+     "LÍNEA 1: ADQUISICIÓN DE EQUIPAMIENTO PARA LA IMPLEMENTACION DE SERVICIO DE INTERNET SATELITAL FIJO APTA PARA LA INSTALACION O SUPERIOR EN CALIDAD A LA MARCA STARLINK, CONFORME ANEXO ADJUNTO"
+    ],
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     12,
+     "LÍNEA   2:   CONTRATACIÓN   DE   SERVICIO   DE   CONECTIVIDAD   DE   INTERNET SATELITAL MOVIL APTA PARA LANCHAS INSTITUCIONALES DE CARÁCTER MENSUAL PARA LP-117 DE CARGO DE LA SUBCOMISARIA PTO CISNES, CONFORME ANEXO ADJUNTO"
+    ],
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     12,
+     "LÍNEA   2:   CONTRATACIÓN   DE   SERVICIO   DE   CONECTIVIDAD   DE   INTERNET SATELITAL MOVIL APTA PARA LANCHAS INSTITUCIONALES DE CARÁCTER MENSUAL PARA LP-116 DE CARGO DE LA 3RA COMISARIA CHILE CHICO, CONFORME ANEXO ADJUNTO"
+    ],
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     12,
+     "LÍNEA   2:   CONTRATACIÓN   DE   SERVICIO   DE   CONECTIVIDAD   DE   INTERNET SATELITAL MOVIL APTA PARA LANCHAS INSTITUCIONALES DE CARÁCTER MENSUAL  PARA LP-041 DE CARGO DE LA SUBCOMISARIA VILLA OHIGGINS, CONFORME ANEXO ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
+   "sin_detalle": false,
+   "descripcion": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES, CONFORME ANEXO ADJUNTO EL CUAL DEBERA SER REMITIDO RELLENO AL MOMENTO DE POSTULAR DE NO ADJUNTAR NO SEGUIRASIENDO EVALUADO",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -819,24 +866,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2713-1484-COT26",
    "primera_vista_iso": "2026-11-30T12:00:30-03:00",
    "removida_iso": "2026-12-02T20:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-534-COT26",
-   "nombre": " COMPRA DE MATERIALES PARA APOYAR ÁREAS TÉCNICAS REGIONALES",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 712328,
-   "cierre_iso": "2026-12-02T18:47:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-534-COT26",
-   "primera_vista_iso": "2026-11-30T11:00:27-03:00",
-   "removida_iso": "2026-12-02T19:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
