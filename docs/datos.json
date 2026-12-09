@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T10:00:29.765297-03:00",
+ "actualizado": "2026-12-09T11:00:31.190670-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 119,
+ "total_region": 118,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1538639-25-COT26",
-   "nombre": "Servicio de producción integral Rueda de Negocios «Aysén Crece Contigo 2026».",
-   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "unidad": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-09T10:00:00-03:00",
-   "publicacion": "07-12 11:15",
-   "publicacion_iso": "2026-12-07T11:15:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Servicio integral de producción y difusión de la Rueda de Negocios «Aysén Crece Contigo», a realizarse el 17 de diciembre de 2026 en Coyhaique. Incluye recinto, alimentación, mobiliario, equipamiento audiovisual, señalética, material gráfico, personal de apoyo, animación, cobertura comunicacional e informe final, conforme a minuta de requerimiento adjunta. Fecha máxima de ejecución: 21 de diciembre de 2026."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
-   "sin_detalle": false,
-   "descripcion": "Contratación del servicio de producción, organización, coordinación logística y ejecución integral de la Rueda de Negocios «Aysén Crece Contigo 2026», destinada a promover la vinculación empresarial, generar oportunidades comerciales y fortalecer el desarrollo productivo regional, conforme a las especificaciones técnicas y condiciones establecidas en la minuta de requerimiento adjunta.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -210,6 +181,35 @@
    "motivos": [
     "Ventas y marketing"
    ],
+   "nueva": true,
+   "codigo": "1057062-590-COT26",
+   "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 1050000,
+   "cierre_iso": "2026-12-10T10:30:00-03:00",
+   "publicacion": "09-12 10:24",
+   "publicacion_iso": "2026-12-09T10:24:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141612",
+     "Campañas publicitarias o de marketing",
+     1,
+     "Servicio de difusión con vigencia hasta el 30 de enero que incluye: 2 publicaciones semanales en sitio web y redes sociales; al menos 1 reel semanal; historias semanales sin límite predeterminado; 1 banner web permanente (formato vertical y/o pop-up); 1 entrevista mensual en estudio o terreno; y apoyo en redacción, adaptación gráfica y difusión. El medio digital debe contar con sitio web y acreditar al menos 160 mil seguidores en Facebook y 50 mil seguidores en Instagram."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-590-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio de difusión con vigencia hasta el 30 de enero 2027, según se detalla en el presente cotizador, Proveedor debe adjuntar lo ofertado, e indicar el Medio digital Regional de Aysén, enfocado 100% a información regional, que incluya sitio web, Instagram y Facebook, debe indicar el sitio web, el cual debe contener noticias y espacio publicitario. Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
    "nueva": false,
    "codigo": "1343644-119-COT26",
    "nombre": "Servicios de producción y ambientación escenográfica Conmemoración de Navidad",
@@ -236,6 +236,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1538639-25-COT26",
+   "nombre": "Servicio de producción integral Rueda de Negocios «Aysén Crece Contigo 2026».",
+   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-09T10:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
+   "primera_vista_iso": "2026-12-07T12:00:27-03:00",
+   "removida_iso": "2026-12-09T11:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1426103-35-COT26",
    "nombre": "Adquisición de material gráfico para comunicaciones de la  Dirección Regional de Aysén ",
@@ -816,24 +834,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2494-331-COT26",
    "primera_vista_iso": "2026-11-30T18:00:26-03:00",
    "removida_iso": "2026-12-02T13:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1058-COT26",
-   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (focos, atriles y otros) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 450000,
-   "cierre_iso": "2026-12-02T10:30:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1058-COT26",
-   "primera_vista_iso": "2026-11-30T10:00:39-03:00",
-   "removida_iso": "2026-12-02T11:00:31-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
