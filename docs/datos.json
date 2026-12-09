@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T12:00:27.988704-03:00",
+ "actualizado": "2026-12-09T13:00:31.419029-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 133,
+ "total_region": 138,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -166,6 +166,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-590-COT26",
    "sin_detalle": false,
    "descripcion": "Servicio de difusión con vigencia hasta el 30 de enero 2027, según se detalla en el presente cotizador, Proveedor debe adjuntar lo ofertado, e indicar el Medio digital Regional de Aysén, enfocado 100% a información regional, que incluya sitio web, Instagram y Facebook, debe indicar el sitio web, el cual debe contener noticias y espacio publicitario. Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "4066-597-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-11T12:30:00-03:00",
+   "publicacion": "09-12 12:20",
+   "publicacion_iso": "2026-12-09T12:20:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "6 corderos asados y servidos en la Sede Comunitaria de Villa Cerro Castillo, con ensaladas, bebestibles y servicio de mesa completo (platos, cubiertos, vasos, mesas y sillas). Incluye decoración y ornamentación de la sede, audio con micrófonos y 10 reconocimientos definidos por la Municipalidad. Viernes 18 de diciembre de 2026, 18:00 h. Financiamiento GORE, COD. BIP 40066883-0. Presupuesto: $5.000.000 impuesto incluido. Detalle completo en los Términos de Referencia adjuntos."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio integral para el Día del Turismo en Villa Cerro Castillo: 6 corderos asados y servidos con acompañamientos, bebestibles y servicio de mesa completo, decoración y ornamentación de la sede, audio y 10 reconocimientos. Viernes 18 de diciembre de 2026, 18:00 h, Sede Comunitaria. Financiado por el GORE Aysén.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
