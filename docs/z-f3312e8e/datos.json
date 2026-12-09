@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T17:00:27.103790-03:00",
+ "actualizado": "2026-12-09T18:00:29.143091-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 171,
+ "total_region": 173,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -381,6 +381,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=734-237-COT26",
    "sin_detalle": false,
    "descripcion": "Adquisición Equipo Aire Acondicionado Tipo Cassette 48.000BTU, según se detalla en especificaciones técnicas adjuntas.\nDirección de entrega: SAMU,21 de mayo N°1526, Coyhaique.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "1608-105-COT26",
+   "nombre": "La Delegación Presidencial Regional de Aysén requiere reinstalar y mejorar la aislación térmica de las cañerías de agua potable que abastecen a la oficina UPF",
+   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DE",
+   "unidad": "DELEGACION PRESIDENCIAL REGIONAL DE AYSEN",
+   "monto": 1005550,
+   "cierre_iso": "2026-12-11T12:00:00-03:00",
+   "publicacion": "09-12 17:43",
+   "publicacion_iso": "2026-12-09T17:43:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102303",
+     "Construcción de sistemas de fontanería o gasfitería",
+     1,
+     "La Delegación Presidencial Regional de Aysén requiere reinstalar y mejorar la aislación térmica de las cañerías de agua potable que abastecen a la oficina Unidad de Pasos Fronterizos, ubicada en Errázuriz 375, Coyhaique, Región de Aysén. El servicio comprende la intervención de tres artefactos sanitarios y la profundización de la cuneta de ingreso para reducir el riesgo de congelamiento. IMPORTANTE!!! REVISAR DOCUMENTO ADJUNTO!!"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1608-105-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Delegación Presidencial Regional de Aysén requiere reinstalar y mejorar la aislación térmica de las cañerías de agua potable que abastecen a la oficina Unidad de Pasos Fronterizos, ubicada en Errázuriz 375, Coyhaique, Región de Aysén. El servicio comprende la intervención de tres artefactos sanitarios y la profundización de la cuneta de ingreso para reducir el riesgo de congelamiento.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
