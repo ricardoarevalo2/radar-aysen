@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-09T10:00:29-03:00"
+  "adj_revisado_iso": "2026-12-09T17:00:27-03:00"
  },
  "2042-448-COT26": {
   "codigo": "2042-448-COT26",
@@ -60,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-09T10:00:29-03:00"
+  "adj_revisado_iso": "2026-12-09T17:00:27-03:00"
  },
  "1233615-1049-COT26": {
   "codigo": "1233615-1049-COT26",
@@ -82,7 +82,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-09T10:00:29-03:00"
+  "adj_revisado_iso": "2026-12-09T17:00:27-03:00"
  },
  "1403-534-COT26": {
   "codigo": "1403-534-COT26",
@@ -146,27 +146,6 @@
   "adj_monto": null,
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-09T13:00:31-03:00"
- },
- "4609-338-COT26": {
-  "codigo": "4609-338-COT26",
-  "nombre": "SERVICIO PRODUCCION EVENTO (Versión 3).",
-  "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-  "unidad": "Finanzas",
-  "monto": 7200000,
-  "cierre_iso": "2026-12-02T16:11:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Ventas y marketing"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=4609-338-COT26",
-  "primera_vista_iso": "2026-11-30T16:00:23-03:00",
-  "ultima_activa_iso": "2026-12-02T16:00:36-03:00",
-  "removida_iso": "2026-12-02T17:00:31-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-09T14:00:28-03:00"
  },
  "4609-340-COT26": {
   "codigo": "4609-340-COT26",
@@ -292,7 +271,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-09T08:00:26-03:00"
+  "adj_revisado_iso": "2026-12-09T17:00:27-03:00"
  },
  "1057062-584-COT26": {
   "codigo": "1057062-584-COT26",
@@ -588,7 +567,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
   "primera_vista_iso": "2026-12-06T10:00:27-03:00",
-  "ultima_activa_iso": "2026-12-09T16:00:37-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -674,7 +653,7 @@
   "link": "https://buscador.mercadopublico.cl/ficha?code=272-18-COT26",
   "primera_vista_iso": "2026-12-07T14:00:27-03:00",
   "ultima_activa_iso": "2026-12-09T16:00:37-03:00",
-  "removida_iso": null,
+  "removida_iso": "2026-12-09T17:00:27-03:00",
   "estado_api": null,
   "adj_nombre": null,
   "adj_monto": null,
@@ -737,7 +716,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-119-COT26",
   "primera_vista_iso": "2026-12-08T11:00:32-03:00",
-  "ultima_activa_iso": "2026-12-09T16:00:37-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -758,7 +737,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-590-COT26",
   "primera_vista_iso": "2026-12-09T11:00:31-03:00",
-  "ultima_activa_iso": "2026-12-09T16:00:37-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -779,7 +758,70 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
   "primera_vista_iso": "2026-12-09T13:00:31-03:00",
-  "ultima_activa_iso": "2026-12-09T16:00:37-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1173437-15-COT26": {
+  "codigo": "1173437-15-COT26",
+  "nombre": "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN",
+  "organismo": "Centro de Educación y Trabajo Puerto Aysén",
+  "unidad": "CET Cerrado CDP Puerto Aysén",
+  "monto": 833000,
+  "cierre_iso": "2026-12-10T17:00:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "radio"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
+  "primera_vista_iso": "2026-12-09T17:00:27-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1426103-38-COT26": {
+  "codigo": "1426103-38-COT26",
+  "nombre": "Adquisición de material impreso para comunicaciones de la  Dirección Regional de Aysén ",
+  "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+  "unidad": "DIRECCIÓN REGIONAL DE AYSÉN",
+  "monto": 386550,
+  "cierre_iso": "2026-12-14T12:00:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "difusión"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-38-COT26",
+  "primera_vista_iso": "2026-12-09T17:00:27-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1746-284-COT26": {
+  "codigo": "1746-284-COT26",
+  "nombre": "INSUMOS VARIOS PARA DIFUSIÓN ",
+  "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+  "unidad": "Seremi de Salud XI Región",
+  "monto": 800000,
+  "cierre_iso": "2026-12-16T16:45:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "difusión"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1746-284-COT26",
+  "primera_vista_iso": "2026-12-09T17:00:27-03:00",
+  "ultima_activa_iso": "2026-12-09T17:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
