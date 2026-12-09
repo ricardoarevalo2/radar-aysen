@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09T14:00:28.887779-03:00",
+ "actualizado": "2026-12-09T15:00:27.220897-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 143,
+ "total_region": 146,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1066-COT26",
-   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 238000,
-   "cierre_iso": "2026-12-09T14:58:00-03:00",
-   "publicacion": "04-12 14:08",
-   "publicacion_iso": "2026-12-04T14:08:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     1,
-     "Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP, SEGUN DETALLE ADJUNTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1066-COT26",
-   "sin_detalle": false,
-   "descripcion": "INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -504,6 +475,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1066-COT26",
+   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 238000,
+   "cierre_iso": "2026-12-09T14:58:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1066-COT26",
+   "primera_vista_iso": "2026-12-04T15:00:26-03:00",
+   "removida_iso": "2026-12-09T15:00:27-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "2493-120-COT26",
    "nombre": "MANTENCION Y REPARACION DEL GENERADOR ELECTRICO",
@@ -1082,26 +1071,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1059-COT26",
    "primera_vista_iso": "2026-11-30T11:00:27-03:00",
-   "removida_iso": "2026-12-02T16:00:36-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3765-398-COT26",
-   "nombre": "INSUMOS ELECTRICOS PARA MANTENIMIENTO CORRECTIVO LUCES DE EMERGENCIA",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "monto": 2000000,
-   "cierre_iso": "2026-12-02T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios",
-    "Cajas y accesorios eléctricos",
-    "Conectores, enchufes y terminales"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3765-398-COT26",
-   "primera_vista_iso": "2026-12-01T15:00:28-03:00",
    "removida_iso": "2026-12-02T16:00:36-03:00",
    "estado_api": "",
    "adj_nombre": null,
