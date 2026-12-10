@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T17:00:30.568442-03:00",
+ "actualizado": "2026-12-10T18:00:25.912977-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 189,
+ "total_region": 191,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1114,6 +1114,35 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "4066-605-COT26",
+   "nombre": "Servicio de Capacitación \" Dia de Campo: Uso y Manejo del Cerco Electrico con energía Renovable\"",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO",
+   "monto": 750000,
+   "cierre_iso": "2026-12-11T18:00:00-03:00",
+   "publicacion": "10-12 17:35",
+   "publicacion_iso": "2026-12-10T17:35:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "86111604",
+     "Capacitación a empleados",
+     1,
+     "Servicio de Capacitación, para 10 usuarios Prodesal, \" Dia de Campo: Uso y Manejo del cerco eléctrico con energía renovable\" Se adjunta TDR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se Requiere Contratar servicio de capacitación sobre el uso y manejo de cerco eléctrico con energía renovable para 10 usuarios Prodesal con entrega de un presente a cada asistente al dia de campo de oficina Prodesal. Que está fijado para el dia Viernes 18 de diciembre  del presente año en Puerto Ingeniero Ibáñez , el horario desde 11:00 hasta 13:00.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Materiales de física de electricidad"
@@ -2060,42 +2089,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1521-104-COT26",
    "primera_vista_iso": "2026-12-03T11:00:27-03:00",
    "removida_iso": "2026-12-04T12:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "553153-22-COT26",
-   "nombre": "Materiales de construcción",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-   "monto": 1233397,
-   "cierre_iso": "2026-12-03T18:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=553153-22-COT26",
-   "primera_vista_iso": "2026-12-02T16:00:36-03:00",
-   "removida_iso": "2026-12-03T19:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-735-COT26",
-   "nombre": "RECAMBIO DE CALEFONT PROGRAMA RESIDENCIA TRANSITORIA.",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 120000,
-   "cierre_iso": "2026-12-03T17:22:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-735-COT26",
-   "primera_vista_iso": "2026-12-01T17:00:29-03:00",
-   "removida_iso": "2026-12-03T18:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

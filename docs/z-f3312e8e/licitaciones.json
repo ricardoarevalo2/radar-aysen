@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T17:04:35.548038-03:00",
+ "actualizado": "2026-12-10T18:06:08.417675-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4047,
- "total_aysen": 73,
+ "total_chile": 4066,
+ "total_aysen": 75,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -70,6 +70,94 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-85-L126"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Suministros y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "3540-87-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "Materiales para obra La Tapera (P.2498-2511)",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 643000.0,
+   "moneda": "CLP",
+   "publicacion": "10-12 17:08",
+   "publicacion_iso": "2026-12-10T17:08:03.523000-03:00",
+   "cierre": "18-12 11:00",
+   "cierre_iso": "2026-12-18T11:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El CMT de Coyhaique requiere adquirir materiales para uso en obra La Tapera. Leer las Bases de licitación, completar y adjuntar a su oferta los\nanexos N°1, N°2 y N°3.",
+   "productos": [
+    [
+     "39121710",
+     "Receptáculo multiplicador eléctrico",
+     1.0,
+     "Gabinete (tablero) metálico de 600 x 500 x 200 mm aprox."
+    ],
+    [
+     "31211507",
+     "Pinturas en aerosol",
+     12.0,
+     "Pintura spray color ROJO de 400 ml o más"
+    ],
+    [
+     "31211507",
+     "Pinturas en aerosol",
+     12.0,
+     "Pintura spray color VERDE de 400 ml o más"
+    ],
+    [
+     "30161603",
+     "Encofrados",
+     2.0,
+     "Tinetas desmoldante para madera de 16 o más litros, equivalente a sikaform"
+    ],
+    [
+     "31162003",
+     "Clavos de acabado",
+     50.0,
+     "Kilos de clavos corrientes de 4\""
+    ],
+    [
+     "31162003",
+     "Clavos de acabado",
+     5.0,
+     "Kilos de clavos corrientes de 1\" 1/2\""
+    ],
+    [
+     "15121802",
+     "Lubricantes anticorrosivos",
+     2.0,
+     "Galón de pintura anticorrosivo (antióxido) COLOR NEGRO"
+    ],
+    [
+     "31211904",
+     "Brochas",
+     1.0,
+     "Brocha con mango de madera de 3\""
+    ],
+    [
+     "23171509",
+     "Soldadura",
+     10.0,
+     "Kilos de soldadura (electrodo) 7018 5/32\""
+    ],
+    [
+     "39101701",
+     "Tubos fluorescentes",
+     10.0,
+     "Tubos led 1200 mm de largo, bipolo de 18w, luz fría"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-87-L126"
   },
   {
    "mecanismo": "licitacion",

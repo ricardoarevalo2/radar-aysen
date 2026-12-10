@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T17:00:30.568442-03:00",
+ "actualizado": "2026-12-10T18:00:25.912977-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 189,
+ "total_region": 191,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "nueva": false,
-   "codigo": "1173437-15-COT26",
-   "nombre": "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN",
-   "organismo": "Centro de Educación y Trabajo Puerto Aysén",
-   "unidad": "CET Cerrado CDP Puerto Aysén",
-   "monto": 833000,
-   "cierre_iso": "2026-12-10T17:00:00-03:00",
-   "publicacion": "09-12 16:09",
-   "publicacion_iso": "2026-12-09T16:09:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "25101702",
-     "Vehículos de policía",
-     1,
-     "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE AYSÉN Y CON 01 DÍA HÁBIL DE PLAZO.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -450,6 +421,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1173437-15-COT26",
+   "nombre": "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN",
+   "organismo": "Centro de Educación y Trabajo Puerto Aysén",
+   "monto": 833000,
+   "cierre_iso": "2026-12-10T17:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
+   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
+   "removida_iso": "2026-12-10T18:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-590-COT26",
    "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
