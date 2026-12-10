@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T13:00:26.471637-03:00",
+ "actualizado": "2026-12-10T14:00:28.851241-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 179,
+ "total_region": 180,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -208,7 +208,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4066-597-COT26",
    "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
    "organismo": "I MUNICIPALIDAD RIO IBANEZ",
@@ -852,24 +852,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1092-110-COT26",
    "primera_vista_iso": "2026-12-01T13:00:28-03:00",
-   "removida_iso": "2026-12-03T15:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2042-448-COT26",
-   "nombre": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental.",
-   "organismo": "I MUNICIPALIDAD DE TORTEL",
-   "monto": 2088450,
-   "cierre_iso": "2026-12-03T14:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
-   "primera_vista_iso": "2026-11-26T13:00:24-03:00",
    "removida_iso": "2026-12-03T15:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
