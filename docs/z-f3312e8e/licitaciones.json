@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T11:04:42.220892-03:00",
+ "actualizado": "2026-12-10T11:44:23.196259-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4179,
- "total_aysen": 75,
+ "total_chile": 4193,
+ "total_aysen": 76,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -106,6 +106,40 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "2182-9-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "MANTENCIÓN DE TERMOACUMULADORES",
+   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+   "unidad": "Corp. Adm. del Poder Judicial - Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLF",
+   "publicacion": "10-12 11:26",
+   "publicacion_iso": "2026-12-10T11:26:01.183000-03:00",
+   "cierre": "30-12 16:00",
+   "cierre_iso": "2026-12-30T16:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "SERVICIO DE MANTENCIÓN PREVENTIVA Y REPARATIVA DE\r\nSISTEMA DE CALEFACCIÓN POR TERMO ACUMULADORES\r\nELÉCTRICOS PARA TRIBUNALES DE LA REGION DE AYSEN.",
+   "productos": [
+    [
+     "72102302",
+     "Instalación, reparación o mantenimiento de sistemas de calefacción",
+     1.0,
+     "SERVICIO ANUAL DE MANTENIMIENTO PREVENTIVO DE TERMOACULADORES DE CALOR DE TRIBUNALES DE LA REGION DE AYSEN"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26"
   },
   {
    "mecanismo": "licitacion",
