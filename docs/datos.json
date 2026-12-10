@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T18:00:25.912977-03:00",
+ "actualizado": "2026-12-10T19:00:30.960175-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 191,
@@ -19,7 +19,7 @@
    "motivos": [
     "Comunicación social y de masas"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1079689-611-COT26",
    "nombre": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES",
    "organismo": "SECCIÓN COMPRAS XI ZONA",
@@ -258,6 +258,41 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1091-COT26",
    "sin_detalle": false,
    "descripcion": "MATERIALES DIFUSIÓN HPV I COCHRANE - POLERAS - LLAVEROS",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "1428275-75-COT26",
+   "nombre": "SERVICIO DE DISEÑO E IMPRESIÓN Y PRODUCCIÓN DE PUZZLES PATRIMONIALES",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "unidad": "DIRECCIÓN REGIONAL DE AYSEN",
+   "monto": 700000,
+   "cierre_iso": "2026-12-11T18:20:00-03:00",
+   "publicacion": "10-12 18:15",
+   "publicacion_iso": "2026-12-10T18:15:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82121507",
+     "Impresión de papelería o formularios comerciales",
+     2,
+     "Se requiere la impresión de puzles de cartón emplacado brillante de 30 piezas con dimensiones de 20,3 x 24,4 cms. Se debe considerar que cada puzle incluya una imagen de referencia para facilitar su armado, impresa de manera independiente y con las características que se indican en documento adjunto."
+    ],
+    [
+     "82141502",
+     "Diseño gráfico",
+     2,
+     "Realización de 02 ilustraciones referidas a elementos del Patrimonio Cultural Inmaterial de la región de Aysén. Se debe mantener la misma línea gráfica, estilo y formato que ya ha utilizado la Unidad PCI para servicios anteriores. Entrega final a 300 DPI para imprenta en PDF y PNG, se debe contemplar hasta 3 rondas de correcciones. Las ilustraciones corresponden al Teatro Tradicional de Títeres y las Bordadoras del Baker."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-75-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Dirección Regional de Aysén, dependiente del Servicio Nacional del Patrimonio Cultural, requiere el “SERVICIO DE DISEÑO E IMPRESIÓN Y PRODUCCIÓN DE PUZZLES PATRIMONIALES”, para disponer de material didáctico y educativo que contribuya a la valoración, difusión y reconocimiento del Patrimonio Cultural Inmaterial en las diversas actividades patrimoniales, con las características que se indican en documento adjunto",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
