@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T11:40:00.455632-03:00",
+ "actualizado": "2026-12-10T12:00:32.944662-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 182,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -182,6 +182,35 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "1746-285-COT26",
+   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
+   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+   "unidad": "Seremi de Salud XI Región",
+   "monto": 800000,
+   "cierre_iso": "2026-12-11T15:00:00-03:00",
+   "publicacion": "10-12 11:36",
+   "publicacion_iso": "2026-12-10T11:36:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "85111612",
+     "Servicios de prevención o control de enfermedades respiratorias",
+     1,
+     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
+   "sin_detalle": false,
+   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "publicidad",
     "publicitarios"
    ],
@@ -239,35 +268,6 @@
    "desaparecida_iso": ""
   },
   {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": true,
-   "codigo": "1746-284-COT26",
-   "nombre": "INSUMOS VARIOS PARA DIFUSIÓN ",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "unidad": "Seremi de Salud XI Región",
-   "monto": 800000,
-   "cierre_iso": "2026-12-16T16:45:00-03:00",
-   "publicacion": "09-12 16:34",
-   "publicacion_iso": "2026-12-09T16:34:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "85111612",
-     "Servicios de prevención o control de enfermedades respiratorias",
-     1,
-     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-284-COT26",
-   "sin_detalle": false,
-   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Ventas y marketing"
@@ -295,6 +295,35 @@
    "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.",
    "en_gracia": true,
    "desaparecida_iso": "2026-12-01T16:00:29-03:00"
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": false,
+   "codigo": "1746-284-COT26",
+   "nombre": "INSUMOS VARIOS PARA DIFUSIÓN ",
+   "organismo": "",
+   "unidad": "",
+   "monto": null,
+   "cierre_iso": "",
+   "publicacion": "",
+   "publicacion_iso": "",
+   "ofertas": 0,
+   "productos": [
+    [
+     "85111612",
+     "Servicios de prevención o control de enfermedades respiratorias",
+     1,
+     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-284-COT26",
+   "sin_detalle": false,
+   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
+   "en_gracia": true,
+   "desaparecida_iso": "2026-12-10T12:00:32-03:00"
   }
  ],
  "historial": [

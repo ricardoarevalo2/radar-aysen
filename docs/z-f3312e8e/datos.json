@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T11:40:00.455632-03:00",
+ "actualizado": "2026-12-10T12:00:32.944662-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 182,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -749,7 +749,7 @@
    "motivos": [
     "eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "868-133-COT26",
    "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DE EDIFICIOS DEL GOBIERNO REGIONAL”.",
    "organismo": "GOBIERNO REGIONAL DE AYSEN",
