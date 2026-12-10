@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T19:00:30.960175-03:00",
+ "actualizado": "2026-12-10T20:00:27.208710-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 191,
+ "total_region": 188,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -299,6 +299,41 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "1428275-76-COT26",
+   "nombre": "SERVICIO DE IMPRESIÓN Y PRODUCCIÓN DE MATERIALES PATRIMONIALES",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "unidad": "DIRECCIÓN REGIONAL DE AYSEN",
+   "monto": 950000,
+   "cierre_iso": "2026-12-11T19:15:00-03:00",
+   "publicacion": "10-12 19:13",
+   "publicacion_iso": "2026-12-10T19:13:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82121506",
+     "Impresión de publicaciones",
+     4,
+     "Creación e Impresión de 04 torres de 04 cubos ensamblables de 45x45cms aproximados cada uno. Cartón microcorrugado de 1,7 mm o equivalente, impresión 4/0 en cama plana, plisado y encajes para armado. Debe quedar estable y autosoportante."
+    ],
+    [
+     "82121506",
+     "Impresión de publicaciones",
+     8,
+     "Creación e Impresión de 08 Foam de sello, 4/0 montada o directa sobre foam/foamboard de 5 mm o material rígido liviano equivalente, con troquel según silueta. Tamaño de 90 x 140 cm y formatos menores según arte. Bordes firmes, sin desprendimientos ni deformaciones"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-76-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Dirección Regional de Aysén, dependiente del Servicio Nacional del Patrimonio Cultural, requiere el “SERVICIO DE IMPRESIÓN Y PRODUCCIÓN DE MATERIALES PATRIMONIALES”, para disponer de material didáctico y educativo que contribuya a la valoración, difusión y reconocimiento del DPC verano, con las características que se indican en documento adjunto",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "publicidad",
     "publicitarios"
    ],
@@ -507,7 +542,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
    "primera_vista_iso": "2026-12-06T10:00:27-03:00",
    "removida_iso": "2026-12-10T10:00:34-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
