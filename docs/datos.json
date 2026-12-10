@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T10:00:34.672567-03:00",
+ "actualizado": "2026-12-10T11:00:30.509979-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 168,
+ "total_region": 166,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "1057062-590-COT26",
-   "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "monto": 1050000,
-   "cierre_iso": "2026-12-10T10:30:00-03:00",
-   "publicacion": "09-12 10:24",
-   "publicacion_iso": "2026-12-09T10:24:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141612",
-     "Campañas publicitarias o de marketing",
-     1,
-     "Servicio de difusión con vigencia hasta el 30 de enero que incluye: 2 publicaciones semanales en sitio web y redes sociales; al menos 1 reel semanal; historias semanales sin límite predeterminado; 1 banner web permanente (formato vertical y/o pop-up); 1 entrevista mensual en estudio o terreno; y apoyo en redacción, adaptación gráfica y difusión. El medio digital debe contar con sitio web y acreditar al menos 160 mil seguidores en Facebook y 50 mil seguidores en Instagram."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-590-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de difusión con vigencia hasta el 30 de enero 2027, según se detalla en el presente cotizador, Proveedor debe adjuntar lo ofertado, e indicar el Medio digital Regional de Aysén, enfocado 100% a información regional, que incluya sitio web, Instagram y Facebook, debe indicar el sitio web, el cual debe contener noticias y espacio publicitario. Una vez finalizado el servicio, el proveedor deberá remitir los medios de verificación correspondientes",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -116,6 +87,37 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
    "sin_detalle": false,
    "descripcion": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES, CONFORME ANEXO ADJUNTO EL CUAL DEBERA SER REMITIDO RELLENO AL MOMENTO DE POSTULAR DE NO ADJUNTAR NO SEGUIRASIENDO EVALUADO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión",
+    "publicitario",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "1428275-72-COT26",
+   "nombre": "ADQUISICIÓN DE TÓTEM PUBLICITARIO 80X180cms",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "unidad": "DIRECCIÓN REGIONAL DE AYSEN",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-11T10:25:00-03:00",
+   "publicacion": "10-12 10:23",
+   "publicacion_iso": "2026-12-10T10:23:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101501",
+     "Letreros publicitarios",
+     4,
+     "Adquisición de 04 unidades de Tótems Publicitarios doble cara 80 x 180 cms, según documento adjunto"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-72-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Dirección Regional del Servicio Nacional del Patrimonio Cultural de Aysén, requiere la “Adquisición de 3 unidades de Tótems Publicitarios doble cara de 80x180 Cms.”, con el propósito de fortalecer la difusión visual de lectura en varios puntos del nuevo aeropuerto de Balmaceda, conforme a documento adjunto",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -267,6 +269,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1057062-590-COT26",
+   "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 1050000,
+   "cierre_iso": "2026-12-10T10:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-590-COT26",
+   "primera_vista_iso": "2026-12-09T11:00:31-03:00",
+   "removida_iso": "2026-12-10T11:00:30-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4144-362-COT26",
    "nombre": "Se requiere a adquisicion de pendon y materiales de difusion , Programa Oficina Local de la Niñez",

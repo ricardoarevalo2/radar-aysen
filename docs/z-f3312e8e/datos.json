@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T10:00:34.672567-03:00",
+ "actualizado": "2026-12-10T11:00:30.509979-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 168,
+ "total_region": 166,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -944,6 +944,114 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "5019-72-COT26",
+   "nombre": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Centro Clínico Militar Coyhaique",
+   "monto": 300000,
+   "cierre_iso": "2026-12-14T10:00:00-03:00",
+   "publicacion": "10-12 10:13",
+   "publicacion_iso": "2026-12-10T10:13:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "30101617",
+     "Barras de madera",
+     6,
+     "Pino seco 3x2x3.2metros"
+    ],
+    [
+     "30161509",
+     "Tablero de yeso",
+     1,
+     "Plancha yeso cartón borde rebajado 10mm, 120cm x 240 cm."
+    ],
+    [
+     "31151505",
+     "Cable de acero",
+     1,
+     "Cable libre de halógeno, 1x2.5mm rojo, rollo de 25 metros."
+    ],
+    [
+     "31161507",
+     "Tornillos roscadores",
+     1,
+     "Tornillo vulcanita zincado CRS 6X2-1/2 pulgadas, punta fina, caja 100 unidades."
+    ],
+    [
+     "39111810",
+     "Interruptor de lámpara",
+     1,
+     "Interruptor 9/12 embutido, color blanco"
+    ],
+    [
+     "39121103",
+     "Paneles",
+     1,
+     "Panel led sobrepuesto 60cms x 60 cms, luz fría."
+    ],
+    [
+     "39121103",
+     "Paneles",
+     7,
+     "Foco led redondo color blanco, embutido, luz cálida, diámetro 22 cms."
+    ],
+    [
+     "39121205",
+     "Canaletas para cables",
+     6,
+     "Canaleta blanca 40x16mm, 2 metros con adhesivo."
+    ],
+    [
+     "39121303",
+     "Cajas eléctricas",
+     4,
+     "Caja chuqui blanca sobrepuesta universal"
+    ],
+    [
+     "39121402",
+     "Enchufes eléctricos",
+     2,
+     "Enchufe embutido triple 10-16 amperes, color blanco."
+    ],
+    [
+     "39121405",
+     "Terminales de cable o alambre",
+     1,
+     "Cable libre de halógeno, 1x2.5mm blanco, rollo de 25 metros."
+    ],
+    [
+     "39121405",
+     "Terminales de cable o alambre",
+     1,
+     "Cable libre de halógeno, 1x2.5mm verde, rollo de 25 metros."
+    ],
+    [
+     "46171503",
+     "Juegos de cerraduras",
+     1,
+     "Cerradura acceso doble manilla 914, material de acero, color bronce sanitado."
+    ],
+    [
+     "50202301",
+     "Agua",
+     5,
+     "Agua desmineralizada, bidón 05 litros"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=5019-72-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad. Las ofertas serán declaradas inadmisibles cuando: Cotización sobrepase presupuesto disponible, oferten elementos de construcción que no sean los solicitados, oferta considere flete aparte y exceder plazo de entrega. Características técnicas solicitadas en anexo adjunto. Se deberá postular por la totalidad de los insumos. El retiro o entrega debe ser en la ciudad de Coyhaique.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
