@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T12:00:32.944662-03:00",
+ "actualizado": "2026-12-10T13:00:26.471637-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 182,
+ "total_region": 179,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,105 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1074-COT26",
-   "nombre": "TRM/SOL 2319 Suministro e instalación de Proyector LED 100 watt o superior (Luz Fría) en Gimnasio Liceo Raul Broussain Campino",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 1190000,
-   "cierre_iso": "2026-12-10T12:00:00-03:00",
-   "publicacion": "09-12 10:25",
-   "publicacion_iso": "2026-12-09T10:25:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102203",
-     "Instalación de equipos de comunicaciones",
-     1,
-     "Suministro e instalación de Proyector LED 100 watt o superior (Luz Fría) en Gimnasio Liceo Raul Broussain Campino, segun detalle adjunto"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1074-COT26",
-   "sin_detalle": false,
-   "descripcion": "Suministro e instalación de Proyector LED 100 watt o superior (Luz Fría) en Gimnasio Liceo Raul Broussain Campino",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador"
-   ],
-   "nueva": false,
-   "codigo": "3540-336-COT26",
-   "nombre": " Reptos, bateria e Insumos para Generador Kolvo",
-   "organismo": "Ejercito de Chile",
-   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
-   "monto": 350000,
-   "cierre_iso": "2026-12-10T12:00:00-03:00",
-   "publicacion": "07-12 12:03",
-   "publicacion_iso": "2026-12-07T12:03:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26111709",
-     "Baterías de níquel-cadmio",
-     1,
-     "Bateria 12V 32 AMP BORNES TIPO TORNILLO, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 100.000. IVA INCLUIDO"
-    ],
-    [
-     "39121608",
-     "Fusibles de clase",
-     1,
-     "Fusible 30A 250V, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 20.000. IVA INCLUIDO"
-    ],
-    [
-     "40151605",
-     "Compresores de motor",
-     1,
-     "MOTOR DE ARRANQUE N°QD114A 12V 1.2KW, para Generador DEE 8KVA KOLVO MODELO G080DE3 AÑO 2025, CODIGO 90700001973, PRESUPUESTO PARA ESTA LINEA DE 230.000. IVA INCLUIDO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-336-COT26",
-   "sin_detalle": false,
-   "descripcion": "Indicar plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios. (LEER TÉRMINOS DE REFERENCIA ADJUNTO). Plazo desde emisión orden de compra, presupuesto disponible por ítems o línea, ajustar presupuesto*****",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "868-131-COT26",
-   "nombre": "“SERVICIO DE LIMPIEZA, SANITIZACIÓN Y MANTENCIÓN DE ESTANQUES DE AGUA EN EDIFICIO DEL GOBIERNO REGIONAL DE AYSÉN “.",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 1600000,
-   "cierre_iso": "2026-12-10T12:00:00-03:00",
-   "publicacion": "03-12 16:54",
-   "publicacion_iso": "2026-12-03T16:54:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "Según Cotización Adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-131-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio de limpieza y desinfección de propiedad ubicada en Ejercito 405, Coyhaique. El servicio debe incluir:\n•Limpieza y sanitización de estanque de acumulación de agua potable; Reparación de rebalse existente de estanque; Mantención base soporte bombas; Aseo y limpieza de sala de bombas",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1518,6 +1419,60 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "868-131-COT26",
+   "nombre": "“SERVICIO DE LIMPIEZA, SANITIZACIÓN Y MANTENCIÓN DE ESTANQUES DE AGUA EN EDIFICIO DEL GOBIERNO REGIONAL DE AYSÉN “.",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 1600000,
+   "cierre_iso": "2026-12-10T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-131-COT26",
+   "primera_vista_iso": "2026-12-03T17:00:28-03:00",
+   "removida_iso": "2026-12-10T13:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "3540-336-COT26",
+   "nombre": " Reptos, bateria e Insumos para Generador Kolvo",
+   "organismo": "Ejercito de Chile",
+   "monto": 350000,
+   "cierre_iso": "2026-12-10T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-336-COT26",
+   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+   "removida_iso": "2026-12-10T13:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1233615-1074-COT26",
+   "nombre": "TRM/SOL 2319 Suministro e instalación de Proyector LED 100 watt o superior (Luz Fría) en Gimnasio Liceo Raul Broussain Campino",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 1190000,
+   "cierre_iso": "2026-12-10T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1074-COT26",
+   "primera_vista_iso": "2026-12-09T11:00:31-03:00",
+   "removida_iso": "2026-12-10T13:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-576-COT26",
    "nombre": "MANTENCIÓN PREVENTIVA DE GRUPO ELECTROGENO DEL CDP DE PUERTO AYSEN",

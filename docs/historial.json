@@ -18,7 +18,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-10T07:00:26-03:00"
+  "adj_revisado_iso": "2026-12-10T13:00:26-03:00"
  },
  "4140-116-COT26": {
   "codigo": "4140-116-COT26",
@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-10T07:00:26-03:00"
+  "adj_revisado_iso": "2026-12-10T13:00:26-03:00"
  },
  "2042-448-COT26": {
   "codigo": "2042-448-COT26",
@@ -60,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-10T07:00:26-03:00"
+  "adj_revisado_iso": "2026-12-10T13:00:26-03:00"
  },
  "1233615-1049-COT26": {
   "codigo": "1233615-1049-COT26",
@@ -82,7 +82,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-10T07:00:26-03:00"
+  "adj_revisado_iso": "2026-12-10T13:00:26-03:00"
  },
  "2494-328-COT26": {
   "codigo": "2494-328-COT26",
@@ -168,27 +168,6 @@
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-10T12:00:32-03:00"
  },
- "1057062-584-COT26": {
-  "codigo": "1057062-584-COT26",
-  "nombre": "Gestión de medios para Escuela de Verano 2027_URY 2593_FISABS 2596",
-  "organismo": "UNIVERSIDAD DE AYSEN",
-  "unidad": "Proyectos",
-  "monto": 2500000,
-  "cierre_iso": "2026-12-03T13:00:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Publicidad en medios no impresos"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-584-COT26",
-  "primera_vista_iso": "2026-12-02T13:00:28-03:00",
-  "ultima_activa_iso": "2026-12-03T13:00:30-03:00",
-  "removida_iso": "2026-12-03T14:00:27-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-10T08:00:26-03:00"
- },
  "613-45-COT26": {
   "codigo": "613-45-COT26",
   "nombre": "Adquisición de elementos gráficos de difusión institucional para la SEREMI MINVU Región de Aysén",
@@ -254,7 +233,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-10T03:00:25-03:00"
+  "adj_revisado_iso": "2026-12-10T13:00:26-03:00"
  },
  "868-126-COT26": {
   "codigo": "868-126-COT26",
@@ -526,7 +505,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": "",
   "adj_nombre": null,
@@ -611,7 +590,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-119-COT26",
   "primera_vista_iso": "2026-12-08T11:00:32-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -653,7 +632,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
   "primera_vista_iso": "2026-12-09T13:00:31-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -674,7 +653,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -695,7 +674,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-38-COT26",
   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -716,7 +695,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-284-COT26",
   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -737,7 +716,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
   "primera_vista_iso": "2026-12-09T19:00:25-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -760,7 +739,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-72-COT26",
   "primera_vista_iso": "2026-12-10T11:00:30-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -781,7 +760,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-584-COT26",
   "primera_vista_iso": "2026-12-10T11:40:00-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -802,7 +781,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
   "primera_vista_iso": "2026-12-10T12:00:32-03:00",
-  "ultima_activa_iso": "2026-12-10T12:00:32-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "3797-589-COT26": {
+  "codigo": "3797-589-COT26",
+  "nombre": "MATERIAL LUDICO",
+  "organismo": "I MUNICIPALIDAD DE COCHRANE",
+  "unidad": "I MUNICIPALIDAD DE COCHRANE",
+  "monto": 1500000,
+  "cierre_iso": "2026-12-11T12:20:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Ventas y marketing"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=3797-589-COT26",
+  "primera_vista_iso": "2026-12-10T13:00:26-03:00",
+  "ultima_activa_iso": "2026-12-10T13:00:26-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,

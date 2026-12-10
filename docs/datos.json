@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T12:00:32.944662-03:00",
+ "actualizado": "2026-12-10T13:00:26.471637-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 182,
+ "total_region": 179,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -147,6 +147,59 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-584-COT26",
    "sin_detalle": false,
    "descripcion": "EN EL MARCO DE LAS ACTIVIDADES DESARROLLADAS POR OLN SE REQUIERE LA ADQUISICION DE UN TOLDO INSTITUCIONAL QU EPERMITA CONTAR CON UN ESPACIO ADECUADO PARA LA EJECUCION DE ACTIVIDADES TERRITORIALES , JORNADAS DE DIFUSION Y ACCIONES DE PROMOCION Y PREVENCION DE DERECHOS DE NIÑOS , NIÑAS Y ADOLESCENTES.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "3797-589-COT26",
+   "nombre": "MATERIAL LUDICO",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-11T12:20:00-03:00",
+   "publicacion": "10-12 12:09",
+   "publicacion_iso": "2026-12-10T12:09:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "43211712",
+     "Tabletas gráficas",
+     15,
+     "TABLET DE APRENDISAJE CRECE CONMIGO APTA PARA NIÑOS DE 1 A 2 AÑOS"
+    ],
+    [
+     "60141303",
+     "Alfombras de juegos",
+     15,
+     "ALFOMBRA MUSICAL DE ESTIMULACION PARA NIÑOS DE 0 AÑOS"
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     15,
+     "MASAS PRIMERAS CREACIONES APTA PARA NIÑOS DE 3 A 4 AÑOS"
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     250,
+     "PAPEL DE REGALO PLIEGOS"
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     250,
+     "CINTAS DE REGALOS"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-589-COT26",
+   "sin_detalle": false,
+   "descripcion": "MATERIAL LUDICO DESTINADO A NIÑOS  DE 0 A 10 AÑOS CON EL PROPOSITO DE DAR CUMPLIMIENTO A LA ACTIVIDAD NAVIDAD URBANA.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -818,24 +871,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
    "primera_vista_iso": "2026-11-26T13:00:24-03:00",
    "removida_iso": "2026-12-03T15:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1057062-584-COT26",
-   "nombre": "Gestión de medios para Escuela de Verano 2027_URY 2593_FISABS 2596",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "monto": 2500000,
-   "cierre_iso": "2026-12-03T13:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Publicidad en medios no impresos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-584-COT26",
-   "primera_vista_iso": "2026-12-02T13:00:28-03:00",
-   "removida_iso": "2026-12-03T14:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
