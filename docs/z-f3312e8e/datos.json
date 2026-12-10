@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T08:00:26.607920-03:00",
+ "actualizado": "2026-12-10T09:00:29.579025-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 172,
+ "total_region": 174,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -975,6 +975,107 @@
    "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Interruptores, controles y relés"
+   ],
+   "nueva": true,
+   "codigo": "854-46-COT26",
+   "nombre": "HERRAMIENTAS MENORES PARA MANTENIMIENTO  - JUNJI XI",
+   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
+   "unidad": "Junji - XI Región",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-14T12:00:00-03:00",
+   "publicacion": "10-12 08:46",
+   "publicacion_iso": "2026-12-10T08:46:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "27111508",
+     "Sierras",
+     4,
+     "Serrucho manual:Para carpintería, hoja de acero templado, mango ergonómico"
+    ],
+    [
+     "27111701",
+     "Destornilladores",
+     2,
+     "Set herramientas manuales 28 piezas o más: Destornilladores, alicates, cinta métrica, martillo, llaves manuales — sin equipo eléctrico. Marca reconocida (Bauker, Stanley o similar)."
+    ],
+    [
+     "27111701",
+     "Destornilladores",
+     4,
+     "Set destornilladores surtidos: Plano, estrella y torx — mínimo 6 piezas"
+    ],
+    [
+     "27111707",
+     "Llaves ajustables",
+     2,
+     "Juego llaves combinadas 8–22 mm: 9 piezas mínimo, acero al cromo-vanadio"
+    ],
+    [
+     "27112126",
+     "Alicates planos",
+     4,
+     "Alicates surtidos: Universal, corte diagonal y punta — mango ergonómico"
+    ],
+    [
+     "30101504",
+     "Ángulos de acero",
+     10,
+     "Set Ángulos metálicos de fijación: setIncluye tornillos de fijación — para refuerzo de muebles y estanterías"
+    ],
+    [
+     "39121531",
+     "Interruptores de flotador o de nivel",
+     2,
+     "Nivel de aluminio 60 cm: Precisión de uso general, base rectificada"
+    ],
+    [
+     "46171501",
+     "Candados",
+     4,
+     "Candados de 60 mm bronce con llaves:  Cuerpo de bronce sólido.\nGancho de acero"
+    ],
+    [
+     "46171501",
+     "Candados",
+     4,
+     "Candados de 40 mm bronce con llaves:Cuerpo de bronce sólido.\nGancho de acero"
+    ],
+    [
+     "46171505",
+     "Llaves",
+     2,
+     "Juego llaves allen/hexagonales:Métricas y pulgadas, mínimo 10 piezas."
+    ],
+    [
+     "46171505",
+     "Llaves",
+     4,
+     "Llave inglesa ajustable 10\": Cuerpo de acero, apertura mínima 25 mm"
+    ],
+    [
+     "46171515",
+     "Estuches de llaves o llaveros",
+     2,
+     "Estuche de puntas y accesorios: Puntas para destornillador, adaptadores manuales"
+    ],
+    [
+     "60141106",
+     "Dados",
+     2,
+     "Set dados con chicharra: 1/4\" y 1/2\", aprox. 44 piezas, manual."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=854-46-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquirir herramientas menores e insumos de ferretería necesarios para el mantenimiento preventivo y correctivo menor del patrimonio mobiliario e instalaciones de la Dirección Regional, de la JUNJI Región de Aysén.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
@@ -1466,42 +1567,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
    "primera_vista_iso": "2026-12-01T14:00:31-03:00",
    "removida_iso": "2026-12-03T14:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1054-COT26",
-   "nombre": "TRM/INT 306 Montaje, carga de refrigerante y mantenimiento preventivo de aire acondicionado SLEP",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 238000,
-   "cierre_iso": "2026-12-03T08:51:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1054-COT26",
-   "primera_vista_iso": "2026-11-27T16:08:41-03:00",
-   "removida_iso": "2026-12-03T09:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1905-90-COT26",
-   "nombre": "Servicio de mejoramiento de calefacción en oficina de Puerto Aysén y Coyhaique",
-   "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICAC",
-   "monto": 6000000,
-   "cierre_iso": "2026-12-03T08:01:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1905-90-COT26",
-   "primera_vista_iso": "2026-11-19T18:00:24-03:00",
-   "removida_iso": "2026-12-03T09:00:29-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
