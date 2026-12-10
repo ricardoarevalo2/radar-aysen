@@ -1,108 +1,9 @@
 {
- "actualizado": "2026-12-10T15:05:09.675234-03:00",
+ "actualizado": "2026-12-10T16:06:18.602278-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4086,
- "total_aysen": 76,
+ "total_chile": 4032,
+ "total_aysen": 73,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "3791-106-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "Contratación Artista Aniversario Puerto Cisnes 2027 L2",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "unidad": "Finanzas · Cisnes",
-   "comuna": "Cisnes",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 35700000.0,
-   "moneda": "CLP",
-   "publicacion": "30-11 12:47",
-   "publicacion_iso": "2026-11-30T12:47:06.473000-03:00",
-   "cierre": "10-12 15:30",
-   "cierre_iso": "2026-12-10T15:30:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "Contratación de un (1) artista o agrupación musical para su presentación el viernes 12 de febrero de 2027, en Puerto Cisnes, con motivo del Aniversario Puerto Cisnes 2027, Comuna de Cisnes, de acuerdo a lo señalado en Bases y demás documentos de Licitación.",
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1.0,
-     "Un (1) artista o agrupación musical nacional para una presentación en vivo de al menos 60 minutos durante el Aniversario Puerto Cisnes 2027"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-106-LE26"
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "3791-99-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "Materiales y Herramientas FRIL Espacios y Vias de Circulación Puerto Cisnes.",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "unidad": "Finanzas · Cisnes",
-   "comuna": "Cisnes",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 97918698.0,
-   "moneda": "CLP",
-   "publicacion": "16-11 10:33",
-   "publicacion_iso": "2026-11-16T10:33:22.603000-03:00",
-   "cierre": "10-12 15:30",
-   "cierre_iso": "2026-12-10T15:30:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "Tercera licitación para adquisición de Materiales y herramientas CONSTRUCCIÓN Y MEJORAMIENTO DE DIVERSAS VÍAS DE CIRCULACIÓN Y OBRAS ANEXAS DE PUERTO CISNES",
-   "productos": [
-    [
-     "30103601",
-     "Vigas de madera",
-     1.0,
-     "Línea 1: Madera y Ferretería. Hasta $6.948.410.- impuesto incluido, de acuerdo a detalle."
-    ],
-    [
-     "72101703",
-     "Construcción de aceras, veredas, cunetas",
-     200.0,
-     "Línea 2: HORMIGÓN PREMEZCLADO. Hasta $69.258.000.- impuesto incluido, de acuerdo a detalle."
-    ],
-    [
-     "22101610",
-     "Distribuidoras de áridos",
-     1.0,
-     "Línea 3: ARIDOS. Hasta $7.984.900.- impuesto incluido, de acuerdo a detalle."
-    ],
-    [
-     "72101702",
-     "Servicios de lechada de cemento o mampostería",
-     1.0,
-     "Línea 4: MAMPOSTERÍA (PREFABRICADOS DE HORMIGÓN). Hasta $8.858.360.- impuesto incluido, de acuerdo a detalle"
-    ],
-    [
-     "82101501",
-     "Letreros publicitarios",
-     1.0,
-     "Línea 5: EQUIPAMIENTO URBANO. Hasta $2.124.150.- impuesto incluido, de acuerdo a detalle"
-    ],
-    [
-     "46181503",
-     "Trajes de trabajo protectores",
-     1.0,
-     "Línea 6: EPP Y HERRAMIENTAS. Hasta $2.744.878.- impuesto incluido, de acuerdo a detalle"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-99-LP26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -207,6 +108,49 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "3791-106-LE26",
+   "nombre": "Contratación Artista Aniversario Puerto Cisnes 2027 L2",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "monto": 35700000.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-10T15:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-106-LE26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-10T16:06:18-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LP",
+   "codigo": "3791-99-LP26",
+   "nombre": "Materiales y Herramientas FRIL Espacios y Vias de Circulación Puerto Cisnes.",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "monto": 97918698.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-10T15:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-99-LP26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-10T16:06:18-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "L1",

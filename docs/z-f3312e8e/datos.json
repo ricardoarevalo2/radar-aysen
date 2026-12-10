@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T15:00:28.984780-03:00",
+ "actualizado": "2026-12-10T16:00:27.734991-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 178,
+ "total_region": 181,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "854-45-COT26",
-   "nombre": "CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE, JUNJI XI.",
-   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
-   "unidad": "Junji - XI Región",
-   "monto": 1000000,
-   "cierre_iso": "2026-12-10T15:00:00-03:00",
-   "publicacion": "07-12 16:23",
-   "publicacion_iso": "2026-12-07T16:23:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121310",
-     "Cajas de uso general",
-     40,
-     "40 CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE, MANILLAS LATERALES. RESISTENTE, MEDIDAS APROX. 40X45X95."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=854-45-COT26",
-   "sin_detalle": false,
-   "descripcion": "CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -671,6 +642,35 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
    "sin_detalle": false,
    "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para dos (02) generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje de 1 UPS e instalación de 1 UPS nueva cuarto piso, ambas de 10 KVA;  Desmontaje e instalación de 01 UPS trifásica de 10 KVA., propiedad del Gobierno Regional de Aysén, en dependencias de edificios del Gobierno Regional",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "4144-367-COT26",
+   "nombre": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "unidad": "Finanzas",
+   "monto": 1200000,
+   "cierre_iso": "2026-12-11T15:40:00-03:00",
+   "publicacion": "10-12 15:38",
+   "publicacion_iso": "2026-12-10T15:38:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "90101603",
+     "Servicios de catering",
+     1,
+     "servicio de camaraderia para cierre de Proyecto Luminarias Led , a realizarse el dia 15/12/2026 a las 20 : 00 horas"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-367-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED, para el dia 15/12/2026 a las 20:00 horas en la Localidad de Villa Amengual",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1451,9 +1451,57 @@
    "descripcion": "Se deben ofertar todas las líneas, indicando plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios.\n(LEER TÉRMINOS DE REFERENCIA ADJUNTO).",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolleta",
+    "ampolletas"
+   ],
+   "nueva": true,
+   "codigo": "3540-338-COT26",
+   "nombre": "Ampolletas bipin dicroica (P.2653)",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "monto": 110000,
+   "cierre_iso": "2026-12-15T12:00:00-03:00",
+   "publicacion": "10-12 15:04",
+   "publicacion_iso": "2026-12-10T15:04:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39101601",
+     "ampolletas halógenas",
+     2,
+     "Ampolleta bipin dicroica 24v 50w equivalente a John Deere. Para uso en bulldozer John Deere mod.850J, año:2017, vin:1T0850JXJHD311416, motor: RG6090L129898"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-338-COT26",
+   "sin_detalle": false,
+   "descripcion": "Ofertar indicando plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios.\n(LEER TÉRMINOS DE REFERENCIA ADJUNTO).",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "854-45-COT26",
+   "nombre": "CAJAS PLASTICAS ALMACENAMIENTO 100 LITROS CON TAPA ASEGURADA Y RUEDAS PARA TRANSPORTE, JUNJI XI.",
+   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-10T15:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=854-45-COT26",
+   "primera_vista_iso": "2026-12-07T17:00:31-03:00",
+   "removida_iso": "2026-12-10T16:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-131-COT26",
    "nombre": "“SERVICIO DE LIMPIEZA, SANITIZACIÓN Y MANTENCIÓN DE ESTANQUES DE AGUA EN EDIFICIO DEL GOBIERNO REGIONAL DE AYSÉN “.",
@@ -1993,24 +2041,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26",
    "primera_vista_iso": "2026-11-24T11:00:26-03:00",
    "removida_iso": "2026-12-03T18:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1092-111-COT26",
-   "nombre": "SIC 486 SIRE 482 Materiales y útiles de aseo DEPRIF",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "monto": 4451250,
-   "cierre_iso": "2026-12-03T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-111-COT26",
-   "primera_vista_iso": "2026-12-01T18:00:25-03:00",
-   "removida_iso": "2026-12-03T17:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

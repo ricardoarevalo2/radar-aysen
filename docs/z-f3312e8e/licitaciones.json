@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T15:05:09.675234-03:00",
+ "actualizado": "2026-12-10T16:06:18.602278-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4086,
- "total_aysen": 76,
+ "total_chile": 4032,
+ "total_aysen": 73,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -308,28 +308,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4144-24-LE26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-03T16:07:19-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LE",
-   "codigo": "2494-102-LE26",
-   "nombre": "ADORNOS Y LUCES PARA NAVIDAD",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": null,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-03T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos",
-    "iluminación"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-102-LE26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-03T15:06:55-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,
