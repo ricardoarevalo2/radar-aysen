@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T09:04:08.107492-03:00",
+ "actualizado": "2026-12-10T10:04:50.079393-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4187,
- "total_aysen": 74,
+ "total_chile": 4168,
+ "total_aysen": 75,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -286,27 +286,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-96-LE26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-03T13:06:40-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LE",
-   "codigo": "1343644-27-LE26",
-   "nombre": "Producción Artística Integral Año Nuevo",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "monto": null,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-03T09:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343644-27-LE26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-03T09:04:11-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,

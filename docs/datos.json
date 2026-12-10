@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T09:00:29.579025-03:00",
+ "actualizado": "2026-12-10T10:00:34.672567-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 174,
+ "total_region": 168,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,73 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusion",
-    "publicidad",
-    "publicitaria"
-   ],
-   "nueva": false,
-   "codigo": "4144-362-COT26",
-   "nombre": "Se requiere a adquisicion de pendon y materiales de difusion , Programa Oficina Local de la Niñez",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "unidad": "Finanzas",
-   "monto": 1000000,
-   "cierre_iso": "2026-12-10T09:00:00-03:00",
-   "publicacion": "06-12 09:03",
-   "publicacion_iso": "2026-12-06T09:03:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101502",
-     "Publicidad en carteles",
-     4,
-     "mini pendon roller 30 x 40 cm"
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     100,
-     "volantestamañño 1/2 carta 4/0 color una cara"
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     100,
-     "dipticos tamaño carta 4/4 color en papel couche 170 gms"
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     100,
-     "tripticos tamaño oficio 4/4 color en papel couche 170 gms"
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     25,
-     "afiches tamaño 30 x 40 cm impresos 4/0 color en papel couche 170 gms o papel sintetico"
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     100,
-     "calendario de pared lamia en papel couche 300 gms 37 x 27cm mas taco calendario mes a la vista terminacion fleje metalico"
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     99,
-     "calendarios mafneticos para refrigerador de 7 x 5 cm mas taco"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere a adquisicion de pendon y materiales de difusion , Programa Oficina Local de la Niñez. Se adjuntan terminos de referencia para solictud",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -218,6 +151,36 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "1201-233-COT26",
+   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
+   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+   "unidad": "I.N.D. REGION XI",
+   "monto": 400000,
+   "cierre_iso": "2026-12-12T11:56:00-03:00",
+   "publicacion": "07-12 12:05",
+   "publicacion_iso": "2026-12-07T12:05:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "82101507",
+     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
+     200,
+     "Sets de\nNumeración\nCompetencia\nCiclismo, según TDR adjunta"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
+   "sin_detalle": false,
+   "descripcion": "Contar con sets de numeración para la disciplina de ciclismo, con el fin de\nasegurar la correcta identificación de los competidores y el adecuado control\ntécnico durante el desarrollo de los Juegos Deportivos Escolares.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "difusión"
    ],
    "nueva": true,
@@ -305,6 +268,26 @@
  ],
  "historial": [
   {
+   "codigo": "4144-362-COT26",
+   "nombre": "Se requiere a adquisicion de pendon y materiales de difusion , Programa Oficina Local de la Niñez",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "monto": 1000000,
+   "cierre_iso": "2026-12-10T09:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusion",
+    "publicidad",
+    "publicitaria"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
+   "primera_vista_iso": "2026-12-06T10:00:27-03:00",
+   "removida_iso": "2026-12-10T10:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "272-18-COT26",
    "nombre": "SERVICIO INTEGRAL DE CATERING, PRESENTACIÓN DIGITAL Y EQUIPAMIENTO PARA CEREMONIA DE INAUGURACIÓN DE OBRA DE RIEGO EN CHILE CHICO – SEREMI DE AGRICULTURA DE LA REGIÓN DE AYSÉN",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
@@ -317,25 +300,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=272-18-COT26",
    "primera_vista_iso": "2026-12-07T14:00:27-03:00",
    "removida_iso": "2026-12-09T17:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1201-233-COT26",
-   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-   "monto": 400000,
-   "cierre_iso": "2026-12-09T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
-   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
-   "removida_iso": "2026-12-09T16:00:37-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
@@ -794,24 +758,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-584-COT26",
    "primera_vista_iso": "2026-12-02T13:00:28-03:00",
    "removida_iso": "2026-12-03T14:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1062-COT26",
-   "nombre": "DMH [SOL-2026-02150] Recursos para el aprendizaje e innovación (hidrolavadora y manguera) para Liceo Politécnico A-1 de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 230000,
-   "cierre_iso": "2026-12-03T10:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1062-COT26",
-   "primera_vista_iso": "2026-12-01T16:00:29-03:00",
-   "removida_iso": "2026-12-03T10:38:45-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
