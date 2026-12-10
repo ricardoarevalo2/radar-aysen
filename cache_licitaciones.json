@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-10T16:06:18-03:00",
+ "actualizado": "2026-12-10T17:04:35-03:00",
  "orgs_actualizado": "2026-12-09T20:04:09-03:00",
  "prefijos_aysen_orgs": [
   "1195",
@@ -23,55 +23,6 @@
   "734"
  ],
  "aysen": {
-  "1003-32-LE26": {
-   "codigo": "1003-32-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "INSUMOS DE DESGASTE PARA MOTONIVELADORAS JOHN DEER",
-   "descripcion": "La Dir. Reg. de Vialidad Aysén, necesita adquirir elementos de desgaste para el funcionamiento de motoniveladoras, las cuales prestan servicio en la conservación de la red vial de la Provincia de Aysén",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Dirección de Vialidad - XI Región - Dirección Regional",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 26500000.0,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "27-11 14:34",
-   "publicacion_iso": "2026-11-27T14:34:58.033000-03:00",
-   "cierre": "03-12 16:00",
-   "cierre_iso": "2026-12-03T16:00:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "23153313",
-     "codigo_categoria": "23153300",
-     "nombre": "Cuchillas o conjuntos de cuchillas de maquinaria",
-     "categoria": "Maquinaria para fabricación y transformación industrial / Maquinaria y suministros de procesos industriales / Herramientas de corte",
-     "descripcion": "cuchillas para motoniveladoras JONH DEERE",
-     "cantidad": 100.0
-    },
-    {
-     "codigo_producto": "22101704",
-     "codigo_categoria": "22101700",
-     "nombre": "Escarificadores",
-     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Componentes para maquinaria pesada",
-     "descripcion": "PORTA ESCARIFICADOR SEGUN ESPECIFICACIONES TEC DE BASES DE LICITACION",
-     "cantidad": 60.0
-    },
-    {
-     "codigo_producto": "22101704",
-     "codigo_categoria": "22101700",
-     "nombre": "Escarificadores",
-     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Componentes para maquinaria pesada",
-     "descripcion": "ESCARIFICADORES SEGUN ESPECIFICACIONES TECNICAS INDICADAS EN BASES DE LICITACION",
-     "cantidad": 1500.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1003-32-LE26",
-   "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-03T15:06:55-03:00",
-   "removida_iso": "2026-12-03T16:07:19-03:00"
-  },
   "1003-34-LE26": {
    "codigo": "1003-34-LE26",
    "tipo_licitacion": "LE",
@@ -138,39 +89,6 @@
    "ultima_activa_iso": "2026-12-07T15:04:26-03:00",
    "removida_iso": "2026-12-07T16:06:33-03:00"
   },
-  "1057062-11-LP26": {
-   "codigo": "1057062-11-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "Inspección Técnica de Obra Edificio Modular UAysen",
-   "descripcion": "La Universidad de Aysén llama a Licitación Pública para la contratación del “Servicio de Inspección Técnica de Obras ITO para el proyecto de Construcción del Edificio Modular en Campus Río Coyhaique”.\r\nEl objetivo principal es supervisar que la ejecución de las obras y el desarrollo del proyecto ejecutivo se realicen en estricto cumplimento de las especificaciones técnicas, plazos contractuales, presupuestos aprobados y normativas vigentes, resguardando los intereses de la Universidad de Aysén en su calidad de mandante.\r\nEl proyecto objeto de la presente inspección consiste en la construcción de un nuevo Edificio Universitario Modular en el Campus Río Coyhaique. La obra contempla una superficie total construida de 3.800 m² aproximadamente, distribuidos en dos niveles, y se ejecutará mediante sistemas constructivos modulares o prefabricados con el fin de optimizar los tiempos de ejecución.",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "13-11 17:26",
-   "publicacion_iso": "2026-11-13T17:26:00-03:00",
-   "cierre": "03-12 15:30",
-   "cierre_iso": "2026-12-03T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "81141805",
-     "codigo_categoria": "81141800",
-     "nombre": "Inspección de edificios",
-     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones",
-     "descripcion": "“Servicio de Inspección Técnica de Obras (ITO) para el proyecto de Construcción del Edificio Modular en Campus Río Coyhaique”.\r\n\r\nEl objetivo principal es supervisar que la ejecución de las obras y el desarrollo del proyecto ejecutivo se realicen en estri",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057062-11-LP26",
-   "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-03T15:06:55-03:00",
-   "removida_iso": "2026-12-03T16:07:19-03:00"
-  },
   "1092-13-LE26": {
    "codigo": "1092-13-LE26",
    "tipo_licitacion": "LE",
@@ -234,7 +152,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-20-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1197594-21-LP26": {
@@ -267,7 +185,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-21-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1197594-22-LP26": {
@@ -300,7 +218,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-22-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1233615-69-LP26": {
@@ -333,7 +251,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233615-69-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1233615-70-LP26": {
@@ -489,7 +407,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-32-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1274667-33-LE26": {
@@ -538,7 +456,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-33-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1274667-34-LE26": {
@@ -571,7 +489,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-34-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1280-55-LP26": {
@@ -653,7 +571,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-17-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1343645-18-LP26": {
@@ -686,7 +604,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-18-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1343645-22-CO26": {
@@ -768,7 +686,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1403-24-CO26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1415-6-LE26": {
@@ -900,7 +818,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-100-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2494-101-LP26": {
@@ -999,7 +917,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-220-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2713-221-LE26": {
@@ -1100,47 +1018,6 @@
    "ultima_activa_iso": "2026-12-07T14:04:44-03:00",
    "removida_iso": "2026-12-07T15:04:26-03:00"
   },
-  "2713-223-L126": {
-   "codigo": "2713-223-L126",
-   "tipo_licitacion": "L1",
-   "nombre": "DIDECOALBERGUE CAMARAS DE VIGILANCIA FOLIO 1527",
-   "descripcion": "La municipalidad de Aysén, a través de la dirección de DIDECO, necesita adquirir suministro de 07 cámaras de vigilancia con dispositivo de almacenamiento de video en red y accesorios, y un servicio de instalación de sistema de televigilancia y mantención por 05 meses, necesario para albergue municipal, solicitud  N°1527,",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "comuna": "Aysén",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "26-11 16:47",
-   "publicacion_iso": "2026-11-26T16:47:03.057000-03:00",
-   "cierre": "03-12 15:30",
-   "cierre_iso": "2026-12-03T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "46171610",
-     "codigo_categoria": "46171600",
-     "nombre": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "descripcion": "Servicio de Suministro de 07 cámaras de vigilancia con dispositivos de almacenamiento de vídeo en red y accesorios.DIDECO-ALBERGUE, Solicitud de adquisiciones folio N°1524, presupuesto disponible $1.900.000.-",
-     "cantidad": 1.0
-    },
-    {
-     "codigo_producto": "46171610",
-     "codigo_categoria": "46171600",
-     "nombre": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "descripcion": "Servicio de instalación de sistema de televigilancia y mantención por 05 meses.DIECO/ALBERGUE, Solicitud de adquisiciones folio N° 1524, presupuesto disponible $2.200.000.-",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-223-L126",
-   "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-03T15:06:55-03:00",
-   "removida_iso": "2026-12-03T16:07:19-03:00"
-  },
   "2713-224-LE26": {
    "codigo": "2713-224-LE26",
    "tipo_licitacion": "LE",
@@ -1203,7 +1080,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-224-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-102-LP26": {
@@ -1236,7 +1113,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-102-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-103-LP26": {
@@ -1269,7 +1146,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-103-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-104-LP26": {
@@ -1302,7 +1179,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-104-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-106-LE26": {
@@ -1368,7 +1245,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-95-LE26": {
@@ -1401,7 +1278,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-95-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-98-LP26": {
@@ -1572,7 +1449,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-49-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3950-53-LP26": {
@@ -1688,39 +1565,6 @@
    "ultima_activa_iso": "2026-12-10T15:05:09-03:00",
    "removida_iso": "2026-12-10T16:06:18-03:00"
   },
-  "4144-24-LE26": {
-   "codigo": "4144-24-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SERVICIO DE PRODUCCION PARA EVENTO ANIVERSARIO N90",
-   "descripcion": "El objetivo principal de esta licitación Pública es contratar una producción integral de amplificación, sonido, iluminación, pantalla led junto con presentación artística,\r\npara actividad municipal en la comuna de Lago Verde, conforme a las especificaciones técnicas mínimas exigidas en estas Bases.\r\nEl servicio comprende el transporte, montaje, operación técnica durante toda la jornada, pruebas de sonido y desmontaje completo de los equipos, además de la gestión, traslado y presentación en vivo de la agrupación artística requerida",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "unidad": "Finanzas",
-   "comuna": "Lago Verde",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "",
-   "publicacion_iso": "",
-   "cierre": "03-12 15:35",
-   "cierre_iso": "2026-12-03T15:35:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "80141607",
-     "codigo_categoria": "80141600",
-     "nombre": "Producción de eventos",
-     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
-     "descripcion": "SERVICIO DE PRODUCCION PARA EVENTO  ANIVERSARIO n°90 LOCALIDAD DE LAGO VERDE. COMUNA DE LAGO VERDE",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4144-24-LE26",
-   "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-03T15:06:55-03:00",
-   "removida_iso": "2026-12-03T16:07:19-03:00"
-  },
   "4610-84-LR26": {
    "codigo": "4610-84-LR26",
    "tipo_licitacion": "LR",
@@ -1784,7 +1628,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-97-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "4733-39-LP26": {
@@ -1949,7 +1793,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5039-13-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "5048-82-O126": {
@@ -1982,7 +1826,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-82-O126",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "5254-1-LP26": {
@@ -2015,7 +1859,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5254-1-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "613-10-LR26": {
@@ -2114,7 +1958,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-75-LR26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "734-79-LE26": {
@@ -2180,7 +2024,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-80-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "734-81-LE26": {
@@ -2279,7 +2123,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-19-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "886182-21-LP26": {
@@ -2336,7 +2180,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-21-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "5048-57-O126": {
@@ -2369,7 +2213,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-57-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "5048-71-O126": {
@@ -2402,7 +2246,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-71-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "828-4-O126": {
@@ -2435,7 +2279,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=828-4-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1272-13-O126": {
@@ -2468,7 +2312,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-13-O126",
    "visto": "2026-11-30T19:48:08-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1004-76-LP26": {
@@ -2509,7 +2353,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-76-LP26",
    "visto": "2026-12-01T09:03:46-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "4733-42-LP26": {
@@ -2542,7 +2386,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-42-LP26",
    "visto": "2026-12-01T10:06:13-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "734-82-LE26": {
@@ -2575,7 +2419,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-82-LE26",
    "visto": "2026-12-01T11:07:52-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2042-21-LE26": {
@@ -2616,7 +2460,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2042-21-LE26",
    "visto": "2026-12-01T16:05:25-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1195-39-L126": {
@@ -2690,7 +2534,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1201-35-LP26",
    "visto": "2026-12-02T17:08:02-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1804-1-LE26": {
@@ -2723,7 +2567,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1804-1-LE26",
    "visto": "2026-12-02T19:03:58-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1149-25-O126": {
@@ -2756,7 +2600,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1149-25-O126",
    "visto": "2026-12-03T10:05:19-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-108-LP26": {
@@ -2789,41 +2633,8 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-108-LP26",
    "visto": "2026-12-03T10:05:19-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
-  },
-  "1004-66-LP26": {
-   "codigo": "1004-66-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "SACOS DE CEMENTO PUESTOS EN FAENA.",
-   "descripcion": "Se requiere la adquisición de cemento especial  en sacos de 25 kilos puesto en faenas para estabilizar carpeta en base suelo cemento en Ruta X-687 Cerro Galera km 0 al 6..",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "03-12 10:38",
-   "publicacion_iso": "2026-12-03T10:38:38.010000-03:00",
-   "cierre": "14-12 15:35",
-   "cierre_iso": "2026-12-14T15:35:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "30111601",
-     "codigo_categoria": "30111600",
-     "nombre": "Cemento",
-     "categoria": "Artículos para estructuras, obras y construcciones / Hormigón, cemento y yeso / Cemento y cal",
-     "descripcion": "CEMENTO PORTLAND O PORTLAND PUZOLÁNICO EN SACOS DE 25 KG.  PUESTOS EN FAENA.",
-     "cantidad": 21000.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-66-LP26",
-   "visto": "2026-12-03T10:42:15-03:00",
-   "ultima_activa_iso": "2026-12-03T15:06:55-03:00",
-   "removida_iso": "2026-12-03T16:07:19-03:00"
   },
   "1149-24-O126": {
    "codigo": "1149-24-O126",
@@ -2855,7 +2666,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1149-24-O126",
    "visto": "2026-12-03T10:42:15-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2494-103-LE26": {
@@ -3028,7 +2839,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-74-LP26",
    "visto": "2026-12-03T16:07:19-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "742-13-LE26": {
@@ -3061,7 +2872,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-13-LE26",
    "visto": "2026-12-03T16:07:19-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2713-225-L126": {
@@ -3076,7 +2887,7 @@
    "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
    "monto": null,
    "moneda": "CLP",
-   "estado": "Publicada",
+   "estado": "Cerrada",
    "codigo_estado": 5,
    "publicacion": "03-12 16:12",
    "publicacion_iso": "2026-12-03T16:12:31.570000-03:00",
@@ -3095,7 +2906,7 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-225-L126",
    "visto": "2026-12-03T17:07:50-03:00",
    "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
-   "removida_iso": null
+   "removida_iso": "2026-12-10T17:04:35-03:00"
   },
   "1004-77-LP26": {
    "codigo": "1004-77-LP26",
@@ -3143,7 +2954,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-77-LP26",
    "visto": "2026-12-04T10:07:01-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3540-83-L126": {
@@ -3208,7 +3019,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-83-L126",
    "visto": "2026-12-04T11:04:29-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3540-84-L126": {
@@ -3281,7 +3092,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-84-L126",
    "visto": "2026-12-04T11:04:29-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3540-85-L126": {
@@ -3354,7 +3165,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-85-L126",
    "visto": "2026-12-04T11:04:29-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1005-31-LP26": {
@@ -3387,7 +3198,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1005-31-LP26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "418-78-LP26": {
@@ -3436,7 +3247,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-78-LP26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "418-79-LE26": {
@@ -3469,7 +3280,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-79-LE26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "418-80-LE26": {
@@ -3502,7 +3313,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-80-LE26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "418-81-LE26": {
@@ -3543,7 +3354,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-81-LE26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1197594-23-LP26": {
@@ -3576,7 +3387,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-23-LP26",
    "visto": "2026-12-04T13:07:23-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3950-56-LE26": {
@@ -3737,7 +3548,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-56-LE26",
    "visto": "2026-12-04T13:07:23-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "5038-5-LE26": {
@@ -3810,7 +3621,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5038-5-LE26",
    "visto": "2026-12-04T15:06:42-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-109-LE26": {
@@ -3851,7 +3662,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-109-LE26",
    "visto": "2026-12-04T16:07:26-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "742-15-LE26": {
@@ -3884,7 +3695,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-15-LE26",
    "visto": "2026-12-04T16:07:26-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1233615-71-LE26": {
@@ -3917,7 +3728,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233615-71-LE26",
    "visto": "2026-12-04T23:02:36-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "3791-110-LE26": {
@@ -3950,7 +3761,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-110-LE26",
    "visto": "2026-12-07T12:04:14-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "673627-1-LE26": {
@@ -3983,7 +3794,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=673627-1-LE26",
    "visto": "2026-12-07T12:04:14-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "418-82-LE26": {
@@ -4016,7 +3827,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-82-LE26",
    "visto": "2026-12-07T17:03:53-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1003-35-LP26": {
@@ -4049,7 +3860,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1003-35-LP26",
    "visto": "2026-12-07T18:04:42-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1344158-10-LE26": {
@@ -4082,7 +3893,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1344158-10-LE26",
    "visto": "2026-12-07T20:02:24-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "742-16-LE26": {
@@ -4115,7 +3926,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26",
    "visto": "2026-12-09T15:04:01-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1272-16-O126": {
@@ -4148,7 +3959,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-16-O126",
    "visto": "2026-12-09T16:07:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "1272-17-O126": {
@@ -4181,7 +3992,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-17-O126",
    "visto": "2026-12-09T16:07:00-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2042-20-LE26": {
@@ -4214,7 +4025,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2042-20-LE26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2494-105-LE26": {
@@ -4255,7 +4066,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-105-LE26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2494-106-LE26": {
@@ -4288,7 +4099,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-106-LE26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "4779-6-LP26": {
@@ -4377,7 +4188,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4779-6-LP26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "418-83-LE26": {
@@ -4410,7 +4221,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-83-LE26",
    "visto": "2026-12-10T10:04:50-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "2182-9-LE26": {
@@ -4443,7 +4254,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26",
    "visto": "2026-12-10T11:44:23-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   },
   "4610-98-LE26": {
@@ -4524,7 +4335,88 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-98-LE26",
    "visto": "2026-12-10T13:07:34-03:00",
-   "ultima_activa_iso": "2026-12-10T16:06:18-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
+   "removida_iso": null
+  },
+  "1197594-24-LP26": {
+   "codigo": "1197594-24-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "MAQUINARIA AGRICOLA COMITÉ PRODUCTIVO NEFF",
+   "descripcion": "Las presentes bases administrativas regirán la Licitación Pública, adjudicación, contrato, plazos, sanciones y sistema de pago, de la propuesta mencionada precedentemente, conjunta mente con las especificaciones técnicas, eventuales aclaraciones, respuestas a consultas y demás antecedentes de la licitación, para llevar a cabo el proyecto “ADQUISICION MAQUINARIA AGRICOLA COMITÉ PRODUCTIVO FUERZA DE LA PATAGONIA, EL NEFF, COCHRANE” CODIGO BIP 40076977-0 de acuerdo a estas bases y condiciones contractuales y demás documentos asociados",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "SECPLA",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "10-12 16:17",
+   "publicacion_iso": "2026-12-10T16:17:24.223000-03:00",
+   "cierre": "30-12 13:22",
+   "cierre_iso": "2026-12-30T13:22:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "21101501",
+     "codigo_categoria": "21101500",
+     "nombre": "Arados",
+     "categoria": "Maquinaria para agricultura, pesca y silvicultura / Maquinaria para agricultura, silvicultura y paisaje / Maquinaria agrícola para preparación del suelo",
+     "descripcion": "Rastra de 18 Discos",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "27112014",
+     "codigo_categoria": "27112000",
+     "nombre": "Segadora de césped",
+     "categoria": "Herramientas y maquinaria en general / Herramientas manuales / Herramientas de jardinería",
+     "descripcion": "Segadora",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "22101518",
+     "codigo_categoria": "22101500",
+     "nombre": "Rastrillos elevadores",
+     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Maquinaria pesada",
+     "descripcion": "Rastrillo Hilerador",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "25101901",
+     "codigo_categoria": "25101900",
+     "nombre": "Tractores agrícolas",
+     "categoria": "Vehículos y equipamiento en general / Vehículos motorizados / Vehículos especiales y de recreación",
+     "descripcion": "Enfardadora",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "25101901",
+     "codigo_categoria": "25101900",
+     "nombre": "Tractores agrícolas",
+     "categoria": "Vehículos y equipamiento en general / Vehículos motorizados / Vehículos especiales y de recreación",
+     "descripcion": "Tractor",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "21102101",
+     "codigo_categoria": "21102100",
+     "nombre": "Máquinas agrícolas de briquetaje o de arrojar",
+     "categoria": "Maquinaria para agricultura, pesca y silvicultura / Maquinaria para agricultura, silvicultura y paisaje / Maquinaria para transformación agrícola",
+     "descripcion": "Carro  agrícola 5.000 kilos",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "21102101",
+     "codigo_categoria": "21102100",
+     "nombre": "Máquinas agrícolas de briquetaje o de arrojar",
+     "categoria": "Maquinaria para agricultura, pesca y silvicultura / Maquinaria para agricultura, silvicultura y paisaje / Maquinaria para transformación agrícola",
+     "descripcion": "Abonadora",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-24-LP26",
+   "visto": "2026-12-10T17:04:35-03:00",
+   "ultima_activa_iso": "2026-12-10T17:04:35-03:00",
    "removida_iso": null
   }
  },
@@ -4763,11 +4655,6 @@
    "region": "Región del Biobío",
    "prefijo": "5048",
    "visto": "2026-11-30T16:13:08-03:00"
-  },
-  "1312459-35-LE26": {
-   "region": "Región de Tarapacá",
-   "prefijo": "1312459",
-   "visto": "2026-11-30T17:05:23-03:00"
   },
   "1660-189-L126": {
    "region": "Región de Coquimbo",
@@ -5083,6 +4970,16 @@
    "region": "Región de la Araucanía",
    "prefijo": "707423",
    "visto": "2026-12-10T16:06:18-03:00"
+  },
+  "1233833-21-LE26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1233833",
+   "visto": "2026-12-10T17:04:35-03:00"
+  },
+  "2704-106-L126": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2704",
+   "visto": "2026-12-10T17:04:35-03:00"
   }
  },
  "prefijos_otra_region": {
@@ -5240,6 +5137,8 @@
   "1247197": "Región Metropolitana de Santiago",
   "3515": "Región de Valparaíso",
   "3986": "Región de Los Ríos",
-  "707423": "Región de la Araucanía"
+  "707423": "Región de la Araucanía",
+  "1233833": "Región Metropolitana de Santiago",
+  "2704": "Región Metropolitana de Santiago"
  }
 }

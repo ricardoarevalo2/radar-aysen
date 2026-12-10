@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T16:00:27.734991-03:00",
+ "actualizado": "2026-12-10T17:00:30.568442-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 181,
+ "total_region": 189,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -19,7 +19,7 @@
    "motivos": [
     "radio"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1173437-15-COT26",
    "nombre": "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN",
    "organismo": "Centro de Educación y Trabajo Puerto Aysén",
@@ -264,6 +264,35 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "difusión"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1091-COT26",
+   "nombre": "JGS[INT-2026-00331] MATERIALES DIFUSIÓN HPV I COCHRANE - POLERAS - LLAVEROS.",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 169000,
+   "cierre_iso": "2026-12-11T16:40:00-03:00",
+   "publicacion": "10-12 16:29",
+   "publicacion_iso": "2026-12-10T16:29:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "60105803",
+     "Materiales educativos para comprender la fabricación y confección del vestuario",
+     1,
+     "MATERIALES DIFUSIÓN HPV I COCHRANE - POLERAS - LLAVEROS, CONFORME A DOCUMENTO ANEXO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1091-COT26",
+   "sin_detalle": false,
+   "descripcion": "MATERIALES DIFUSIÓN HPV I COCHRANE - POLERAS - LLAVEROS",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "publicidad",
     "publicitarios"
    ],
@@ -296,7 +325,7 @@
    "motivos": [
     "difusión"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1426103-38-COT26",
    "nombre": "Adquisición de material impreso para comunicaciones de la  Dirección Regional de Aysén ",
    "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",

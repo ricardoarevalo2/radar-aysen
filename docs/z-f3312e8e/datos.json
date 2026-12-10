@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T16:00:27.734991-03:00",
+ "actualizado": "2026-12-10T17:00:30.568442-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 181,
+ "total_region": 189,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -139,7 +139,7 @@
    "motivos": [
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "5423-248-COT26",
    "nombre": "KIT SOLAR INVERSOR 1000W ONDA PURA BATER 2X26AH PANEL 2X100W y  SOPORTE TRIANGULAR 25° A 45° PARA MONTAJE PANEL SOLAR",
    "organismo": "UNIVERSIDAD DE LOS LAGOS",
@@ -681,7 +681,7 @@
     "Cajas y accesorios eléctricos",
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2495-738-COT26",
    "nombre": "se requieren materiales de construcción y eléctricos ",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -1116,6 +1116,35 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1090-COT26",
+   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-12T12:00:00-03:00",
+   "publicacion": "10-12 16:17",
+   "publicacion_iso": "2026-12-10T16:17:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "60104905",
+     "Placas de demostración de electricidad",
+     1,
+     "Según archivo adjunto, equipamiento para simulación EMTP Electricidad"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
+   "sin_detalle": false,
+   "descripcion": "Según detalle adjunto, despacho incluido a Chile Chico.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
    "nueva": false,
@@ -1205,6 +1234,50 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "enchufe",
+    "iluminación",
+    "instalación eléctrica",
+    "red eléctrica"
+   ],
+   "nueva": true,
+   "codigo": "886182-287-COT26",
+   "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Universidad de Aysen",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-13T15:00:00-03:00",
+   "publicacion": "01-12 13:18",
+   "publicacion_iso": "2026-12-01T13:18:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "80111618",
+     "Servicios temporales de construcción",
+     1,
+     "Fabricación e instalación de bodega exterior en Campus Lillo, UAysén, ubicado en Eusebio Lillo N° 667. Debe ser de dimensiones aproximadas 2,30 m de ancho x 8,00 m de largo. Incluye estructura, piso, tabiquería, revestimiento exterior, aislación, cubierta, canal de aguas lluvias, puerta, instalación eléctrica y modificación de red eléctrica y dirección de aguas lluvias. Mayor información en especificaciones técnicas adjuntas."
+    ],
+    [
+     "80111618",
+     "Servicios temporales de construcción",
+     1,
+     "Fabricación e instalación de bodega exterior modular en Campus Lillo, UAysén, ubicado en Eusebio Lillo N° 667. Debe ser de dimensiones aproximadas 1,20 m de ancho x 2,40 m de largo. Incluye piso de terciado de 18 mm, tabiquería Metalcon o equivalente, revestimiento exterior Internit de 5 mm o equivalente, una repisa de 0,60 x 2,40 m, una puerta de 0,70 m y cubierta de zinc acanalado. Mayor información en especificaciones técnicas adjuntas."
+    ],
+    [
+     "80111618",
+     "Servicios temporales de construcción",
+     1,
+     "Provisión e instalación de tabique vidriado tipo mampara termopanel, color antracita, línea 700 o equivalente, en Campus Errázuriz, ubicado en Errázuriz N° 532. Incluye mampara con puerta y ventana, tabique superior de Metalcon o equivalente, revestimiento de volcanita y pintura, instalación de enchufe doble y centro de iluminación. Dimensiones y demás características según especificaciones técnicas e imágenes referenciales adjuntas. Mayor información en especificaciones técnicas adjuntas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere servicio integral de fabricación e instalación de dos bodegas exteriores en Campus Lillo y una mampara vidriada en termopanel en Campus Errázuriz. Modalidad llave en mano, incluyendo materiales, mano de obra y modificaciones de aguas lluvias, según EETT adjuntas. Se priorizará el menor plazo de entrega, siempre que la oferta cumpla con todas las EETT y se ajuste al presupuesto disponible.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -2022,24 +2095,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=2495-735-COT26",
    "primera_vista_iso": "2026-12-01T17:00:29-03:00",
-   "removida_iso": "2026-12-03T18:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1057062-564-COT26",
-   "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FCA N°101 (FISABS 2442 - 2510 - 2511)",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "monto": 2642500,
-   "cierre_iso": "2026-12-03T17:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "alargador"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-564-COT26",
-   "primera_vista_iso": "2026-11-24T11:00:26-03:00",
    "removida_iso": "2026-12-03T18:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
