@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T14:00:28.851241-03:00",
+ "actualizado": "2026-12-10T15:00:28.984780-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 180,
+ "total_region": 178,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1414,6 +1414,41 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=854-46-COT26",
    "sin_detalle": false,
    "descripcion": "Adquirir herramientas menores e insumos de ferretería necesarios para el mantenimiento preventivo y correctivo menor del patrimonio mobiliario e instalaciones de la Dirección Regional, de la JUNJI Región de Aysén.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Interruptores, controles y relés"
+   ],
+   "nueva": true,
+   "codigo": "3540-337-COT26",
+   "nombre": "Contactor y relé térmico (P.2634)",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "monto": 400000,
+   "cierre_iso": "2026-12-14T14:00:00-03:00",
+   "publicacion": "10-12 14:49",
+   "publicacion_iso": "2026-12-10T14:49:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121529",
+     "Contactores",
+     2,
+     "Contactor LS equivalente a modelo MC-9B con bobina de 110vac. (Para mezcladora hormigonera Emaresa, año:2010, vin:117, motor: modelo Emaresa BIR-500 380 volt de 5.5 HP)"
+    ],
+    [
+     "39121535",
+     "Relés de control",
+     2,
+     "Relé térmico MT-32 de 9 a 13 amperes para acoplar. (Para mezcladora hormigonera Emaresa, año:2010, vin:117, motor: modelo Emaresa BIR-500 380 volt de 5.5 HP)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-337-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se deben ofertar todas las líneas, indicando plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios.\n(LEER TÉRMINOS DE REFERENCIA ADJUNTO).",
    "en_gracia": false,
    "desaparecida_iso": ""
   }

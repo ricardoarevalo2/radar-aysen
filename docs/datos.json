@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T14:00:28.851241-03:00",
+ "actualizado": "2026-12-10T15:00:28.984780-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 180,
+ "total_region": 178,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -317,6 +317,47 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-38-COT26",
    "sin_detalle": false,
    "descripcion": "La adquisición de este material impreso busca fortalecer la identidad visual y apoyar la comunicación y difusión contribuyendo a la identidad y lineamientos del Servicio Nacional de \nReinserción Social Juvenil.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusion"
+   ],
+   "nueva": true,
+   "codigo": "4609-350-COT26",
+   "nombre": "MATERIALES DE DIFUSION",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 630000,
+   "cierre_iso": "2026-12-15T14:30:00-03:00",
+   "publicacion": "10-12 14:44",
+   "publicacion_iso": "2026-12-10T14:44:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "24112601",
+     "Jarros",
+     60,
+     "MATES 6 cm PERSONALIZADOS (Ver TDR)"
+    ],
+    [
+     "52151507",
+     "Bombillas o pajillas para beber",
+     60,
+     "BOMBILLAS 13 cm"
+    ],
+    [
+     "53121602",
+     "Bolsas de lona",
+     60,
+     "MORRALES PERSONALIZADOS (Ver TDR)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-350-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION MATERIALES DE DIFUSION",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -817,42 +858,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4140-116-COT26",
    "primera_vista_iso": "2026-11-25T16:00:27-03:00",
    "removida_iso": "2026-12-04T02:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1195-645-COT26",
-   "nombre": "REPARACION CAMIONETA TDRH-35 Y KGVW-15",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-03T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-645-COT26",
-   "primera_vista_iso": "2026-12-02T13:00:28-03:00",
-   "removida_iso": "2026-12-03T16:00:30-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1092-110-COT26",
-   "nombre": "SIC 488 SIRE 486 Artículos para actividades de educación y difusión DEPRIF GORE",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "monto": 6000000,
-   "cierre_iso": "2026-12-03T14:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Publicidad en medios no impresos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1092-110-COT26",
-   "primera_vista_iso": "2026-12-01T13:00:28-03:00",
-   "removida_iso": "2026-12-03T15:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
