@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T08:00:27.506844-03:00",
+ "actualizado": "2026-12-11T09:00:27.694926-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 182,
+ "total_region": 172,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,41 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "5423-248-COT26",
-   "nombre": "KIT SOLAR INVERSOR 1000W ONDA PURA BATER 2X26AH PANEL 2X100W y  SOPORTE TRIANGULAR 25° A 45° PARA MONTAJE PANEL SOLAR",
-   "organismo": "UNIVERSIDAD DE LOS LAGOS",
-   "unidad": "CAMPUS PUERTO MONTT",
-   "monto": 713650,
-   "cierre_iso": "2026-12-11T08:00:00-03:00",
-   "publicacion": "09-12 16:41",
-   "publicacion_iso": "2026-12-09T16:41:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121103",
-     "Paneles",
-     1,
-     "KIT SOLAR INVERSOR 1000W ONDA PURA BATER 2X26AH PANEL 2X100W que contiene:\n1)\tUn Inversor de 1000W, de Onda Senoidal Pura, 220VAC, 50HZ, 12 VDC\n2)\tDos Baterías tipo GEL, de Descarga Profunda, de 12VDC, 26 AH cada una\n3)\tDos Paneles Solares Monocristalinos de 100W, cada uno (1 x 0,67 m)\n4)\tUn Controlador de Carga Solar de 20 A, 12/24VDC.\n5)\tDos Cables Solares Rojo/Negro de 4mm2, de 4mts c/u, con Conectores MC4 en un extremo y Terminales de punta en el otro. (Para la Conexión entre el Panel y el C"
-    ],
-    [
-     "39121412",
-     "Conectores de soporte posterior",
-     1,
-     "SOPORTE TRIANGULAR 25° A 45° PARA MONTAJE PANEL SOLAR\nCon un rango de inclinación de 25° a 45°, este soporte permite un ajuste preciso según las condiciones del sol, favoreciendo así la eficiencia energética de los paneles.\nDiseñado para garantizar estabilidad y resistencia, su peso de 4,8 kg asegura un soporte firme en diversas superficies."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=5423-248-COT26",
-   "sin_detalle": false,
-   "descripcion": "Cotizar según lo indicado en documentación adjunta. Su cotización debe presentarla en el formato propuesto adjunto, en otro formato propio o algún documento y/o imagen donde se identifique y detalle claramente lo requerido. La cotización generada en la plataforma Mercado Público no será considerada por si sola si no presenta algún documento adjunto.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -2255,6 +2220,24 @@
  ],
  "historial": [
   {
+   "codigo": "5423-248-COT26",
+   "nombre": "KIT SOLAR INVERSOR 1000W ONDA PURA BATER 2X26AH PANEL 2X100W y  SOPORTE TRIANGULAR 25° A 45° PARA MONTAJE PANEL SOLAR",
+   "organismo": "UNIVERSIDAD DE LOS LAGOS",
+   "monto": 713650,
+   "cierre_iso": "2026-12-11T08:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=5423-248-COT26",
+   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
+   "removida_iso": "2026-12-11T09:00:27-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1428275-69-COT26",
    "nombre": "ADQUISICIÓN DE INSUMOS Y HERRAMIENTAS PARA MANTENCIONES",
    "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
@@ -2269,7 +2252,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-69-COT26",
    "primera_vista_iso": "2026-12-07T18:00:26-03:00",
    "removida_iso": "2026-12-11T06:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
