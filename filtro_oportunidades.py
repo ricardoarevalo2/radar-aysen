@@ -27,7 +27,14 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-GEMINI_MODELOS = ("gemini-2.5-flash-lite", "gemini-2.0-flash-lite")
+GEMINI_MODELOS = (
+    "gemini-2.5-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-2.5-flash",
+    "gemini-flash-latest",
+    "gemini-2.0-flash",
+)
+_MODELO_DETECTADO = None
 DIAS_CACHE_IA = 30
 MAX_LLAMADAS_IA_POR_CORRIDA = 15
 ZONA_DEFAULT = timezone(timedelta(hours=-3))
@@ -254,7 +261,57 @@ def _construir_prompt_ia(detalle, perfil, motivos):
     )
 
 
+def _descubrir_modelo_gemini(api_key):
+    """Consulta /v1beta/models para elegir automáticamente el modelo flash-lite/flash disponible."""
+    try:
+        r = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": api_key},
+            timeout=15,
+        )
+    except requests.RequestException as e:
+        print(f"   ⚠️  No se pudo listar modelos Gemini ({e.__class__.__name__}).")
+        return None
+    if r.status_code != 200:
+        msg = r.text[:160].replace(api_key, "***")
+        print(f"   ⚠️  Error listando modelos Gemini (HTTP {r.status_code}): {msg}")
+        return None
+    try:
+        modelos = r.json().get("models") or []
+    except Exception:
+        return None
+
+    candidatos = []
+    for m in modelos:
+        if "generateContent" not in (m.get("supportedGenerationMethods") or []):
+            continue
+        nombre = str(m.get("name") or "").replace("models/", "")
+        low = nombre.lower()
+        if "gemini" not in low or "embedding" in low or "tts" in low or "image" in low or "audio" in low:
+            continue
+        # Prioridad: flash-lite > flash > otros gemini
+        if "flash-lite" in low:
+            prio = 0
+        elif "flash" in low:
+            prio = 1
+        else:
+            prio = 2
+        candidatos.append((prio, nombre))
+
+    if not candidatos:
+        print("   ⚠️  No se encontraron modelos Gemini compatibles con generateContent.")
+        return None
+    candidatos.sort(key=lambda x: (x[0], x[1]), reverse=False)
+    # Dentro de la misma prioridad, preferir versión más nueva (orden descendente por nombre)
+    mejor_prio = candidatos[0][0]
+    mismos = sorted([n for p, n in candidatos if p == mejor_prio], reverse=True)
+    elegido = mismos[0]
+    print(f"   🤖 Modelo Gemini detectado automáticamente: {elegido}")
+    return elegido
+
+
 def _llamar_gemini(prompt, api_key):
+    global _MODELO_DETECTADO
     headers = {
         "Content-Type": "application/json",
         "x-goog-api-key": api_key,
@@ -267,33 +324,58 @@ def _llamar_gemini(prompt, api_key):
             "responseMimeType": "application/json",
         },
     }
-    for modelo in GEMINI_MODELOS:
+
+    orden = [_MODELO_DETECTADO] if _MODELO_DETECTADO else list(GEMINI_MODELOS)
+    hubo_404 = False
+
+    def intentar(modelo):
+        nonlocal hubo_404
+        global _MODELO_DETECTADO
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
         try:
             r = requests.post(url, headers=headers, json=body, timeout=18)
         except requests.RequestException as e:
             print(f"   ⚠️  IA no disponible ({e.__class__.__name__}); se conserva POSIBLE por reglas.")
-            return None
+            return "ERROR", None
 
         if r.status_code == 404:
-            continue
+            hubo_404 = True
+            return "404", None
         if r.status_code != 200:
-            print(f"   ⚠️  IA HTTP {r.status_code} ({modelo}); se conserva POSIBLE por reglas.")
-            return None
+            msg = r.text[:160].replace(api_key, "***").replace("\n", " ")
+            print(f"   ⚠️  IA HTTP {r.status_code} ({modelo}): {msg}")
+            return "ERROR", None
         try:
             data = r.json()
             texto = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-            # Limpiar posibles bloques ```json ... ```
             if texto.startswith("```"):
                 texto = re.sub(r"^```(?:json)?\s*|\s*```$", "", texto, flags=re.S).strip()
             parsed = json.loads(texto)
             if isinstance(parsed, dict) and "aplica" in parsed:
+                _MODELO_DETECTADO = modelo
                 aplica = bool(parsed["aplica"])
                 resumen = str(parsed.get("resumen") or "").strip().replace("\n", " ")[:120]
-                return aplica, resumen
-        except Exception:
-            print(f"   ⚠️  Respuesta IA inesperada ({modelo}); se conserva POSIBLE por reglas.")
+                return "OK", (aplica, resumen)
+        except Exception as e:
+            print(f"   ⚠️  Respuesta IA inesperada ({modelo}: {e.__class__.__name__}); se conserva POSIBLE por reglas.")
+            return "ERROR", None
+        return "ERROR", None
+
+    for modelo in orden:
+        estado, res = intentar(modelo)
+        if estado == "OK":
+            return res
+        if estado == "ERROR":
             return None
+
+    # Si todos los nombres probados dieron 404, descubrir automáticamente el modelo activo
+    if hubo_404:
+        elegido = _descubrir_modelo_gemini(api_key)
+        if elegido and elegido not in orden:
+            estado, res = intentar(elegido)
+            if estado == "OK":
+                return res
+        print("   ⚠️  Ningún modelo Gemini respondió 200; se conservan POSIBLE por reglas.")
     return None
 
 
