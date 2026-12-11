@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T13:00:28.381221-03:00",
+ "actualizado": "2026-12-11T14:00:28.242075-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 169,
+ "total_region": 171,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "868-133-COT26",
-   "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DE EDIFICIOS DEL GOBIERNO REGIONAL”.",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-11T13:00:00-03:00",
-   "publicacion": "09-12 11:26",
-   "publicacion_iso": "2026-12-09T11:26:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26111605",
-     "Generadores térmicos",
-     2,
-     "según cotización adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén requiere la contratación del servicio de mantenimiento preventivo para dos (02) generadores eléctricos estacionarios instalados en edificios institucionales. Asimismo, se consideran trabajos de montaje de 1 UPS e instalación de 1 UPS nueva cuarto piso, ambas de 10 KVA;  Desmontaje e instalación de 01 UPS trifásica de 10 KVA., propiedad del Gobierno Regional de Aysén, en dependencias de edificios del Gobierno Regional",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -1743,6 +1714,35 @@
     "instalación eléctrica"
    ],
    "nueva": true,
+   "codigo": "1344158-35-COT26",
+   "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF COYHAIQUE ALTO",
+   "organismo": "Unidad de Pasos fronterizos",
+   "unidad": "Unidad de Pasos fronterizos",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-14T12:00:00-03:00",
+   "publicacion": "11-12 13:05",
+   "publicacion_iso": "2026-12-11T13:05:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "60141403",
+     "Módulos de casitas o accesorios",
+     1,
+     "01 Módulo prefabricado transportable, de aproximadamente 6 x 3 m (18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO EN 04 DIAS DE GENERADA LA ORDEN DE COMPRA EN CF COYHAIQUE ALTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-35-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZAR; 01 módulo prefabricado transportable, de aproximadamente 6 x 3 m (18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO EN 04 DIAS DE GENERADA LA ORDEN DE COMPRA EN CF COYHAIQUE ALTO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "instalación eléctrica"
+   ],
+   "nueva": true,
    "codigo": "1344158-34-COT26",
    "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF HUEMULES",
    "organismo": "Unidad de Pasos fronterizos",
@@ -2219,6 +2219,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "868-133-COT26",
+   "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DE EDIFICIOS DEL GOBIERNO REGIONAL”.",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-11T13:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
+   "primera_vista_iso": "2026-12-09T12:00:27-03:00",
+   "removida_iso": "2026-12-11T14:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1608-105-COT26",
    "nombre": "La Delegación Presidencial Regional de Aysén requiere reinstalar y mejorar la aislación térmica de las cañerías de agua potable que abastecen a la oficina UPF",
@@ -2742,42 +2760,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-546-COT26",
    "primera_vista_iso": "2026-12-02T18:00:27-03:00",
    "removida_iso": "2026-12-04T15:12:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4609-343-COT26",
-   "nombre": "MANTENIMIENTO EQ. CALDERA Y AUTOCLAVE",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "monto": 2500000,
-   "cierre_iso": "2026-12-04T14:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-343-COT26",
-   "primera_vista_iso": "2026-12-02T15:00:36-03:00",
-   "removida_iso": "2026-12-04T15:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1294237-67-COT26",
-   "nombre": "Insumos de librería, arte, manualidades y costura, Programa Rehabilitación integral.",
-   "organismo": "CONSULTORIO GENERAL URBANO DR ALEJANDRO GUTIERREZ",
-   "monto": 476467,
-   "cierre_iso": "2026-12-04T13:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1294237-67-COT26",
-   "primera_vista_iso": "2026-11-30T17:00:27-03:00",
-   "removida_iso": "2026-12-04T14:00:29-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
