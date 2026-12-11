@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T15:00:27.547877-03:00",
+ "actualizado": "2026-12-11T16:00:25.415060-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 172,
+ "total_region": 168,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,35 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "luminarias"
-   ],
-   "nueva": true,
-   "codigo": "4144-367-COT26",
-   "nombre": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "unidad": "Finanzas",
-   "monto": 1200000,
-   "cierre_iso": "2026-12-11T15:40:00-03:00",
-   "publicacion": "10-12 15:38",
-   "publicacion_iso": "2026-12-10T15:38:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "90101603",
-     "Servicios de catering",
-     1,
-     "servicio de camaraderia para cierre de Proyecto Luminarias Led , a realizarse el dia 15/12/2026 a las 20 : 00 horas"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-367-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED, para el dia 15/12/2026 a las 20:00 horas en la Localidad de Villa Amengual",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1901,7 +1872,7 @@
    "motivos": [
     "Interruptores, controles y relés"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3540-337-COT26",
    "nombre": "Contactor y relé térmico (P.2634)",
    "organismo": "Ejercito de Chile",
@@ -2194,6 +2165,41 @@
     "Gasfitería, calefacción y aire acondicionado"
    ],
    "nueva": true,
+   "codigo": "1458-42-COT26",
+   "nombre": "Servicio de Instalación de Piso Flotante y Reparaciones Menores Oficina Eje",
+   "organismo": "SERPLAC XI Región",
+   "unidad": "SERPLAC XI Región",
+   "monto": 2330000,
+   "cierre_iso": "2026-12-16T15:00:00-03:00",
+   "publicacion": "11-12 15:38",
+   "publicacion_iso": "2026-12-11T15:38:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102302",
+     "Instalación, reparación o mantenimiento de sistemas de calefacción",
+     1,
+     "La Secretaría Regional Ministerial de Desarrollo Social y Familia de la Región de Aysén requiere contratar el servicio de instalación de calefont en cocina primer nivel oficinas ubicadas en calle Riquelme N°372, Coyhaique. (Ver anexo, términos de referencia y especificaciones técnicas). Se debe realizar visita a terreno, el martes 15 de diciembre de 2026 de 10:00 a 12:00 em Riquelme N°372, Coyhaique."
+    ],
+    [
+     "72102702",
+     "Revestimiento, instalación o mantenimiento de suelos",
+     1,
+     "La Secretaría Regional Ministerial de Desarrollo Social y Familia de la Región de Aysén requiere contratar la instalación de piso flotante en oficinas del segundo nivel ubicadas en su edificio institucional, de calle Riquelme N°372, Coyhaique. Se debe realizar visita a terreno, el martes 15 de diciembre de 2026 de 10:00 a 12:00 em Riquelme N°372, Coyhaique. (ver anexo, términos de referencia y especificaciones técnicas)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1458-42-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Secretaría Regional Ministerial de Desarrollo Social y Familia de la Región de Aysén requiere contratar la instalación de piso flotante en oficinas del segundo nivel ubicadas en su edificio institucional, de calle Riquelme N°372, Coyhaique y la instalación de un calefont en la cocina del mismo edificio",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
    "codigo": "761-255-COT26",
    "nombre": "\"Reparación de 5 equipos de aire acondicionado URS Aysén E12643/2026\t\t\t",
    "organismo": "SUBSECRETARIA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
@@ -2219,6 +2225,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4144-367-COT26",
+   "nombre": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "monto": 1200000,
+   "cierre_iso": "2026-12-11T15:40:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "luminarias"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-367-COT26",
+   "primera_vista_iso": "2026-12-10T16:00:27-03:00",
+   "removida_iso": "2026-12-11T16:00:25-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-133-COT26",
    "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DE EDIFICIOS DEL GOBIERNO REGIONAL”.",
@@ -2688,60 +2712,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-122-COT26",
    "primera_vista_iso": "2026-11-27T17:00:26-03:00",
    "removida_iso": "2026-12-04T18:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1057062-586-COT26",
-   "nombre": "Adquisición insumos varios de salud (FISABS N°1872 + FISABS N°2479 )",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "monto": 7280000,
-   "cierre_iso": "2026-12-04T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "alargador"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-586-COT26",
-   "primera_vista_iso": "2026-12-02T21:00:29-03:00",
-   "removida_iso": "2026-12-04T17:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-548-COT26",
-   "nombre": "COMPRA DE UTILES DE ASEO CDPC DE CHILE CHICO",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 2500000,
-   "cierre_iso": "2026-12-04T16:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Suministros y accesorios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-548-COT26",
-   "primera_vista_iso": "2026-12-03T12:00:30-03:00",
-   "removida_iso": "2026-12-04T17:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1344158-29-COT26",
-   "nombre": "Mantención correctiva de Generador Marca: Green Power; Modelo: GP33- CF COYHAIQUE ALTO",
-   "organismo": "Unidad de Pasos fronterizos",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-04T15:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-29-COT26",
-   "primera_vista_iso": "2026-12-02T11:00:31-03:00",
-   "removida_iso": "2026-12-04T16:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

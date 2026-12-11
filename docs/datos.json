@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T15:00:27.547877-03:00",
+ "actualizado": "2026-12-11T16:00:25.415060-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 172,
+ "total_region": 168,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": false,
-   "codigo": "1746-285-COT26",
-   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "unidad": "Seremi de Salud XI Región",
-   "monto": 800000,
-   "cierre_iso": "2026-12-11T15:00:00-03:00",
-   "publicacion": "10-12 11:36",
-   "publicacion_iso": "2026-12-10T11:36:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "85111612",
-     "Servicios de prevención o control de enfermedades respiratorias",
-     1,
-     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
-   "sin_detalle": false,
-   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -231,6 +202,93 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1403-588-COT26",
+   "nombre": "MANTENIMIENTO DE LOS 187529 KILÓMETROS, SISTEMA DE FRENOS COMPLETO Y REPARA DE PARABRISAS DE VEHÍCULO FISCAL N°195 PLACA PATENTE KZZY-59",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 2219958,
+   "cierre_iso": "2026-12-12T16:00:00-03:00",
+   "publicacion": "11-12 15:08",
+   "publicacion_iso": "2026-12-11T15:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "25101702",
+     "Vehículos de policía",
+     1,
+     "MANTENIMIENTO DE LOS 187529 KILÓMETROS, SISTEMA DE FRENOS COMPLETO Y REPARA DE PARABRISAS DE VEHÍCULO FISCAL N°195 PLACA PATENTE KZZY-59."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-588-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, MANTENIMIENTO DE LOS 187529 KILÓMETROS, SISTEMA DE FRENOS COMPLETO Y REPARA DE PARABRISAS DE VEHÍCULO FISCAL N°195 PLACA PATENTE KZZY-59, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "nueva": true,
+   "codigo": "1403-591-COT26",
+   "nombre": "MANTENIMIENTO DE LOS 248.000 KM, SISTEMA DE FRENOS, CAZOLETA, ESCAPE, BUJES DE SUSPENSIÓN, NEBLINERO Y REPARACIÓN ELÉCTRICA MÓVIL FISCAL N°261 PLACA PATENTE LBCX-90",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 2376180,
+   "cierre_iso": "2026-12-12T16:15:00-03:00",
+   "publicacion": "11-12 15:21",
+   "publicacion_iso": "2026-12-11T15:21:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "25101702",
+     "Vehículos de policía",
+     1,
+     "MANTENIMIENTO DE LOS 248.000 KM, SISTEMA DE FRENOS, CAZOLETA, ESCAPE, BUJES DE SUSPENSIÓN, NEBLINERO Y REPARACIÓN ELÉCTRICA MÓVIL FISCAL N°261 PLACA PATENTE LBCX-90"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-591-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, MANTENIMIENTO DE LOS 248.000 KM, SISTEMA DE FRENOS, CAZOLETA, ESCAPE, BUJES DE SUSPENSIÓN, NEBLINERO Y REPARACIÓN ELÉCTRICA MÓVIL FISCAL N°261 PLACA PATENTE LBCX-90, EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE AYSÉN Y CON 01 DÍA HÁBIL DE PLAZO",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": false,
+   "codigo": "1746-285-COT26",
+   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
+   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+   "unidad": "Seremi de Salud XI Región",
+   "monto": 800000,
+   "cierre_iso": "2026-12-12T18:23:00-03:00",
+   "publicacion": "10-12 11:36",
+   "publicacion_iso": "2026-12-10T11:36:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "85111612",
+     "Servicios de prevención o control de enfermedades respiratorias",
+     1,
+     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
+   "sin_detalle": false,
+   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Ventas y marketing"
@@ -256,6 +314,64 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
    "sin_detalle": false,
    "descripcion": "Servicio integral para el Día del Turismo en Villa Cerro Castillo: 6 corderos asados y servidos con acompañamientos, bebestibles y servicio de mesa completo, decoración y ornamentación de la sede, audio y 10 reconocimientos. Viernes 18 de diciembre de 2026, 18:00 h, Sede Comunitaria. Financiado por el GORE Aysén.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1343644-123-COT26",
+   "nombre": "SERVICIO PRODUCCIÓN DE EVENTOS CATERING CIERRE PROGRAMA 4-7 AÑO 2026",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "unidad": "DIDECO",
+   "monto": 458000,
+   "cierre_iso": "2026-12-14T09:00:00-03:00",
+   "publicacion": "11-12 15:11",
+   "publicacion_iso": "2026-12-11T15:11:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Servicio de Producción de Eventos - Catering para aproximadamente 30 personas:\n40\tMini sándwiches\n40\tMini empanaditas \n30\tMini sopaipillas\n30\tPorciones de pebre\n30 \tMini tartaleta de fruta\n30 \tMini pie de limón\n30\tMini quequitos o trozos \n5\tJugos (variedad de sabores)\nLibre disposición Bebestible Caliente: té, café, endulzante y azúcar.\n30      Alfajores decorados (imagen referencial)\nSE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO PARA EL SERVICIO PRODUCCIÓN DE EVENTOS."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-123-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Ilustre Municipalidad de O´Higgins requiere adquirir servicio de producción de eventos - catering para aproximadamente 30 personas para la jornada de cierre del Programa 4 a 7 a realizarse el día jueves 17 de diciembre a las 17:30 hrs en Biblioteca Pública. El servicio consiste en preparar, servir y presentar comida y bebida, Debe incluir menaje, mantelería y decoración.SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLO PARA EL SERVICIO DE PRODUCCIÓN DE EVENTOS CATERING.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "4609-351-COT26",
+   "nombre": "SHOW NAVIDEÑO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 4600000,
+   "cierre_iso": "2026-12-14T12:00:00-03:00",
+   "publicacion": "11-12 15:33",
+   "publicacion_iso": "2026-12-11T15:33:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "PRODUCCION INTEGRAL DE SHOW NAVIDEÑO INFANTIL Y CARAVANA NAVIDEÑA 2026, COMUNA DE CHILE CHICO. (Detalle en TDR adjunto)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-351-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SHOW NAVIDEÑO CHILE CHICO 2026",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -293,7 +409,7 @@
    "motivos": [
     "difusion"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4609-350-COT26",
    "nombre": "MATERIALES DE DIFUSION",
    "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
@@ -760,24 +876,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4609-345-COT26",
    "primera_vista_iso": "2026-12-03T17:00:28-03:00",
    "removida_iso": "2026-12-04T17:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-553-COT26",
-   "nombre": "COMPRA DE TÓNER PARA ÁREAS TÉCNICAS REGIONALES",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 1300000,
-   "cierre_iso": "2026-12-04T15:40:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-553-COT26",
-   "primera_vista_iso": "2026-12-03T15:00:28-03:00",
-   "removida_iso": "2026-12-04T16:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

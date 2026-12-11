@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T15:04:37.324392-03:00",
+ "actualizado": "2026-12-11T16:06:11.110003-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4071,
+ "total_chile": 4040,
  "total_aysen": 81,
  "filas": [
   {
@@ -781,27 +781,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-98-LP26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-07T16:06:33-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "L1",
-   "codigo": "707426-46-L126",
-   "nombre": "CONTRATAR EL SERVICIO DE  RENOVACIÓN DE SELLOS VERDES PARA JARDINES  INFANTILES Y SALAS CUNA DE FUNDACIÓN  INTEGRA, REGIÓN DE AYSÉN.",
-   "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
-   "monto": 7166668.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-04T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707426-46-L126",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-04T15:06:42-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,
