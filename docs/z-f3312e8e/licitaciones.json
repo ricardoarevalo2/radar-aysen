@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T14:04:23.579055-03:00",
+ "actualizado": "2026-12-11T15:04:37.324392-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4141,
+ "total_chile": 4071,
  "total_aysen": 81,
  "filas": [
   {
@@ -276,6 +276,221 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-89-L126"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales",
+    "Interruptores, controles y relés"
+   ],
+   "nueva": true,
+   "codigo": "3540-92-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "Insumos para talleres de mantenimiento (P.2662-2645)",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 833000.0,
+   "moneda": "CLP",
+   "publicacion": "11-12 15:03",
+   "publicacion_iso": "2026-12-11T15:03:35.043000-03:00",
+   "cierre": "21-12 15:00",
+   "cierre_iso": "2026-12-21T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El CMT de Coyhaique requiere adquirir insumos para talleres de mantenimiento. Leer las Bases de licitación, completar y adjuntar a su oferta los anexos N°1, N°2 y N°3.",
+   "productos": [
+    [
+     "39121409",
+     "Conectores de cables eléctricos",
+     1.0,
+     "Juego 352 conectores eléctricos impermeables para automóviles"
+    ],
+    [
+     "31201601",
+     "Adhesivos químicos",
+     1.0,
+     "Adhesivo epóxico acero líquido 56 gr"
+    ],
+    [
+     "39101605",
+     "ampolletas fluorescentes",
+     20.0,
+     "Ampolletas T10 12v W5W (cola de pescado 12 5w)"
+    ],
+    [
+     "39121522",
+     "Contactos eléctricos",
+     3.0,
+     "Limpia contacto 536 ml"
+    ],
+    [
+     "31201502",
+     "Cinta autoadhesiva aislante eléctrica",
+     4.0,
+     "Cinta aislante 19 mm x 20 metros color negro"
+    ],
+    [
+     "27112103",
+     "Abrazaderas",
+     2.0,
+     "Bolsas amarras plásticas 300 mm x 100 uni c/u"
+    ],
+    [
+     "15121509",
+     "Aceite de frenos",
+     6.0,
+     "Limpia frenos 500 ml"
+    ],
+    [
+     "47131502",
+     "Paños de limpieza",
+     4.0,
+     "Paños de limpieza x 1 kilo c/u"
+    ],
+    [
+     "15121902",
+     "Grasa",
+     1.0,
+     "Grasa lubricante de silicona con syncolon (PTEE) 400 gr"
+    ],
+    [
+     "15121520",
+     "Lubricantes de uso general",
+     5.0,
+     "Lubricante multiusos 300 ml"
+    ],
+    [
+     "39121405",
+     "Terminales de cable o alambre",
+     6.0,
+     "Par terminales de batería de plomo ( y -) 24v para camiones"
+    ],
+    [
+     "15121902",
+     "Grasa",
+     2.0,
+     "Grasa dieléctrica"
+    ],
+    [
+     "24141510",
+     "Protectores de cables",
+     2.0,
+     "Set cubre cable termo retráctil termo encogible aislante diferentes medidas (sist. eléctricos)"
+    ],
+    [
+     "31201502",
+     "Cinta autoadhesiva aislante eléctrica",
+     5.0,
+     "Cinta aislante 19mm x 20 metros color negro"
+    ],
+    [
+     "27112103",
+     "Abrazaderas",
+     1.0,
+     "Bolsa amarras plásticas 300 mm x 100 uni"
+    ],
+    [
+     "31201601",
+     "Adhesivos químicos",
+     2.0,
+     "Adhesivo equivalente a la gotita 2 ml"
+    ],
+    [
+     "31201601",
+     "Adhesivos químicos",
+     2.0,
+     "Adhesivo epóxico transparente 25 ml"
+    ],
+    [
+     "42151805",
+     "Discos de acabado o pulido",
+     10.0,
+     "Disco de corte de 4 1/2\""
+    ],
+    [
+     "42151805",
+     "Discos de acabado o pulido",
+     10.0,
+     "Disco de desbaste de 4 1/2\""
+    ],
+    [
+     "23171509",
+     "Soldadura",
+     5.0,
+     "Soldadura 1/8\" 7018 x 1 kilo"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     18.0,
+     "Ampolleta H7 24v 70w"
+    ],
+    [
+     "40141901",
+     "Conductos flexibles",
+     4.0,
+     "Flexible para engrasadora"
+    ],
+    [
+     "31191501",
+     "Papeles de lija",
+     2.0,
+     "Pliego de lija para metal N°40"
+    ],
+    [
+     "27112801",
+     "Brocas",
+     1.0,
+     "Juego de broca metal 4-10 mm 5 piezas"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     6.0,
+     "Ampolletas H11 24v 70w"
+    ],
+    [
+     "12352310",
+     "Siliconas",
+     1.0,
+     "Silicona oxímica ultra grey 70 ml"
+    ],
+    [
+     "31211704",
+     "Selladores",
+     1.0,
+     "Gasket sellador N°2 85 grs"
+    ],
+    [
+     "39121522",
+     "Contactos eléctricos",
+     5.0,
+     "Limpia contacto 220 ml"
+    ],
+    [
+     "47121811",
+     "Limpiadoras de conductos",
+     5.0,
+     "limpia frenos 500 ml"
+    ],
+    [
+     "47131502",
+     "Paños de limpieza",
+     5.0,
+     "Paños de limpieza x 1 kilo c/u"
+    ],
+    [
+     "15121520",
+     "Lubricantes de uso general",
+     4.0,
+     "Lubricante multiusos 300 ml"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-92-L126"
   },
   {
    "mecanismo": "licitacion",
