@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T18:04:28.392491-03:00",
+ "actualizado": "2026-12-11T19:04:06.113836-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4117,
- "total_aysen": 84,
+ "total_chile": 4125,
+ "total_aysen": 83,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -79,7 +79,7 @@
     "Suministros y accesorios eléctricos"
    ],
    "motivo_ia": "",
-   "nueva": true,
+   "nueva": false,
    "codigo": "3540-87-L126",
    "tipo_licitacion": "L1",
    "nombre": "Materiales para obra La Tapera (P.2498-2511)",

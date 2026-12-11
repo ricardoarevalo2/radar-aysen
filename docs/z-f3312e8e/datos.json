@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T18:00:37.899578-03:00",
+ "actualizado": "2026-12-11T19:00:27.436310-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 171,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": false,
-   "codigo": "4066-605-COT26",
-   "nombre": "Servicio de Capacitación \" Dia de Campo: Uso y Manejo del Cerco Electrico con energía Renovable\"",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 750000,
-   "cierre_iso": "2026-12-11T18:00:00-03:00",
-   "publicacion": "10-12 17:35",
-   "publicacion_iso": "2026-12-10T17:35:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "86111604",
-     "Capacitación a empleados",
-     1,
-     "Servicio de Capacitación, para 10 usuarios Prodesal, \" Dia de Campo: Uso y Manejo del cerco eléctrico con energía renovable\" Se adjunta TDR."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se Requiere Contratar servicio de capacitación sobre el uso y manejo de cerco eléctrico con energía renovable para 10 usuarios Prodesal con entrega de un presente a cada asistente al dia de campo de oficina Prodesal. Que está fijado para el dia Viernes 18 de diciembre  del presente año en Puerto Ingeniero Ibáñez , el horario desde 11:00 hasta 13:00.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -1067,6 +1037,36 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "eléctrico"
+   ],
+   "nueva": false,
+   "codigo": "4066-605-COT26",
+   "nombre": "Servicio de Capacitación \" Dia de Campo: Uso y Manejo del Cerco Electrico con energía Renovable\"",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO",
+   "monto": 750000,
+   "cierre_iso": "2026-12-12T18:24:00-03:00",
+   "publicacion": "10-12 17:35",
+   "publicacion_iso": "2026-12-10T17:35:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "86111604",
+     "Capacitación a empleados",
+     1,
+     "Servicio de Capacitación, para 10 usuarios Prodesal, \" Dia de Campo: Uso y Manejo del cerco eléctrico con energía renovable\" Se adjunta TDR."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se Requiere Contratar servicio de capacitación sobre el uso y manejo de cerco eléctrico con energía renovable para 10 usuarios Prodesal con entrega de un presente a cada asistente al dia de campo de oficina Prodesal. Que está fijado para el dia Viernes 18 de diciembre  del presente año en Puerto Ingeniero Ibáñez , el horario desde 11:00 hasta 13:00.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "enchufe",
     "iluminación",
     "instalación eléctrica",
@@ -1950,7 +1950,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
    "primera_vista_iso": "2026-12-09T12:00:27-03:00",
    "removida_iso": "2026-12-11T14:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -2004,7 +2004,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=734-237-COT26",
    "primera_vista_iso": "2026-12-09T11:00:31-03:00",
    "removida_iso": "2026-12-11T10:00:26-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -2369,25 +2369,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-591-COT26",
    "primera_vista_iso": "2026-12-03T20:00:40-03:00",
    "removida_iso": "2026-12-04T20:00:30-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-736-COT26",
-   "nombre": "Servicio de camión pluma para traslado de torretas y generador, y suministro de petróleo ida y vuelta Coyhaique- Villa Ortega",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 1500000,
-   "cierre_iso": "2026-12-04T18:15:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador",
-    "iluminación"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-736-COT26",
-   "primera_vista_iso": "2026-12-03T19:00:29-03:00",
-   "removida_iso": "2026-12-04T19:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

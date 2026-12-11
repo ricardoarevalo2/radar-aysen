@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T18:00:37.899578-03:00",
+ "actualizado": "2026-12-11T19:00:27.436310-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 171,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -197,6 +197,24 @@
  ],
  "historial": [
   {
+   "codigo": "1428275-75-COT26",
+   "nombre": "SERVICIO DE DISEÑO E IMPRESIÓN Y PRODUCCIÓN DE PUZZLES PATRIMONIALES",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "monto": 700000,
+   "cierre_iso": "2026-12-11T18:20:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-75-COT26",
+   "primera_vista_iso": "2026-12-10T19:00:30-03:00",
+   "removida_iso": "2026-12-11T19:00:27-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "3797-589-COT26",
    "nombre": "MATERIAL LUDICO",
    "organismo": "I MUNICIPALIDAD DE COCHRANE",
@@ -209,7 +227,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-589-COT26",
    "primera_vista_iso": "2026-12-10T13:00:26-03:00",
    "removida_iso": "2026-12-11T13:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -227,7 +245,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-584-COT26",
    "primera_vista_iso": "2026-12-10T11:40:00-03:00",
    "removida_iso": "2026-12-11T12:00:30-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -247,7 +265,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-72-COT26",
    "primera_vista_iso": "2026-12-10T11:00:30-03:00",
    "removida_iso": "2026-12-11T11:00:26-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -265,7 +283,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
    "primera_vista_iso": "2026-12-09T19:00:25-03:00",
    "removida_iso": "2026-12-11T11:00:26-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
