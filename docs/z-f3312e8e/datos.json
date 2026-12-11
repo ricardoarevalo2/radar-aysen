@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T19:00:27.436310-03:00",
+ "actualizado": "2026-12-11T20:00:30.900518-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 171,
+ "total_region": 176,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1872,7 +1872,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "761-255-COT26",
    "nombre": "\"Reparación de 5 equipos de aire acondicionado URS Aysén E12643/2026\t\t\t",
    "organismo": "SUBSECRETARIA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
@@ -1914,7 +1914,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2495-738-COT26",
    "primera_vista_iso": "2026-12-09T16:00:37-03:00",
    "removida_iso": "2026-12-11T17:36:58-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1932,7 +1932,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4144-367-COT26",
    "primera_vista_iso": "2026-12-10T16:00:27-03:00",
    "removida_iso": "2026-12-11T16:00:25-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1968,7 +1968,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1608-105-COT26",
    "primera_vista_iso": "2026-12-09T18:00:29-03:00",
    "removida_iso": "2026-12-11T13:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1986,7 +1986,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1343645-125-COT26",
    "primera_vista_iso": "2026-12-10T11:40:00-03:00",
    "removida_iso": "2026-12-11T12:00:30-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -2348,27 +2348,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-545-COT26",
    "primera_vista_iso": "2026-12-01T20:00:28-03:00",
    "removida_iso": "2026-12-05T01:00:23-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4066-591-COT26",
-   "nombre": "SERVICIO DE MANTENCIÓN Y ADECUACIÓN DE INSTALACIONES ELÉCTRICAS EN EL GIMNASIO IND DE PUERTO INGENIERO IBÁÑEZ",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "monto": 728700,
-   "cierre_iso": "2026-12-04T19:05:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "aire acondicionado",
-    "eléctrico",
-    "instalaciones eléctricas",
-    "luminarias"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-591-COT26",
-   "primera_vista_iso": "2026-12-03T20:00:40-03:00",
-   "removida_iso": "2026-12-04T20:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
