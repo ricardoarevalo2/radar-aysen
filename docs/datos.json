@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T10:00:26.422771-03:00",
+ "actualizado": "2026-12-11T11:00:26.683182-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 176,
+ "total_region": 173,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,84 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Comunicación social y de masas"
-   ],
-   "nueva": false,
-   "codigo": "1079689-611-COT26",
-   "nombre": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES",
-   "organismo": "SECCIÓN COMPRAS XI ZONA",
-   "unidad": "SEC DE COMP ZONA AYSÉN DEL GRAL CARL IBAÑ DEL CAMP",
-   "monto": 3719000,
-   "cierre_iso": "2026-12-11T10:00:00-03:00",
-   "publicacion": "09-12 18:48",
-   "publicacion_iso": "2026-12-09T18:48:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     1,
-     "LÍNEA 1: ADQUISICIÓN DE EQUIPAMIENTO PARA LA IMPLEMENTACION DE SERVICIO DE INTERNET SATELITAL FIJO APTA PARA LA INSTALACION O SUPERIOR EN CALIDAD A LA MARCA STARLINK, CONFORME ANEXO ADJUNTO"
-    ],
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     12,
-     "LÍNEA   2:   CONTRATACIÓN   DE   SERVICIO   DE   CONECTIVIDAD   DE   INTERNET SATELITAL MOVIL APTA PARA LANCHAS INSTITUCIONALES DE CARÁCTER MENSUAL PARA LP-117 DE CARGO DE LA SUBCOMISARIA PTO CISNES, CONFORME ANEXO ADJUNTO"
-    ],
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     12,
-     "LÍNEA   2:   CONTRATACIÓN   DE   SERVICIO   DE   CONECTIVIDAD   DE   INTERNET SATELITAL MOVIL APTA PARA LANCHAS INSTITUCIONALES DE CARÁCTER MENSUAL PARA LP-116 DE CARGO DE LA 3RA COMISARIA CHILE CHICO, CONFORME ANEXO ADJUNTO"
-    ],
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     12,
-     "LÍNEA   2:   CONTRATACIÓN   DE   SERVICIO   DE   CONECTIVIDAD   DE   INTERNET SATELITAL MOVIL APTA PARA LANCHAS INSTITUCIONALES DE CARÁCTER MENSUAL  PARA LP-041 DE CARGO DE LA SUBCOMISARIA VILLA OHIGGINS, CONFORME ANEXO ADJUNTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
-   "sin_detalle": false,
-   "descripcion": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES, CONFORME ANEXO ADJUNTO EL CUAL DEBERA SER REMITIDO RELLENO AL MOMENTO DE POSTULAR DE NO ADJUNTAR NO SEGUIRASIENDO EVALUADO",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión",
-    "publicitario",
-    "publicitarios"
-   ],
-   "nueva": true,
-   "codigo": "1428275-72-COT26",
-   "nombre": "ADQUISICIÓN DE TÓTEM PUBLICITARIO 80X180cms",
-   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
-   "unidad": "DIRECCIÓN REGIONAL DE AYSEN",
-   "monto": 1500000,
-   "cierre_iso": "2026-12-11T10:25:00-03:00",
-   "publicacion": "10-12 10:23",
-   "publicacion_iso": "2026-12-10T10:23:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101501",
-     "Letreros publicitarios",
-     4,
-     "Adquisición de 04 unidades de Tótems Publicitarios doble cara 80 x 180 cms, según documento adjunto"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-72-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Dirección Regional del Servicio Nacional del Patrimonio Cultural de Aysén, requiere la “Adquisición de 3 unidades de Tótems Publicitarios doble cara de 80x180 Cms.”, con el propósito de fortalecer la difusión visual de lectura en varios puntos del nuevo aeropuerto de Balmaceda, conforme a documento adjunto",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -337,7 +259,7 @@
     "publicidad",
     "publicitarios"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1201-233-COT26",
    "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
    "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
@@ -462,6 +384,44 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1428275-72-COT26",
+   "nombre": "ADQUISICIÓN DE TÓTEM PUBLICITARIO 80X180cms",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-11T10:25:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión",
+    "publicitario",
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1428275-72-COT26",
+   "primera_vista_iso": "2026-12-10T11:00:30-03:00",
+   "removida_iso": "2026-12-11T11:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1079689-611-COT26",
+   "nombre": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES",
+   "organismo": "SECCIÓN COMPRAS XI ZONA",
+   "monto": 3719000,
+   "cierre_iso": "2026-12-11T10:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Comunicación social y de masas"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
+   "primera_vista_iso": "2026-12-09T19:00:25-03:00",
+   "removida_iso": "2026-12-11T11:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1173437-15-COT26",
    "nombre": "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN",
