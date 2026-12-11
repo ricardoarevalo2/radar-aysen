@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T11:00:26.683182-03:00",
+ "actualizado": "2026-12-11T12:00:30.949389-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 172,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,35 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusion"
-   ],
-   "nueva": true,
-   "codigo": "3797-584-COT26",
-   "nombre": "TOLDO INSTITUCIONAL OLN",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 250000,
-   "cierre_iso": "2026-12-11T11:20:00-03:00",
-   "publicacion": "10-12 11:19",
-   "publicacion_iso": "2026-12-10T11:19:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "30151901",
-     "Toldos",
-     1,
-     "toldo plegable de 3 * 3 metros con estructura metálica  resistente, cubierta impermeable con protecc,ión UV, fácil armado y desmontaje que incluya bolso de transporté y elementos de fijación color azul"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-584-COT26",
-   "sin_detalle": false,
-   "descripcion": "EN EL MARCO DE LAS ACTIVIDADES DESARROLLADAS POR OLN SE REQUIERE LA ADQUISICION DE UN TOLDO INSTITUCIONAL QU EPERMITA CONTAR CON UN ESPACIO ADECUADO PARA LA EJECUCION DE ACTIVIDADES TERRITORIALES , JORNADAS DE DIFUSION Y ACCIONES DE PROMOCION Y PREVENCION DE DERECHOS DE NIÑOS , NIÑAS Y ADOLESCENTES.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -286,6 +257,35 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "audiovisual"
+   ],
+   "nueva": true,
+   "codigo": "1538639-27-COT26",
+   "nombre": "Arriendo de salón con equipamiento audiovisual y coffee break en Puerto Aysén",
+   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "unidad": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "monto": 474000,
+   "cierre_iso": "2026-12-12T12:00:00-03:00",
+   "publicacion": "11-12 11:54",
+   "publicacion_iso": "2026-12-11T11:54:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "90111604",
+     "Salones",
+     1,
+     "Arriendo de salón en Puerto Aysén por 2 horas, con capacidad mínima para 50 personas y mobiliario para trabajo grupal de 20 asistentes. El precio debe incluir proyector, dos pantallas de al menos 55 pulgadas cada una, amplificación, micrófonos inalámbricos y coffee break para 20 personas, según minuta adjunta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-27-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se solicita arriendo de salón en Puerto Aysén por 2 horas, con capacidad mínima para 50 personas y mobiliario para trabajo grupal de 20 asistentes. Incluir proyector, dos pantallas de al menos 55 pulgadas cada una, consola de audio, micrófonos inalámbricos y coffee break para 20 personas, con dos bocados salados y dos dulces por persona. Indicar dirección, disponibilidad y precio total con impuestos incluidos, según minuta adjunta.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "difusión"
    ],
    "nueva": false,
@@ -384,6 +384,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-584-COT26",
+   "nombre": "TOLDO INSTITUCIONAL OLN",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 250000,
+   "cierre_iso": "2026-12-11T11:20:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusion"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-584-COT26",
+   "primera_vista_iso": "2026-12-10T11:40:00-03:00",
+   "removida_iso": "2026-12-11T12:00:30-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1428275-72-COT26",
    "nombre": "ADQUISICIÓN DE TÓTEM PUBLICITARIO 80X180cms",
@@ -784,26 +802,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-126-COT26",
    "primera_vista_iso": "2026-12-02T15:00:36-03:00",
    "removida_iso": "2026-12-04T14:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4733-575-COT26",
-   "nombre": " SERVICIO DE PLATAFORMA STREAMING Y TRANSMISION MULTICANAL POR 12 MESES",
-   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
-   "monto": 600000,
-   "cierre_iso": "2026-12-04T12:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales",
-    "radio",
-    "streaming"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4733-575-COT26",
-   "primera_vista_iso": "2026-12-02T13:00:28-03:00",
-   "removida_iso": "2026-12-04T13:00:36-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
