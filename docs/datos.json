@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T07:00:25.003341-03:00",
+ "actualizado": "2026-12-11T08:00:27.506844-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 181,
+ "total_region": 182,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -430,35 +430,6 @@
    "descripcion": "COTIZACION MATERIALES DE DIFUSION",
    "en_gracia": false,
    "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1343644-119-COT26",
-   "nombre": "Servicios de producción y ambientación escenográfica Conmemoración de Navidad",
-   "organismo": "",
-   "unidad": "",
-   "monto": null,
-   "cierre_iso": "",
-   "publicacion": "",
-   "publicacion_iso": "",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad.\nconsiderar el diseño, producción, suministro, instalación y montaje de decoración escenográfica con temática navideña para el escenario, incluyendo ornamentación, estructuras, accesorios y demás elementos necesarios para lograr una ambientación atractiva y acorde con la celebración. \nSE ADJUNTA PDF CON IMAGENES DE REFERENCIAS Y DESCRIPCIÓN DETALLADA DEL SERVICIO  A ADQUIRIR."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-119-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción y ambientación escenográfica para la realización de la actividad de Conmemoración de Navidad, destinada a generar un espacio decorativo y recreativo acorde con la celebración, proporcionando un ambiente festivo y atractivo para la comunidad.",
-   "en_gracia": true,
-   "desaparecida_iso": "2026-12-01T16:00:29-03:00"
   },
   {
    "tipo": "POSIBLE",
@@ -928,6 +899,24 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1049-COT26",
    "primera_vista_iso": "2026-11-27T10:00:28-03:00",
    "removida_iso": "2026-12-04T09:00:27-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1343644-119-COT26",
+   "nombre": "Servicios de producción y ambientación escenográfica Conmemoración de Navidad",
+   "organismo": "",
+   "monto": null,
+   "cierre_iso": "",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-119-COT26",
+   "primera_vista_iso": "2026-12-08T11:00:32-03:00",
+   "removida_iso": "2026-12-11T08:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
