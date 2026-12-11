@@ -30,6 +30,7 @@ jobs:
       - name: Correr el radar
         env:
           COMPRA_AGIL_TICKET: ${{ secrets.COMPRA_AGIL_TICKET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           RADAR_MODO: web
           PYTHONUNBUFFERED: "1"
         run: python -u radar_compra_agil.py
@@ -39,6 +40,7 @@ jobs:
         timeout-minutes: 15
         env:
           COMPRA_AGIL_TICKET: ${{ secrets.COMPRA_AGIL_TICKET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           RADAR_MODO: web
           PYTHONUNBUFFERED: "1"
         run: python -u radar_licitaciones.py
@@ -53,12 +55,14 @@ jobs:
           cp -r docs /tmp/radar_out/ 2>/dev/null || true
           cp cache_compras.json /tmp/radar_out/ 2>/dev/null || true
           cp cache_licitaciones.json /tmp/radar_out/ 2>/dev/null || true
+          cp cache_ia.json /tmp/radar_out/ 2>/dev/null || true
           # 2. Limpiar el árbol local, sincronizar con GitHub sin conflictos y restaurar los reportes frescos
           git checkout -- .
           git pull --rebase origin main
           cp -r /tmp/radar_out/docs . 2>/dev/null || true
           cp /tmp/radar_out/cache_compras.json . 2>/dev/null || true
           cp /tmp/radar_out/cache_licitaciones.json . 2>/dev/null || true
+          cp /tmp/radar_out/cache_ia.json . 2>/dev/null || true
           # 3. Crear el commit y publicar
-          git add docs cache_compras.json cache_licitaciones.json 2>/dev/null || true
+          git add docs cache_compras.json cache_licitaciones.json cache_ia.json 2>/dev/null || true
           git diff --staged --quiet || (git commit -m "Radar: actualizacion $(TZ=America/Punta_Arenas date '+%d-%m %H:%M')" && git push)

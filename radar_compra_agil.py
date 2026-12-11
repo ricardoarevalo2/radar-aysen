@@ -31,6 +31,16 @@ import requests
 CARPETA = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, CARPETA)
 
+from filtro_oportunidades import (  # noqa: E402
+    MAX_LLAMADAS_IA_POR_CORRIDA,
+    cargar_cache_ia,
+    clasificar_oportunidad,
+    guardar_cache_ia,
+    obtener_gemini_api_key,
+    preparar_perfil,
+    validar_posible_con_ia,
+)
+
 # El ticket viene de una variable de entorno (GitHub) o de config.py (Mac).
 TICKET = os.environ.get("COMPRA_AGIL_TICKET", "").strip()
 if not TICKET:
@@ -160,13 +170,7 @@ def cargar_perfiles():
         if p.get("activo", True) is False:
             continue
         p["id"] = nombre[:-5]
-        p["regiones"] = [int(r) for r in p.get("regiones", [])]
-        p["rubros"] = {str(k): v for k, v in p.get("rubros", {}).items()}
-        p["prefijos"] = {c[:6]: n for c, n in p["rubros"].items()}
-        p["palabras"] = [w.lower() for w in p.get("palabras", [])]
-        p["excluir"] = [w.lower() for w in p.get("excluir", [])]
-        p["patrones"] = {w: re.compile(r"\b" + re.escape(w) + r"\b") for w in p["palabras"]}
-        p["carpeta"] = p.get("carpeta", "").strip("/")
+        preparar_perfil(p)
         perfiles.append(p)
     if not perfiles:
         sys.exit("❌ No hay perfiles en la carpeta perfiles/.")
@@ -175,26 +179,7 @@ def cargar_perfiles():
 
 def clasificar(detalle, perfil):
     """Devuelve ('OPORTUNIDAD'|'POSIBLE'|None, motivos) para una empresa."""
-    rubros_hit = set()
-    for p in detalle.get("productos_solicitados") or []:
-        cod = str(p.get("codigo_producto") or "").strip()
-        if cod[:6] in perfil["prefijos"]:
-            rubros_hit.add(perfil["prefijos"][cod[:6]])
-    if rubros_hit:
-        return "OPORTUNIDAD", sorted(rubros_hit)
-
-    texto = " ".join([
-        detalle.get("nombre") or "",
-        detalle.get("descripcion") or "",
-        " ".join((p.get("nombre") or "") + " " + (p.get("descripcion") or "")
-                 for p in detalle.get("productos_solicitados") or []),
-    ]).lower()
-    if any(x in texto for x in perfil["excluir"]):
-        return None, []
-    hits = sorted(w for w, rx in perfil["patrones"].items() if rx.search(texto))
-    if hits:
-        return "POSIBLE", hits
-    return None, []
+    return clasificar_oportunidad(detalle, perfil)
 
 
 def es_relevante_algun_perfil(detalle, perfiles):
@@ -407,6 +392,7 @@ def preparar_datos(perfil, filas, ahora, total_region, hist_cerradas=(), pendien
             **{k: f[k] for k in ("tipo", "motivos", "nueva", "codigo", "nombre", "organismo", "unidad", "monto",
                                   "cierre_iso", "publicacion", "publicacion_iso", "ofertas", "productos", "link",
                                   "sin_detalle", "descripcion")},
+            "motivo_ia": f.get("motivo_ia", ""),
             "en_gracia": f.get("en_gracia", False),
             "desaparecida_iso": f.get("desaparecida_iso", ""),
         } for f in filas],
@@ -595,11 +581,30 @@ def main():
     with open(ruta_fallos, "w", encoding="utf-8") as f:
         json.dump(fallos, f)
 
+    gemini_key = obtener_gemini_api_key(CARPETA)
+    cache_ia = cargar_cache_ia(CARPETA) if gemini_key else {}
+    presupuesto_ia = [MAX_LLAMADAS_IA_POR_CORRIDA]
+    if gemini_key:
+        print("3) Validación IA (Gemini Flash-Lite) habilitada para casos POSIBLE.")
+
     for perfil in perfiles:
-        generar_perfil(perfil, [c for c in compras if c["_region"] in perfil["regiones"]], cache, ahora)
+        generar_perfil(
+            perfil,
+            [c for c in compras if c["_region"] in perfil["regiones"]],
+            cache,
+            ahora,
+            cache_ia=cache_ia,
+            gemini_key=gemini_key,
+            presupuesto_ia=presupuesto_ia,
+        )
+
+    if gemini_key:
+        guardar_cache_ia(CARPETA, cache_ia, ahora)
 
 
-def generar_perfil(perfil, compras, cache, ahora):
+def generar_perfil(perfil, compras, cache, ahora, cache_ia=None, gemini_key="", presupuesto_ia=None):
+    cache_ia = cache_ia if cache_ia is not None else {}
+    presupuesto_ia = presupuesto_ia if presupuesto_ia is not None else [0]
     filas = []
     for c in compras:
         det = cache.get(c["codigo"])
@@ -609,6 +614,13 @@ def generar_perfil(perfil, compras, cache, ahora):
         tipo, motivos = clasificar(det, perfil)
         if not tipo:
             continue
+        motivo_ia = ""
+        if tipo == "POSIBLE" and gemini_key:
+            conservar, motivo_ia = validar_posible_con_ia(
+                c["codigo"], det, perfil, motivos, cache_ia, gemini_key, presupuesto_ia, ahora
+            )
+            if not conservar:
+                continue
         inst = c.get("institucion") or {}
         fechas = c.get("fechas") or {}
         cierre = a_local(fechas.get("fecha_cierre"))
@@ -622,6 +634,7 @@ def generar_perfil(perfil, compras, cache, ahora):
         filas.append({
             "tipo": tipo,
             "motivos": motivos,
+            "motivo_ia": motivo_ia,
             "nueva": bool(visto and ahora - visto < timedelta(hours=HORAS_NUEVA)),
             "codigo": c["codigo"],
             "nombre": c.get("nombre") or "",
@@ -656,9 +669,17 @@ def generar_perfil(perfil, compras, cache, ahora):
         tipo, motivos = clasificar(det, perfil)
         if not tipo:
             continue
+        motivo_ia = ""
+        if tipo == "POSIBLE" and gemini_key:
+            conservar, motivo_ia = validar_posible_con_ia(
+                cod, det, perfil, motivos, cache_ia, gemini_key, presupuesto_ia, ahora
+            )
+            if not conservar:
+                continue
         filas.append({
             "tipo": tipo,
             "motivos": motivos,
+            "motivo_ia": motivo_ia,
             "nueva": False,
             "codigo": cod,
             "nombre": det.get("nombre") or "",

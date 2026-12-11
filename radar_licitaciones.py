@@ -36,6 +36,16 @@ for ruta_sys in (CARPETA, PADRE):
     if ruta_sys not in sys.path:
         sys.path.insert(0, ruta_sys)
 
+from filtro_oportunidades import (  # noqa: E402
+    MAX_LLAMADAS_IA_POR_CORRIDA,
+    cargar_cache_ia,
+    clasificar_oportunidad,
+    guardar_cache_ia,
+    obtener_gemini_api_key,
+    preparar_perfil,
+    validar_posible_con_ia,
+)
+
 # Ticket igual que radar_compra_agil.py: variable de entorno o config.py local
 TICKET = os.environ.get("COMPRA_AGIL_TICKET", "").strip()
 if not TICKET:
@@ -248,13 +258,7 @@ def cargar_perfiles():
         if p.get("activo", True) is False:
             continue
         p["id"] = nombre[:-5]
-        p["regiones"] = [int(r) for r in p.get("regiones", [])]
-        p["rubros"] = {str(k): v for k, v in p.get("rubros", {}).items()}
-        p["prefijos"] = {c[:6]: n for c, n in p["rubros"].items()}
-        p["palabras"] = [w.lower() for w in p.get("palabras", [])]
-        p["excluir"] = [w.lower() for w in p.get("excluir", [])]
-        p["patrones"] = {w: re.compile(r"\b" + re.escape(w) + r"\b") for w in p["palabras"]}
-        p["carpeta"] = p.get("carpeta", "").strip("/")
+        preparar_perfil(p)
         perfiles.append(p)
     if not perfiles:
         sys.exit("❌ No hay perfiles activos en perfiles/.")
@@ -418,32 +422,8 @@ def normalizar_detalle_aysen(lic, motivo_geo, ahora, visto_previo=None):
 
 
 def clasificar_cache(det, perfil):
-    """Aplica la misma clasificación que radar_compra_agil.py (OPORTUNIDAD por rubro / POSIBLE por palabra)."""
-    rubros_hit = set()
-    for p in det.get("productos") or []:
-        for campo in ("codigo_producto", "codigo_categoria"):
-            cod = str(p.get(campo) or "").strip()
-            if len(cod) >= 6 and cod[:6] in perfil["prefijos"]:
-                rubros_hit.add(perfil["prefijos"][cod[:6]])
-    if rubros_hit:
-        return "OPORTUNIDAD", sorted(rubros_hit)
-
-    partes = [
-        det.get("nombre") or "",
-        det.get("descripcion") or "",
-    ]
-    for p in det.get("productos") or []:
-        partes.append(str(p.get("nombre") or ""))
-        partes.append(str(p.get("categoria") or ""))
-        partes.append(str(p.get("descripcion") or ""))
-
-    texto = " ".join(partes).lower()
-    if any(x in texto for x in perfil["excluir"]):
-        return None, []
-    hits = sorted(w for w, rx in perfil["patrones"].items() if rx.search(texto))
-    if hits:
-        return "POSIBLE", hits
-    return None, []
+    """Aplica el mismo filtro contextual inteligente que radar_compra_agil.py."""
+    return clasificar_oportunidad(det, perfil)
 
 
 def coincide_titulo_algun_perfil(nombre, perfiles):
@@ -455,6 +435,8 @@ def coincide_titulo_algun_perfil(nombre, perfiles):
         if any(x in texto for x in perfil["excluir"]):
             continue
         if any(rx.search(texto) for rx in perfil["patrones"].values()):
+            return True
+        if any(rx.search(texto) for rx in perfil.get("patrones_ambiguos", {}).values()):
             return True
     return False
 
@@ -502,8 +484,10 @@ def refrescar_organismos_aysen():
     return codigos, prefijos, len(organismos_aysen)
 
 
-def generar_salida_perfil(perfil, cache, codigos_activos_chile, total_aysen, ahora):
+def generar_salida_perfil(perfil, cache, codigos_activos_chile, total_aysen, ahora, cache_ia=None, gemini_key="", presupuesto_ia=None):
     """Genera licitaciones.json normalizado para un perfil activo."""
+    cache_ia = cache_ia if cache_ia is not None else {}
+    presupuesto_ia = presupuesto_ia if presupuesto_ia is not None else [0]
     filas = []
     historial = []
 
@@ -513,6 +497,15 @@ def generar_salida_perfil(perfil, cache, codigos_activos_chile, total_aysen, aho
             tipo, motivos = clasificar_cache(det, perfil)
             if not tipo:
                 continue
+
+            es_activa = cod in codigos_activos_chile and not det.get("removida_iso")
+            motivo_ia = ""
+            if es_activa and tipo == "POSIBLE" and gemini_key:
+                conservar, motivo_ia = validar_posible_con_ia(
+                    cod, det, perfil, motivos, cache_ia, gemini_key, presupuesto_ia, ahora
+                )
+                if not conservar:
+                    continue
 
             visto_dt = iso_a_dt(det.get("visto"))
             nueva = bool(visto_dt and (ahora - visto_dt) < timedelta(hours=HORAS_NUEVA))
@@ -526,6 +519,7 @@ def generar_salida_perfil(perfil, cache, codigos_activos_chile, total_aysen, aho
                 "mecanismo": "licitacion",
                 "tipo": tipo,
                 "motivos": motivos,
+                "motivo_ia": motivo_ia,
                 "nueva": nueva,
                 "codigo": cod,
                 "tipo_licitacion": det.get("tipo_licitacion") or "",
@@ -761,9 +755,23 @@ def main():
     guardar_cache(cache)
 
     activas_aysen = [cod for cod, det in cache["aysen"].items() if cod in codigos_activos_chile and not det.get("removida_iso")]
+    gemini_key = obtener_gemini_api_key(CARPETA)
+    cache_ia = cargar_cache_ia(CARPETA) if gemini_key else {}
+    presupuesto_ia = [MAX_LLAMADAS_IA_POR_CORRIDA]
     print(f"4) Generando licitaciones.json ({len(activas_aysen)} licitaciones activas en Aysén)...")
     for perfil in perfiles:
-        generar_salida_perfil(perfil, cache, codigos_activos_chile, len(activas_aysen), ahora)
+        generar_salida_perfil(
+            perfil,
+            cache,
+            codigos_activos_chile,
+            len(activas_aysen),
+            ahora,
+            cache_ia=cache_ia,
+            gemini_key=gemini_key,
+            presupuesto_ia=presupuesto_ia,
+        )
+    if gemini_key:
+        guardar_cache_ia(CARPETA, cache_ia, ahora)
 
     seg = round(time.time() - inicio, 1)
     print(f"✅ Radar licitaciones completado en {seg} s (caché: {len(cache['aysen'])} Aysén, {len(cache['descartadas'])} descartadas).")

@@ -776,6 +776,40 @@
     }
     .cell-piden strong { color: var(--text-muted); font-weight: 600; }
 
+    .cell-motivo {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      line-height: 1.38;
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .cell-motivo .m-lbl {
+      font-weight: 700;
+      font-size: 10.5px;
+      padding: 0.5px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .cell-motivo.m-rubro .m-lbl {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+    }
+    .cell-motivo.m-kw-only .m-lbl {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid var(--amber-border);
+    }
+    .cell-motivo.m-ia .m-lbl {
+      background: var(--indigo-soft);
+      color: var(--indigo);
+      border: 1px solid var(--indigo-border);
+    }
+    .cell-motivo .m-txt { color: var(--text-main); }
+    .cell-motivo .m-kw { color: var(--text-muted); font-size: 11px; }
+
     .cell-note {
       font-size: 12px;
       font-style: italic;
@@ -1500,6 +1534,7 @@ function crearSnapshot(item, desdeHistorial) {
     tipo_licitacion: item.tipo_licitacion || '',
     tipo: item.tipo || 'OPORTUNIDAD',
     motivos: Array.isArray(item.motivos) ? item.motivos : [],
+    motivo_ia: item.motivo_ia || '',
     nombre: item.nombre || '',
     organismo: item.organismo || '',
     unidad: item.unidad || '',
@@ -1924,6 +1959,22 @@ function celdaAcciones(f, modo) {
   </div>`;
 }
 
+function htmlMotivoFila(f) {
+  const mots = Array.isArray(f.motivos) ? f.motivos.filter(Boolean) : [];
+  const ia = String(f.motivo_ia || '').trim();
+  if (f.tipo === 'OPORTUNIDAD' && mots.length) {
+    return `<div class="cell-motivo m-rubro"><span class="m-lbl">Rubro</span><span class="m-txt">${esc(mots.join(' · '))}</span></div>`;
+  }
+  if (ia) {
+    const kw = mots.length ? `<span class="m-kw">(${esc(mots.join(', '))})</span>` : '';
+    return `<div class="cell-motivo m-ia"><span class="m-lbl">IA</span><span class="m-txt">${esc(ia)}</span>${kw}</div>`;
+  }
+  if (mots.length) {
+    return `<div class="cell-motivo m-kw-only"><span class="m-lbl">Palabra clave</span><span class="m-txt">${esc(mots.join(', '))}</span></div>`;
+  }
+  return '';
+}
+
 function filaCompraAgil(f, modo) {
   const r = reloj(f.cierre_iso);
   const esInbox = modo === 'inbox';
@@ -1945,6 +1996,7 @@ function filaCompraAgil(f, modo) {
         ${esInbox && f.tipo === 'OPORTUNIDAD' ? '<span class="tag-mini rubro">Tu rubro</span>' : ''}
       </div>
       ${piden ? `<div class="cell-piden"><strong>Piden:</strong> ${esc(piden)}</div>` : ''}
+      ${htmlMotivoFila(f)}
     </div>
     <div class="cell-org" title="${esc(f.organismo)}">
       <span class="org-name">${esc(orgCorto)}</span>
@@ -1988,6 +2040,7 @@ function filaLicitacion(f, modo) {
         ${esInbox && f.tipo === 'OPORTUNIDAD' ? '<span class="tag-mini rubro">Tu rubro</span>' : ''}
       </div>
       ${piden ? `<div class="cell-piden"><strong>Piden:</strong> ${esc(piden)}</div>` : ''}
+      ${htmlMotivoFila(f)}
     </div>
     <div class="cell-org" title="${esc(f.organismo)}">
       <span class="org-name">${esc(orgCorto)}</span>
@@ -2083,7 +2136,7 @@ function coincideTexto(f) {
   if (!q) return true;
   return [
     f.codigo, f.nombre, f.organismo, f.unidad, f.comuna, f.tipo_licitacion,
-    f.descripcion, f.adj_nombre, f.nota, f.etapa,
+    f.descripcion, f.adj_nombre, f.nota, f.etapa, f.motivo_ia,
     ...(f.motivos || []), ...((f.productos || []).flat())
   ].join(' ').toLowerCase().includes(q);
 }
@@ -2322,8 +2375,8 @@ function renderizarDrawer(f) {
     ? `<div class="adj-banner">Adjudicatario: <b>${esc(f.adj_nombre || 'Informado')}</b>${f.adj_monto ? ' · <b>' + fmtMonto(f.adj_monto, f.moneda) + '</b>' : ''}${f.adj_iso ? ' · ' + esc(String(f.adj_iso).slice(0, 10)) : ''}</div>`
     : '';
 
-  const motivosHTML = (f.motivos || []).length
-    ? `<div><div class="d-section-label">Coincidencia (${f.tipo === 'OPORTUNIDAD' ? 'Rubro ONU' : 'Palabra clave'})</div><div style="font-size:12.5px;color:var(--text-solid);font-weight:600;">${esc(f.motivos.join(' · '))}</div></div>`
+  const motivosHTML = ((f.motivos || []).length || f.motivo_ia)
+    ? `<div><div class="d-section-label">Por qué apareció (${f.tipo === 'OPORTUNIDAD' ? 'Rubro ONU' : 'Palabra clave'})</div>${htmlMotivoFila(f)}</div>`
     : '';
 
   const descTexto = f.sin_detalle
