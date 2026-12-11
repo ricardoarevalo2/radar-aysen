@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:36:58.114088-03:00",
+ "actualizado": "2026-12-11T18:00:37.899578-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 173,
@@ -14,37 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": false,
-   "codigo": "1201-233-COT26",
-   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-   "unidad": "I.N.D. REGION XI",
-   "monto": 400000,
-   "cierre_iso": "2026-12-12T11:56:00-03:00",
-   "publicacion": "07-12 12:05",
-   "publicacion_iso": "2026-12-07T12:05:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "82101507",
-     "Folletos y catálogos publicitarios, servicios de publicidad y distribución",
-     200,
-     "Sets de\nNumeración\nCompetencia\nCiclismo, según TDR adjunta"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
-   "sin_detalle": false,
-   "descripcion": "Contar con sets de numeración para la disciplina de ciclismo, con el fin de\nasegurar la correcta identificación de los competidores y el adecuado control\ntécnico durante el desarrollo de los Juegos Deportivos Escolares.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -101,7 +70,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
    "sin_detalle": false,
    "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "motivo_ia": "",
+   "motivo_ia": "Sirve para difusión de campaña regional, afín al área de medios y publicidad de la empresa.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -221,7 +190,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1746-284-COT26",
    "sin_detalle": false,
    "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "motivo_ia": "",
+   "motivo_ia": "Aplica por requerir difusión comunicacional para campaña regional, afín al giro de medios.",
    "en_gracia": true,
    "desaparecida_iso": "2026-12-10T12:00:32-03:00"
   }
