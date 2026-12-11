@@ -234,6 +234,7 @@
     .refresh-btn {
       height: 29px;
       padding: 0 12px;
+      margin-left: 6px;
       border-radius: 9999px;
       border: 1px solid var(--sky-border);
       background: var(--sky-soft);
@@ -1232,16 +1233,16 @@
       <span class="brand-sep" id="emp-sep" hidden>·</span>
       <span class="brand-company" id="empresa" hidden></span>
       <span class="brand-region">· <span id="region">Región de Aysén</span></span>
+      <button type="button" class="refresh-btn" id="btn-actualizar" title="Buscar datos actualizados sin caché">
+        <svg class="ref-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+        <span id="ref-lbl">Actualizar</span>
+      </button>
     </div>
     <div class="top-bar-right">
       <div class="status-indicator">
         <span class="live-dot"></span>
         <span>Revisado <b id="hace">—</b> · <span id="fecha">—</span></span>
       </div>
-      <button type="button" class="refresh-btn" id="btn-actualizar" title="Buscar datos actualizados sin caché">
-        <svg class="ref-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
-        <span id="ref-lbl">Actualizar</span>
-      </button>
       <button type="button" class="theme-toggle" id="btn-tema" title="Cambiar entre tema claro y oscuro">☾ Oscuro</button>
     </div>
   </div>
