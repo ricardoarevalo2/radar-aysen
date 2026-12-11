@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T12:00:30.949389-03:00",
+ "actualizado": "2026-12-11T13:00:28.381221-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 172,
+ "total_region": 169,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -15,93 +15,11 @@
  },
  "filas": [
   {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "3797-589-COT26",
-   "nombre": "MATERIAL LUDICO",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 1500000,
-   "cierre_iso": "2026-12-11T12:20:00-03:00",
-   "publicacion": "10-12 12:09",
-   "publicacion_iso": "2026-12-10T12:09:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "43211712",
-     "Tabletas gráficas",
-     15,
-     "TABLET DE APRENDISAJE CRECE CONMIGO APTA PARA NIÑOS DE 1 A 2 AÑOS"
-    ],
-    [
-     "60141303",
-     "Alfombras de juegos",
-     15,
-     "ALFOMBRA MUSICAL DE ESTIMULACION PARA NIÑOS DE 0 AÑOS"
-    ],
-    [
-     "80141611",
-     "Personalización de regalos o productos promocionales",
-     15,
-     "MASAS PRIMERAS CREACIONES APTA PARA NIÑOS DE 3 A 4 AÑOS"
-    ],
-    [
-     "80141611",
-     "Personalización de regalos o productos promocionales",
-     250,
-     "PAPEL DE REGALO PLIEGOS"
-    ],
-    [
-     "80141611",
-     "Personalización de regalos o productos promocionales",
-     250,
-     "CINTAS DE REGALOS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-589-COT26",
-   "sin_detalle": false,
-   "descripcion": "MATERIAL LUDICO DESTINADO A NIÑOS  DE 0 A 10 AÑOS CON EL PROPOSITO DE DAR CUMPLIMIENTO A LA ACTIVIDAD NAVIDAD URBANA.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4066-597-COT26",
-   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 5000000,
-   "cierre_iso": "2026-12-11T12:30:00-03:00",
-   "publicacion": "09-12 12:20",
-   "publicacion_iso": "2026-12-09T12:20:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "6 corderos asados y servidos en la Sede Comunitaria de Villa Cerro Castillo, con ensaladas, bebestibles y servicio de mesa completo (platos, cubiertos, vasos, mesas y sillas). Incluye decoración y ornamentación de la sede, audio con micrófonos y 10 reconocimientos definidos por la Municipalidad. Viernes 18 de diciembre de 2026, 18:00 h. Financiamiento GORE, COD. BIP 40066883-0. Presupuesto: $5.000.000 impuesto incluido. Detalle completo en los Términos de Referencia adjuntos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio integral para el Día del Turismo en Villa Cerro Castillo: 6 corderos asados y servidos con acompañamientos, bebestibles y servicio de mesa completo, decoración y ornamentación de la sede, audio y 10 reconocimientos. Viernes 18 de diciembre de 2026, 18:00 h, Sede Comunitaria. Financiado por el GORE Aysén.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "POSIBLE",
    "motivos": [
     "difusión"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1746-285-COT26",
    "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
    "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
@@ -384,6 +302,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-597-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-11T12:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
+   "primera_vista_iso": "2026-12-09T13:00:31-03:00",
+   "removida_iso": "2026-12-11T13:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "3797-589-COT26",
+   "nombre": "MATERIAL LUDICO",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 1500000,
+   "cierre_iso": "2026-12-11T12:20:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-589-COT26",
+   "primera_vista_iso": "2026-12-10T13:00:26-03:00",
+   "removida_iso": "2026-12-11T13:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3797-584-COT26",
    "nombre": "TOLDO INSTITUCIONAL OLN",
@@ -784,24 +738,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-553-COT26",
    "primera_vista_iso": "2026-12-03T15:00:28-03:00",
    "removida_iso": "2026-12-04T16:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "868-126-COT26",
-   "nombre": "07 TARJETAS DE MEMORIA 128GB  1800X UHS-II SDXC V60 Y 02 MICROFONOS INALAMBRICOS (KIT 2 PERSONAS)",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "monto": 1500000,
-   "cierre_iso": "2026-12-04T13:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-126-COT26",
-   "primera_vista_iso": "2026-12-02T15:00:36-03:00",
-   "removida_iso": "2026-12-04T14:00:29-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

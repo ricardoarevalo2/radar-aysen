@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T12:05:12.100714-03:00",
+ "actualizado": "2026-12-11T13:06:07.387831-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4085,
- "total_aysen": 78,
+ "total_chile": 4115,
+ "total_aysen": 82,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -158,6 +158,218 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-87-L126"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "interruptor"
+   ],
+   "nueva": true,
+   "codigo": "3540-89-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "Repuestos originales o genuinos para excavadoras Caterpillar (P.2642)",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 5400000.0,
+   "moneda": "CLP",
+   "publicacion": "11-12 12:43",
+   "publicacion_iso": "2026-12-11T12:43:20.177000-03:00",
+   "cierre": "21-12 15:00",
+   "cierre_iso": "2026-12-21T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El CMT de Coyhaique requiere adquirir repuesto originales o genuinos para excavadoras Caterpillar 336 2DL Y 320D. Leer las Bases de licitación, completar y adjuntar a su oferta los anexos N°1, N°2 y N°3.",
+   "productos": [
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     12.0,
+     "Micro relé de 5 clavijas y 24 voltios 336D (Código de parte N°1613128) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Interruptor de arranque de la chaveta 336D (Código de parte N°2552751) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     2.0,
+     "Supresor 336D (Código de parte N°2184935) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     2.0,
+     "Diodo 3A para inverso máximo de 400 volt 336D (Código de parte N°1974385) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Sello anular de 10,52 mm de diámetro int. Sensor GP-Pressure, injection actuation, 336D (Código de parte N°2147567) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Sensor de presión de bronce de 1135KPA sensor GP-Pressure 336D (Código de parte N°2746719) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Sensor de presión de acero 336D (Código de parte N°2482169) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     2.0,
+     "Grupo de sensor, sensor GP-Speed 336D (Código de parte N°2454630) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     2.0,
+     "Sello anular 336D (Código de parte N°2284947) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Interruptor magnético de 24 voltios, interruptor AS-Magnético, relé principal CCR 336D (Código de parte N°4616784) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Conjunto de interruptor Switch GP-Magnetic-start rela 336D (Código de parte N°2595274) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Conjunto de interruptor principal, Switch GP-Magnetic 24 volt, air inlet heater relay 336D (Código de parte N°3980940) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Conjunto de interruptor 320D (Código de parte N°2595274) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Interruptor magnético de 24 voltios 320D (Código de parte N°4616784) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ],
+    [
+     "22101513",
+     "Excavadoras de cuchara de arrastre",
+     1.0,
+     "Interruptor de arranque de la chaveta 336D (Código de parte N°2552751) original (OEM) o genuino (OE) de la marca Caterpillar"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-89-L126"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conductores eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "3540-88-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "REPUESTOS VEHICULOS MARCA MERCEDES BENZ",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 1372000.0,
+   "moneda": "CLP",
+   "publicacion": "11-12 12:43",
+   "publicacion_iso": "2026-12-11T12:43:34.807000-03:00",
+   "cierre": "22-12 15:00",
+   "cierre_iso": "2026-12-22T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Sub-Jefatura Zonal CMT “Coyhaique” requiere adquirir repuestos para vehículos de la marca Mercedes Benz pertenecientes al Centro de Costo La Tapera, con cargo al convenio vigente.",
+   "productos": [
+    [
+     "31161611",
+     "Pernos de sujeción",
+     4.0,
+     "Pernos de Chasis con resorte y buje, tuerca y golilla"
+    ],
+    [
+     "26121540",
+     "Cable galvanizado",
+     1.0,
+     "Piola de acero 5mm rollos de 100 metros galvanizado para levante de rueda repuesto"
+    ],
+    [
+     "27112103",
+     "Abrazaderas",
+     20.0,
+     "Prensa Crosby Abrazadera 3/16\" Piola 5mm"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     1.0,
+     "Foco Direccional Esquinero Derecho 24V"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     1.0,
+     "Foco Direccional Esquinero Izquierdo 24V"
+    ],
+    [
+     "41111938",
+     "Sensores o transmisores de nivel",
+     1.0,
+     "Transmisor Flasher SNP26 PE"
+    ],
+    [
+     "39101601",
+     "ampolletas halógenas",
+     2.0,
+     "Foco redondo de doble cara de 4\" Ambar y Rojo 24V"
+    ],
+    [
+     "25172001",
+     "Sistemas de suspensión para automóviles",
+     2.0,
+     "Bujes de Barra Estabilizadora Trasera"
+    ],
+    [
+     "25172001",
+     "Sistemas de suspensión para automóviles",
+     2.0,
+     "Bujes de Barra Estabilizadora Intermedia"
+    ],
+    [
+     "25172001",
+     "Sistemas de suspensión para automóviles",
+     2.0,
+     "Pasadores para uso en Tolva roquera de 15 cubos sistema de apertura de la tolva, largo 157mm, se adjunta croquis pasador N°1"
+    ],
+    [
+     "25172001",
+     "Sistemas de suspensión para automóviles",
+     2.0,
+     "Pasadores para uso en Tolva roquera de 15 cubos sistema de apertura de la tolva, largo 317mm, se adjunta croquis pasador N°2"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-88-L126"
   },
   {
    "mecanismo": "licitacion",
