@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T17:04:21.179237-03:00",
+ "actualizado": "2026-12-11T17:40:00.294531-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4094,
+ "total_chile": 4119,
  "total_aysen": 84,
  "filas": [
   {
@@ -13,6 +13,7 @@
     "eléctricos",
     "iluminación"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "3540-85-L126",
    "tipo_licitacion": "L1",
@@ -77,6 +78,7 @@
    "motivos": [
     "Suministros y accesorios eléctricos"
    ],
+   "motivo_ia": "",
    "nueva": true,
    "codigo": "3540-87-L126",
    "tipo_licitacion": "L1",
@@ -165,6 +167,7 @@
    "motivos": [
     "interruptor"
    ],
+   "motivo_ia": "",
    "nueva": true,
    "codigo": "3540-89-L126",
    "tipo_licitacion": "L1",
@@ -284,6 +287,7 @@
     "Conectores, enchufes y terminales",
     "Interruptores, controles y relés"
    ],
+   "motivo_ia": "",
    "nueva": true,
    "codigo": "3540-92-L126",
    "tipo_licitacion": "L1",
@@ -498,6 +502,7 @@
    "motivos": [
     "Conductores eléctricos"
    ],
+   "motivo_ia": "",
    "nueva": true,
    "codigo": "3540-88-L126",
    "tipo_licitacion": "L1",
@@ -594,6 +599,7 @@
     "iluminación",
     "red eléctrica"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "3791-107-LE26",
    "tipo_licitacion": "LE",
@@ -628,6 +634,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "2182-9-LE26",
    "tipo_licitacion": "LE",
@@ -664,6 +671,7 @@
     "iluminación",
     "luminarias"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "3791-108-LP26",
    "tipo_licitacion": "LP",
@@ -700,6 +708,7 @@
     "iluminación",
     "luminarias"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "1197594-23-LP26",
    "tipo_licitacion": "LP",
@@ -735,6 +744,7 @@
     "eléctricos",
     "iluminación"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "3791-110-LE26",
    "tipo_licitacion": "LE",

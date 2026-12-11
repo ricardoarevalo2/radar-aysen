@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T17:00:25.703574-03:00",
+ "actualizado": "2026-12-11T17:36:58.114088-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 174,
+ "total_region": 173,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,445 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios",
-    "Cajas y accesorios eléctricos",
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "2495-738-COT26",
-   "nombre": "se requieren materiales de construcción y eléctricos ",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
-   "monto": 4800000,
-   "cierre_iso": "2026-12-11T17:00:00-03:00",
-   "publicacion": "09-12 15:00",
-   "publicacion_iso": "2026-12-09T15:00:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26121613",
-     "Cable aislado o forrado",
-     25,
-     "cable concéntrico 2x6mm"
-    ],
-    [
-     "26121630",
-     "Accesorios de cable",
-     1,
-     "camara de registro pvc 160mm"
-    ],
-    [
-     "26121630",
-     "Accesorios de cable",
-     50,
-     "moldura 40x16"
-    ],
-    [
-     "26121630",
-     "Accesorios de cable",
-     30,
-     "moldura 20x10"
-    ],
-    [
-     "26121630",
-     "Accesorios de cable",
-     1,
-     "pierce rack 2 vias"
-    ],
-    [
-     "26121630",
-     "Accesorios de cable",
-     1,
-     "grampa retención plastica"
-    ],
-    [
-     "26121630",
-     "Accesorios de cable",
-     1,
-     "amarra plastica negra 180mm"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     15,
-     "cable 4mm eva blanco"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     15,
-     "cable 4mm eva rojo"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     15,
-     "cable 4mm eva verde"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     400,
-     "cable 1,5 eva blanco"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     400,
-     "cable 1,5mm rojo"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     400,
-     "cable 1,5mm eva verde"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     400,
-     "cable 2,5mm eva blanco"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     400,
-     "cable 2,5mm eva rojo"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     400,
-     "cable 2,5mm eva verde"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     3,
-     "cable thhn 10 awg verde"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     3,
-     "cable thhn 10 awg blanco"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     5,
-     "cable 6mm eva blanco"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     5,
-     "cable 6mm eva negro"
-    ],
-    [
-     "26121635",
-     "Rollos de cable",
-     5,
-     "cable 6mm eva verde"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     10,
-     "pino dimensionado verde 2x2 3 2m"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     40,
-     "pino dimensionado verde 2x3 3 2m"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     5,
-     "cert pino dimensionado seco 2x6 3 2m"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     5,
-     "plancha 5v 0 35x895x2500 azm150"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     40,
-     "cert pino dim seco 1x2 3 2m"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     30,
-     "pino dimensionado verde 2x3 3 2m"
-    ],
-    [
-     "30103605",
-     "Tablas de madera",
-     5,
-     "terciado estructural pino 18mm122x244"
-    ],
-    [
-     "30131704",
-     "Azulejos o baldosas de cerámica",
-     12,
-     "ceramica blanca br 30x60 1 8m2"
-    ],
-    [
-     "30171504",
-     "Puertas de madera",
-     1,
-     "puerta exterior pino turin 80x200"
-    ],
-    [
-     "30171507",
-     "Marcos de puertas",
-     1,
-     "juego de marco pino 30x115x5 4"
-    ],
-    [
-     "30171512",
-     "Aperturas de puertas",
-     1,
-     "cerradura acceso embut negra"
-    ],
-    [
-     "30171512",
-     "Aperturas de puertas",
-     3,
-     "bis 3 5x3 5x2 5mmc rod ac negro"
-    ],
-    [
-     "30171512",
-     "Aperturas de puertas",
-     1,
-     "preservante sipacor alerce 1 galon"
-    ],
-    [
-     "30171605",
-     "Ventanas de apertura horizontal",
-     3,
-     "ventana pvc bco mn 140x120"
-    ],
-    [
-     "31161503",
-     "Clavo-tornillo",
-     200,
-     "tornillo autoperforante galvanizado 1 1/4"
-    ],
-    [
-     "31161503",
-     "Clavo-tornillo",
-     100,
-     "bolsa de tarugo wurth 6mm"
-    ],
-    [
-     "31161503",
-     "Clavo-tornillo",
-     10,
-     "clavo techo helicoi 1 3 4"
-    ],
-    [
-     "31161503",
-     "Clavo-tornillo",
-     10,
-     "clavo corriente 4"
-    ],
-    [
-     "31161503",
-     "Clavo-tornillo",
-     1200,
-     "tornillo volc pfn 6x15 8"
-    ],
-    [
-     "31161504",
-     "Tornillos para metales",
-     200,
-     "tornillo techo 21 2 25mm"
-    ],
-    [
-     "31162903",
-     "Abrazaderas de tornillo",
-     40,
-     "canaleta pvc 40x16 c adhes"
-    ],
-    [
-     "31201615",
-     "Activadores del adhesivo",
-     10,
-     "adhesivo cer pis mu rigido 25k"
-    ],
-    [
-     "31201615",
-     "Activadores del adhesivo",
-     10,
-     "frague piso muro blanco"
-    ],
-    [
-     "31211501",
-     "Pinturas al esmalte",
-     4,
-     "esmalte agua  s coat bco sb"
-    ],
-    [
-     "31211906",
-     "Rodillos de pintar",
-     6,
-     "rodillo microfibra 18 cm"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     100,
-     "Caja chuqui plastica mec"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     50,
-     "tapa ciega naipe"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "Señal salida emergencia led"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     6,
-     "huincha aisladora super 33"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "tablero sob 24 puestos"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "tablero sob 8 puestos"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "automático bipolar 2x25A"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     5,
-     "Interrupción diferencial 2x25a"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     2,
-     "interruptor automático 16A"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     3,
-     "interruptor automático 10A"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "Ferrul 2,5 mm (14 awg) gris"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "luz piloto led roja din chint"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "portafusible c/ fusible 2A"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     2,
-     "Barra bipolar 7P 125A"
-    ],
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "Barra cooperweld 1,5 m 5/8"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     2,
-     "enchufe doble emb 10/16A aris mec pro"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     1,
-     "enchufe simple emb 10/16A ARIS MEC"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     16,
-     "ENCHUFE DOBLE EMB 10A ARIS MEC PRO"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     10,
-     "9/12 EMB ARIS MEC"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     2,
-     "9/24 EMB ARIS MEC"
-    ],
-    [
-     "39121406",
-     "Receptáculos eléctricos",
-     12,
-     "panel led 18W sob/redondo LF"
-    ],
-    [
-     "39121406",
-     "Receptáculos eléctricos",
-     1,
-     "Reflector led 10W LC"
-    ],
-    [
-     "40141716",
-     "Sifones en P",
-     1,
-     "sifonloa s r entr 11 2  11 4"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-738-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se quieren materiales de construcción y eléctricos, los cuales deben ser entregados en calle magallanes 283, ciudad de Coyhaique,  se debe considerar el valor de despacho.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -484,6 +45,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
    "sin_detalle": false,
    "descripcion": "Se Requiere Contratar servicio de capacitación sobre el uso y manejo de cerco eléctrico con energía renovable para 10 usuarios Prodesal con entrega de un presente a cada asistente al dia de campo de oficina Prodesal. Que está fijado para el dia Viernes 18 de diciembre  del presente año en Puerto Ingeniero Ibáñez , el horario desde 11:00 hasta 13:00.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1011,6 +573,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-592-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere adquirir insumos, materiales y equipamiento varios de salud, según EETT. Oferentes deberán presentar y adjuntar una cotización detallada que incluya ficha técnica o mayor descripción de producto/s para acreditar el cumplimiento técnico del requerimiento. Indicar plazo de entrega en días hábiles, valores con IVA y flete incluido hasta Eusebio Lillo N°667, Coyhaique. Se podría privilegiar el menor plazo de entrega entre ofertas\nsiempre que cumpla con todo los insumos requeridos.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1019,7 +582,7 @@
    "motivos": [
     "Materiales de física de electricidad"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1233615-1090-COT26",
    "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -1040,6 +603,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
    "sin_detalle": false,
    "descripcion": "Según detalle adjunto, despacho incluido a Chile Chico.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1400,6 +964,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-259-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIERE LA COMPRA DE MATERIALES ELECTRICOS PARA PROYECTO \" PLAN DE REGULARIZACION Y MODERNIZACION ELECTRICA DEL CET VALLE VERDE\" SOLICITUD N°0273 - SE SOLICITA ADJUNTAR COTIZACION E INCLUIR COSTO DE DESPACHO HASTA NUESTRAS DEPENDENCIAS.-",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1495,6 +1060,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1506,7 +1072,7 @@
     "instalación eléctrica",
     "red eléctrica"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "886182-287-COT26",
    "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
    "organismo": "UNIVERSIDAD DE AYSEN",
@@ -1539,6 +1105,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere servicio integral de fabricación e instalación de dos bodegas exteriores en Campus Lillo y una mampara vidriada en termopanel en Campus Errázuriz. Modalidad llave en mano, incluyendo materiales, mano de obra y modificaciones de aguas lluvias, según EETT adjuntas. Se priorizará el menor plazo de entrega, siempre que la oferta cumpla con todas las EETT y se ajuste al presupuesto disponible.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1568,6 +1135,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=886182-303-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere cotizar 2 Calefactores Estufa eléctrica según EETT adjunto (VER). Cotización debe adjuntar cotización y/o ficha técnica del producto ofertado y el plazo de entrega en días hábiles, considerando la entrega de los productos en dependencias de la Universidad de Aysén y no en la empresa de transportes. El valor ofertado debe incluir impuestos y flete. Se podrá privilegiar el\nmenor plazo ofertado que cumpla con lo especificado. Debe incluir una garantía mínima de 6 meses.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1676,6 +1244,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=5019-72-COT26",
    "sin_detalle": false,
    "descripcion": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad. Las ofertas serán declaradas inadmisibles cuando: Cotización sobrepase presupuesto disponible, oferten elementos de construcción que no sean los solicitados, oferta considere flete aparte y exceder plazo de entrega. Características técnicas solicitadas en anexo adjunto. Se deberá postular por la totalidad de los insumos. El retiro o entrega debe ser en la ciudad de Coyhaique.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1705,6 +1274,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-35-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZAR; 01 módulo prefabricado transportable, de aproximadamente 6 x 3 m (18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO EN 04 DIAS DE GENERADA LA ORDEN DE COMPRA EN CF COYHAIQUE ALTO.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1734,6 +1304,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-34-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZAR;  01 módulo prefabricado transportable, de  Aproximadamente 6 x 3 m(18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO INCLUIDO EN 4 DÍAS DE GENERADA LA ORDEN DE COMPRA EN CF HUEMULES.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1763,6 +1334,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-32-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZAR; EQUIPOS DE AIRE ACONDICIONADO inverter; Potencia 2950W; modo: Frío - Calor; Alto 32 cm; Sistema de enfriamiento termostato interno; Ancho: 92 cm; capacidad de enfriamiento 17.200 BTU; garantía de 1 año. CON ENTREGA en 3 día contar de generada la orden de compra y con DESPACHO INCLUIDO.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1864,6 +1436,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=854-46-COT26",
    "sin_detalle": false,
    "descripcion": "Adquirir herramientas menores e insumos de ferretería necesarios para el mantenimiento preventivo y correctivo menor del patrimonio mobiliario e instalaciones de la Dirección Regional, de la JUNJI Región de Aysén.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -1899,6 +1472,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3540-337-COT26",
    "sin_detalle": false,
    "descripcion": "Se deben ofertar todas las líneas, indicando plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios.\n(LEER TÉRMINOS DE REFERENCIA ADJUNTO).",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -2126,6 +1700,103 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4144-370-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere la adquisicion de materiales didactico y educativos ,Fondos FIADI",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolletas"
+   ],
+   "nueva": true,
+   "codigo": "620956-46-COT26",
+   "nombre": "Materiales para manención",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "unidad": "Complejo Fronterizo Jeinimeni",
+   "monto": 280000,
+   "cierre_iso": "2026-12-15T11:00:00-03:00",
+   "publicacion": "11-12 16:55",
+   "publicacion_iso": "2026-12-11T16:55:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "12352310",
+     "Siliconas",
+     5,
+     "Silicona blanca"
+    ],
+    [
+     "21101803",
+     "Aspersores de agua",
+     3,
+     "Aspersor estaca"
+    ],
+    [
+     "27111723",
+     "Llaves de tubo",
+     4,
+     "Llave de jardin bola 1/2"
+    ],
+    [
+     "31161508",
+     "Tornillos para madera",
+     1,
+     "Caja de tornillo cabeza lenteja"
+    ],
+    [
+     "31161508",
+     "Tornillos para madera",
+     1,
+     "Caja de tornillo 1/2 negro"
+    ],
+    [
+     "31211904",
+     "Brochas",
+     3,
+     "Bochas de 1\""
+    ],
+    [
+     "31211904",
+     "Brochas",
+     5,
+     "Brochas 3\""
+    ],
+    [
+     "39101605",
+     "ampolletas fluorescentes",
+     17,
+     "foco led de 12w EMB"
+    ],
+    [
+     "46181504",
+     "Guantes protectores",
+     2,
+     "Guantes cabritilla"
+    ],
+    [
+     "60123201",
+     "Cintas de papel",
+     5,
+     "Huincha aisladora"
+    ],
+    [
+     "60123201",
+     "Cintas de papel",
+     5,
+     "Teflón agua"
+    ],
+    [
+     "60123201",
+     "Cintas de papel",
+     3,
+     "Teflon gas"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=620956-46-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere cotizar materiales para mantención del edificio del Comeplejo Fronterizo Jeinimeni, con entrega en Camino Internacional sin número de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -2156,6 +1827,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3540-338-COT26",
    "sin_detalle": false,
    "descripcion": "Ofertar indicando plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios.\n(LEER TÉRMINOS DE REFERENCIA ADJUNTO).",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -2191,6 +1863,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1458-42-COT26",
    "sin_detalle": false,
    "descripcion": "La Secretaría Regional Ministerial de Desarrollo Social y Familia de la Región de Aysén requiere contratar la instalación de piso flotante en oficinas del segundo nivel ubicadas en su edificio institucional, de calle Riquelme N°372, Coyhaique y la instalación de un calefont en la cocina del mismo edificio",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -2220,11 +1893,32 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=761-255-COT26",
    "sin_detalle": false,
    "descripcion": "\"Reparación de 5 equipos de aire acondicionado URS Aysén E12643/2026",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "2495-738-COT26",
+   "nombre": "se requieren materiales de construcción y eléctricos ",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 4800000,
+   "cierre_iso": "2026-12-11T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios",
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-738-COT26",
+   "primera_vista_iso": "2026-12-09T16:00:37-03:00",
+   "removida_iso": "2026-12-11T17:36:58-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4144-367-COT26",
    "nombre": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED",

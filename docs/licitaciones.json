@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T17:04:21.179237-03:00",
+ "actualizado": "2026-12-11T17:40:00.294531-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4094,
+ "total_chile": 4119,
  "total_aysen": 84,
  "filas": [
   {
@@ -10,6 +10,7 @@
    "motivos": [
     "Comunicación social y de masas"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "886182-19-LP26",
    "tipo_licitacion": "LP",
@@ -44,6 +45,7 @@
    "motivos": [
     "Inserciones publicitarias en medios"
    ],
+   "motivo_ia": "",
    "nueva": false,
    "codigo": "742-16-LE26",
    "tipo_licitacion": "LE",
@@ -88,28 +90,6 @@
     "Ventas y marketing"
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-106-LE26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-10T16:06:18-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LP",
-   "codigo": "3791-99-LP26",
-   "nombre": "Materiales y Herramientas FRIL Espacios y Vias de Circulación Puerto Cisnes.",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "monto": 97918698.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-10T15:30:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad",
-    "publicitarios"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-99-LP26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-10T16:06:18-03:00",
    "estado_api": "cerrada",
