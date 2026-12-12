@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T12:00:28.265222-03:00",
+ "actualizado": "2026-12-12T13:00:24.064883-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 165,
+ "total_region": 148,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,397 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1090-COT26",
-   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-12T12:00:00-03:00",
-   "publicacion": "10-12 16:17",
-   "publicacion_iso": "2026-12-10T16:17:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60104905",
-     "Placas de demostración de electricidad",
-     1,
-     "Según archivo adjunto, equipamiento para simulación EMTP Electricidad"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
-   "sin_detalle": false,
-   "descripcion": "Según detalle adjunto, despacho incluido a Chile Chico.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad",
-    "enchufe"
-   ],
-   "nueva": true,
-   "codigo": "1182705-259-COT26",
-   "nombre": "MATERIALES ELECTRICOS PARA PROYECTO \" PLAN DE REGULARIZACION Y MODERNIZACION ELECTRICA DEL CET VALLE VERDE\" SOLICITUD N°0273",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "monto": 3821000,
-   "cierre_iso": "2026-12-12T12:27:00-03:00",
-   "publicacion": "10-12 11:04",
-   "publicacion_iso": "2026-12-10T11:04:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "CANAL RANURADA 60X80mm  2.MTS (W x H) GRIS"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     40,
-     "TUBERIA CONDUIT EMT 25mmx1.2mmx3mts"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     125,
-     "TUBERIA CONDUIT EMT 20mmx1.0mmx3mts"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     50,
-     "TERMINAL GALV.P/COND EMT 25mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     200,
-     "TERMINAL GALV.P/COND EMT  20mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     300,
-     "COPLA GALV.P/COND EMT   20mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     100,
-     "COPLA GALV.P/COND EMT  25mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     60,
-     "CURVA GALV.P/COND. EMT  20mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     30,
-     "CURVA GALV.P/COND. EMT 25mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     20,
-     "CONECTOR TUBERIA EMT A FLEX.MET 25mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     40,
-     "CONECTOR TUBERIA EMT A FLEX.MET 20mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "TUBO FLEX.MET.C/PVC 20mm GRIS   (R-25 MT)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "TUBO FLEX.MET.C/PVC 25mm GRIS   (R-25 MT)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     10,
-     "CONECTOR RECTO P/F C/PVC    25mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     20,
-     "CONECTOR RECTO P/F C/PVC   20mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     450,
-     "ABRAZ TIPO CD  ZINC C/PERNO    20mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     150,
-     "ABRAZ TIPO CD  ZINC C/PERNO   25mm"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     6,
-     "TORNILLO VOLCANITA HILO FINO PTA FINA 6X1.1/4  NEGRO (B-100)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     150,
-     "CAJA PRE GALVANIZADO 100x65x65 UNIV A-01(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "CABLE ECO-REVI L/H. 4mm H07Z1-K ROJO 750V 70°C (rollo 50 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "CABLE ECO-REVI L/H. 4mm H07Z1-K VERDE 750V 70°C (rollo 50 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "CABLE ECO-REVI L/H. 4mm H07Z1-K AZUL 750V 70°C (rollo 50 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "CABLE ECO-REVI L/H. 4mm H07Z1-K BLANCO 750V 70°C (rollo 50 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "CABLE ECOFREE L/HALOG. 1.5mm VERDE 0,75 kV 70°C (rollo 100 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "CABLE ECOFREE L/HALOG. 1.5mm ROJO 0,75 kV 70°C (rollo 100 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "CABLE ECO-REVI L/H. 1,5mm H07Z1-K BLANCO 750V 70°C (rollo 100 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "CABLE ECOFREE L/HALOG. 2.5mm VERDE 0,75 kV 70°C (rollo 100 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "CABLE ECOFREE L/HALOG. 2.5mm ROJO 0,75 kV 70°C (rollo 100 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "CABLE ECOFREE L/HALOG. 2.5mm BLANCO 0,75 kV 70°C (rollo 100 m)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     15,
-     "PLAFON BLANCO  BOX LED 18W TRI-WHITE 1260lm 225mm IP20"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     6,
-     "AMARRA CABLE PVC NEGRA 250 x 3.6 mm  CV-250 (UV)(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "CONECTOR RAPIDO PC UL 32A 400V 2P 0.08-4mm2 32A 400V (B-5un)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     300,
-     "CONECTOR CONICO N° 44 AMARILLO P74"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     300,
-     "CONECTOR CONICO N° 33 NARANJO P73"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     100,
-     "CONECTOR CONICO N° 66 ROJO P75"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "FERRULES C/AISLACION 1.5mm2"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "FERRULES C/AISLACION 2.5mm2"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "FERRULES C/AISLACION 4.0mm2 E4012"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     10,
-     "CINTA AISL.PVC CTE 19mm x20M.NG.R/LLAMA"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     20,
-     "ENCHUFE DOBLE 10A BCO AF2113E2B ARMADO NOBILE"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     15,
-     "PROYECTOR LED  50W 3000K 5000lm IP66 IK08 240V"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     30,
-     "PRENSA ESTOPA PVC C/Tca PG-13 NEGRO"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     30,
-     "CORDON FLEXIBLE 3x1.5m/m H05VV-F NGO.300/500V.(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "ENCHUFE MACHO VOLANTE 16A 230V 2P+T IP44 AZUL (013-6)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "TERMINAL REDONDO 12-10 AWG AMARILLO 6mm RV 5.5-6(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "TERMINAL PINO 12-10 AWG AMARILLO 10mm PTV 5-13(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "ENCHUFE HEMBRA SOBREPTO. 16A 230V 2P+T IP44 AZUL (113-6)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     3,
-     "BARRA REPART. TETRAP.15C 125A 4X15(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     10,
-     "INT. DIF. 2x25A 30mA 240V 6kA TIPO AC RKN"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "INT. AUT. 3x32A CURVA C 10KA 380/415VAC BKN-b"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "INT. AUT. 3x50A CURVA C 10KA 380/415VAC BKN-b"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "INT. AUT. 4x32A CURVA C 10KA 380/415VAC BKN-b"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "BARRA REPART. TETRAP.7CONT.63A 4X7(A)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     5,
-     "INT. AUT. 1x10A CURVA C 6KA 240VAC"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     10,
-     "INT. AUT. 1x16A CURVA C 6KA 240VAC"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "APRIETA TERM. 20-10 AWG/0.5-6mm2"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-259-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE LA COMPRA DE MATERIALES ELECTRICOS PARA PROYECTO \" PLAN DE REGULARIZACION Y MODERNIZACION ELECTRICA DEL CET VALLE VERDE\" SOLICITUD N°0273 - SE SOLICITA ADJUNTAR COTIZACION E INCLUIR COSTO DE DESPACHO HASTA NUESTRAS DEPENDENCIAS.-",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -1371,6 +980,43 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1182705-259-COT26",
+   "nombre": "MATERIALES ELECTRICOS PARA PROYECTO \" PLAN DE REGULARIZACION Y MODERNIZACION ELECTRICA DEL CET VALLE VERDE\" SOLICITUD N°0273",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "monto": 3821000,
+   "cierre_iso": "2026-12-12T12:27:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad",
+    "enchufe"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-259-COT26",
+   "primera_vista_iso": "2026-12-10T11:40:00-03:00",
+   "removida_iso": "2026-12-12T13:00:24-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1233615-1090-COT26",
+   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-12T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
+   "primera_vista_iso": "2026-12-10T17:00:30-03:00",
+   "removida_iso": "2026-12-12T13:00:24-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-592-COT26",
    "nombre": "Adquisición insumos varios de salud (FISABS N°1872 + FISABS N°2479 )",

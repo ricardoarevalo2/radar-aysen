@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T12:00:28.265222-03:00",
+ "actualizado": "2026-12-12T13:00:24.064883-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 165,
+ "total_region": 148,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -227,6 +227,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1538639-27-COT26",
+   "nombre": "Arriendo de salón con equipamiento audiovisual y coffee break en Puerto Aysén",
+   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "monto": 474000,
+   "cierre_iso": "2026-12-12T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisual"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-27-COT26",
+   "primera_vista_iso": "2026-12-11T12:00:30-03:00",
+   "removida_iso": "2026-12-12T13:00:24-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1201-233-COT26",
    "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
