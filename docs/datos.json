@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T16:00:25.075305-03:00",
+ "actualizado": "2026-12-12T17:00:32.189867-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 135,
+ "total_region": 128,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -197,6 +197,60 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1091-COT26",
+   "nombre": "JGS[INT-2026-00331] MATERIALES DIFUSIÓN HPV I COCHRANE - POLERAS - LLAVEROS.",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 169000,
+   "cierre_iso": "2026-12-12T16:50:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1091-COT26",
+   "primera_vista_iso": "2026-12-10T17:00:30-03:00",
+   "removida_iso": "2026-12-12T17:00:32-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1403-591-COT26",
+   "nombre": "MANTENIMIENTO DE LOS 248.000 KM, SISTEMA DE FRENOS, CAZOLETA, ESCAPE, BUJES DE SUSPENSIÓN, NEBLINERO Y REPARACIÓN ELÉCTRICA MÓVIL FISCAL N°261 PLACA PATENTE LBCX-90",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 2376180,
+   "cierre_iso": "2026-12-12T16:15:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-591-COT26",
+   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
+   "removida_iso": "2026-12-12T17:00:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1403-588-COT26",
+   "nombre": "MANTENIMIENTO DE LOS 187529 KILÓMETROS, SISTEMA DE FRENOS COMPLETO Y REPARA DE PARABRISAS DE VEHÍCULO FISCAL N°195 PLACA PATENTE KZZY-59",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 2219958,
+   "cierre_iso": "2026-12-12T16:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-588-COT26",
+   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
+   "removida_iso": "2026-12-12T17:00:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "2495-740-COT26",
    "nombre": "Servicio de Producción, Montaje, Ambientación y Desmontaje - Feria Navideña Coyhaique 2026",
