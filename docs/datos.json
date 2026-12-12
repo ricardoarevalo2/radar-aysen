@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T14:00:23.860271-03:00",
+ "actualizado": "2026-12-12T15:00:25.673009-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 141,
+ "total_region": 138,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "2495-740-COT26",
-   "nombre": "Servicio de Producción, Montaje, Ambientación y Desmontaje - Feria Navideña Coyhaique 2026",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-12T14:00:00-03:00",
-   "publicacion": "11-12 13:08",
-   "publicacion_iso": "2026-12-11T13:08:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "En base a los terminos de referencia adjuntados."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-740-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Ilustre Municipalidad de Coyhaique, a través del Departamento de Desarrollo Económico Local, requiere contratar el servicio integral de arriendo, montaje, ambientación navideña, operación eléctrica, resguardo y desmontaje de infraestructura para la Feria Navideña 2026",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -110,7 +80,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4066-597-COT26",
    "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
    "organismo": "I MUNICIPALIDAD RIO IBANEZ",
@@ -227,6 +197,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2495-740-COT26",
+   "nombre": "Servicio de Producción, Montaje, Ambientación y Desmontaje - Feria Navideña Coyhaique 2026",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-12T14:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-740-COT26",
+   "primera_vista_iso": "2026-12-11T14:00:28-03:00",
+   "removida_iso": "2026-12-12T15:00:25-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1538639-27-COT26",
    "nombre": "Arriendo de salón con equipamiento audiovisual y coffee break en Puerto Aysén",

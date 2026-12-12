@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T14:00:23.860271-03:00",
+ "actualizado": "2026-12-12T15:00:25.673009-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 141,
+ "total_region": 138,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -238,7 +238,7 @@
    "motivos": [
     "instalación eléctrica"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1344158-35-COT26",
    "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF COYHAIQUE ALTO",
    "organismo": "Unidad de Pasos fronterizos",
