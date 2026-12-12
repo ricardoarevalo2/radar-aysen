@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T17:00:32.189867-03:00",
+ "actualizado": "2026-12-12T18:00:25.873460-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 128,
+ "total_region": 127,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -694,7 +694,7 @@
    "motivos": [
     "ampolletas"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "620956-46-COT26",
    "nombre": "Materiales para manención",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
