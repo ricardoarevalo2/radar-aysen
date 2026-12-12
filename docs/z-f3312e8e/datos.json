@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T15:00:25.673009-03:00",
+ "actualizado": "2026-12-12T16:00:25.075305-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 138,
+ "total_region": 135,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -821,7 +821,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1458-42-COT26",
    "nombre": "Servicio de Instalación de Piso Flotante y Reparaciones Menores Oficina Eje",
    "organismo": "SERPLAC XI Región",
