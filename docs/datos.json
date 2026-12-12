@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T11:00:23.303269-03:00",
+ "actualizado": "2026-12-12T12:00:28.265222-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 171,
+ "total_region": 165,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -227,6 +227,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1201-233-COT26",
+   "nombre": "SET NUMERACIÓN CICLISMO JUEGOS DEPORTIVOS ESCOLARES",
+   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+   "monto": 400000,
+   "cierre_iso": "2026-12-12T11:56:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad",
+    "publicitarios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-233-COT26",
+   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
+   "removida_iso": "2026-12-12T12:00:28-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1428275-75-COT26",
    "nombre": "SERVICIO DE DISEÑO E IMPRESIÓN Y PRODUCCIÓN DE PUZZLES PATRIMONIALES",
