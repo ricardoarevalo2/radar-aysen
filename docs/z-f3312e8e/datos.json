@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T13:00:24.064883-03:00",
+ "actualizado": "2026-12-12T14:00:23.860271-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 148,
+ "total_region": 141,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,102 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "nueva": false,
-   "codigo": "418-1930-COT26",
-   "nombre": "COHM-SERVICIO DE MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN.",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
-   "unidad": "H Puerto Aysén",
-   "monto": 3100000,
-   "cierre_iso": "2026-12-12T13:00:00-03:00",
-   "publicacion": "02-12 10:59",
-   "publicacion_iso": "2026-12-02T10:59:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101701",
-     "Aires acondicionados",
-     1,
-     "SE REQUIERE SUMINISTRO E INSTALACION ELECTRICA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "40101701",
-     "Aires acondicionados",
-     1,
-     "SE REQUIERE SUMINISTRO E INSTALACION DE AIRE ACONDICIONADO 24.000 BTU (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     3,
-     "SE REQUIERE ESTRUCTURA TABIQUE (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     3,
-     "SE REQUIERE AISLACION ACUSTICA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     6,
-     "SE REQUIERE REVESTIMIENTO MURO (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE MARCO PUERTA  ALUMINIO BLANCO (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     2,
-     "SE REQUIERE CORNIZA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     6,
-     "SE REQUIERE PINTURA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     5,
-     "SE REQUIERE BARRERA SANITARIA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE INSTALACION PUERTA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE CERRADURA PUERTA (Según especificaciones técnicas y Itemizado adjunto)"
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "SE REQUIERE ASEO Y ENTREGA DE OBRA (Según especificaciones técnicas y Itemizado adjunto)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE SERVICIO MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN. SEGUN ESPECIFICACIONES TECNICAS Y ITEMIZADO ADJUNTO, SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO, COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -364,7 +268,7 @@
    "motivos": [
     "instalación eléctrica"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1344158-34-COT26",
    "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF HUEMULES",
    "organismo": "Unidad de Pasos fronterizos",
@@ -394,7 +298,7 @@
    "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1344158-32-COT26",
    "nombre": "10 EQUIPOS DE AIRE ACONDICIONADO - CF HUEMULES",
    "organismo": "Unidad de Pasos fronterizos",
@@ -981,6 +885,24 @@
  ],
  "historial": [
   {
+   "codigo": "418-1930-COT26",
+   "nombre": "COHM-SERVICIO DE MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "monto": 3100000,
+   "cierre_iso": "2026-12-12T13:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
+   "primera_vista_iso": "2026-12-02T11:00:31-03:00",
+   "removida_iso": "2026-12-12T14:00:23-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1182705-259-COT26",
    "nombre": "MATERIALES ELECTRICOS PARA PROYECTO \" PLAN DE REGULARIZACION Y MODERNIZACION ELECTRICA DEL CET VALLE VERDE\" SOLICITUD N°0273",
    "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
@@ -994,7 +916,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-259-COT26",
    "primera_vista_iso": "2026-12-10T11:40:00-03:00",
    "removida_iso": "2026-12-12T13:00:24-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1012,7 +934,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
    "primera_vista_iso": "2026-12-10T17:00:30-03:00",
    "removida_iso": "2026-12-12T13:00:24-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
