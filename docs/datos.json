@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12T18:00:25.873460-03:00",
+ "actualizado": "2026-12-12T19:00:27.018719-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 127,
+ "total_region": 120,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": false,
-   "codigo": "1746-285-COT26",
-   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "unidad": "Seremi de Salud XI Región",
-   "monto": 800000,
-   "cierre_iso": "2026-12-12T18:23:00-03:00",
-   "publicacion": "10-12 11:36",
-   "publicacion_iso": "2026-12-10T11:36:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "85111612",
-     "Servicios de prevención o control de enfermedades respiratorias",
-     1,
-     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
-   "sin_detalle": false,
-   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "motivo_ia": "Sirve para difusión de campaña regional, afín al área de medios y publicidad de la empresa.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -197,6 +167,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1746-285-COT26",
+   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
+   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+   "monto": 800000,
+   "cierre_iso": "2026-12-12T18:23:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-285-COT26",
+   "primera_vista_iso": "2026-12-10T12:00:32-03:00",
+   "removida_iso": "2026-12-12T19:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1091-COT26",
    "nombre": "JGS[INT-2026-00331] MATERIALES DIFUSIÓN HPV I COCHRANE - POLERAS - LLAVEROS.",
