@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-13T12:00:24.136472-03:00",
+ "actualizado": "2026-12-13T13:00:24.658662-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 108,
+ "total_region": 107,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4066-597-COT26",
-   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 5000000,
-   "cierre_iso": "2026-12-13T13:55:00-03:00",
-   "publicacion": "09-12 12:20",
-   "publicacion_iso": "2026-12-09T12:20:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "6 corderos asados y servidos en la Sede Comunitaria de Villa Cerro Castillo, con ensaladas, bebestibles y servicio de mesa completo (platos, cubiertos, vasos, mesas y sillas). Incluye decoración y ornamentación de la sede, audio con micrófonos y 10 reconocimientos definidos por la Municipalidad. Viernes 18 de diciembre de 2026, 18:00 h. Financiamiento GORE, COD. BIP 40066883-0. Presupuesto: $5.000.000 impuesto incluido. Detalle completo en los Términos de Referencia adjuntos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio integral para el Día del Turismo en Villa Cerro Castillo: 6 corderos asados y servidos con acompañamientos, bebestibles y servicio de mesa completo, decoración y ornamentación de la sede, audio y 10 reconocimientos. Viernes 18 de diciembre de 2026, 18:00 h, Sede Comunitaria. Financiado por el GORE Aysén.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -70,6 +40,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-123-COT26",
    "sin_detalle": false,
    "descripcion": "La Ilustre Municipalidad de O´Higgins requiere adquirir servicio de producción de eventos - catering para aproximadamente 30 personas para la jornada de cierre del Programa 4 a 7 a realizarse el día jueves 17 de diciembre a las 17:30 hrs en Biblioteca Pública. El servicio consiste en preparar, servir y presentar comida y bebida, Debe incluir menaje, mantelería y decoración.SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLO PARA EL SERVICIO DE PRODUCCIÓN DE EVENTOS CATERING.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": false,
+   "codigo": "4066-597-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-14T09:00:00-03:00",
+   "publicacion": "09-12 12:20",
+   "publicacion_iso": "2026-12-09T12:20:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "6 corderos asados y servidos en la Sede Comunitaria de Villa Cerro Castillo, con ensaladas, bebestibles y servicio de mesa completo (platos, cubiertos, vasos, mesas y sillas). Incluye decoración y ornamentación de la sede, audio con micrófonos y 10 reconocimientos definidos por la Municipalidad. Viernes 18 de diciembre de 2026, 18:00 h. Financiamiento GORE, COD. BIP 40066883-0. Presupuesto: $5.000.000 impuesto incluido. Detalle completo en los Términos de Referencia adjuntos."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio integral para el Día del Turismo en Villa Cerro Castillo: 6 corderos asados y servidos con acompañamientos, bebestibles y servicio de mesa completo, decoración y ornamentación de la sede, audio y 10 reconocimientos. Viernes 18 de diciembre de 2026, 18:00 h, Sede Comunitaria. Financiado por el GORE Aysén.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
