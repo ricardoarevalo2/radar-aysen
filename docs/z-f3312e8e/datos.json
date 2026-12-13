@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T10:00:24.490560-03:00",
+ "actualizado": "2026-12-13T11:00:26.123437-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 109,
@@ -199,6 +199,60 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=5019-72-COT26",
    "sin_detalle": false,
    "descripcion": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad. Las ofertas serán declaradas inadmisibles cuando: Cotización sobrepase presupuesto disponible, oferten elementos de construcción que no sean los solicitados, oferta considere flete aparte y exceder plazo de entrega. Características técnicas solicitadas en anexo adjunto. Se deberá postular por la totalidad de los insumos. El retiro o entrega debe ser en la ciudad de Coyhaique.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "2495-739-COT26",
+   "nombre": "MANTENCIONES DE GASFITERIA PROGRAMA RESIDENCIA TRANSITORIA",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
+   "monto": 850000,
+   "cierre_iso": "2026-12-14T11:00:00-03:00",
+   "publicacion": "13-12 10:52",
+   "publicacion_iso": "2026-12-13T10:52:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Recambio de calefont 13 litros."
+    ],
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Reparacion de filtacion de agua en pared."
+    ],
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Cambio de kit de valvula para estanque de inodoro con boton. (Debe incluir kit)"
+    ],
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Reparacion en filtacion de agua en tina de baño."
+    ],
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "Cambio kit de ducha telefono. (debe incluir kit)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-739-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se solicita que proveedor este acreditado para realizar mantenciones de gasfiteria correspondientes a filtracion de agua en pared lavanderia y caldera,cambio de kit completo de valvula de descarga para estanque de inodoro con boton, recambio de calefont 13 litros,reparacion de filtacion de agua en tina de baño incluir cambio kit de ducha teléfono. Se debe realizar el servicio de manera inmediata una vez enviada la OC por lo que se priorizara proveedor local.Se adjuntan términos de referencia.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
