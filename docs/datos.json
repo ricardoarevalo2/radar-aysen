@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T13:00:27.276104-03:00",
+ "actualizado": "2026-12-14T14:00:26.140222-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 129,
+ "total_region": 131,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -41,6 +41,36 @@
    "sin_detalle": false,
    "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
    "motivo_ia": "Sirve para difusión de campaña regional, afín a medios de comunicación y publicidad.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "2495-742-COT26",
+   "nombre": "produccion para accesorios navideños ",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
+   "monto": 1148000,
+   "cierre_iso": "2026-12-15T15:00:00-03:00",
+   "publicacion": "14-12 13:02",
+   "publicacion_iso": "2026-12-14T13:02:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "se requiere contratar servicio de producción  para accesorios navideños como troviceles, lonas con diseño, accesorios para autos, luces, entre otros, se privilegiará proveedor de la comuna de coyhaique con disponibilidad inmediata, adecuarse a los TDR adjuntos"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-742-COT26",
+   "sin_detalle": false,
+   "descripcion": "se requiere contratar servicio de producción  para accesorios navideños como troviceles, lonas con diseño, accesorios para autos, luces, entre otros, se privilegiará proveedor de la comuna de coyhaique con disponibilidad inmediata, adecuarse a los TDR adjuntos",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
