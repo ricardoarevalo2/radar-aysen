@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T08:00:29.900334-03:00",
+ "actualizado": "2026-12-14T09:00:27.921155-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 107,
+ "total_region": 108,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "886182-303-COT26",
-   "nombre": "Adquisición de 2 Calefactores Estufa eléctrica_FISABS 2225",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Universidad de Aysen",
-   "monto": 360000,
-   "cierre_iso": "2026-12-14T08:30:00-03:00",
-   "publicacion": "11-12 10:30",
-   "publicacion_iso": "2026-12-11T10:30:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101808",
-     "Estufas de la calefacción",
-     2,
-     "Se requiere 2 calefactores eléctricos tipo panel convector, modelo Kendal KPN-1500AL o similar o superior. Debe ser producto nuevo, sin uso, en su embalaje original. Debe incluir una garantía mínima de 6 meses. Según EETT adjunto."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-303-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere cotizar 2 Calefactores Estufa eléctrica según EETT adjunto (VER). Cotización debe adjuntar cotización y/o ficha técnica del producto ofertado y el plazo de entrega en días hábiles, considerando la entrega de los productos en dependencias de la Universidad de Aysén y no en la empresa de transportes. El valor ofertado debe incluir impuestos y flete. Se podrá privilegiar el\nmenor plazo ofertado que cumpla con lo especificado. Debe incluir una garantía mínima de 6 meses.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -895,6 +865,24 @@
  ],
  "historial": [
   {
+   "codigo": "886182-303-COT26",
+   "nombre": "Adquisición de 2 Calefactores Estufa eléctrica_FISABS 2225",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 360000,
+   "cierre_iso": "2026-12-14T08:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-303-COT26",
+   "primera_vista_iso": "2026-12-11T11:00:26-03:00",
+   "removida_iso": "2026-12-14T09:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "886182-287-COT26",
    "nombre": "Fabricación e Instalación de Bodega Exterior + Provisión e Instalación de tabique vidriado en Campus de UAysén [FISABS 2543]",
    "organismo": "UNIVERSIDAD DE AYSEN",
@@ -1383,24 +1371,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1065-COT26",
    "primera_vista_iso": "2026-12-04T12:00:29-03:00",
    "removida_iso": "2026-12-07T12:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4140-117-COT26",
-   "nombre": "EQUIPO AIRE ACONDICIONADO, DPTO SECPLAN ",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "monto": 850000,
-   "cierre_iso": "2026-12-07T08:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4140-117-COT26",
-   "primera_vista_iso": "2026-12-04T13:00:36-03:00",
-   "removida_iso": "2026-12-07T09:00:35-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
