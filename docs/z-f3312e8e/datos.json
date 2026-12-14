@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T15:00:25.335081-03:00",
+ "actualizado": "2026-12-14T16:00:35.970379-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 141,
+ "total_region": 146,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -630,6 +630,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-604-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere contratar servicio de Capacitación sobre el uso y manejo de cerco eléctrico con energía renovable para 10 usuarios Prodesal con entrega de un presente a cada asistente al dia de campo en oficina prodesal. Que está fijado para el dia viernes 18 del presente mes y año en Puerto Ingeniero Ibáñez, el horario desde 11:00 hasta las 13:00 hrs.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1005-27-COT26",
+   "nombre": "COMPRA DE HORNO ELECTRICO ",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - XI Región - Provincia Puerto Aysen",
+   "monto": 220000,
+   "cierre_iso": "2026-12-15T16:00:00-03:00",
+   "publicacion": "14-12 15:22",
+   "publicacion_iso": "2026-12-14T15:22:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "52141502",
+     "Hornos microondas domésticos",
+     1,
+     "•\t1 Horno eléctrico: Debe tener una capacidad mínima de 100 litros. Corriente estándar de 220 V."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-27-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Dirección de Vialidad de la Provincia de Aysén (Administración Directa) requiere realizar compra de artefacto para equipamiento de cocina, destinada a funcionarios de Conservacion por administración directa, producto de la contingencia de cierre del Puente Presidente Ibañez en la ciudad de Puerto Aysen, y poder realizar colación en las instalaciones de la Oficina Provincial, evitando el traslado a sus domicilios por el alto tráfico vehicular que existirá por las vías alternativas, y tiempos d",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -1594,24 +1624,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4778-428-COT26",
    "primera_vista_iso": "2026-12-04T15:00:26-03:00",
    "removida_iso": "2026-12-07T18:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1005-25-COT26",
-   "nombre": "ADQUISICION EQUIPAMIENTO DE COCINA ",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "monto": 800000,
-   "cierre_iso": "2026-12-07T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
-   "primera_vista_iso": "2026-12-04T12:00:29-03:00",
-   "removida_iso": "2026-12-07T17:00:31-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
