@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T10:00:27.664400-03:00",
+ "actualizado": "2026-12-14T11:00:32.540907-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 121,
+ "total_region": 118,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -22,118 +22,9 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
-    "Cajas y accesorios eléctricos",
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "5019-72-COT26",
-   "nombre": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad",
-   "organismo": "Ejercito de Chile",
-   "unidad": "Centro Clínico Militar Coyhaique",
-   "monto": 300000,
-   "cierre_iso": "2026-12-14T10:00:00-03:00",
-   "publicacion": "10-12 10:13",
-   "publicacion_iso": "2026-12-10T10:13:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "30101617",
-     "Barras de madera",
-     6,
-     "Pino seco 3x2x3.2metros"
-    ],
-    [
-     "30161509",
-     "Tablero de yeso",
-     1,
-     "Plancha yeso cartón borde rebajado 10mm, 120cm x 240 cm."
-    ],
-    [
-     "31151505",
-     "Cable de acero",
-     1,
-     "Cable libre de halógeno, 1x2.5mm rojo, rollo de 25 metros."
-    ],
-    [
-     "31161507",
-     "Tornillos roscadores",
-     1,
-     "Tornillo vulcanita zincado CRS 6X2-1/2 pulgadas, punta fina, caja 100 unidades."
-    ],
-    [
-     "39111810",
-     "Interruptor de lámpara",
-     1,
-     "Interruptor 9/12 embutido, color blanco"
-    ],
-    [
-     "39121103",
-     "Paneles",
-     1,
-     "Panel led sobrepuesto 60cms x 60 cms, luz fría."
-    ],
-    [
-     "39121103",
-     "Paneles",
-     7,
-     "Foco led redondo color blanco, embutido, luz cálida, diámetro 22 cms."
-    ],
-    [
-     "39121205",
-     "Canaletas para cables",
-     6,
-     "Canaleta blanca 40x16mm, 2 metros con adhesivo."
-    ],
-    [
-     "39121303",
-     "Cajas eléctricas",
-     4,
-     "Caja chuqui blanca sobrepuesta universal"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     2,
-     "Enchufe embutido triple 10-16 amperes, color blanco."
-    ],
-    [
-     "39121405",
-     "Terminales de cable o alambre",
-     1,
-     "Cable libre de halógeno, 1x2.5mm blanco, rollo de 25 metros."
-    ],
-    [
-     "39121405",
-     "Terminales de cable o alambre",
-     1,
-     "Cable libre de halógeno, 1x2.5mm verde, rollo de 25 metros."
-    ],
-    [
-     "46171503",
-     "Juegos de cerraduras",
-     1,
-     "Cerradura acceso doble manilla 914, material de acero, color bronce sanitado."
-    ],
-    [
-     "50202301",
-     "Agua",
-     5,
-     "Agua desmineralizada, bidón 05 litros"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=5019-72-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad. Las ofertas serán declaradas inadmisibles cuando: Cotización sobrepase presupuesto disponible, oferten elementos de construcción que no sean los solicitados, oferta considere flete aparte y exceder plazo de entrega. Características técnicas solicitadas en anexo adjunto. Se deberá postular por la totalidad de los insumos. El retiro o entrega debe ser en la ciudad de Coyhaique.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2495-739-COT26",
    "nombre": "MANTENCIONES DE GASFITERIA PROGRAMA RESIDENCIA TRANSITORIA",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -863,6 +754,276 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador"
+   ],
+   "nueva": true,
+   "codigo": "1057062-601-COT26",
+   "nombre": "Adquisición insumos varios de salud [FISABS 1872, URY 2457]",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 7280000,
+   "cierre_iso": "2026-12-15T17:00:00-03:00",
+   "publicacion": "14-12 10:09",
+   "publicacion_iso": "2026-12-14T10:09:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "31201616",
+     "Adhesivos líquidos",
+     2,
+     "2 bidones de Látex natural líquido, 5 litros c/bidón, Meister o equivalente técnico [FISABS 1872, URY\n2457]Adjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "41104115",
+     "Contenedores de recogida con filtro de suero",
+     1000,
+     "Cloruro De Sodio 0,9% 20ml formato Ampolla, Biosano o equivalente técnico [FISABS 1872, URY 2457] Adjuntar\nficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "41114501",
+     "Dinamómetros",
+     2,
+     "Dinamómetro digital de mano, 5 posiciones de manilla para distintos tamaños de mano. Medición en Kg y libras\n[FISABS 1872, URY 2457] Adjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     200,
+     "Tiras reactivas para examen de glucosa, Prodigy o equivalente técnico [FISABS 1872, URY 2457] Adjuntar ficha\ntécnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "41115830",
+     "Analizadores de glucosa",
+     200,
+     "Lancetas individuales para punción capilar, marca Prodigy 28G o equivalente, compatibles con dispositivos de\npunción correspondientes. Presentación en cajas de 100 unidades o formato equivalente técnico [FISABS 1872,\nURY 2457]Adjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42131601",
+     "Delantales o pecheras para el personal sanitario",
+     700,
+     "Pechera plástica con mangas y ojal para pulgar, impermeable apto para riesgos físicos y/o químicos, color\nceleste (no aplica color blanco) [FISABS 1872, URY 2457]Adjuntar ficha técnica del producto ofertado para ver\ncumplimiento de las eett."
+    ],
+    [
+     "42131701",
+     "Cobertores para cirugía",
+     3,
+     "Cobertor para cama clínica 1,5 plaza blanco (no aplica otro color)[FISABS 1872, URY 2457] Adjuntar ficha\ntécnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42131702",
+     "Batas quirúrgicas",
+     8,
+     "Camisa/bata para pacientes, blanca, de tela con amarras atrás [FISABS 1872, URY 2457] Adjuntar ficha técnica\ndel producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42132105",
+     "Sábanas de hospital",
+     3,
+     "3 SET/Juego de cama clínica 1,5 plaza, color blanco u otro equivalente técnico [FISABS 1872, URY 2457]\nAdjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     4,
+     "Cajas de guantes quirúrgico estéril libre de látex talla 6,5 caja x 50 pares c/u [FISABS 1872, URY 2457] Adjuntar\nficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42132205",
+     "Guantes quirúrgicos",
+     4,
+     "Cajas de guante quirúrgico estéril libre de látex talla 7,5 caja x 50 pares c/u [FISABS 1872, URY 2457] Adjuntar\nficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42143102",
+     "Dispositivos uterinos o accesorios",
+     2,
+     "Histerómetro recto 32 cm x unidad o equivalente técnico [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42181608",
+     "Accesorios de instrumental de medición de la tensión arterial",
+     25,
+     "Alargador arterial LUER macho–macho 150 cm. o equivalente técnico no superior a la medida indicada [FISABS\n1872, URY 2457] Adjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42181608",
+     "Accesorios de instrumental de medición de la tensión arterial",
+     25,
+     "Alargador venoso simple macho-hembra 25 cm. o equivalente técnico [FISABS 1872, URY 2457]Adjuntar ficha\ntécnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42181709",
+     "Papel de registro de electrocardiografía (ECG)",
+     20,
+     "Papel para electrocardiógrafo 210 mm × 20 mt , se requiere por unidad, 20 rollos [FISABS 1872, URY 2457]\nAdjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42181709",
+     "Papel de registro de electrocardiografía (ECG)",
+     20,
+     "Papel para electrocardiógrafo 6,0 cm x 30 mt , se requiere por unidad, 20 rollos [FISABS 1872, URY 2457]\nAdjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42182702",
+     "Cintas métricas médicas",
+     10,
+     "Cinta métrica (huincha 1-2 m) cefálica SECA 212 o equivalente técnico [FISABS 1872, URY 2457]Adjuntar ficha\ntécnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42183026",
+     "Oftalmodinamómetros",
+     2,
+     "Tabla de Snellen para evaluación de agudeza visual, desde distancias de 3 a 6 metros o equivalente técnico\n[FISABS 1872, URY 2457] Adjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42192211",
+     "Tablas para el movimiento de pacientes o accesorios",
+     2,
+     "Tabla corta para RCP o equivalente técnico [FISABS 1872, URY 2457] Adjuntar ficha técnica del producto\nofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42221609",
+     "Juegos de administración de tubos arteriales o intravenosos",
+     50,
+     "Set administración de soluciones con bureta, graduada de 100 cc y 150 cc. [FISABS 1872, URY 2457]Adjuntar ficha\ntécnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42271915",
+     "Accesorios de traqueotomía",
+     10,
+     "Filtro para cánula de TQT, libre de látex y DEHP, conector universal 15 mm, puerto de oxígeno y aspiración,\nesterilizado en óxido de etileno, ISO 9360-2 o equivalente técnico [FISABS 1872, URY 2457] Adjuntar ficha\ntécnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42281808",
+     "Papeles u hojas de esterilización",
+     2,
+     "Rollos de papel grado médico tubular termosellante para esterilización, sin fuelle. Se requiere un ancho de 25\ncm, con largo de rollo de 100 o 200 metros, o formato equivalente técnico disponible que cumpla con las EETT\n[FISABS 1872, URY 2457]Adjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett"
+    ],
+    [
+     "42291609",
+     "Pinzas quirúrgicas",
+     4,
+     "Pinza Bozzeman curva 26 cm. o equivalente técnico [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42291609",
+     "Pinzas quirúrgicas",
+     10,
+     "Pinza quirúrgica 14 cm con dientes (1×2) [FISABS 1872, URY 2457] Adjuntar ficha técnica del producto ofertado\npara ver cumplimiento de las eett."
+    ],
+    [
+     "42291614",
+     "Tijeras quirúrgicas",
+     10,
+     "Tijera Mayo quirúrgica curva 14 cm (Roma/Roma) o equivalente técnico [FISABS 1872, URY 2457] Adjuntar\nficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42292603",
+     "Sondas o directores quirúrgicos",
+     2,
+     "Sonda Sengstaken N°21 Fr. o equivalente técnico [FISABS 1872, URY 2457] Adjuntar ficha técnica del producto\nofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42311506",
+     "Vendas o apósitos compresores",
+     10,
+     "Venda triangular en diferentes partes del cuerpo, doblada, extendida, utilizada como cabestrillo; medidas\nreferenciales: 96 x 96 x 136 cm o equivalente técnico FISABS 1872, URY 2457]Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42311532",
+     "Apósitos secos",
+     100,
+     "Apósito de Gasa no tejida + Algodón Estéril 10x10 Cm. [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42311708",
+     "Cintas adhesivas médicas y quirúrgicas para el uso general",
+     200,
+     "200 unidades (no cajas) de Apósitos adhesivos estériles o Parche Curita Estéril para cubrir y proteger heridas\nmenores, marca Curaplast o equivalente técnico. Presentación de producto en cajas de 100 unidades o formato\nequivalente para completar la cantidad solicitada [FISABS 1872, URY 2457] Adjuntar ficha técnica del producto\nofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42311903",
+     "Drenaje médico de incisión",
+     4,
+     "Drenaje S sotecno medical o equivalente técnico de aspiración continua 400 ml. c/u [FISABS 1872, URY 2457]\nAdjuntar ficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42311903",
+     "Drenaje médico de incisión",
+     4,
+     "Drenaje quirúrgico cerrado al vacío tipo Redón (referencia: Drenofast o equivalente técnico), capacidad de 200\ncc no inferior en cant. de cc (equipo base completo). Estéril, desechable y libre de látex, compuesto por\nfuelle/reservorio graduado con válvula antirreflujo y pinza de clamp. Presentación unitaria (c/u). Adjuntar ficha\ntécnica del producto ofertado.[FISABS 1872, URY 2457]"
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura de ácido poliglicólico calibre 2/0, con aguja. Presentación en cajas de 36 unidades o formato\nequivalente técnico. Se requiere un total de 144 unidades individuales [FISABS 1872, URY 2457] Adjuntar ficha\ntécnica del producto ofertado."
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura de Nylon Monofilamento 2/0 con aguja. Presentación en cajas de 36 unidades o formato equivalente\ntécnico. Se requiere un total de 144 unidades individuales [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura de Nylon Monofilamento 3/0 con aguja. Presentación en cajas de 36 unidades o formato equivalente\ntécnico. Se requiere un total de 144 unidades individuales [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "42312201",
+     "Sutura",
+     20,
+     "20 unidades de Monofilamento [FISABS 1872, URY 2457] Adjuntar ficha técnica del producto ofertado para ver\ncumplimiento de las eett."
+    ],
+    [
+     "51102702",
+     "Agua destilada para irrigación",
+     20,
+     "Agua Bidestilada en Matraz 1000 ml. c/ unidad [FISABS 1872, URY 2457] Adjuntar ficha técnica del producto\nofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "53102707",
+     "Delantal de doctor",
+     2,
+     "2 Delantales clínico de tela largo unisex blanco, talla M [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "53102707",
+     "Delantal de doctor",
+     2,
+     "2 Delantales clínico de tela largo unisex blanco, talla L [FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "53102707",
+     "Delantal de doctor",
+     2,
+     "2 Delantales clínico de tela largo unisex blanco, talla xL[FISABS 1872, URY 2457] Adjuntar ficha técnica del\nproducto ofertado para ver cumplimiento de las eett."
+    ],
+    [
+     "53121501",
+     "Bolsos",
+     2,
+     "Bolso de rescate vacío mediano azul, medidas 33cm ancho, 21cm alto, 24cm profundidad; o equivalente\ntécnico. Confeccionado en tela de alta resistencia (impermeable/lavable) con costuras reforzadas para uso\nintensivo en emergencias y terreno. Debe contar con compartimento principal amplio con divisiones internas ajustables/acolchadas y bolsillos laterales/frontales organizadores con cierres de doble carro de uso rudo,\nbandas reflectantes, etc. [FISABS 1872, URY 2457]Adjuntar ficha técnica de EETT"
+    ],
+    [
+     "73101702",
+     "Servicios de producción de vacunas, sueros o antibióticos",
+     1000,
+     "Suero fisiológico 0,9% 10 ml (no superior) Biosano o equivalente técnico [FISABS 1872, URY 2457] Adjuntar\nficha técnica del producto ofertado para ver cumplimiento de las eett."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-601-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir insumos, materiales y equipamiento varios de salud, según EETT. Oferentes deberán presentar y adjuntar una cotización\ndetallada que incluya ficha técnica o mayor descripción de producto/s para acreditar el cumplimiento técnico del requerimiento. Indicar plazo de\nentrega en días hábiles, valores con IVA y flete incluido hasta Eusebio Lillo N°667, Coyhaique. Se podría privilegiar el menor plazo de entrega entre\nofertas siempre que cumpla con todo los insumos requeridos.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
@@ -930,6 +1091,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "5019-72-COT26",
+   "nombre": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad",
+   "organismo": "Ejercito de Chile",
+   "monto": 300000,
+   "cierre_iso": "2026-12-14T10:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=5019-72-COT26",
+   "primera_vista_iso": "2026-12-10T11:00:30-03:00",
+   "removida_iso": "2026-12-14T11:00:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "886182-303-COT26",
    "nombre": "Adquisición de 2 Calefactores Estufa eléctrica_FISABS 2225",

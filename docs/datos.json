@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T10:00:27.664400-03:00",
+ "actualizado": "2026-12-14T11:00:32.540907-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 121,
+ "total_region": 118,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -49,6 +49,36 @@
    "motivos": [
     "difusión"
    ],
+   "nueva": true,
+   "codigo": "1746-287-COT26",
+   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
+   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+   "unidad": "Seremi de Salud XI Región",
+   "monto": 800000,
+   "cierre_iso": "2026-12-15T12:00:00-03:00",
+   "publicacion": "14-12 10:42",
+   "publicacion_iso": "2026-12-14T10:42:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "85111612",
+     "Servicios de prevención o control de enfermedades respiratorias",
+     1,
+     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-287-COT26",
+   "sin_detalle": false,
+   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
+   "motivo_ia": "Sirve para difusión de campaña regional, afín a medios de comunicación y publicidad.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
    "nueva": false,
    "codigo": "1746-284-COT26",
    "nombre": "INSUMOS VARIOS PARA DIFUSIÓN ",
@@ -76,6 +106,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1057062-593-COT26",
+   "nombre": "Servicio de alojamiento en Coyhaique con alimentación incluida para 10 estudiantes del Magíster en Gestión del Cambio Climático de la Universidad de Aysén_FISABS 2425",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 3300000,
+   "cierre_iso": "2026-12-14T10:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "radio"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-593-COT26",
+   "primera_vista_iso": "2026-12-11T17:00:25-03:00",
+   "removida_iso": "2026-12-14T11:00:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4066-597-COT26",
    "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
