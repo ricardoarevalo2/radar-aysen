@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T09:00:27.921155-03:00",
+ "actualizado": "2026-12-14T10:00:27.664400-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 108,
+ "total_region": 121,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,66 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1343644-123-COT26",
-   "nombre": "SERVICIO PRODUCCIÓN DE EVENTOS CATERING CIERRE PROGRAMA 4-7 AÑO 2026",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "unidad": "DIDECO",
-   "monto": 458000,
-   "cierre_iso": "2026-12-14T09:00:00-03:00",
-   "publicacion": "11-12 15:11",
-   "publicacion_iso": "2026-12-11T15:11:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "Servicio de Producción de Eventos - Catering para aproximadamente 30 personas:\n40\tMini sándwiches\n40\tMini empanaditas \n30\tMini sopaipillas\n30\tPorciones de pebre\n30 \tMini tartaleta de fruta\n30 \tMini pie de limón\n30\tMini quequitos o trozos \n5\tJugos (variedad de sabores)\nLibre disposición Bebestible Caliente: té, café, endulzante y azúcar.\n30      Alfajores decorados (imagen referencial)\nSE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO PARA EL SERVICIO PRODUCCIÓN DE EVENTOS."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-123-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Ilustre Municipalidad de O´Higgins requiere adquirir servicio de producción de eventos - catering para aproximadamente 30 personas para la jornada de cierre del Programa 4 a 7 a realizarse el día jueves 17 de diciembre a las 17:30 hrs en Biblioteca Pública. El servicio consiste en preparar, servir y presentar comida y bebida, Debe incluir menaje, mantelería y decoración.SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLO PARA EL SERVICIO DE PRODUCCIÓN DE EVENTOS CATERING.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4066-597-COT26",
-   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 5000000,
-   "cierre_iso": "2026-12-14T09:00:00-03:00",
-   "publicacion": "09-12 12:20",
-   "publicacion_iso": "2026-12-09T12:20:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "6 corderos asados y servidos en la Sede Comunitaria de Villa Cerro Castillo, con ensaladas, bebestibles y servicio de mesa completo (platos, cubiertos, vasos, mesas y sillas). Incluye decoración y ornamentación de la sede, audio con micrófonos y 10 reconocimientos definidos por la Municipalidad. Viernes 18 de diciembre de 2026, 18:00 h. Financiamiento GORE, COD. BIP 40066883-0. Presupuesto: $5.000.000 impuesto incluido. Detalle completo en los Términos de Referencia adjuntos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
-   "sin_detalle": false,
-   "descripcion": "Servicio integral para el Día del Turismo en Villa Cerro Castillo: 6 corderos asados y servidos con acompañamientos, bebestibles y servicio de mesa completo, decoración y ornamentación de la sede, audio y 10 reconocimientos. Viernes 18 de diciembre de 2026, 18:00 h, Sede Comunitaria. Financiado por el GORE Aysén.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -136,6 +76,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-597-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN Y ALIMENTACIÓN PARA EL DÍA DEL TURISMO EN VILLA CERRO CASTILLO",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-14T09:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-597-COT26",
+   "primera_vista_iso": "2026-12-09T13:00:31-03:00",
+   "removida_iso": "2026-12-14T10:00:27-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1343644-123-COT26",
+   "nombre": "SERVICIO PRODUCCIÓN DE EVENTOS CATERING CIERRE PROGRAMA 4-7 AÑO 2026",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "monto": 458000,
+   "cierre_iso": "2026-12-14T09:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-123-COT26",
+   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
+   "removida_iso": "2026-12-14T10:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1428275-72-COT26",
    "nombre": "ADQUISICIÓN DE TÓTEM PUBLICITARIO 80X180cms",
@@ -570,42 +546,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-565-COT26",
    "primera_vista_iso": "2026-12-07T13:00:29-03:00",
    "removida_iso": "2026-12-08T14:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1343644-120-COT26",
-   "nombre": "SERVICIOS DE PRODUCCIÓN Y AMBIENTACIÓN ESCENOGRÁFICA CONMEMORACIÓN DE NAVIDAD ",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "monto": 632000,
-   "cierre_iso": "2026-12-07T10:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-120-COT26",
-   "primera_vista_iso": "2026-12-01T16:00:29-03:00",
-   "removida_iso": "2026-12-07T11:00:30-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1538639-24-COT26",
-   "nombre": "Servicio de producción y difusión Rueda de Negocios “Aysén Crece Contigo”",
-   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-07T10:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-24-COT26",
-   "primera_vista_iso": "2026-12-03T10:00:30-03:00",
-   "removida_iso": "2026-12-07T11:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
