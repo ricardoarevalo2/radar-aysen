@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T12:00:31.935250-03:00",
+ "actualizado": "2026-12-14T13:00:27.276104-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 120,
+ "total_region": 129,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4609-351-COT26",
-   "nombre": "SHOW NAVIDEÑO",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 4600000,
-   "cierre_iso": "2026-12-14T12:00:00-03:00",
-   "publicacion": "11-12 15:33",
-   "publicacion_iso": "2026-12-11T15:33:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "PRODUCCION INTEGRAL DE SHOW NAVIDEÑO INFANTIL Y CARAVANA NAVIDEÑA 2026, COMUNA DE CHILE CHICO. (Detalle en TDR adjunto)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-351-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION SHOW NAVIDEÑO CHILE CHICO 2026",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -106,6 +76,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1426103-38-COT26",
+   "nombre": "Adquisición de material impreso para comunicaciones de la  Dirección Regional de Aysén ",
+   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+   "monto": 386550,
+   "cierre_iso": "2026-12-14T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-38-COT26",
+   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
+   "removida_iso": "2026-12-14T13:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "4609-351-COT26",
+   "nombre": "SHOW NAVIDEÑO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 4600000,
+   "cierre_iso": "2026-12-14T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-351-COT26",
+   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
+   "removida_iso": "2026-12-14T13:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-593-COT26",
    "nombre": "Servicio de alojamiento en Coyhaique con alimentación incluida para 10 estudiantes del Magíster en Gestión del Cambio Climático de la Universidad de Aysén_FISABS 2425",
