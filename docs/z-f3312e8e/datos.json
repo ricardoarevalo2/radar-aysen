@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T11:00:32.540907-03:00",
+ "actualizado": "2026-12-14T12:00:31.935250-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 118,
+ "total_region": 120,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,60 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "2495-739-COT26",
-   "nombre": "MANTENCIONES DE GASFITERIA PROGRAMA RESIDENCIA TRANSITORIA",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DESARROLLO COMUNITARIO",
-   "monto": 850000,
-   "cierre_iso": "2026-12-14T11:00:00-03:00",
-   "publicacion": "13-12 10:52",
-   "publicacion_iso": "2026-12-13T10:52:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "Recambio de calefont 13 litros."
-    ],
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "Reparacion de filtacion de agua en pared."
-    ],
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "Cambio de kit de valvula para estanque de inodoro con boton. (Debe incluir kit)"
-    ],
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "Reparacion en filtacion de agua en tina de baño."
-    ],
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "Cambio kit de ducha telefono. (debe incluir kit)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-739-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se solicita que proveedor este acreditado para realizar mantenciones de gasfiteria correspondientes a filtracion de agua en pared lavanderia y caldera,cambio de kit completo de valvula de descarga para estanque de inodoro con boton, recambio de calefont 13 litros,reparacion de filtacion de agua en tina de baño incluir cambio kit de ducha teléfono. Se debe realizar el servicio de manera inmediata una vez enviada la OC por lo que se priorizara proveedor local.Se adjuntan términos de referencia.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -720,6 +666,138 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "alargador"
+   ],
+   "nueva": true,
+   "codigo": "1057062-603-COT26",
+   "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FISABS 2442_URY 2457",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 1695148,
+   "cierre_iso": "2026-12-15T13:00:00-03:00",
+   "publicacion": "14-12 11:19",
+   "publicacion_iso": "2026-12-14T11:19:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "14111509",
+     "Artículos de papelería",
+     1,
+     "Anilladora manual (Ibispiral Pro Oficio PC360M o equivalente de similares\ncaracterísticas /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Bandeja cesta / revistero malla metálica 3 div. o equivalente de similares\ncaracterísticas /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     5,
+     "Caja láminas termolaminar tamaño Oficio 125 mic. (100 un.) o equivalente de\nsimilares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     1,
+     "Termolaminadora GBC 250 A4 o equivalente de similares características /FISABS\nN°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Porta lápiz metálico rejilla cuadrado 8x10 cm o equivalente de similares\ncaracterísticas /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     25,
+     "Carpeta plastificada c/accoclip y bolsillo, color verde /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     25,
+     "Carpeta plastificada c/accoclip y bolsillo, color azul /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Portaclips magnético redondo doble Adix o equivalente de similares características\n/FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     100,
+     "Pliego papel Kraft 55x77 cm (60 grs) o equivalente de similares características\n/FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     60,
+     "Pliegos cartulina colores fluorescentes (60 pliegos colores surtidos) /FISABS\nN°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Dispensador de cinta adhesiva chico Isofit o equivalente de similares características\n/FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     2,
+     "Pizarra magnética planificador mensual Data Zone 60x45 cm o equivalente de\nsimilares características /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     3,
+     "Alargador 6 entradas c/protección voltaje (Philco) o equivalente de similares\ncaracterísticas /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     8,
+     "Mouse inalámbrico Kensington SureTrack Dual o equivalente de similares\ncaracterísticas /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     1,
+     "Cargador de pilas Duracell c/4 pilas AA 2500mAh o equivalente de similares\ncaracterísticas /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     30,
+     "Plumones de pizarra color verde /FISABS N°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Portamina Fiesta Pentel 0.7 negro o equivalente de similares características /FISABS\nN°2442_URY 2457"
+    ],
+    [
+     "14111509",
+     "Artículos de papelería",
+     15,
+     "Lápiz tinta Pilot G-2 0.7 color verde o equivalente de similares características /FISABS\nN°2442 URY 2457"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-603-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere cotizar los insumos detallados en el presente cotizador. Oferente deberá indicar productos con detalles\ntécnicos, valor unitario y total por productos con impuestos incluidos, datos de contacto y plazo de entrega en días\nhábiles. Los productos deberán entregarse directamente en dependencias de la UAysén, Eusebio Lillo 667,\nCoyhaique (no en empresas de transporte).Se podría seleccionar oferta con menor plazo de entrega en días\nhábiles, siempre que cumpla con las EETT y presupuesto.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "eléctrico"
    ],
    "nueva": true,
@@ -1091,6 +1169,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2495-739-COT26",
+   "nombre": "MANTENCIONES DE GASFITERIA PROGRAMA RESIDENCIA TRANSITORIA",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 850000,
+   "cierre_iso": "2026-12-14T11:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-739-COT26",
+   "primera_vista_iso": "2026-12-13T11:00:26-03:00",
+   "removida_iso": "2026-12-14T12:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "5019-72-COT26",
    "nombre": "Adquisiciones de materiales para mantenimiento de la infraestructura de la unidad",
@@ -1599,24 +1695,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1005-25-COT26",
    "primera_vista_iso": "2026-12-04T12:00:29-03:00",
    "removida_iso": "2026-12-07T17:00:31-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1065-COT26",
-   "nombre": " DMH SOL-2026-01931] Recursos TICS para Escuela \"Litoral Austral\" de Puerto Aysén",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 302470,
-   "cierre_iso": "2026-12-07T11:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1065-COT26",
-   "primera_vista_iso": "2026-12-04T12:00:29-03:00",
-   "removida_iso": "2026-12-07T12:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
