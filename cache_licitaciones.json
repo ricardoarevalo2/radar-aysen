@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-14T16:06:54-03:00",
+ "actualizado": "2026-12-14T17:04:32-03:00",
  "orgs_actualizado": "2026-12-13T22:02:34-03:00",
  "prefijos_aysen_orgs": [
   "1195",
@@ -86,7 +86,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-20-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1197594-21-LP26": {
@@ -119,7 +119,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-21-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1197594-22-LP26": {
@@ -152,7 +152,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-22-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1233615-69-LP26": {
@@ -185,7 +185,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233615-69-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1233615-70-LP26": {
@@ -390,7 +390,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-33-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1274667-34-LE26": {
@@ -423,7 +423,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274667-34-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1280-55-LP26": {
@@ -505,7 +505,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-17-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1343645-18-LP26": {
@@ -538,49 +538,8 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-18-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
-  },
-  "1343645-22-CO26": {
-   "codigo": "1343645-22-CO26",
-   "tipo_licitacion": "CO",
-   "nombre": "GEO MEMBRANAS",
-   "descripcion": "Adquisición de dos geomembranas de 0,75 mm y 1,5 mm para la operatividad del relleno sanitario de la comuna de O’Higgins.",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "unidad": "SECPLAN",
-   "comuna": "O Higgins",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "24-11 15:33",
-   "publicacion_iso": "2026-11-24T15:33:45.703000-03:00",
-   "cierre": "07-12 17:00",
-   "cierre_iso": "2026-12-07T17:00:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "30151505",
-     "codigo_categoria": "30151500",
-     "nombre": "Membranas para techos",
-     "categoria": "Artículos para estructuras, obras y construcciones / Materiales para terminaciones exteriores / Materiales para techumbres",
-     "descripcion": "Geomembrana e=0,75mm NOMINAL\r\nFormato: 7,01 x 210 m\r\nCantidad: 1 Rollo",
-     "cantidad": 1.0
-    },
-    {
-     "codigo_producto": "30151505",
-     "codigo_categoria": "30151500",
-     "nombre": "Membranas para techos",
-     "categoria": "Artículos para estructuras, obras y construcciones / Materiales para terminaciones exteriores / Materiales para techumbres",
-     "descripcion": "Geomembrana e=1,50mm NOMINAL\r\nFormato: 7,01 x 210 m\r\nCantidad: 1 Rollo",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1343645-22-CO26",
-   "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-07T16:06:33-03:00",
-   "removida_iso": "2026-12-07T17:03:53-03:00"
   },
   "1403-24-CO26": {
    "codigo": "1403-24-CO26",
@@ -620,7 +579,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1403-24-CO26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1415-6-LE26": {
@@ -719,7 +678,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-100-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2713-220-LP26": {
@@ -752,7 +711,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-220-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2713-224-LE26": {
@@ -850,7 +809,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-102-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3791-103-LP26": {
@@ -883,7 +842,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-103-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3791-104-LP26": {
@@ -916,7 +875,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-104-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3791-106-LE26": {
@@ -982,7 +941,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3791-95-LE26": {
@@ -1267,7 +1226,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-97-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "4733-44-LE26": {
@@ -1333,7 +1292,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5039-13-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "5048-82-O126": {
@@ -1366,7 +1325,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-82-O126",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "5254-1-LP26": {
@@ -1399,7 +1358,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5254-1-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "734-75-LR26": {
@@ -1432,7 +1391,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-75-LR26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "734-80-LP26": {
@@ -1465,7 +1424,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-80-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "828-5-O126": {
@@ -1531,7 +1490,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-19-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "886182-21-LP26": {
@@ -1588,7 +1547,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-21-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "5048-57-O126": {
@@ -1621,7 +1580,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-57-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "5048-71-O126": {
@@ -1654,7 +1613,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-71-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "828-4-O126": {
@@ -1687,7 +1646,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=828-4-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1272-13-O126": {
@@ -1720,7 +1679,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-13-O126",
    "visto": "2026-11-30T19:48:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1004-76-LP26": {
@@ -1794,7 +1753,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-42-LP26",
    "visto": "2026-12-01T10:06:13-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "734-82-LE26": {
@@ -1942,7 +1901,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1201-35-LP26",
    "visto": "2026-12-02T17:08:02-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1804-1-LE26": {
@@ -2008,7 +1967,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1149-25-O126",
    "visto": "2026-12-03T10:05:19-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3791-108-LP26": {
@@ -2041,7 +2000,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-108-LP26",
    "visto": "2026-12-03T10:05:19-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1149-24-O126": {
@@ -2074,7 +2033,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1149-24-O126",
    "visto": "2026-12-03T10:42:15-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2494-103-LE26": {
@@ -2280,7 +2239,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-13-LE26",
    "visto": "2026-12-03T16:07:19-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2713-225-L126": {
@@ -2427,7 +2386,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-83-L126",
    "visto": "2026-12-04T11:04:29-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-84-L126": {
@@ -2500,7 +2459,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-84-L126",
    "visto": "2026-12-04T11:04:29-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-85-L126": {
@@ -2573,7 +2532,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-85-L126",
    "visto": "2026-12-04T11:04:29-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1005-31-LP26": {
@@ -2606,7 +2565,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1005-31-LP26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "418-78-LP26": {
@@ -2655,7 +2614,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-78-LP26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "418-79-LE26": {
@@ -2688,7 +2647,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-79-LE26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "418-80-LE26": {
@@ -2721,7 +2680,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-80-LE26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "418-81-LE26": {
@@ -2762,7 +2721,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-81-LE26",
    "visto": "2026-12-04T12:09:20-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1197594-23-LP26": {
@@ -2795,7 +2754,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-23-LP26",
    "visto": "2026-12-04T13:07:23-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3950-56-LE26": {
@@ -2956,7 +2915,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-56-LE26",
    "visto": "2026-12-04T13:07:23-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "5038-5-LE26": {
@@ -3070,7 +3029,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-109-LE26",
    "visto": "2026-12-04T16:07:26-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "742-15-LE26": {
@@ -3085,7 +3044,7 @@
    "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
    "monto": 9000000.0,
    "moneda": "CLP",
-   "estado": "Publicada",
+   "estado": "Cerrada",
    "codigo_estado": 5,
    "publicacion": "04-12 16:02",
    "publicacion_iso": "2026-12-04T16:02:11.240000-03:00",
@@ -3104,7 +3063,7 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-15-LE26",
    "visto": "2026-12-04T16:07:26-03:00",
    "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
-   "removida_iso": null
+   "removida_iso": "2026-12-14T17:04:32-03:00"
   },
   "1233615-71-LE26": {
    "codigo": "1233615-71-LE26",
@@ -3169,7 +3128,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-110-LE26",
    "visto": "2026-12-07T12:04:14-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "673627-1-LE26": {
@@ -3202,7 +3161,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=673627-1-LE26",
    "visto": "2026-12-07T12:04:14-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "418-82-LE26": {
@@ -3235,7 +3194,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-82-LE26",
    "visto": "2026-12-07T17:03:53-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1003-35-LP26": {
@@ -3268,7 +3227,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1003-35-LP26",
    "visto": "2026-12-07T18:04:42-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1344158-10-LE26": {
@@ -3334,7 +3293,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26",
    "visto": "2026-12-09T15:04:01-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1272-16-O126": {
@@ -3367,7 +3326,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-16-O126",
    "visto": "2026-12-09T16:07:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1272-17-O126": {
@@ -3400,7 +3359,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-17-O126",
    "visto": "2026-12-09T16:07:00-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2042-20-LE26": {
@@ -3433,7 +3392,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2042-20-LE26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2494-105-LE26": {
@@ -3474,7 +3433,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-105-LE26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2494-106-LE26": {
@@ -3507,7 +3466,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-106-LE26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "4779-6-LP26": {
@@ -3596,7 +3555,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4779-6-LP26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "418-83-LE26": {
@@ -3629,7 +3588,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-83-LE26",
    "visto": "2026-12-10T10:04:50-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2182-9-LE26": {
@@ -3662,7 +3621,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26",
    "visto": "2026-12-10T11:44:23-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "4610-98-LE26": {
@@ -3743,7 +3702,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-98-LE26",
    "visto": "2026-12-10T13:07:34-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1197594-24-LP26": {
@@ -3824,7 +3783,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-24-LP26",
    "visto": "2026-12-10T17:04:35-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2494-107-CO26": {
@@ -3865,7 +3824,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-107-CO26",
    "visto": "2026-12-10T18:06:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-87-L126": {
@@ -3970,7 +3929,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-87-L126",
    "visto": "2026-12-10T18:06:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "4733-46-LP26": {
@@ -4003,7 +3962,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-46-LP26",
    "visto": "2026-12-10T18:06:08-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "4852-6-L126": {
@@ -4036,7 +3995,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4852-6-L126",
    "visto": "2026-12-10T20:02:36-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "734-83-LE26": {
@@ -4069,7 +4028,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-83-LE26",
    "visto": "2026-12-11T10:04:05-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1201-36-L126": {
@@ -4102,7 +4061,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1201-36-L126",
    "visto": "2026-12-11T11:07:06-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-88-L126": {
@@ -4215,7 +4174,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-88-L126",
    "visto": "2026-12-11T13:06:07-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-89-L126": {
@@ -4360,7 +4319,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-89-L126",
    "visto": "2026-12-11T13:06:07-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-90-L126": {
@@ -4441,7 +4400,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-90-L126",
    "visto": "2026-12-11T13:06:07-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-91-L126": {
@@ -4482,7 +4441,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-91-L126",
    "visto": "2026-12-11T13:06:07-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "3540-92-L126": {
@@ -4755,7 +4714,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-92-L126",
    "visto": "2026-12-11T15:04:37-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "2713-226-LE26": {
@@ -4788,7 +4747,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-226-LE26",
    "visto": "2026-12-11T16:06:11-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1280-56-LP26": {
@@ -4837,7 +4796,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-56-LP26",
    "visto": "2026-12-11T17:04:21-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "733913-18-LP26": {
@@ -4870,7 +4829,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=733913-18-LP26",
    "visto": "2026-12-11T17:04:21-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "734-84-LE26": {
@@ -4903,7 +4862,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-84-LE26",
    "visto": "2026-12-11T17:04:21-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   },
   "1004-81-CO26": {
@@ -4944,7 +4903,609 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-81-CO26",
    "visto": "2026-12-14T15:04:01-03:00",
-   "ultima_activa_iso": "2026-12-14T16:06:54-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
+   "removida_iso": null
+  },
+  "3540-93-L126": {
+   "codigo": "3540-93-L126",
+   "tipo_licitacion": "L1",
+   "nombre": "Filtros para vehículos, maquinarias y otros",
+   "descripcion": "El CMT de Coyhaique requiere adquirir filtros para vehículos y maquinarias. Leer las Bases de licitación, completar y adjuntar a su oferta los anexos N°1, N°2 y N°3.",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 4590000.0,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "14-12 16:47",
+   "publicacion_iso": "2026-12-14T16:47:35.737000-03:00",
+   "cierre": "28-12 15:00",
+   "cierre_iso": "2026-12-28T15:00:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Elemento filtro de aceite original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Juego piezas filtro combustible original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Elemento filtro aire original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "23151821",
+     "codigo_categoria": "23151800",
+     "nombre": "Adaptador de cartucho filtrante",
+     "categoria": "Maquinaria para fabricación y transformación industrial / Maquinaria y suministros de procesos industriales / Maquinaria para la industria farmacéutica",
+     "descripcion": "Cartucho filtrante original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161509",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de absorción",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro antipolvo original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro elemento tapa llenado binotto código 100-678-:LOC (estanque hidráulico) original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro elemento binotto MPT100 A código 100-673:LOC (estanque hidráulico) original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite motor 6736-51-5142 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Pre-filtro combustible 600-319-3610 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro combustible 600-319-3750 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de A/C 426-07-32442 original o genuino",
+     "cantidad": 2.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aire 600-185-4100 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro HST 418-18-34160 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite de motor 6742-01-4540 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Pre-filtro combustible 600-319-3610 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro combustible 600-319-3750 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aire 600-185-5100 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina exterior 17M-911-3530 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina interior 2A5-979-1551 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite de motor 6742-01-4540 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Pre-filtro combustible 600-319-3610 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro combustible 600-319-3750 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aire 600-185-5100 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina exterior 17M-911-3530 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina interior 2A5-979-1551 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161509",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de absorción",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro pilotaje 20Y-62-51691 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161509",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de absorción",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro respiradero 421-60-35170 original o genuino",
+     "cantidad": 2.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite motor 6736-51-5142 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Pre-filtro combustible 600-319-3610 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro combustible 600-319-3750 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina exterior 17M-911-3530 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina interior 23B-07-74170 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aire 600-185-5100 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro hidráulico 07063-51100 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro transmisión 714-07-28713 original o genuino",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aceite",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro petróleo",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aire I",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite motor W712/19",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro petróleo",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aire C33017",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro cabina CU22032",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtros transmisión ref. AT335492",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro hidráulico ref. AT367840",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro separador ref. AT365869",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro drain ref. RE541922",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161502",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de agua",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro separador agua ref. RE522878",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aceite ref. RE504836",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro hidráulico ref. AT101565",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161515",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros hidráulicos",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro respiradero hidráulico ref. AT101565",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aire fresco cabina ref. AT191102",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro respiradero del combustible ref. H216169",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aire recirculación cabina ref. AT307501",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de succión de aceite (interior depósito de aceite de cadena)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro combustible (filtro de bencina)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aire",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aire para motor diesel 186F 10 HP (elemento filtrante ovalado)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de combustible para motor 186F (Filtro sumergible que va al interior del estanque de petróleo)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite para motor diesel 186F (Filtro tipo tamiz alargado aprox. 9,6 cm de largo)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161505",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aire",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de aire para motor diesel 186F 10 HP (elemento filtrante ovalado)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161513",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de combustible",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro de combustible para motor 186F (Filtro sumergible que va al interior del estanque)",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "40161504",
+     "codigo_categoria": "40161500",
+     "nombre": "Filtros de aceite",
+     "categoria": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Filtros y purificación industrial / Filtros",
+     "descripcion": "Filtro aceite (tamiz interno) para motor 186F",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-93-L126",
+   "visto": "2026-12-14T17:04:32-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
+   "removida_iso": null
+  },
+  "3797-59-LE26": {
+   "codigo": "3797-59-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "ADQUISICION MATERIALES Y HERRAMIENTAS DE CONSTRUCCION PROYECTO REPOSICION Y MEJORAMIENTO MOBILIARIO URBANO COCHRANE",
+   "descripcion": "Se requiere la adquisición de materiales de construcción y mobiliario urbano, y para la correcta ejecución de las partidas, correspondientes a proyecto “Reposición y mejoramiento mobiliario urbano, Cochrane”, en el marco del Subprograma Tradicional (IRAL) del Programa de Mejoramiento Urbano (PMU), con el propósito de mejorar el estándar, funcionalidad, seguridad y calidad del espacio público en diversos puntos de la comuna de Cochrane.",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "estado": "Publicada",
+   "codigo_estado": 5,
+   "publicacion": "14-12 16:42",
+   "publicacion_iso": "2026-12-14T16:42:28.090000-03:00",
+   "cierre": "28-12 15:01",
+   "cierre_iso": "2026-12-28T15:01:00-03:00",
+   "productos": [
+    {
+     "codigo_producto": "27111508",
+     "codigo_categoria": "27111500",
+     "nombre": "Sierras",
+     "categoria": "Herramientas y maquinaria en general / Herramientas manuales / Herramientas de corte, estaje y punzones",
+     "descripcion": "Herramientas manuales según detalle anexo lineal 1",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "31211501",
+     "codigo_categoria": "31211500",
+     "nombre": "Pinturas al esmalte",
+     "categoria": "Artículos de fabricación y producción / Pinturas, diluyentes y accesorios para pintado / Pinturas",
+     "descripcion": "Pinturas y barniz según anexo adjunto línea 2",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30131701",
+     "codigo_categoria": "30131700",
+     "nombre": "Azulejos o baldosas de cemento",
+     "categoria": "Artículos para estructuras, obras y construcciones / Productos de construcción estructurales / Azulejos y baldosas",
+     "descripcion": "Bolardos y baldosas podotáctiles, según detalle de anexo Línea N° 3",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "24112110",
+     "codigo_categoria": "24112100",
+     "nombre": "Contenedores intermedios a granel",
+     "categoria": "Equipamiento para manejo y estiba de materiales / Recipientes para almacenamiento / Toneles, cubas y bidones",
+     "descripcion": "Basureros y bicicleteros , según detalle de anexo línea n° 4",
+     "cantidad": 1.0
+    },
+    {
+     "codigo_producto": "30102301",
+     "codigo_categoria": "30102300",
+     "nombre": "Perfiles de aleaciones ferrosas",
+     "categoria": "Artículos para estructuras, obras y construcciones / Materiales estructurales básicos / Perfiles",
+     "descripcion": "Materiales de construcción , según detalla de anexo línea 5",
+     "cantidad": 1.0
+    }
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3797-59-LE26",
+   "visto": "2026-12-14T17:04:32-03:00",
+   "ultima_activa_iso": "2026-12-14T17:04:32-03:00",
    "removida_iso": null
   }
  },
@@ -5498,6 +6059,16 @@
    "region": "Región Metropolitana de Santiago",
    "prefijo": "1271359",
    "visto": "2026-12-14T16:06:54-03:00"
+  },
+  "1002772-150-LP26": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "1002772",
+   "visto": "2026-12-14T17:04:32-03:00"
+  },
+  "2069-218-B226": {
+   "region": "Región Metropolitana de Santiago",
+   "prefijo": "2069",
+   "visto": "2026-12-14T17:04:32-03:00"
   }
  },
  "prefijos_otra_region": {
@@ -5679,6 +6250,8 @@
   "918434": "Región Metropolitana de Santiago",
   "1028871": "Región de Atacama",
   "1057434": "Región del Biobío",
-  "1271359": "Región Metropolitana de Santiago"
+  "1271359": "Región Metropolitana de Santiago",
+  "1002772": "Región Metropolitana de Santiago",
+  "2069": "Región Metropolitana de Santiago"
  }
 }
