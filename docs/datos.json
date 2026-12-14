@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T17:00:26.346590-03:00",
+ "actualizado": "2026-12-14T18:00:27.709029-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 156,
+ "total_region": 172,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -138,6 +138,36 @@
    "sin_detalle": false,
    "descripcion": "SE REQUIERE ADQUIRIR SERVICIO DE ORNAMENTACION PARA CENTRO DE SIMULACION CLINICA SOLICITUD N°0279, SE SOLICITA INCLUIR SERVICIO DE INSTALACION DE NO INCLUIR LA INSTALACION LA OFERTA SE DECLARARÁ INADMISIBLE, ADEMAS SE SOLICITA ADJUNTAR FICHA TECNICA Y COTIZACION.-",
    "motivo_ia": "Aplica por requerir letreros, impresión y revestimientos gráficos afines al giro publicitario.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad"
+   ],
+   "nueva": true,
+   "codigo": "1182705-264-COT26",
+   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "unidad": "FINANZAS",
+   "monto": 253350,
+   "cierre_iso": "2026-12-15T17:00:00-03:00",
+   "publicacion": "14-12 16:55",
+   "publicacion_iso": "2026-12-14T16:55:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "82101502",
+     "Publicidad en carteles",
+     1,
+     "Pendón Araña con logo institucional de 215x210cm, estructura + PAE con adhesivos. (Antes de la impresión se requiere aprobación del arte y colores que irán en el pendón).OBLIGATORIO: ADJUNTAR FICHA TECNICA Y COTIZACION."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar ficha técnica)",
+   "motivo_ia": "Requiere pendón institucional con impresión, afín a servicios de publicidad y difusión visual.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T17:00:26.346590-03:00",
+ "actualizado": "2026-12-14T18:00:27.709029-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 156,
+ "total_region": 172,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -1067,6 +1067,150 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-601-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere adquirir insumos, materiales y equipamiento varios de salud, según EETT. Oferentes deberán presentar y adjuntar una cotización\ndetallada que incluya ficha técnica o mayor descripción de producto/s para acreditar el cumplimiento técnico del requerimiento. Indicar plazo de\nentrega en días hábiles, valores con IVA y flete incluido hasta Eusebio Lillo N°667, Coyhaique. Se podría privilegiar el menor plazo de entrega entre\nofertas siempre que cumpla con todo los insumos requeridos.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "4644-178-COT26",
+   "nombre": "Adquisición de vestuario técnico, y radios portátiles para el Parque Nacional Laguna San Rafael",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "XI Región - Oficina Provincial Aysen",
+   "monto": 940000,
+   "cierre_iso": "2026-12-15T17:25:00-03:00",
+   "publicacion": "14-12 17:24",
+   "publicacion_iso": "2026-12-14T17:24:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39111609",
+     "Linternas de queroseno, propano o butano",
+     3,
+     "Linterna multifunción equipada con giro de 360 grados. Iluminación: 2 LED COB y 3 LED con giro de 360 grados. Accesorios: Debe tener cable de carga. Medidas: 4,2 cm x 2,3 cm x 4 cm. Material: PVC, metal."
+    ],
+    [
+     "39121310",
+     "Cajas de uso general",
+     4,
+     "Porta huevos  Capacidad: Organizador para 12 huevos. Material: Plástico."
+    ],
+    [
+     "43191510",
+     "Comunicaciones bilaterales por radio",
+     5,
+     "Radio portátil bidireccional de 16 canales,5 cajas de equipos x  2 radio por caja .Tipo de equipo: Radio portátil bidireccional. Tecnología y banda: Analógica FM, banda de frecuencia UHF, rango de frecuencias 400–470 MHz. Potencia y canales: Potencia de transmisión hasta 5 W nominales; 16 canales programables; alcance referencial de 2 a 4 km. Batería y autonomía: Ion de litio recargable, capacidad de 1.500 mAh, voltaje 3,7 V, autonomía aproximadamente 8 horas. Temperatura de funcionamiento: -30"
+    ],
+    [
+     "46181525",
+     "Ropa impermeable protectora o ropa para ambiente húmedo",
+     3,
+     "Primera capa, Conjunto de ropa térmica, secado rápido y transpirable. Material: 90% poliéster, 10% spandex. Talla L"
+    ],
+    [
+     "53101502",
+     "Pantalones y short para hombre",
+     3,
+     "Pantalón desmontable, Tejido: 90% nylon, 10% spandex (136 g/m²); ligero, resistente y elástico. Acabado repelente al agua: Secado rápido y protección contra la humedad. Diseño: Piernas desmontables, bolsillos delanteros y cintura con trabillas para el uso de cinturón. Cierres YKK®: Duraderos y funcionales, asegurando un ajuste perfecto y fácil acceso. Talla L"
+    ],
+    [
+     "53111501",
+     "Botas de hombre",
+     3,
+     "Botas térmicas con calcetín interior removible Talla calzado 41 . Bota de agua térmica. Material: EVA ultraligera y flexible. Color: Verde. Impermeabilidad: Resistente al agua. Aislamiento térmico: Propiedades aislantes del EVA. Calcetín interior: Fieltro extraíble. Suela: TPR (caucho termoplástico).Agarre: Antideslizante."
+    ],
+    [
+     "53121603",
+     "Mochilas",
+     2,
+     "Mochila Táctica 40L. Diseño 2 en 1: Bolso + mochila, resistente al agua. Capacidad: 40 litros. Correas: Correas de mochila ajustables y desmontables; correa de pecho/esternón ajustable para mejor distribución del peso. Dimensiones: 49 x 29 x 28 cm. Peso del producto: 0,85 kg.\nPeso máximo recomendado: 10 kg."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4644-178-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de vestuario técnico, equipamiento de terreno y radios portátiles",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolleta",
+    "ampolletas",
+    "certificación sec",
+    "iluminación",
+    "luminaria",
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "1403-596-COT26",
+   "nombre": "COMPRA DE AMPOLLETAS HALÓGENAS Y LUMINARIAS LED PEATONALES CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 629860,
+   "cierre_iso": "2026-12-15T17:35:00-03:00",
+   "publicacion": "14-12 17:32",
+   "publicacion_iso": "2026-12-14T17:32:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39101601",
+     "ampolletas halógenas",
+     4,
+     "Ampolleta halógena tipo CP-70, 1000 W, 230 V, base GX9.5 (dos pines). Según ficha técnica adjunta."
+    ],
+    [
+     "39111605",
+     "Iluminación paisajística y de zona",
+     10,
+     "Luminaria LED peatonal/alumbrado público 160 W, 220 V AC, IP65 (impermeable), luz fría 5000 K, eficiencia mínima 120 lm/W, factor de potencia =0,95, con soporte para poste y certificación SEC. Garantía mínima 1 año. Según ficha técnica adjunta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requieren 4 ampolletas halógenas CP-70 1000 W 230 V base GX9.5 y 10 luminarias LED peatonales 160 W, 220 V, IP65 (impermeables), luz fría 5000 K, eficiencia mín. 120 lm/W, con certificación SEC, según ficha técnica adjunta. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 4 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria). Adjuntar ficha técnica del producto ofertado.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador",
+    "grupo electrógeno"
+   ],
+   "nueva": true,
+   "codigo": "1403-597-COT26",
+   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 292460,
+   "cierre_iso": "2026-12-15T17:45:00-03:00",
+   "publicacion": "14-12 17:43",
+   "publicacion_iso": "2026-12-14T17:43:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "15101505",
+     "Diesel",
+     100,
+     "Petróleo diésel, en litros, para generador estacionario y portátil."
+    ],
+    [
+     "15101507",
+     "Bencina",
+     60,
+     "Bencina 93 octanos, en litros, para mototronzadora, motobomba y equipamiento menor."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requieren 100 litros de petróleo diésel para generador estacionario y portátil, y 60 litros de bencina 93 octanos para moto-tronzadora, motobomba y equipamiento menor. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 2 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria).",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
