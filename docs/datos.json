@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T14:00:36.330343-03:00",
+ "actualizado": "2026-12-15T15:00:28.310808-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 176,
@@ -202,6 +202,36 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "4609-357-COT26",
+   "nombre": "SERVICIO INTEGRAL DE PRODUCCION EVENTO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-17T14:00:00-03:00",
+   "publicacion": "15-12 14:33",
+   "publicacion_iso": "2026-12-15T14:33:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "SERVICIO INTEGRAL DE PRODUCCION RECREACION INFANTIL (Detalles en TDR adjunto)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-357-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SERVICIO INTEGRAL DE PRODUCCION EVENTO",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "difusión"
@@ -233,6 +263,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4609-350-COT26",
+   "nombre": "MATERIALES DE DIFUSION",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 630000,
+   "cierre_iso": "2026-12-15T14:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusion"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-350-COT26",
+   "primera_vista_iso": "2026-12-10T15:00:28-03:00",
+   "removida_iso": "2026-12-15T15:00:28-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1426103-38-COT26",
    "nombre": "Adquisición de material impreso para comunicaciones de la  Dirección Regional de Aysén ",
@@ -701,44 +749,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-580-COT26",
    "primera_vista_iso": "2026-12-07T19:00:37-03:00",
    "removida_iso": "2026-12-08T20:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3797-573-COT26",
-   "nombre": "TOLDO PROGRAMA OLN",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 250000,
-   "cierre_iso": "2026-12-08T14:42:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-573-COT26",
-   "primera_vista_iso": "2026-12-04T14:00:29-03:00",
-   "removida_iso": "2026-12-08T15:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3797-575-COT26",
-   "nombre": "TARJETA DE MEMORIA PROGRAMA OLN",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 100000,
-   "cierre_iso": "2026-12-08T14:31:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisual",
-    "difusión",
-    "registro audiovisual"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-575-COT26",
-   "primera_vista_iso": "2026-12-04T15:00:26-03:00",
-   "removida_iso": "2026-12-08T15:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
