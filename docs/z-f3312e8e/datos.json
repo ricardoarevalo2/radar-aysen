@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T16:00:25.446732-03:00",
+ "actualizado": "2026-12-15T17:00:26.133479-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 179,
+ "total_region": 181,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,173 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": true,
-   "codigo": "1005-27-COT26",
-   "nombre": "COMPRA DE HORNO ELECTRICO ",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Dirección de Vialidad - XI Región - Provincia Puerto Aysen",
-   "monto": 220000,
-   "cierre_iso": "2026-12-15T16:00:00-03:00",
-   "publicacion": "14-12 15:22",
-   "publicacion_iso": "2026-12-14T15:22:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "52141502",
-     "Hornos microondas domésticos",
-     1,
-     "•\t1 Horno eléctrico: Debe tener una capacidad mínima de 100 litros. Corriente estándar de 220 V."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-27-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Dirección de Vialidad de la Provincia de Aysén (Administración Directa) requiere realizar compra de artefacto para equipamiento de cocina, destinada a funcionarios de Conservacion por administración directa, producto de la contingencia de cierre del Puente Presidente Ibañez en la ciudad de Puerto Aysen, y poder realizar colación en las instalaciones de la Oficina Provincial, evitando el traslado a sus domicilios por el alto tráfico vehicular que existirá por las vías alternativas, y tiempos d",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "cable eléctrico",
-    "electricidad",
-    "eléctrico",
-    "eléctricos",
-    "interruptor",
-    "transformador"
-   ],
-   "nueva": true,
-   "codigo": "1182705-263-COT26",
-   "nombre": "MATERIALES  PARA TNS EN ELECTRICIDAD CFT AYSEN SEDE COYHAIQUE, FOLIO N°275",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "monto": 1910000,
-   "cierre_iso": "2026-12-15T16:10:00-03:00",
-   "publicacion": "14-12 16:07",
-   "publicacion_iso": "2026-12-14T16:07:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "Tacómetro sin contacto, modelo UT-373 (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "Variac monofásico, 250 VAC, 2 kva (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     2,
-     "Set de desatornilladores, de Precisión, aislados Ingco 6 piezas"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     5,
-     "Interruptor Diferencial, 2 polos, 25 A ,30mA, tipo A (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Transformador, 220v A 24v, 500 MA (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     50,
-     "Salida de caja, con hilo, 16mm EMT (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     50,
-     "Salida de Caja, Con hilo, 20mm EMT (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "Megohmetro, medidor de resistencia de aislación UT511 (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     1,
-     "Medidor de Potencia, Armónico de Pinza, modelo UT-243 (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     20,
-     "Set de cintas aisladoras, Auto extinguibles, 19mm x 20m, negra (5), roja (5), blanca (5) y verde (5).(OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Cable Eléctrico, de 1 x 2,5mm2 blanco 10 metro (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Cable Eléctrico, de 1 x 2,5mm2 Rojo 10 metros. (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Cable Eléctrico, de 1 x2,5mm2 Verde 10 metros. (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Cable Eléctrico, de 1 x 1,5mm2 Blanco 10 metros. (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Cable Eléctrico, de 1 x 1,5mm2 Rojo 10 metros. (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     4,
-     "Cable Eléctrico, de 1 x 1,5mm2 Verde 10 metros. (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     20,
-     "Interruptor Doble, Tipo 9/24. (OBLIGACION: se solicita adjuntar cotización)"
-    ],
-    [
-     "60106104",
-     "Materiales de enseñanza de electricidad o electrónica",
-     20,
-     "Interruptor Simple, Tipo 9/24. (OBLIGACION: se solicita adjuntar cotización)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-263-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere la compra de materiales eléctricos para taller de la carrera de Técnico de Nivel Superior en Electricidad, Los productos deben ser entregados en oficinas ubicada en José Miguel Carrera 133, Coyhaique. (OBLIGACION: se solicita adjuntar cotización).",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -1220,6 +1053,47 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1182705-263-COT26",
+   "nombre": "MATERIALES  PARA TNS EN ELECTRICIDAD CFT AYSEN SEDE COYHAIQUE, FOLIO N°275",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "monto": 1910000,
+   "cierre_iso": "2026-12-15T16:10:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "cable eléctrico",
+    "electricidad",
+    "eléctrico",
+    "eléctricos",
+    "interruptor",
+    "transformador"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-263-COT26",
+   "primera_vista_iso": "2026-12-14T17:00:26-03:00",
+   "removida_iso": "2026-12-15T17:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1005-27-COT26",
+   "nombre": "COMPRA DE HORNO ELECTRICO ",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "monto": 220000,
+   "cierre_iso": "2026-12-15T16:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1005-27-COT26",
+   "primera_vista_iso": "2026-12-14T16:00:35-03:00",
+   "removida_iso": "2026-12-15T17:00:26-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-603-COT26",
    "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FISABS 2442_URY 2457",
