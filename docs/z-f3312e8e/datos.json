@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T23:00:24.400867-03:00",
+ "actualizado": "2026-12-15T00:00:28.405517-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 172,
+ "total_region": 171,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,37 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico",
-    "iluminación"
-   ],
-   "nueva": true,
-   "codigo": "4066-608-COT26",
-   "nombre": "SERVICIO INTEGRAL DE MANTENCIÓN, REPARACIÓN ELÉCTRICA Y REPOSICIÓN DE ILUMINACIÓN DEPORTIVA DE LA LOCALIDAD DE PTO. ING. IBAÑEZ.",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 3128700,
-   "cierre_iso": "2026-12-14T23:40:00-03:00",
-   "publicacion": "13-12 23:36",
-   "publicacion_iso": "2026-12-13T23:36:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "42191701",
-     "Servicio eléctrico o de gas médico",
-     1,
-     "SERVICIO INTEGRAL DE MANTENCIÓN, REPARACIÓN ELÉCTRICA Y REPOSICIÓN DE ILUMINACIÓN DEPORTIVA DE LOS RECINTOS DENOMINADOS GIMNASIO IND DE PUERTO ING. IBÁÑEZ Y CANCHA SINTETICA DE SECTOR COSTANERA DE PTO. IBÁÑEZ, SEGUN TERMINOS DE REFERENCIA ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-608-COT26",
-   "sin_detalle": false,
-   "descripcion": "LA ILUSTRE MUNICIPALIDAD DE RIO IBAÑEZ, REQUIERE SERVICIO INTEGRAL DE REPARACION, MANTENCION Y REPOSICION ELECTRICA / ILUMINACION, PARA RECINTOS DEPORTIVOS DE PUERTO IBÁÑEZ, DENOMINADO GIMNASIO IND DE PTO. IBAÑEZ Y CANCHA SINTETICA SECTOR COSTANERA DE PUERTO IBÁÑEZ. EL OFERENTE DEBE PRESENTAR PATENTE COMERCIAL VIGENTE, REQUISITO OBLIGATORIO.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -1343,6 +1312,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-608-COT26",
+   "nombre": "SERVICIO INTEGRAL DE MANTENCIÓN, REPARACIÓN ELÉCTRICA Y REPOSICIÓN DE ILUMINACIÓN DEPORTIVA DE LA LOCALIDAD DE PTO. ING. IBAÑEZ.",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 3128700,
+   "cierre_iso": "2026-12-14T23:40:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico",
+    "iluminación"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-608-COT26",
+   "primera_vista_iso": "2026-12-14T00:00:33-03:00",
+   "removida_iso": "2026-12-15T00:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3540-337-COT26",
    "nombre": "Contactor y relé térmico (P.2634)",
