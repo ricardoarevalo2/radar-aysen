@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T09:04:43.096226-03:00",
+ "actualizado": "2026-12-15T10:09:53.715145-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3773,
- "total_aysen": 69,
+ "total_chile": 3786,
+ "total_aysen": 71,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -73,6 +73,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "2495-29-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL CAMPEONATO REGIONAL ZONAL SUR ANFA REGIÓN DE AYSÉN 2027",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DESARROLLO COMUNITARIO · Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 126500000.0,
+   "moneda": "CLP",
+   "publicacion": "15-12 09:14",
+   "publicacion_iso": "2026-12-15T09:14:43.680000-03:00",
+   "cierre": "28-12 15:01",
+   "cierre_iso": "2026-12-28T15:01:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública para contratar el “SERVICIO DE PRODUCCIÓN INTEGRAL CAMPEONATO REGIONAL ZONAL SUR ANFA REGIÓN DE AYSÉN 2027”. Esta iniciativa tiene por objeto ejecutar de manera integral la producción logística y operativa del evento, incluyendo servicios de alojamiento, alimentación, transporte interno, seguridad, transmisión audiovisual, ceremonias oficiales y una feria de emprendimiento, a desarrollarse entre los días 9 y 18 de enero de 2027.\r\n\r\nEl Campeonato Regional Zonal Sur ANFA Región de Aysén 2027 busca fomentar el deporte, dinamizar la economía local y promover como destino turístico a Coyhaique y a la Región de Aysén. Para ello, la competencia oficial se articulará en dos recintos: el Estadio Municipal de Coyhaique (Subsede Coyhaique) y el Estadio ANFA de Puerto Aysén (Sede Puerto Aysén).\r\n\r\nEl encuentro reunirá a 9 delegaciones en total compuesta por 2 delegaciones regionales (Puerto Aysén y Coyhaique) y 7 delegaciones visitantes provenientes del resto de la zona sur del país, conformadas por aproximadamente 23 integrantes cada una, además del cuerpo arbitral y dirigentes oficiales. Asimismo, en la Subsede Coyhaique se habilitará una Feria de Emprendimiento que contará con espacios para 4 emprendimientos locales y 4 food trucks.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública, para contratar el “SERVICIO DE PRODUCCIÓN Y DESARROLLO EXPO PATAGONIA SANTIAGO 2026 Y LANZAMIENTO DE TEMPORADA TURÍSTICA 2027”, está iniciativa busca ser la principal vitr"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-29-LP26"
   }
  ],
  "historial": [

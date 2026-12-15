@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T09:00:27.293801-03:00",
+ "actualizado": "2026-12-15T10:00:25.009221-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 165,
+ "total_region": 171,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -922,6 +922,47 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "ampolleta",
+    "ampolletas",
+    "certificación sec",
+    "iluminación",
+    "luminaria",
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "1403-596-COT26",
+   "nombre": "COMPRA DE AMPOLLETAS HALÓGENAS Y LUMINARIAS LED PEATONALES CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 629860,
+   "cierre_iso": "2026-12-15T17:35:00-03:00",
+   "publicacion": "14-12 17:32",
+   "publicacion_iso": "2026-12-14T17:32:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39101601",
+     "ampolletas halógenas",
+     4,
+     "Ampolleta halógena tipo CP-70, 1000 W, 230 V, base GX9.5 (dos pines). Según ficha técnica adjunta."
+    ],
+    [
+     "39111605",
+     "Iluminación paisajística y de zona",
+     10,
+     "Luminaria LED peatonal/alumbrado público 160 W, 220 V AC, IP65 (impermeable), luz fría 5000 K, eficiencia mínima 120 lm/W, factor de potencia =0,95, con soporte para poste y certificación SEC. Garantía mínima 1 año. Según ficha técnica adjunta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requieren 4 ampolletas halógenas CP-70 1000 W 230 V base GX9.5 y 10 luminarias LED peatonales 160 W, 220 V, IP65 (impermeables), luz fría 5000 K, eficiencia mín. 120 lm/W, con certificación SEC, según ficha técnica adjunta. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 4 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria). Adjuntar ficha técnica del producto ofertado.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "generador",
     "grupo electrógeno"
    ],
@@ -962,6 +1003,120 @@
     "Materiales de física de electricidad"
    ],
    "nueva": true,
+   "codigo": "1195-660-COT26",
+   "nombre": "REPARACION TOMA FUERZA CAMION RECOLECTOR PATENTE SHFK-70",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "Ilustre Municipalidad de Coyhaique",
+   "monto": 7250000,
+   "cierre_iso": "2026-12-16T09:30:00-03:00",
+   "publicacion": "15-12 09:05",
+   "publicacion_iso": "2026-12-15T09:05:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "15121504",
+     "Aceite hidráulico",
+     40,
+     "-20 LTS CAMBIO DE ACEITE 80W90\n-20 LTS CAMBIO DE ACEITE 15W40"
+    ],
+    [
+     "15121520",
+     "Lubricantes de uso general",
+     28,
+     "-28 puntos de engrase de maquina"
+    ],
+    [
+     "31251501",
+     "Actuadores eléctricos",
+     4,
+     "-Reparacion electrica conectores de luces incluyendo cambio de fusibles.\n-Revision y reparacion cortes electricos incluyendo focos y luces laterales.\n-Revision por consumo excecivo de luces.\n-Reparacion sensor electrico alzavidrio"
+    ],
+    [
+     "31251506",
+     "Actuadores por engranajes",
+     1,
+     "-1 recambio de toma fuerza de sistema de recoleccion del camion."
+    ],
+    [
+     "39121104",
+     "Centros de control de motor",
+     1,
+     "-Mantencion de motor"
+    ],
+    [
+     "40161525",
+     "Soportes de filtros",
+     3,
+     "-Recambio filtro de combustible\n-Recambio filtro de aire\n-Recambio filtro separador 10 micras azul"
+    ],
+    [
+     "47132102",
+     "Kits de limpieza de uso general",
+     1,
+     "-Limpieza de motor, cabina y carroseria completa."
+    ],
+    [
+     "60104906",
+     "Kits de batería",
+     1,
+     "-1 revision de bateria y conectores"
+    ],
+    [
+     "78131602",
+     "Almacenaje de documentos en carpetas",
+     1,
+     "-Gestion de revicion tecnica."
+    ],
+    [
+     "78180101",
+     "Reparación y pintura carrocerías",
+     2,
+     "-Reparacion cintas reflectantes de la carroseria\n-Reparacion tirante puerta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-660-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE REALIZAR SET DE REPARACIONES A CAMION RECOLECTOR MODELO ACCELO PATENTE SHFK-70, SE ADJUNTA EL DETALLE COMPLETO DE REPACIONES NECESARIAS, DONDE SE DEBE CONTEMPLAR REPUESTOS Y MANO DE OBRA. SE DARA PRIORIDAD A PROVEEDOR LOCAR QUE CONTENGA UN LUGAR VIGILADO PARA RESGUARDO DE CAMION, LOS INSUMOS DEBEN SER ORIGINALES.SE ADJUNTA PADRON DE CAMION Y DETALLES DE LAS REPARACIONES A CONSIDERAR.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1233615-1101-COT26",
+   "nombre": "JGS SOL-2026-02323 Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "unidad": "Servicio Local de Educación Pública Aysén",
+   "monto": 815150,
+   "cierre_iso": "2026-12-16T10:00:00-03:00",
+   "publicacion": "15-12 09:31",
+   "publicacion_iso": "2026-12-15T09:31:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "52152010",
+     "Termos domésticos",
+     1,
+     "Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker EN PUERTO BETRAND, DE ACUERDO A DETALLE ANEXO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1101-COT26",
+   "sin_detalle": false,
+   "descripcion": "Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "nueva": true,
    "codigo": "1233615-1090-COT26",
    "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -982,6 +1137,120 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
    "sin_detalle": false,
    "descripcion": "Según detalle adjunto, despacho incluido a Chile Chico.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1201-237-COT26",
+   "nombre": "ADQUISICIÓN DE MATERIALES DE ASEO",
+   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+   "unidad": "I.N.D. REGION XI",
+   "monto": 1020000,
+   "cierre_iso": "2026-12-16T15:00:00-03:00",
+   "publicacion": "15-12 09:11",
+   "publicacion_iso": "2026-12-15T09:11:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "12141901",
+     "Cloro Cl",
+     2,
+     "CLORO GEL, SEGUN BASES ADJUNTAS."
+    ],
+    [
+     "12141901",
+     "Cloro Cl",
+     2,
+     "CLORO, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "14111703",
+     "Toallas de papel",
+     35,
+     "TOALLA NOVA, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "14111704",
+     "Papel higiénico",
+     30,
+     "PAPEL HIGENICO, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "42181508",
+     "Paños limpiadores para el equipo de diagnóstico",
+     1,
+     "PAÑO MICROFIBRA, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "46181504",
+     "Guantes protectores",
+     2,
+     "GUANTES, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "47101505",
+     "Equipo para manipulación de cloro",
+     50,
+     "PASTILLAS PARA ESTANQUE, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "47121701",
+     "Bolsas de basura",
+     4,
+     "BOLSA DE BASURA, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "47131608",
+     "Cepillos para aseos",
+     4,
+     "LIMPIAVIDRIOS, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "47131619",
+     "Cabezas de trapero",
+     10,
+     "TRAPERO MICROFIBRA DE 50X70 UNIDAD, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "47131816",
+     "Desodorantes",
+     2,
+     "AROMATIZANTE ELÉCTRICO, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "53131606",
+     "Desodorantes",
+     12,
+     "DESODORANTE AMBIENTAL, SEGUN BASES ADJUNTAS"
+    ],
+    [
+     "53131628",
+     "Shampoo",
+     2,
+     "SILICONA, SEGUN BASES ADJUNAS"
+    ],
+    [
+     "53131628",
+     "Shampoo",
+     1,
+     "RENOVADOR DE GOMA, SEGUN BASES ADJUNAS"
+    ],
+    [
+     "53131628",
+     "Shampoo",
+     1,
+     "SHAMPOO, SEGUN BASES ADJUNAS"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-237-COT26",
+   "sin_detalle": false,
+   "descripcion": "La necesidad de comprar Materiales de Aseo para las dependencias de la dirección\nRegional de Aysen.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
