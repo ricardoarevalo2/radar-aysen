@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T17:00:26.133479-03:00",
+ "actualizado": "2026-12-15T18:00:35.401925-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 181,
+ "total_region": 176,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad"
-   ],
-   "nueva": true,
-   "codigo": "1182705-264-COT26",
-   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "monto": 253350,
-   "cierre_iso": "2026-12-15T17:00:00-03:00",
-   "publicacion": "14-12 16:55",
-   "publicacion_iso": "2026-12-14T16:55:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "82101502",
-     "Publicidad en carteles",
-     1,
-     "Pendón Araña con logo institucional de 215x210cm, estructura + PAE con adhesivos. (Antes de la impresión se requiere aprobación del arte y colores que irán en el pendón).OBLIGATORIO: ADJUNTAR FICHA TECNICA Y COTIZACION."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar ficha técnica)",
-   "motivo_ia": "Requiere pendón institucional con impresión, afín a servicios de publicidad y difusión visual.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -101,6 +71,66 @@
    "sin_detalle": false,
    "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
    "motivo_ia": "Sirve para difusión de campaña regional, afín a medios de comunicación y publicidad.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitaria"
+   ],
+   "nueva": true,
+   "codigo": "886182-311-COT26",
+   "nombre": "Adquisición e instalación de adhesivos empavonados y señalética gráfica – DCSyH_ FISABS 2519  ",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Universidad de Aysen",
+   "monto": 1208065,
+   "cierre_iso": "2026-12-16T18:00:00-03:00",
+   "publicacion": "15-12 17:46",
+   "publicacion_iso": "2026-12-15T17:46:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     2,
+     "Servicio de impresión con instalación de adhesivo empavonado de 90 micras (120 x 145 cm) con logo y leyenda institucional según diseños adjuntos. Incluir cortes necesarios y servicio de instalación completo en terreno para la sede de la Universidad, ubicada en Francisco Bilbao N° 449, Coyhaique. Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de provisión e instalación completa de adhesivo empavonado negro blackout (liso, sin diseño, para oscuridad y privacidad total, ya que es una sala espejo) en vidrios del Box CAPS, Campus Errázuriz (Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Especificaciones: cubrir 2 paños de 267 x 74 cm y 280 x 208 cm aprox. Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de provisión e instalación completa de lámina adhesiva empavonado color blanco (lisa, sin diseño, para privacidad visual) de 260 cm de alto x 73 cm de ancho aprox., en sala técnica del CAPS, Campus Errázuriz (Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de diseño, confección e impresión de señaléticas en trovicel de 32 x 12 cm., según imagen de diseño referencial adjunto, para académicos y espacios comunes. Debe incluir cinta doble contacto para su instalación y entrega en sede Francisco Bilbao N° 449, Coyhaique, previa coordinación con la Unidad Requirente."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de diseño, confección e instalación de gráfica en trovicel de 60 x 30 cm y 5 mm de espesor, según imagen de diseño referencial adjunto.  Debe incluir 4 distanciadores metálicos e instalación en Campus ubicado en Presidente Errázuriz N° 532, Coyhaique, previa coordinación con la Unidad Requirente."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de diseño, confección e impresión de ruleta gráfica, según imagen de diseño referencial adjunto, para actividades del CAPS (Depto. Ciencias Sociales y Humanidades). Entrega en Coyhaique, previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-311-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir adhesivos empavonados (impresión con diseño, blackout negro y blanco) y artículos de señalética en trovicel/ruleta gráfica para el Depto. de Ciencias Sociales y Humanidades. El servicio debe incluir confección e instalación en dependencias de Coyhaique (Francisco Bilbao N° 449 y Presidente Errázuriz N° 532). Se podría seleccionar oferta con menor valor, siempre y cuando cumpla con todas las EETT requeridas.",
+   "motivo_ia": "Aplica por servicio de diseño, impresión y confección gráfica afín al área de producción visual.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -166,6 +196,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1182705-264-COT26",
+   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "monto": 253350,
+   "cierre_iso": "2026-12-15T17:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
+   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
+   "removida_iso": "2026-12-15T18:00:35-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1182705-262-COT26",
    "nombre": "ORNAMENTACION PARA CENTRO DE SIMULACION CLINICA SOLICITUD N°0279",
