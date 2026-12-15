@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T12:00:25.911681-03:00",
+ "actualizado": "2026-12-15T13:00:31.669623-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 177,
+ "total_region": 179,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": false,
-   "codigo": "1746-287-COT26",
-   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "unidad": "Seremi de Salud XI Región",
-   "monto": 800000,
-   "cierre_iso": "2026-12-15T12:00:00-03:00",
-   "publicacion": "14-12 10:42",
-   "publicacion_iso": "2026-12-14T10:42:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "85111612",
-     "Servicios de prevención o control de enfermedades respiratorias",
-     1,
-     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-287-COT26",
-   "sin_detalle": false,
-   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "motivo_ia": "Sirve para difusión de campaña regional, afín a medios de comunicación y publicidad.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -198,6 +168,36 @@
    "sin_detalle": false,
    "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción de evento para el cierre del año 2026, dirigido a los niños y niñas de Villa O’Higgins y a sus familias. Se estima una participación de 40 personas.SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO.",
    "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "nueva": false,
+   "codigo": "1746-287-COT26",
+   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
+   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+   "unidad": "Seremi de Salud XI Región",
+   "monto": 800000,
+   "cierre_iso": "2026-12-16T13:17:00-03:00",
+   "publicacion": "14-12 10:42",
+   "publicacion_iso": "2026-12-14T10:42:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "85111612",
+     "Servicios de prevención o control de enfermedades respiratorias",
+     1,
+     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-287-COT26",
+   "sin_detalle": false,
+   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
+   "motivo_ia": "Sirve para difusión de campaña regional, afín a medios de comunicación y publicidad.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -739,24 +739,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-575-COT26",
    "primera_vista_iso": "2026-12-04T15:00:26-03:00",
    "removida_iso": "2026-12-08T15:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-565-COT26",
-   "nombre": "MANTENIMIENTO DE LOS 298.393 KILOMETROS Y REPARACIÓN DE PARABRISAS DE VEHÍCULO FISCAL N°263, BWPK-63",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 979132,
-   "cierre_iso": "2026-12-08T13:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-565-COT26",
-   "primera_vista_iso": "2026-12-07T13:00:29-03:00",
-   "removida_iso": "2026-12-08T14:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

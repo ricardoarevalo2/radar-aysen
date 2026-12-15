@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T12:00:25.911681-03:00",
+ "actualizado": "2026-12-15T13:00:31.669623-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 177,
+ "total_region": 179,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -22,71 +22,9 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
-    "ampolleta",
-    "ampolletas"
-   ],
-   "nueva": false,
-   "codigo": "3540-338-COT26",
-   "nombre": "Ampolletas bipin dicroica (P.2653)",
-   "organismo": "Ejercito de Chile",
-   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
-   "monto": 110000,
-   "cierre_iso": "2026-12-15T12:00:00-03:00",
-   "publicacion": "10-12 15:04",
-   "publicacion_iso": "2026-12-10T15:04:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39101601",
-     "ampolletas halógenas",
-     2,
-     "Ampolleta bipin dicroica 24v 50w equivalente a John Deere. Para uso en bulldozer John Deere mod.850J, año:2017, vin:1T0850JXJHD311416, motor: RG6090L129898"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-338-COT26",
-   "sin_detalle": false,
-   "descripcion": "Ofertar indicando plazo de entrega y datos de contacto. Se privilegiará proveedor de la región o que cuente con sucursal en Coyhaique y luego precio. Este proceso no considera ítem flete ni cargos adicionales, los costos deben estar incluidos en los valores unitarios.\n(LEER TÉRMINOS DE REFERENCIA ADJUNTO).",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "aire acondicionado",
-    "climatización"
-   ],
-   "nueva": true,
-   "codigo": "3797-596-COT26",
-   "nombre": "EQUIPO CLIMATIZACION MOVIL PORTATIL",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 600000,
-   "cierre_iso": "2026-12-15T12:25:00-03:00",
-   "publicacion": "14-12 12:21",
-   "publicacion_iso": "2026-12-14T12:21:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "73161517",
-     "Servicios de fabricación de equipo de aire acondicionado, ventilación o refrigeración",
-     1,
-     "equipo de climatización móvil portátil 12.000 BTU"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-596-COT26",
-   "sin_detalle": false,
-   "descripcion": "EQUIPO CLIMATIZACION MOVIL PORTATIL PARA RECURSO HUMANO",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
     "alargador"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1057062-603-COT26",
    "nombre": "Adquisición artículos de Librería para talleres DGDE y experiencia estudiantil- FISABS 2442_URY 2457",
    "organismo": "UNIVERSIDAD DE AYSEN",
@@ -975,6 +913,144 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "911089-132-COT26",
+   "nombre": "ADQUISICION DE MATERIALES DE ELECTRICIDAD PARA UNA VF",
+   "organismo": "Zona de Bienestar \"Coyhaique\"",
+   "unidad": "Zona de Bienestar Coyhaique",
+   "monto": 200000,
+   "cierre_iso": "2026-12-16T12:40:00-03:00",
+   "publicacion": "15-12 12:37",
+   "publicacion_iso": "2026-12-15T12:37:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "31161503",
+     "Clavo-tornillo",
+     1,
+     "01 TORNILLO VOLC PFN 6X1 250 UNIDADES"
+    ],
+    [
+     "31162308",
+     "Paneles de montaje",
+     5,
+     "05 PANEL LED EMP CIRC 6W LC"
+    ],
+    [
+     "31261501",
+     "Cubiertas y cajas de plástico",
+     1,
+     "01 PACK 5 CAJAS CHUQUI BTICINO"
+    ],
+    [
+     "39121205",
+     "Canaletas para cables",
+     13,
+     "13 CANALETAS PVC CAFE 20X10MM 2 MT"
+    ],
+    [
+     "39121402",
+     "Enchufes eléctricos",
+     4,
+     "04 ENCHUFE 10A TRIPLE GENESIS BLANCO"
+    ],
+    [
+     "39121431",
+     "Conectores estancos de cables",
+     1,
+     "01 CABLE L/H H07Z1-K 1,5 VD 25M P"
+    ],
+    [
+     "39121431",
+     "Conectores estancos de cables",
+     1,
+     "01 CABLE L/H H07Z1-K 1,5 BC 25M P"
+    ],
+    [
+     "39121431",
+     "Conectores estancos de cables",
+     1,
+     "01 CABLE L/H H07Z1-K 1,5 RJ 25M P"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=911089-132-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE SOLICITA LA ADQUISICION DE MATERIALES DE ELECTRICIDAD PARA UNA VF UBICADA EN BAQUEDANO 26, COYHAIQUE\n\nSE SOLICITA LLENAR EL ANEXO QUE SE ADJUNTA (DECLARACION JURADA SIMPLE) PARA LOS OFERENTES POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACION",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Interruptores, controles y relés"
+   ],
+   "nueva": true,
+   "codigo": "1403-603-COT26",
+   "nombre": "COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 259938,
+   "cierre_iso": "2026-12-16T13:00:00-03:00",
+   "publicacion": "15-12 12:04",
+   "publicacion_iso": "2026-12-15T12:04:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "15121802",
+     "Lubricantes anticorrosivos",
+     2,
+     "ANTICORROSIVO ESTRUCT RJ 1GL"
+    ],
+    [
+     "27111515",
+     "Taladro de mano o empuje",
+     1,
+     "KIT TALADRO 12V + HERRAMIENTAS MANUALES"
+    ],
+    [
+     "31211803",
+     "Diluyentes para pinturas y barnices",
+     2,
+     "DILUYENTE SINTÉTICO 1LT"
+    ],
+    [
+     "31211904",
+     "Brochas",
+     2,
+     "BROCHA CAL CONDOR 5 8X4 20"
+    ],
+    [
+     "31211906",
+     "Rodillos de pintar",
+     2,
+     "RODILLO CHIPORRO NAT 50MM 18CM"
+    ],
+    [
+     "39121551",
+     "Piezas de reflector",
+     6,
+     "REFLECTOR LES 70W LF NEGRO"
+    ],
+    [
+     "40142008",
+     "Mangueras para agua",
+     1,
+     "MANGUERA ECO 1 2 15M C ACC"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-603-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 02 DÍA HÁBIL DE PLAZO",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "eléctrico"
@@ -1216,6 +1292,44 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-596-COT26",
+   "nombre": "EQUIPO CLIMATIZACION MOVIL PORTATIL",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 600000,
+   "cierre_iso": "2026-12-15T12:25:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado",
+    "climatización"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-596-COT26",
+   "primera_vista_iso": "2026-12-14T13:00:27-03:00",
+   "removida_iso": "2026-12-15T13:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "3540-338-COT26",
+   "nombre": "Ampolletas bipin dicroica (P.2653)",
+   "organismo": "Ejercito de Chile",
+   "monto": 110000,
+   "cierre_iso": "2026-12-15T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolleta",
+    "ampolletas"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-338-COT26",
+   "primera_vista_iso": "2026-12-10T16:00:27-03:00",
+   "removida_iso": "2026-12-15T13:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "620956-46-COT26",
    "nombre": "Materiales para manención",
