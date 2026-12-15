@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T18:00:35.401925-03:00",
+ "actualizado": "2026-12-15T19:00:28.387043-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 176,
+ "total_region": 175,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -477,6 +477,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1458-42-COT26",
    "sin_detalle": false,
    "descripcion": "La Secretaría Regional Ministerial de Desarrollo Social y Familia de la Región de Aysén requiere contratar la instalación de piso flotante en oficinas del segundo nivel ubicadas en su edificio institucional, de calle Riquelme N°372, Coyhaique y la instalación de un calefont en la cocina del mismo edificio",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "4778-433-COT26",
+   "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos y Servicios Generales",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-16T16:00:00-03:00",
+   "publicacion": "15-12 15:50",
+   "publicacion_iso": "2026-12-15T15:50:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "30201803",
+     "Unidades para contenedores",
+     1,
+     "- SERVICIO ARRIENDO CONTAINER DESTINADO A BODEGA REAS PARA RESIDUOS ESPECIALES DEL HRC POR 12 MESES\n- TAMAÑO MÍNIMO: 40 PIES\n- EQUIPAMIENTO: EQUIPO AIRE ACONDICIONADO 12.000 BTU"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-433-COT26",
+   "sin_detalle": false,
+   "descripcion": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES - PRECIO DEBE INCLUIR COSTOS DE INSTALACIÓN Y/O FLETE - DEBE ADJUNTAR COTIZACIÓN/FICHA TÉCNICA DE LO OFERTADO - DEBE AJUSTARSE A LAS ESPECIFICACIONES SEÑALADAS",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
