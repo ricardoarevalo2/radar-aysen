@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T13:00:24.856654-03:00",
+ "actualizado": "2026-12-16T14:00:28.650046-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 161,
+ "total_region": 157,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": false,
-   "codigo": "1746-287-COT26",
-   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "unidad": "Seremi de Salud XI Región",
-   "monto": 800000,
-   "cierre_iso": "2026-12-16T13:17:00-03:00",
-   "publicacion": "14-12 10:42",
-   "publicacion_iso": "2026-12-14T10:42:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "85111612",
-     "Servicios de prevención o control de enfermedades respiratorias",
-     1,
-     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-287-COT26",
-   "sin_detalle": false,
-   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN. CUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "motivo_ia": "Sirve para difusión de campaña regional, afín a medios de comunicación y publicidad.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -131,36 +101,6 @@
    "sin_detalle": false,
    "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar ficha técnica)",
    "motivo_ia": "Requiere pendón institucional con impresión, afín a servicios de publicidad y difusión visual.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisual"
-   ],
-   "nueva": true,
-   "codigo": "2042-473-COT26",
-   "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
-   "organismo": "I MUNICIPALIDAD DE TORTEL",
-   "unidad": "Ilustre Municipalidad de Tortel",
-   "monto": 868000,
-   "cierre_iso": "2026-12-17T13:00:00-03:00",
-   "publicacion": "16-12 11:47",
-   "publicacion_iso": "2026-12-16T11:47:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "86141702",
-     "Tecnología audiovisual",
-     1,
-     "MONITOR  , TELON  MURAL , TECLADO  INALAMBRICO, PRESENTADOR PUNTERO LASER , PAD APOYA MUÑECAS , ESTO SEGUN  CANTIDAD Y  ESPECIFICACIONES  EN  ANEXO  ADJUNTO   .-"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
-   "sin_detalle": false,
-   "descripcion": "ADQUISICION  DE  EQUIPAMIENTO  ,  PARA   FORTALECER LA  CAPACIDAD   OERATIVA   DE  LA   OICINA  LOCAL  DE  LA   NIÑEZ,  ADJUNTAR   COTIZACION  ESTABLECIENDO   PLAZO   Y   LUGAR  DE  ENTREGA.",
-   "motivo_ia": "Adquisición de equipamiento audiovisual y tecnológico afín al giro de la empresa.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -340,6 +280,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1746-287-COT26",
+   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
+   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+   "monto": 800000,
+   "cierre_iso": "2026-12-16T13:17:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-287-COT26",
+   "primera_vista_iso": "2026-12-14T11:00:32-03:00",
+   "removida_iso": "2026-12-16T14:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1343644-124-COT26",
    "nombre": "SERVICIO DE PRODUCCIÓN PARA ACTIVIDAD FAMILIAR LAGO CISNES",

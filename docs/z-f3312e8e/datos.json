@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T13:00:24.856654-03:00",
+ "actualizado": "2026-12-16T14:00:28.650046-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 161,
+ "total_region": 157,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,72 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Interruptores, controles y relés"
-   ],
-   "nueva": true,
-   "codigo": "1403-603-COT26",
-   "nombre": "COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 259938,
-   "cierre_iso": "2026-12-16T13:00:00-03:00",
-   "publicacion": "15-12 12:04",
-   "publicacion_iso": "2026-12-15T12:04:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "15121802",
-     "Lubricantes anticorrosivos",
-     2,
-     "ANTICORROSIVO ESTRUCT RJ 1GL"
-    ],
-    [
-     "27111515",
-     "Taladro de mano o empuje",
-     1,
-     "KIT TALADRO 12V + HERRAMIENTAS MANUALES"
-    ],
-    [
-     "31211803",
-     "Diluyentes para pinturas y barnices",
-     2,
-     "DILUYENTE SINTÉTICO 1LT"
-    ],
-    [
-     "31211904",
-     "Brochas",
-     2,
-     "BROCHA CAL CONDOR 5 8X4 20"
-    ],
-    [
-     "31211906",
-     "Rodillos de pintar",
-     2,
-     "RODILLO CHIPORRO NAT 50MM 18CM"
-    ],
-    [
-     "39121551",
-     "Piezas de reflector",
-     6,
-     "REFLECTOR LES 70W LF NEGRO"
-    ],
-    [
-     "40142008",
-     "Mangueras para agua",
-     1,
-     "MANGUERA ECO 1 2 15M C ACC"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-603-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 02 DÍA HÁBIL DE PLAZO",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -493,6 +427,43 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador",
+    "grupo electrógeno"
+   ],
+   "nueva": true,
+   "codigo": "1403-597-COT26",
+   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 292460,
+   "cierre_iso": "2026-12-17T13:04:00-03:00",
+   "publicacion": "14-12 17:43",
+   "publicacion_iso": "2026-12-14T17:43:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "15101505",
+     "Diesel",
+     100,
+     "Petróleo diésel, en litros, para generador estacionario y portátil."
+    ],
+    [
+     "15101507",
+     "Bencina",
+     60,
+     "Bencina 93 octanos, en litros, para mototronzadora, motobomba y equipamiento menor."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requieren 100 litros de petróleo diésel para generador estacionario y portátil, y 60 litros de bencina 93 octanos para moto-tronzadora, motobomba y equipamiento menor. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 2 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria).",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
@@ -567,6 +538,24 @@
  ],
  "historial": [
   {
+   "codigo": "1403-603-COT26",
+   "nombre": "COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 259938,
+   "cierre_iso": "2026-12-16T13:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Interruptores, controles y relés"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-603-COT26",
+   "primera_vista_iso": "2026-12-15T13:00:31-03:00",
+   "removida_iso": "2026-12-16T14:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "911089-132-COT26",
    "nombre": "ADQUISICION DE MATERIALES DE ELECTRICIDAD PARA UNA VF",
    "organismo": "Zona de Bienestar \"Coyhaique\"",
@@ -633,25 +622,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-660-COT26",
    "primera_vista_iso": "2026-12-15T10:00:25-03:00",
    "removida_iso": "2026-12-16T10:00:27-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-597-COT26",
-   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 292460,
-   "cierre_iso": "2026-12-15T17:45:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador",
-    "grupo electrógeno"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
-   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
-   "removida_iso": "2026-12-15T18:00:35-03:00",
    "estado_api": null,
    "adj_nombre": null,
    "adj_monto": null,
