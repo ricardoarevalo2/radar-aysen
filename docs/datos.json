@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T15:00:25.253851-03:00",
+ "actualizado": "2026-12-16T16:00:28.563486-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 160,
+ "total_region": 153,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -139,7 +139,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4609-357-COT26",
    "nombre": "SERVICIO INTEGRAL DE PRODUCCION EVENTO",
    "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
@@ -748,24 +748,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4144-362-COT26",
    "primera_vista_iso": "2026-12-06T10:00:27-03:00",
    "removida_iso": "2026-12-10T10:00:34-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "272-18-COT26",
-   "nombre": "SERVICIO INTEGRAL DE CATERING, PRESENTACIÓN DIGITAL Y EQUIPAMIENTO PARA CEREMONIA DE INAUGURACIÓN DE OBRA DE RIEGO EN CHILE CHICO – SEREMI DE AGRICULTURA DE LA REGIÓN DE AYSÉN",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
-   "monto": 1200000,
-   "cierre_iso": "2026-12-09T16:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=272-18-COT26",
-   "primera_vista_iso": "2026-12-07T14:00:27-03:00",
-   "removida_iso": "2026-12-09T17:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
