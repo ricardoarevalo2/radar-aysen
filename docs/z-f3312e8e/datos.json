@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T11:00:28.569981-03:00",
+ "actualizado": "2026-12-16T12:00:39.841215-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 169,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -524,6 +524,47 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "ampolleta",
+    "ampolletas",
+    "certificación sec",
+    "iluminación",
+    "luminaria",
+    "luminarias"
+   ],
+   "nueva": true,
+   "codigo": "1403-596-COT26",
+   "nombre": "COMPRA DE AMPOLLETAS HALÓGENAS Y LUMINARIAS LED PEATONALES CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 629860,
+   "cierre_iso": "2026-12-17T11:20:00-03:00",
+   "publicacion": "14-12 17:32",
+   "publicacion_iso": "2026-12-14T17:32:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "39101601",
+     "ampolletas halógenas",
+     4,
+     "Ampolleta halógena tipo CP-70, 1000 W, 230 V, base GX9.5 (dos pines). Según ficha técnica adjunta."
+    ],
+    [
+     "39111605",
+     "Iluminación paisajística y de zona",
+     10,
+     "Luminaria LED peatonal/alumbrado público 160 W, 220 V AC, IP65 (impermeable), luz fría 5000 K, eficiencia mínima 120 lm/W, factor de potencia =0,95, con soporte para poste y certificación SEC. Garantía mínima 1 año. Según ficha técnica adjunta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requieren 4 ampolletas halógenas CP-70 1000 W 230 V base GX9.5 y 10 luminarias LED peatonales 160 W, 220 V, IP65 (impermeables), luz fría 5000 K, eficiencia mín. 120 lm/W, con certificación SEC, según ficha técnica adjunta. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 4 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria). Adjuntar ficha técnica del producto ofertado.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
@@ -663,29 +704,6 @@
     "grupo electrógeno"
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
-   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
-   "removida_iso": "2026-12-15T18:00:35-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-596-COT26",
-   "nombre": "COMPRA DE AMPOLLETAS HALÓGENAS Y LUMINARIAS LED PEATONALES CDP PUERTO AYSÉN",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 629860,
-   "cierre_iso": "2026-12-15T17:35:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolleta",
-    "ampolletas",
-    "certificación sec",
-    "iluminación",
-    "luminaria",
-    "luminarias"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
    "primera_vista_iso": "2026-12-14T18:00:27-03:00",
    "removida_iso": "2026-12-15T18:00:35-03:00",
    "estado_api": null,

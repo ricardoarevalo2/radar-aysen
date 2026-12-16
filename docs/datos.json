@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T11:00:28.569981-03:00",
+ "actualizado": "2026-12-16T12:00:39.841215-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 173,
+ "total_region": 169,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -19,7 +19,7 @@
    "motivos": [
     "Ventas y marketing"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1343644-124-COT26",
    "nombre": "SERVICIO DE PRODUCCIÓN PARA ACTIVIDAD FAMILIAR LAGO CISNES",
    "organismo": "I MUNICIPALIDAD DE O HIGGINS",
@@ -161,6 +161,36 @@
    "sin_detalle": false,
    "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar ficha técnica)",
    "motivo_ia": "Requiere pendón institucional con impresión, afín a servicios de publicidad y difusión visual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisual"
+   ],
+   "nueva": true,
+   "codigo": "2042-473-COT26",
+   "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
+   "organismo": "I MUNICIPALIDAD DE TORTEL",
+   "unidad": "Ilustre Municipalidad de Tortel",
+   "monto": 868000,
+   "cierre_iso": "2026-12-17T13:00:00-03:00",
+   "publicacion": "16-12 11:47",
+   "publicacion_iso": "2026-12-16T11:47:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "86141702",
+     "Tecnología audiovisual",
+     1,
+     "MONITOR  , TELON  MURAL , TECLADO  INALAMBRICO, PRESENTADOR PUNTERO LASER , PAD APOYA MUÑECAS , ESTO SEGUN  CANTIDAD Y  ESPECIFICACIONES  EN  ANEXO  ADJUNTO   .-"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
+   "sin_detalle": false,
+   "descripcion": "ADQUISICION  DE  EQUIPAMIENTO  ,  PARA   FORTALECER LA  CAPACIDAD   OERATIVA   DE  LA   OICINA  LOCAL  DE  LA   NIÑEZ,  ADJUNTAR   COTIZACION  ESTABLECIENDO   PLAZO   Y   LUGAR  DE  ENTREGA.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
