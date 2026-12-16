@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T16:32:20.944740-03:00",
+ "actualizado": "2026-12-16T17:00:57.612694-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 153,
+ "total_region": 151,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -170,6 +170,36 @@
     "Ventas y marketing"
    ],
    "nueva": true,
+   "codigo": "4609-362-COT26",
+   "nombre": "PRODUCCION INTEGRAL SHOW NAVIDEÑO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-17T16:45:00-03:00",
+   "publicacion": "16-12 16:36",
+   "publicacion_iso": "2026-12-16T16:36:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "PRODUCCION INTEGRAL DE SHOW NAVIDEÑO INFANTIL Y CARAVANA NAVIDEÑA 2026, COMUNA DE CHILE CHICO. (Completo detalle en TDR adjunto)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-362-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION PRODUCCION INTEGRAL SHOW NAVIDEÑO",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
    "codigo": "1057062-605-COT26",
    "nombre": "Adquisición de material promocional e impreso institucional para difusión de carreras (FISABS 2640_URY25991)",
    "organismo": "UNIVERSIDAD DE AYSEN",
@@ -247,36 +277,6 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "nueva": false,
-   "codigo": "1746-284-COT26",
-   "nombre": "INSUMOS VARIOS PARA DIFUSIÓN ",
-   "organismo": "",
-   "unidad": "",
-   "monto": null,
-   "cierre_iso": "",
-   "publicacion": "",
-   "publicacion_iso": "",
-   "ofertas": 0,
-   "productos": [
-    [
-     "85111612",
-     "Servicios de prevención o control de enfermedades respiratorias",
-     1,
-     "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-284-COT26",
-   "sin_detalle": false,
-   "descripcion": "INSUMOS VARIOS PARA DIFUSIÓN DE CAMPAÑA REGIONAL DE PREVENCIÓN DEL TABAQUISMO Y ABORDAJE DEL CÁNCER DE PULMÓN.\nCUMPLIR CON LA TOTALIDAD DE LO REQUERIDO EN DOCUMENTO ADJUNTO.",
-   "motivo_ia": "Aplica por requerir difusión comunicacional para campaña regional, afín al giro de medios.",
-   "en_gracia": true,
-   "desaparecida_iso": "2026-12-10T12:00:32-03:00"
   }
  ],
  "historial": [

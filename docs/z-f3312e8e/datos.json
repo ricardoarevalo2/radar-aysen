@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T16:32:20.944740-03:00",
+ "actualizado": "2026-12-16T17:00:57.612694-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 153,
+ "total_region": 151,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,42 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": false,
-   "codigo": "4066-604-COT26",
-   "nombre": "Servicio de Capacitación \"Dia de Campo: Uso y Manejo de Cerco Eléctrico Con Energía Renovable\"",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 750000,
-   "cierre_iso": "2026-12-16T16:53:00-03:00",
-   "publicacion": "14-12 09:06",
-   "publicacion_iso": "2026-12-14T09:06:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "86111604",
-     "Capacitación a empleados",
-     1,
-     "Servicio de Capacitación  para 10 usuarios Prodesal, \"Dia de Campo: uso y manejo del cerco eléctrico con energía renovable\" Se adjunta TDR."
-    ],
-    [
-     "86111604",
-     "Capacitación a empleados",
-     1,
-     "Servicio de Capacitación a Usuarios `prodesal, sobre el uso y manejo de cerco eléctrico, con energía renovables."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-604-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere contratar servicio de Capacitación sobre el uso y manejo de cerco eléctrico con energía renovable para 10 usuarios Prodesal con entrega de un presente a cada asistente al dia de campo en oficina prodesal. Que está fijado para el dia viernes 18 del presente mes y año en Puerto Ingeniero Ibáñez, el horario desde 11:00 hasta las 13:00 hrs.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -617,6 +581,36 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "1286962-95-COT26",
+   "nombre": "DMH/SOL 155 ARRIENDO DE GENERADOR CENTRO RECREACIONAL ALCALDE OSCAR CATALAN SANCHEZ",
+   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "monto": 825000,
+   "cierre_iso": "2026-12-17T16:45:00-03:00",
+   "publicacion": "16-12 16:40",
+   "publicacion_iso": "2026-12-16T16:40:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26111601",
+     "Generadores diesel",
+     1,
+     "ARRIENDO DE GENERADOR POR 30 DÍAS CORRIDOS 3500 w/bencina/ CENTRO RECREACIONAL ALCALDE OSCAR CATALAN SANCHEZ, DE ACUERDO A REQUERIMIENTO ADJUNTO A LA PRESENTE CONTRATACION"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-95-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere el servicio de arriendo de generador por 30 días corridos para el funcionamiento del centro recreativo \"Alcade Oscar Catalán Sánchez\"",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
     "electricidad"
    ],
    "nueva": true,
@@ -727,9 +721,57 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "nueva": true,
+   "codigo": "868-137-COT26",
+   "nombre": "MANTENCION DE CONEXIONES ELECTRICAS DE TABLEROS DEL EDIFICIO EJERCITO   N° 405  GOBIERNO REGIONAL DE AYSEN",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "unidad": "Gobierno Regional de Aysen - XI Región",
+   "monto": 3500000,
+   "cierre_iso": "2026-12-21T12:00:00-03:00",
+   "publicacion": "16-12 16:52",
+   "publicacion_iso": "2026-12-16T16:52:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121311",
+     "Accesorios eléctricos",
+     1,
+     "El Gobierno Regional de Aysén requiere de la mantención de conexiones eléctricas de tableros del edificio ejercito N°405, esto en el marco de una evaluación del estado operativo de las instalaciones eléctricas del edificio de Ejercito N°405"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-137-COT26",
+   "sin_detalle": false,
+   "descripcion": "El Gobierno Regional de Aysén requiere de la mantención de conexiones eléctricas de tableros del edificio ejercito N°405, esto en el marco de una evaluación del estado operativo de las instalaciones eléctricas del edificio de Ejercito N°405.-",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-604-COT26",
+   "nombre": "Servicio de Capacitación \"Dia de Campo: Uso y Manejo de Cerco Eléctrico Con Energía Renovable\"",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 750000,
+   "cierre_iso": "2026-12-16T16:53:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-604-COT26",
+   "primera_vista_iso": "2026-12-14T10:00:27-03:00",
+   "removida_iso": "2026-12-16T17:00:57-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4778-433-COT26",
    "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",
