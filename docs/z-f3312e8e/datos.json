@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T09:00:31.851505-03:00",
+ "actualizado": "2026-12-16T10:00:27.856679-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 170,
+ "total_region": 169,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -20,95 +20,11 @@
  },
  "filas": [
   {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "nueva": true,
-   "codigo": "1195-660-COT26",
-   "nombre": "REPARACION TOMA FUERZA CAMION RECOLECTOR PATENTE SHFK-70",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "Ilustre Municipalidad de Coyhaique",
-   "monto": 7250000,
-   "cierre_iso": "2026-12-16T09:30:00-03:00",
-   "publicacion": "15-12 09:05",
-   "publicacion_iso": "2026-12-15T09:05:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "15121504",
-     "Aceite hidráulico",
-     40,
-     "-20 LTS CAMBIO DE ACEITE 80W90\n-20 LTS CAMBIO DE ACEITE 15W40"
-    ],
-    [
-     "15121520",
-     "Lubricantes de uso general",
-     28,
-     "-28 puntos de engrase de maquina"
-    ],
-    [
-     "31251501",
-     "Actuadores eléctricos",
-     4,
-     "-Reparacion electrica conectores de luces incluyendo cambio de fusibles.\n-Revision y reparacion cortes electricos incluyendo focos y luces laterales.\n-Revision por consumo excecivo de luces.\n-Reparacion sensor electrico alzavidrio"
-    ],
-    [
-     "31251506",
-     "Actuadores por engranajes",
-     1,
-     "-1 recambio de toma fuerza de sistema de recoleccion del camion."
-    ],
-    [
-     "39121104",
-     "Centros de control de motor",
-     1,
-     "-Mantencion de motor"
-    ],
-    [
-     "40161525",
-     "Soportes de filtros",
-     3,
-     "-Recambio filtro de combustible\n-Recambio filtro de aire\n-Recambio filtro separador 10 micras azul"
-    ],
-    [
-     "47132102",
-     "Kits de limpieza de uso general",
-     1,
-     "-Limpieza de motor, cabina y carroseria completa."
-    ],
-    [
-     "60104906",
-     "Kits de batería",
-     1,
-     "-1 revision de bateria y conectores"
-    ],
-    [
-     "78131602",
-     "Almacenaje de documentos en carpetas",
-     1,
-     "-Gestion de revicion tecnica."
-    ],
-    [
-     "78180101",
-     "Reparación y pintura carrocerías",
-     2,
-     "-Reparacion cintas reflectantes de la carroseria\n-Reparacion tirante puerta."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-660-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE REALIZAR SET DE REPARACIONES A CAMION RECOLECTOR MODELO ACCELO PATENTE SHFK-70, SE ADJUNTA EL DETALLE COMPLETO DE REPACIONES NECESARIAS, DONDE SE DEBE CONTEMPLAR REPUESTOS Y MANO DE OBRA. SE DARA PRIORIDAD A PROVEEDOR LOCAR QUE CONTENGA UN LUGAR VIGILADO PARA RESGUARDO DE CAMION, LOS INSUMOS DEBEN SER ORIGINALES.SE ADJUNTA PADRON DE CAMION Y DETALLES DE LAS REPARACIONES A CONSIDERAR.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "POSIBLE",
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1233615-1101-COT26",
    "nombre": "JGS SOL-2026-02323 Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker",
    "organismo": "Servicio Local de Educación Pública Aysén",
@@ -336,7 +252,7 @@
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1201-237-COT26",
    "nombre": "ADQUISICIÓN DE MATERIALES DE ASEO",
    "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
@@ -612,6 +528,48 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
+   "nueva": true,
+   "codigo": "885-1031-COT26",
+   "nombre": "La Contraloría General de la República, requiere el servicio de mantención preventiva de 16 equipos de aire acondicionado del tipo split muro, en la Contraloría Regional de Aysén.",
+   "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+   "unidad": "Contraloría General de la República",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-18T10:00:00-03:00",
+   "publicacion": "16-12 09:48",
+   "publicacion_iso": "2026-12-16T09:48:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102305",
+     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
+     5,
+     "Equipos de aire acondicionado del tipo split muro de 24.000 BTU/h., ubicados en las oficinas de fiscalizadores (en 3er piso) y oficina personal UPAE (en 2do piso)."
+    ],
+    [
+     "72102305",
+     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
+     5,
+     "Equipos de aire acondicionado del tipo split muro de 18.000 BTU/h., ubicados en oficina del Contralor Regional (en 2do piso), en oficina de informático, oficina de abogados (en 1er piso) y Salón Auditorio (en Zócalo)."
+    ],
+    [
+     "72102305",
+     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
+     6,
+     "Equipos de aire acondicionado del tipo split muro de 12.000 BTU/h., ubicados en oficina de secretaria, oficina jefe UCE, secretaria UCE, sala de reuniones UCE (en 3er piso), en oficina de jefe UPAE, oficina secretaria UPAE (en 2do Piso)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=885-1031-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Contraloría General de la República, requiere el servicio de mantención preventiva de 16 equipos de aire acondicionado del tipo split muro, en el edificio institucional de la Contraloría Regional de Aysén del General Carlos Ibáñez del Campo, ubicado en calle Obispo Vielmo N° 275, comuna de Coyhaique.\nSe adjuntan términos de referencia con el detalle de las mantenciones a realizar.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
    "nueva": false,
    "codigo": "761-255-COT26",
    "nombre": "\"Reparación de 5 equipos de aire acondicionado URS Aysén E12643/2026\t\t\t",
@@ -639,6 +597,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1195-660-COT26",
+   "nombre": "REPARACION TOMA FUERZA CAMION RECOLECTOR PATENTE SHFK-70",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 7250000,
+   "cierre_iso": "2026-12-16T09:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-660-COT26",
+   "primera_vista_iso": "2026-12-15T10:00:25-03:00",
+   "removida_iso": "2026-12-16T10:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-597-COT26",
    "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",

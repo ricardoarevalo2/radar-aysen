@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T09:00:31.851505-03:00",
+ "actualizado": "2026-12-16T10:00:27.856679-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 170,
+ "total_region": 169,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -135,6 +135,36 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad"
+   ],
+   "nueva": true,
+   "codigo": "1182705-264-COT26",
+   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "unidad": "FINANZAS",
+   "monto": 253350,
+   "cierre_iso": "2026-12-17T09:29:00-03:00",
+   "publicacion": "14-12 16:55",
+   "publicacion_iso": "2026-12-14T16:55:00-03:00",
+   "ofertas": 2,
+   "productos": [
+    [
+     "82101502",
+     "Publicidad en carteles",
+     1,
+     "Pendón Araña con logo institucional de 215x210cm, estructura + PAE con adhesivos. (Antes de la impresión se requiere aprobación del arte y colores que irán en el pendón).OBLIGATORIO: ADJUNTAR FICHA TECNICA Y COTIZACION."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar ficha técnica)",
+   "motivo_ia": "Requiere pendón institucional con impresión, afín a servicios de publicidad y difusión visual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Ventas y marketing"
@@ -196,24 +226,6 @@
   }
  ],
  "historial": [
-  {
-   "codigo": "1182705-264-COT26",
-   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "monto": 253350,
-   "cierre_iso": "2026-12-15T17:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
-   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
-   "removida_iso": "2026-12-15T18:00:35-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
   {
    "codigo": "1182705-262-COT26",
    "nombre": "ORNAMENTACION PARA CENTRO DE SIMULACION CLINICA SOLICITUD N°0279",
@@ -683,24 +695,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1072-COT26",
    "primera_vista_iso": "2026-12-07T18:00:26-03:00",
    "removida_iso": "2026-12-09T12:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1538639-25-COT26",
-   "nombre": "Servicio de producción integral Rueda de Negocios «Aysén Crece Contigo 2026».",
-   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-09T10:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-25-COT26",
-   "primera_vista_iso": "2026-12-07T12:00:27-03:00",
-   "removida_iso": "2026-12-09T11:00:31-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
