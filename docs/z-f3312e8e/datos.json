@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T10:00:27.856679-03:00",
+ "actualizado": "2026-12-16T11:00:28.569981-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 169,
+ "total_region": 173,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,66 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1101-COT26",
-   "nombre": "JGS SOL-2026-02323 Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 815150,
-   "cierre_iso": "2026-12-16T10:00:00-03:00",
-   "publicacion": "15-12 09:31",
-   "publicacion_iso": "2026-12-15T09:31:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "52152010",
-     "Termos domésticos",
-     1,
-     "Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker EN PUERTO BETRAND, DE ACUERDO A DETALLE ANEXO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1101-COT26",
-   "sin_detalle": false,
-   "descripcion": "Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "nueva": false,
-   "codigo": "1233615-1090-COT26",
-   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "unidad": "Servicio Local de Educación Pública Aysén",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-16T10:16:00-03:00",
-   "publicacion": "10-12 16:17",
-   "publicacion_iso": "2026-12-10T16:17:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "60104905",
-     "Placas de demostración de electricidad",
-     1,
-     "Según archivo adjunto, equipamiento para simulación EMTP Electricidad"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
-   "sin_detalle": false,
-   "descripcion": "Según detalle adjunto, despacho incluido a Chile Chico.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -222,7 +162,7 @@
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "697209-37-COT26",
    "nombre": "Provisión e instalación de un motor eléctrico para portón de corredera",
    "organismo": "MINISTERIO PUBLICO",
@@ -494,6 +434,36 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "nueva": true,
+   "codigo": "1403-615-COT26",
+   "nombre": "SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO DE LAS DIDTINTAS UNIDADES DE GENDARMERIA DE CHILE, REGION DE AYSEN.-",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 1573537,
+   "cierre_iso": "2026-12-17T10:32:00-03:00",
+   "publicacion": "16-12 10:30",
+   "publicacion_iso": "2026-12-16T10:30:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40101701",
+     "Aires acondicionados",
+     7,
+     "SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO PARA LA SUNIDADES DE COYHAIQUE, PUERTO AYSEN Y DIRECCION REGIONAL DE GENDARMERIA DE CHILE, DE LA REGION DE AYSEN"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-615-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9-SE REQUIERE EL SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO DE LAS DISTINTAS UNIDADES DE GENDARMERIA DE CHILE, REGION DE AYSEN, CONDICIONES PARA OFERTAR Y CRITERIOS DE EVALUACION EN DOCUMENTO ADJUNTO DENOMINADO \"REQUERIMIENTO ADMINISTRATIVO DE COMPRA AGIL\"",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "instalación eléctrica"
@@ -519,6 +489,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-35-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZAR; 01 módulo prefabricado transportable, de aproximadamente 6 x 3 m (18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO EN 04 DIAS DE GENERADA LA ORDEN DE COMPRA EN CF COYHAIQUE ALTO.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "nueva": true,
+   "codigo": "1274667-471-COT26",
+   "nombre": "RVB - ADQUISICIÓN DE 1 SISTEMA DE ALIMENTACIÓN ININTERRUMPIDA UPS PARA CESFAM PUERTO AYSÉN",
+   "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
+   "monto": 210000,
+   "cierre_iso": "2026-12-17T11:00:00-03:00",
+   "publicacion": "16-12 10:51",
+   "publicacion_iso": "2026-12-16T10:51:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121004",
+     "Unidades de suministro de energía",
+     1,
+     "Adquisición de 1 UPS de respaldo eléctrico de mínimo 1200 VA y 650 W, destinada a proteger el equipamiento informático del CESFAM Puerto Aysén frente a interrupciones y fluctuaciones del suministro eléctrico."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1274667-471-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de 1 UPS de respaldo eléctrico de 1200 VA y 650 W como mínimo, destinada a proteger el equipamiento informático y asegurar la continuidad operativa del CESFAM Puerto Aysén. Se requiere disponibilidad de stock y entrega dentro de 1 día hábil, ficha técnica y cotización.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -597,6 +597,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1233615-1090-COT26",
+   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-16T10:16:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
+   "primera_vista_iso": "2026-12-10T17:00:30-03:00",
+   "removida_iso": "2026-12-16T11:00:28-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1233615-1101-COT26",
+   "nombre": "JGS SOL-2026-02323 Suministro e instalación de termo eléctrico Esc. Nacimiento del Baker",
+   "organismo": "Servicio Local de Educación Pública Aysén",
+   "monto": 815150,
+   "cierre_iso": "2026-12-16T10:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1101-COT26",
+   "primera_vista_iso": "2026-12-15T10:00:25-03:00",
+   "removida_iso": "2026-12-16T11:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1195-660-COT26",
    "nombre": "REPARACION TOMA FUERZA CAMION RECOLECTOR PATENTE SHFK-70",
