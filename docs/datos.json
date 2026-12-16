@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T12:00:39.841215-03:00",
+ "actualizado": "2026-12-16T13:00:24.856654-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 169,
+ "total_region": 161,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "1343644-124-COT26",
-   "nombre": "SERVICIO DE PRODUCCIÓN PARA ACTIVIDAD FAMILIAR LAGO CISNES",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "unidad": "DIDECO",
-   "monto": 2000000,
-   "cierre_iso": "2026-12-16T12:00:00-03:00",
-   "publicacion": "15-12 11:36",
-   "publicacion_iso": "2026-12-15T11:36:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "SERVICIO DE PRODUCCIÓN PARA ACTIVIDAD FAMILIAR LAGO CISNES\nFecha de la actividad: sábado 19 de diciembre de 2026, desde las 14:00 horas aproximadamente.\nLugar de la actividad: lago Cisnes, comuna de O’Higgins.\nSE ADJUNTA PDF CON EL CON EL REQUERIMIENTO DETALLADO DEL SERVICIO A CONTRATAR."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-124-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Ilustre Municipalidad de O’Higgins requiere contratar un servicio de producción de evento para el cierre del año 2026, dirigido a los niños y niñas de Villa O’Higgins y a sus familias. Se estima una participación de 40 personas.SE ADJUNTA PDF CON EL REQUERIMIENTO DETALLADO.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -190,7 +160,37 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
    "sin_detalle": false,
    "descripcion": "ADQUISICION  DE  EQUIPAMIENTO  ,  PARA   FORTALECER LA  CAPACIDAD   OERATIVA   DE  LA   OICINA  LOCAL  DE  LA   NIÑEZ,  ADJUNTAR   COTIZACION  ESTABLECIENDO   PLAZO   Y   LUGAR  DE  ENTREGA.",
-   "motivo_ia": "",
+   "motivo_ia": "Adquisición de equipamiento audiovisual y tecnológico afín al giro de la empresa.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisual"
+   ],
+   "nueva": true,
+   "codigo": "2042-473-COT26",
+   "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
+   "organismo": "I MUNICIPALIDAD DE TORTEL",
+   "unidad": "Ilustre Municipalidad de Tortel",
+   "monto": 868000,
+   "cierre_iso": "2026-12-17T13:00:00-03:00",
+   "publicacion": "16-12 11:47",
+   "publicacion_iso": "2026-12-16T11:47:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "86141702",
+     "Tecnología audiovisual",
+     1,
+     "MONITOR  , TELON  MURAL , TECLADO  INALAMBRICO, PRESENTADOR PUNTERO LASER , PAD APOYA MUÑECAS , ESTO SEGUN  CANTIDAD Y  ESPECIFICACIONES  EN  ANEXO  ADJUNTO   .-"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
+   "sin_detalle": false,
+   "descripcion": "ADQUISICION  DE  EQUIPAMIENTO  ,  PARA   FORTALECER LA  CAPACIDAD   OERATIVA   DE  LA   OICINA  LOCAL  DE  LA   NIÑEZ,  ADJUNTAR   COTIZACION  ESTABLECIENDO   PLAZO   Y   LUGAR  DE  ENTREGA.",
+   "motivo_ia": "Adquisición de equipamiento audiovisual y tecnológico afín al giro de la empresa.",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -220,6 +220,90 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4609-357-COT26",
    "sin_detalle": false,
    "descripcion": "COTIZACION SERVICIO INTEGRAL DE PRODUCCION EVENTO",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1057062-605-COT26",
+   "nombre": "Adquisición de material promocional e impreso institucional para difusión de carreras (FISABS 2640_URY25991)",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 2530000,
+   "cierre_iso": "2026-12-18T12:00:00-03:00",
+   "publicacion": "16-12 12:10",
+   "publicacion_iso": "2026-12-16T12:10:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     100,
+     "100 unidades de estuche escolar con cierre, confeccionado en tela o silicona, con logo institucional estampado en serigrafía según diseño institucional a entregar. Medidas referenciales: longitud 20,0 cm, ancho 6,0 cm, alto 4,0 cm (peso neto aprox. 0,03 kg). Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     400,
+     "400 unidades de bolígrafos/lápices pasta con punta retráctil, tamaño estándar, tinta de color azul, con logo institucional estampado según diseño. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     400,
+     "400 unidades de bolígrafos/lápices pasta con punta retráctil, tamaño estándar, tinta de color negro, con logo institucional estampado según diseño. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     1000,
+     "1.000 caramelos individuales (entregados en 10 bolsas de 100 unidades cada una). Cada caramelo debe venir en envase individual sellado con logo institucional impreso según diseño a entregar, sabores variados, peso 8 g o equivalente por unidad. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     10,
+     "10 unidades de polera manga corta tipo Piqué, talla S, material algodón, color negro, estampada con logo institucional según diseño a entregar. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     10,
+     "10 unidades de polera manga corta tipo Piqué, talla M, material algodón, color negro, estampada con logo institucional según diseño a entregar. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     10,
+     "10 unidades de polera manga corta tipo Piqué, talla L, material algodón, color negro, estampada con logo institucional según diseño a entregar. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "80141611",
+     "Personalización de regalos o productos promocionales",
+     10,
+     "10 unidades de polera manga corta tipo Piqué, talla XL, material algodón, color negro, estampada con logo institucional según diseño a entregar. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     4000,
+     "4.000 unidades de folletería en papel couché brillante de 110 g o equivalente a EETT, tamaño carta, formato tipo díptico, entregadas dobladas. Impresión tiro y retiro a todo color de acuerdo a 4 diseños institucionales distintos (1.000 unidades por diseño aprox.). Diseño a imprimir  previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     2,
+     "2 unidades de Panel Araña de 2,25 x 2,30 metros CON LATERAL. Estructura rígida de aluminio o plástico de alta durabilidad y tela estampada a todo color según diseño institucional a entregar + Incluir bolso de transporte con Correa o tirantes para el fácil transporte. Diseño a imprimir previa coordinación, entrega y aprobación de V°B° de los bocetos a entregar por la Unidad Requirente, una vez adjudicado el servicio; ejemplo de diseño en imagen adjunta en el presente cotizador."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-605-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir material promocional con logo institucional: folletería, paneles araña, estuches escolares estampados, bolígrafos, caramelos individuales con logo y poleras piqué, previa aprobación y envío de bocetos con la Unidad R.; Ofertas deben incluir despacho a domicilio en Eusebio Lillo 667, Coyhaique (no en agencia de transporte). Se podría seleccionar al proveedor según precio y menor plazo de entrega, siempre que cumpla con todas las EETT requeridas en el presente cotizador.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -256,6 +340,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1343644-124-COT26",
+   "nombre": "SERVICIO DE PRODUCCIÓN PARA ACTIVIDAD FAMILIAR LAGO CISNES",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-16T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1343644-124-COT26",
+   "primera_vista_iso": "2026-12-15T12:00:25-03:00",
+   "removida_iso": "2026-12-16T13:00:24-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1182705-262-COT26",
    "nombre": "ORNAMENTACION PARA CENTRO DE SIMULACION CLINICA SOLICITUD N°0279",

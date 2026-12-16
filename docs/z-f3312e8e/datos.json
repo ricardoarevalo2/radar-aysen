@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T12:00:39.841215-03:00",
+ "actualizado": "2026-12-16T13:00:24.856654-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 169,
+ "total_region": 161,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,78 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": true,
-   "codigo": "911089-132-COT26",
-   "nombre": "ADQUISICION DE MATERIALES DE ELECTRICIDAD PARA UNA VF",
-   "organismo": "Zona de Bienestar \"Coyhaique\"",
-   "unidad": "Zona de Bienestar Coyhaique",
-   "monto": 200000,
-   "cierre_iso": "2026-12-16T12:40:00-03:00",
-   "publicacion": "15-12 12:37",
-   "publicacion_iso": "2026-12-15T12:37:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "31161503",
-     "Clavo-tornillo",
-     1,
-     "01 TORNILLO VOLC PFN 6X1 250 UNIDADES"
-    ],
-    [
-     "31162308",
-     "Paneles de montaje",
-     5,
-     "05 PANEL LED EMP CIRC 6W LC"
-    ],
-    [
-     "31261501",
-     "Cubiertas y cajas de plástico",
-     1,
-     "01 PACK 5 CAJAS CHUQUI BTICINO"
-    ],
-    [
-     "39121205",
-     "Canaletas para cables",
-     13,
-     "13 CANALETAS PVC CAFE 20X10MM 2 MT"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     4,
-     "04 ENCHUFE 10A TRIPLE GENESIS BLANCO"
-    ],
-    [
-     "39121431",
-     "Conectores estancos de cables",
-     1,
-     "01 CABLE L/H H07Z1-K 1,5 VD 25M P"
-    ],
-    [
-     "39121431",
-     "Conectores estancos de cables",
-     1,
-     "01 CABLE L/H H07Z1-K 1,5 BC 25M P"
-    ],
-    [
-     "39121431",
-     "Conectores estancos de cables",
-     1,
-     "01 CABLE L/H H07Z1-K 1,5 RJ 25M P"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=911089-132-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE SOLICITA LA ADQUISICION DE MATERIALES DE ELECTRICIDAD PARA UNA VF UBICADA EN BAQUEDANO 26, COYHAIQUE\n\nSE SOLICITA LLENAR EL ANEXO QUE SE ADJUNTA (DECLARACION JURADA SIMPLE) PARA LOS OFERENTES POSTULANTES, QUIEN NO LO PRESENTE FIRMADO QUEDA FUERA DE POSTULACION",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -638,6 +566,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "911089-132-COT26",
+   "nombre": "ADQUISICION DE MATERIALES DE ELECTRICIDAD PARA UNA VF",
+   "organismo": "Zona de Bienestar \"Coyhaique\"",
+   "monto": 200000,
+   "cierre_iso": "2026-12-16T12:40:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=911089-132-COT26",
+   "primera_vista_iso": "2026-12-15T13:00:31-03:00",
+   "removida_iso": "2026-12-16T13:00:24-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1233615-1090-COT26",
    "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
