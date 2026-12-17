@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T09:00:25.749738-03:00",
+ "actualizado": "2026-12-17T10:00:28.458240-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 147,
+ "total_region": 145,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad"
-   ],
-   "nueva": true,
-   "codigo": "1182705-264-COT26",
-   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "monto": 253350,
-   "cierre_iso": "2026-12-17T09:29:00-03:00",
-   "publicacion": "14-12 16:55",
-   "publicacion_iso": "2026-12-14T16:55:00-03:00",
-   "ofertas": 2,
-   "productos": [
-    [
-     "82101502",
-     "Publicidad en carteles",
-     1,
-     "Pendón Araña con logo institucional de 215x210cm, estructura + PAE con adhesivos. (Antes de la impresión se requiere aprobación del arte y colores que irán en el pendón).OBLIGATORIO: ADJUNTAR FICHA TECNICA Y COTIZACION."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar ficha técnica)",
-   "motivo_ia": "Requiere pendón institucional con impresión, afín a servicios de publicidad y difusión visual.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -200,6 +170,36 @@
     "Ventas y marketing"
    ],
    "nueva": true,
+   "codigo": "1195-662-COT26",
+   "nombre": "SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "Ilustre Municipalidad de Coyhaique",
+   "monto": 6000000,
+   "cierre_iso": "2026-12-18T09:30:00-03:00",
+   "publicacion": "17-12 09:03",
+   "publicacion_iso": "2026-12-17T09:03:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "SE REQUIERE SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027,COTIZACION SEGUN ANEXO ADJUNTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-662-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027,COTIZACION SEGUN ANEXO ADJUNTO",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
    "codigo": "1057062-605-COT26",
    "nombre": "Adquisición de material promocional e impreso institucional para difusión de carreras (FISABS 2640_URY25991)",
    "organismo": "UNIVERSIDAD DE AYSEN",
@@ -280,6 +280,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1182705-264-COT26",
+   "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "monto": 253350,
+   "cierre_iso": "2026-12-17T09:29:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
+   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
+   "removida_iso": "2026-12-17T10:00:28-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1746-287-COT26",
    "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
