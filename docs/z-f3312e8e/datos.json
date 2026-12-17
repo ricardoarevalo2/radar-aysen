@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T18:00:27.392923-03:00",
+ "actualizado": "2026-12-17T19:00:31.508293-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 132,
+ "total_region": 131,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,72 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Interruptores, controles y relés"
-   ],
-   "nueva": false,
-   "codigo": "1403-603-COT26",
-   "nombre": "COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 259938,
-   "cierre_iso": "2026-12-17T18:02:00-03:00",
-   "publicacion": "15-12 12:04",
-   "publicacion_iso": "2026-12-15T12:04:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "15121802",
-     "Lubricantes anticorrosivos",
-     2,
-     "ANTICORROSIVO ESTRUCT RJ 1GL"
-    ],
-    [
-     "27111515",
-     "Taladro de mano o empuje",
-     1,
-     "KIT TALADRO 12V + HERRAMIENTAS MANUALES"
-    ],
-    [
-     "31211803",
-     "Diluyentes para pinturas y barnices",
-     2,
-     "DILUYENTE SINTÉTICO 1LT"
-    ],
-    [
-     "31211904",
-     "Brochas",
-     2,
-     "BROCHA CAL CONDOR 5 8X4 20"
-    ],
-    [
-     "31211906",
-     "Rodillos de pintar",
-     2,
-     "RODILLO CHIPORRO NAT 50MM 18CM"
-    ],
-    [
-     "39121551",
-     "Piezas de reflector",
-     6,
-     "REFLECTOR LES 70W LF NEGRO"
-    ],
-    [
-     "40142008",
-     "Mangueras para agua",
-     1,
-     "MANGUERA ECO 1 2 15M C ACC"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-603-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 02 DÍA HÁBIL DE PLAZO",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -291,6 +225,79 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "interruptor",
+    "interruptores"
+   ],
+   "nueva": true,
+   "codigo": "418-1978-COT26",
+   "nombre": "COHM-INTERRUPTOR AUTOMATICO ComPacT NSX100F 18kA AC-DC 1P 30A TMD Schneider",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "unidad": "H Puerto Aysén",
+   "monto": 400000,
+   "cierre_iso": "2026-12-21T10:00:00-03:00",
+   "publicacion": "17-12 18:36",
+   "publicacion_iso": "2026-12-17T18:36:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121602",
+     "Interruptores magnéticos",
+     2,
+     "SE REQUIEREN 02 UNIDAES DE INTERRUPTOR AUTOMATICO ComPacT NSX100F 18kA AC-DC 1P 30A TMD Schneider"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1978-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE ADQUIRIR INTERRUPTOR AUTOMATICO ComPacT NSX100F 18kA AC-DC 1P 30A TMD Schneider. SE EXIGE COTIZAR LA TOTALIDAD DEL LISTADO. CON DESPACHO INCLUIDO AL HOSPITAL DE PUERTO AYSÉN. COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR FICHA TÉCNICA DE LOS PRODUCTOS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "nueva": true,
+   "codigo": "418-1976-COT26",
+   "nombre": "COHM-SERVICIO DE SUMINISTRO Y INSTALACION DE EQUIPO SPLIT MURO INVERTER R32 ECO FLOW 24.000 BTU Y ACCESORIOS",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "unidad": "H Puerto Aysén",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-21T10:00:00-03:00",
+   "publicacion": "17-12 18:25",
+   "publicacion_iso": "2026-12-17T18:25:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40101701",
+     "Aires acondicionados",
+     2,
+     "SE REQUIERE SERVICIO DE SUMINISTRO Y INSTALACION (PUESTA EN MARCHA) DE 02 UNIDADES DE EQUIPOS SPLIT MURO INVERTER R32 ECO FLOW 24.000 BTU (INCLUIR BOMBA DE CONDENSADO)."
+    ],
+    [
+     "40101701",
+     "Aires acondicionados",
+     2,
+     "SE REQUIEREN 02 UNIDADES DE SOPORTE TECHO 9-60BTU"
+    ],
+    [
+     "40142110",
+     "Tubería de cobre",
+     1,
+     "SE REQUIERE 01 KIT DE CAÑERIA DE COBRE 1/2 Y 1/4\""
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1976-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE SERVICIO DE SUMINISTRO Y INSTALACION DE 02 EQUIPOS SPLIT MURO INVERTER R32 ECO FLOW 24.000 BTU Y ACCESORIOS.SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO EN ESPACIO DEL HOSPITAL DE PUERTO AYSÉN. COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR FICHA TÉCNICA DE LOS PRODUCTOS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Cajas y accesorios eléctricos"
@@ -322,6 +329,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-603-COT26",
+   "nombre": "COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 259938,
+   "cierre_iso": "2026-12-17T18:02:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Interruptores, controles y relés"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-603-COT26",
+   "primera_vista_iso": "2026-12-15T13:00:31-03:00",
+   "removida_iso": "2026-12-17T19:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1286962-96-COT26",
    "nombre": "DMH/SOL 156 SERVICIO DE INSTALACION TABLERO ELECTRICO CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
