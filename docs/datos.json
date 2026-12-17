@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T13:00:27.064730-03:00",
+ "actualizado": "2026-12-17T14:00:31.903492-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 135,
+ "total_region": 132,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisual"
-   ],
-   "nueva": false,
-   "codigo": "2042-473-COT26",
-   "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
-   "organismo": "I MUNICIPALIDAD DE TORTEL",
-   "unidad": "Ilustre Municipalidad de Tortel",
-   "monto": 868000,
-   "cierre_iso": "2026-12-17T13:00:00-03:00",
-   "publicacion": "16-12 11:47",
-   "publicacion_iso": "2026-12-16T11:47:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "86141702",
-     "Tecnología audiovisual",
-     1,
-     "MONITOR  , TELON  MURAL , TECLADO  INALAMBRICO, PRESENTADOR PUNTERO LASER , PAD APOYA MUÑECAS , ESTO SEGUN  CANTIDAD Y  ESPECIFICACIONES  EN  ANEXO  ADJUNTO   .-"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
-   "sin_detalle": false,
-   "descripcion": "ADQUISICION  DE  EQUIPAMIENTO  ,  PARA   FORTALECER LA  CAPACIDAD   OERATIVA   DE  LA   OICINA  LOCAL  DE  LA   NIÑEZ,  ADJUNTAR   COTIZACION  ESTABLECIENDO   PLAZO   Y   LUGAR  DE  ENTREGA.",
-   "motivo_ia": "Adquisición de equipamiento audiovisual y tecnológico afín al giro de la empresa.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -310,6 +280,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "2042-473-COT26",
+   "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
+   "organismo": "I MUNICIPALIDAD DE TORTEL",
+   "monto": 868000,
+   "cierre_iso": "2026-12-17T13:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisual"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
+   "primera_vista_iso": "2026-12-16T12:00:39-03:00",
+   "removida_iso": "2026-12-17T14:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1182705-264-COT26",
    "nombre": "ADQUISICION DE PENDON  PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
