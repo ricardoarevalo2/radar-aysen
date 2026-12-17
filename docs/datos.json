@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T10:00:28.458240-03:00",
+ "actualizado": "2026-12-17T11:00:28.423096-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 145,
+ "total_region": 142,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -115,7 +115,7 @@
    "organismo": "UNIVERSIDAD DE AYSEN",
    "unidad": "Universidad de Aysen",
    "monto": 1208065,
-   "cierre_iso": "2026-12-17T18:13:00-03:00",
+   "cierre_iso": "2026-12-18T08:00:00-03:00",
    "publicacion": "15-12 17:46",
    "publicacion_iso": "2026-12-15T17:46:00-03:00",
    "ofertas": 0,
@@ -728,24 +728,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
    "primera_vista_iso": "2026-12-09T17:00:27-03:00",
    "removida_iso": "2026-12-10T18:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1057062-590-COT26",
-   "nombre": "Servicio de difusión de contenidos, entrevistas y banner en medio digital.",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "monto": 1050000,
-   "cierre_iso": "2026-12-10T10:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-590-COT26",
-   "primera_vista_iso": "2026-12-09T11:00:31-03:00",
-   "removida_iso": "2026-12-10T11:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

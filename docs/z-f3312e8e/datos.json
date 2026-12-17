@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T10:00:28.458240-03:00",
+ "actualizado": "2026-12-17T11:00:28.423096-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 145,
+ "total_region": 142,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -20,71 +20,11 @@
  },
  "filas": [
   {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "nueva": true,
-   "codigo": "1403-615-COT26",
-   "nombre": "SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO DE LAS DIDTINTAS UNIDADES DE GENDARMERIA DE CHILE, REGION DE AYSEN.-",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 1573537,
-   "cierre_iso": "2026-12-17T10:32:00-03:00",
-   "publicacion": "16-12 10:30",
-   "publicacion_iso": "2026-12-16T10:30:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101701",
-     "Aires acondicionados",
-     7,
-     "SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO PARA LA SUNIDADES DE COYHAIQUE, PUERTO AYSEN Y DIRECCION REGIONAL DE GENDARMERIA DE CHILE, DE LA REGION DE AYSEN"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-615-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9-SE REQUIERE EL SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO DE LAS DISTINTAS UNIDADES DE GENDARMERIA DE CHILE, REGION DE AYSEN, CONDICIONES PARA OFERTAR Y CRITERIOS DE EVALUACION EN DOCUMENTO ADJUNTO DENOMINADO \"REQUERIMIENTO ADMINISTRATIVO DE COMPRA AGIL\"",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "instalación eléctrica"
-   ],
-   "nueva": false,
-   "codigo": "1344158-35-COT26",
-   "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF COYHAIQUE ALTO",
-   "organismo": "Unidad de Pasos fronterizos",
-   "unidad": "Unidad de Pasos fronterizos",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-17T10:54:00-03:00",
-   "publicacion": "11-12 13:05",
-   "publicacion_iso": "2026-12-11T13:05:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60141403",
-     "Módulos de casitas o accesorios",
-     1,
-     "01 Módulo prefabricado transportable, de aproximadamente 6 x 3 m (18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO EN 04 DIAS DE GENERADA LA ORDEN DE COMPRA EN CF COYHAIQUE ALTO."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-35-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZAR; 01 módulo prefabricado transportable, de aproximadamente 6 x 3 m (18 m²), tipo Flat Pack, módulo metálico mixto, panelizado o solución constructiva equivalente. Incluye aislación térmica, piso flotante, puerta con cerradura, dos ventanas e instalación eléctrica interior terminada para conexión posterior. Ver EETT anexas. CON ENTREGA Y DESPACHO EN 04 DIAS DE GENERADA LA ORDEN DE COMPRA EN CF COYHAIQUE ALTO.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "POSIBLE",
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1274667-471-COT26",
    "nombre": "RVB - ADQUISICIÓN DE 1 SISTEMA DE ALIMENTACIÓN ININTERRUMPIDA UPS PARA CESFAM PUERTO AYSÉN",
    "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
@@ -146,43 +86,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
    "sin_detalle": false,
    "descripcion": "Se requieren 4 ampolletas halógenas CP-70 1000 W 230 V base GX9.5 y 10 luminarias LED peatonales 160 W, 220 V, IP65 (impermeables), luz fría 5000 K, eficiencia mín. 120 lm/W, con certificación SEC, según ficha técnica adjunta. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 4 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria). Adjuntar ficha técnica del producto ofertado.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador",
-    "grupo electrógeno"
-   ],
-   "nueva": true,
-   "codigo": "1403-597-COT26",
-   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 292460,
-   "cierre_iso": "2026-12-17T13:04:00-03:00",
-   "publicacion": "14-12 17:43",
-   "publicacion_iso": "2026-12-14T17:43:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "15101505",
-     "Diesel",
-     100,
-     "Petróleo diésel, en litros, para generador estacionario y portátil."
-    ],
-    [
-     "15101507",
-     "Bencina",
-     60,
-     "Bencina 93 octanos, en litros, para mototronzadora, motobomba y equipamiento menor."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requieren 100 litros de petróleo diésel para generador estacionario y portátil, y 60 litros de bencina 93 octanos para moto-tronzadora, motobomba y equipamiento menor. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 2 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria).",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -789,6 +692,42 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "nueva": true,
+   "codigo": "2151-100-COT26",
+   "nombre": "Adquisición de caja de cable de red Cat5e y switch PoE 10 puertos (65W mínimo) o equivalente",
+   "organismo": "SERVICIO NAC DE SALUD HOSPITAL DE PTO CISNES",
+   "unidad": "Hospital Puerto Cisnes",
+   "monto": 500000,
+   "cierre_iso": "2026-12-18T15:00:00-03:00",
+   "publicacion": "17-12 10:31",
+   "publicacion_iso": "2026-12-17T10:31:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26121609",
+     "Cable de redes",
+     1,
+     "Caja de cable de red UTP Cat5e de 305 metros, apto para uso interior, categoría 5e. Referencia: Nexxt o equivalente técnico de igual o superior calidad. Se requiere entrega en dependencias del Hospital Dr. Jorge Ibar Bruce, Puerto Cisnes (despacho incluido)."
+    ],
+    [
+     "43222609",
+     "Routers de red",
+     4,
+     "Switch PoE de 10 puertos (8 puertos PoE+ 10/100 Mbps con presupuesto de energía mínimo de 65W + 2 puertos uplink). Referencia: Mercusys MS110P o equivalente técnico de igual o superior calidad (debe cumplir con 65W PoE mínimo y estándar IEEE 802.3af/at). Incluye fuente de poder original. Entrega en dependencias del Hospital Dr. Jorge Ibar Bruce, Puerto Cisnes (despacho incluido)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2151-100-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de insumos de redes y conectividad para el Hospital Dr. Jorge Ibar Bruce de Puerto Cisnes: 1) Caja de cable de red UTP Cat5e de 305 m, referencia Nexxt o equivalente técnico de igual o superior calidad. 2) Switch PoE de 10 puertos (8 puertos PoE+ 10/100 Mbps con presupuesto mínimo de 65W), referencia Mercusys MS110P o equivalente técnico. Se requiere factura electrónica y despacho incluido a las dependencias del hospital.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "POSIBLE",
    "motivos": [
     "generador"
@@ -814,6 +753,43 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1003-76-COT26",
    "sin_detalle": false,
    "descripcion": "El Departamento de Conservación requiere adquirir dos bombas eléctricas con medidor incorporado de uso industrial para el trasvasije y abastecimiento de combustible diésel destinado al generador del campamento y a barcazas fiscales pertenecientes a la Dirección de Vialidad Región de Aysén, se debe considerar el valor del traslado hasta la ciudad de Coyhaique, adjuntar ficha técnica del producto y revisar especificaciones técnicas adjuntas.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador",
+    "grupo electrógeno"
+   ],
+   "nueva": true,
+   "codigo": "1403-597-COT26",
+   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 292460,
+   "cierre_iso": "2026-12-18T16:00:00-03:00",
+   "publicacion": "14-12 17:43",
+   "publicacion_iso": "2026-12-14T17:43:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "15101505",
+     "Diesel",
+     100,
+     "Petróleo diésel, en litros, para generador estacionario y portátil."
+    ],
+    [
+     "15101507",
+     "Bencina",
+     60,
+     "Bencina 93 octanos, en litros, para mototronzadora, motobomba y equipamiento menor."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requieren 100 litros de petróleo diésel para generador estacionario y portátil, y 60 litros de bencina 93 octanos para moto-tronzadora, motobomba y equipamiento menor. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 2 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria).",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -850,6 +826,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1344158-35-COT26",
+   "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF COYHAIQUE ALTO",
+   "organismo": "Unidad de Pasos fronterizos",
+   "monto": 7200000,
+   "cierre_iso": "2026-12-17T10:54:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "instalación eléctrica"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-35-COT26",
+   "primera_vista_iso": "2026-12-11T14:00:28-03:00",
+   "removida_iso": "2026-12-17T11:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1403-615-COT26",
+   "nombre": "SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO DE LAS DIDTINTAS UNIDADES DE GENDARMERIA DE CHILE, REGION DE AYSEN.-",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 1573537,
+   "cierre_iso": "2026-12-17T10:32:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-615-COT26",
+   "primera_vista_iso": "2026-12-16T11:00:28-03:00",
+   "removida_iso": "2026-12-17T11:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1286962-94-COT26",
    "nombre": "DMH / SOL 150 ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR PARA CENTRO RECREATIVO \"ALCALDE OSCAR CATALAN SANCHEZ\"",
