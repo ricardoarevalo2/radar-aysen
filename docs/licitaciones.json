@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T12:07:06.399698-03:00",
+ "actualizado": "2026-12-17T12:57:56.882053-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3954,
- "total_aysen": 74,
+ "total_chile": 3981,
+ "total_aysen": 75,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -178,6 +178,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-67-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4610-101-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Producción técnica y artística Festival de la Voz",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Secplac · Chile Chico",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "17-12 12:32",
+   "publicacion_iso": "2026-12-17T12:32:26.500000-03:00",
+   "cierre": "06-01 12:35",
+   "cierre_iso": "2027-01-06T12:35:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Municipalidad de Chile Chico requiere contratar el servicio de producción técnica y artística para la versión 2027 del “Festival de la Voz, Chile Chico 2027” a realizarse los días viernes 29 y sábado 30 de enero de 2027, siendo éste un hito tradicional para la participación comunitaria, favoreciendo la integración familiar, el esparcimiento y la recreación. Las presentes bases de licitación, administrativas y técnicas regirán la Licitación Pública, adjudicación, contrato, garantías, plazos, sanciones y sistema de pago, de la propuesta mencionada precedentemente, financiada con recursos municipales y del Gobierno Regional de Aysén. Lo antes mencionado en conjunto con las especificaciones técnicas, eventuales aclaraciones, respuesta a consultas y demás antecedentes de la licitación, formarán parte íntegra de las bases para la contratación del servicio.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Producción técnica y artística del Festival de la Voz de Chile Chico 2027"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-101-LP26"
   }
  ],
  "historial": [
