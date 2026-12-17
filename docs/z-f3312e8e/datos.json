@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T17:00:27.082813-03:00",
+ "actualizado": "2026-12-17T17:40:32.796958-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 137,
+ "total_region": 130,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,78 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "nueva": false,
-   "codigo": "4778-431-COT26",
-   "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "unidad": "Compras de Insumos y Servicios Generales",
-   "monto": 319592,
-   "cierre_iso": "2026-12-17T17:00:00-03:00",
-   "publicacion": "16-12 15:14",
-   "publicacion_iso": "2026-12-16T15:14:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101825",
-     "Calentadores de agua de uso doméstico",
-     1,
-     "KIT REGULADOR PROVID FLEXIBLE 8X1/2"
-    ],
-    [
-     "40101825",
-     "Calentadores de agua de uso doméstico",
-     1,
-     "CALEFONT TIRO FORZADO ABI 10 GALON\ncalefont a gas licuado, con tecnología ionizada y tiro forzado"
-    ],
-    [
-     "40101825",
-     "Calentadores de agua de uso doméstico",
-     1,
-     "KIT DUCTO 60 X 100 mm TIF CAM ABI\nkit de ducto de tiro forzado (TIF) 60/100 mm para calefón de cámara abierta (CAM ABI)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
-   "sin_detalle": false,
-   "descripcion": "Este equipo busca entregar la máxima eficiencia energética por eso debe contar con sus certificaciones correspondientes, el calefón debe incluir sensores de ionización y de temperatura para evitar fugas o sobrecalentamiento y a su vez la compatibilidad de Kit de ductos y regulador que deben cumplir con las normativas vigente de la súper intendencia de electricidad y combustibles (SEC).ADJUNTAR COTIZACIONES",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "nueva": true,
-   "codigo": "1286962-96-COT26",
-   "nombre": "DMH/SOL 156 SERVICIO DE INSTALACION TABLERO ELECTRICO CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "monto": 500000,
-   "cierre_iso": "2026-12-17T17:10:00-03:00",
-   "publicacion": "16-12 17:09",
-   "publicacion_iso": "2026-12-16T17:09:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102201",
-     "Instalación o servicio de sistemas de energía eléctrica",
-     1,
-     "SERVICIO DE INSTALACION TABLERO ELECTRICO CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\", DE ACUERDO A REQUERIMIENTO ADJUNTO A LA PRESENTE CONTRATACION"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-96-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere la instalación de tablero eléctrico para Centro Recreacional Alcalde Oscar Catalán Sánchez para funcionamiento del generador",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -367,7 +295,7 @@
    "motivos": [
     "Cajas y accesorios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "868-137-COT26",
    "nombre": "MANTENCION DE CONEXIONES ELECTRICAS DE TABLEROS DEL EDIFICIO EJERCITO   N° 405  GOBIERNO REGIONAL DE AYSEN",
    "organismo": "GOBIERNO REGIONAL DE AYSEN",
@@ -394,6 +322,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1286962-96-COT26",
+   "nombre": "DMH/SOL 156 SERVICIO DE INSTALACION TABLERO ELECTRICO CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
+   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "monto": 500000,
+   "cierre_iso": "2026-12-17T17:10:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-96-COT26",
+   "primera_vista_iso": "2026-12-16T18:00:26-03:00",
+   "removida_iso": "2026-12-17T17:40:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "4778-431-COT26",
+   "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "monto": 319592,
+   "cierre_iso": "2026-12-17T17:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
+   "primera_vista_iso": "2026-12-16T16:00:28-03:00",
+   "removida_iso": "2026-12-17T17:40:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1286962-95-COT26",
    "nombre": "DMH/SOL 155 ARRIENDO DE GENERADOR CENTRO RECREACIONAL ALCALDE OSCAR CATALAN SANCHEZ",
