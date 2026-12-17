@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T14:03:16.567105-03:00",
+ "actualizado": "2026-12-17T15:04:26.884143-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3998,
- "total_aysen": 75,
+ "total_chile": 3925,
+ "total_aysen": 78,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -116,7 +116,7 @@
     "Ventas y marketing"
    ],
    "motivo_ia": "",
-   "nueva": true,
+   "nueva": false,
    "codigo": "2495-31-LP26",
    "tipo_licitacion": "LP",
    "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027",
@@ -143,6 +143,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-31-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4066-24-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ AÑO 2027 PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ” CÓD. BIP 40066883-0 FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO · Río Ibáñez",
+   "comuna": "Río Ibáñez",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "17-12 14:42",
+   "publicacion_iso": "2026-12-17T14:42:27.057000-03:00",
+   "cierre": "28-12 17:00",
+   "cierre_iso": "2026-12-28T17:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "SERVICIO DE PRODUCCIÓN DE EVENTOS, ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ, AÑO 2027, PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ”, CÓD. BIP 40066883-0, FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL\r\nSONIDO, ILUMINACIÓN, SISTEMA AUDIOVISUAL PANTALLA LED, LOGÍSTICA, SERVICIOS ARTÍSTICOS Y OTROS, ACT. FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ, AÑO 2027, Según TDR adjuntos."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4066-24-LE26"
   },
   {
    "mecanismo": "licitacion",
