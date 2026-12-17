@@ -1,44 +1,9 @@
 {
- "actualizado": "2026-12-17T17:42:20.700625-03:00",
+ "actualizado": "2026-12-17T18:02:20.145955-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3944,
- "total_aysen": 77,
+ "total_chile": 3938,
+ "total_aysen": 75,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Inserciones publicitarias en medios"
-   ],
-   "motivo_ia": "",
-   "nueva": false,
-   "codigo": "742-16-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "ARRIENDO DE ESPACIO RADIAL",
-   "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
-   "unidad": "Unidad de Compra – Región de Aysén · Coyhaique",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 7500000.0,
-   "moneda": "CLP",
-   "publicacion": "09-12 14:45",
-   "publicacion_iso": "2026-12-09T14:45:52.977000-03:00",
-   "cierre": "17-12 18:00",
-   "cierre_iso": "2026-12-17T18:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "Contratación de servicios de ARRIENDO DE ESPACIO RADIAL PARA TRANSMISIÓN DEL PROGRAMA “CAMINOS QUE CONECTAN EL AGRO” en el marco del PROGRAMA FNDR CONECTIVIDAD FÍSICA PARA LA AGRICULTURA FAMILIAR CAMPESINA EN LA REGIÓN DE AYSÉN, CODIGO BIP 40052214-0",
-   "productos": [
-    [
-     "82101901",
-     "Avisos en radio",
-     10.0,
-     "ARRIENDO DE ESPACIO RADIAL PARA TRANSMISIÓN DEL PROGRAMA CAMINOS QUE CONECTAN EL AGRO"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -216,6 +181,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "742-16-LE26",
+   "nombre": "ARRIENDO DE ESPACIO RADIAL",
+   "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
+   "monto": 7500000.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-17T18:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Inserciones publicitarias en medios"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26",
+   "primera_vista_iso": "2026-12-09T15:04:01-03:00",
+   "removida_iso": "2026-12-17T18:02:20-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LP",
