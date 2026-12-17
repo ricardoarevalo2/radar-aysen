@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T16:00:30.580798-03:00",
+ "actualizado": "2026-12-17T17:00:27.082813-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 143,
+ "total_region": 137,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,96 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "4609-362-COT26",
-   "nombre": "PRODUCCION INTEGRAL SHOW NAVIDEÑO",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-17T16:45:00-03:00",
-   "publicacion": "16-12 16:36",
-   "publicacion_iso": "2026-12-16T16:36:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "PRODUCCION INTEGRAL DE SHOW NAVIDEÑO INFANTIL Y CARAVANA NAVIDEÑA 2026, COMUNA DE CHILE CHICO. (Completo detalle en TDR adjunto)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-362-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION PRODUCCION INTEGRAL SHOW NAVIDEÑO",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicitaria"
-   ],
-   "nueva": false,
-   "codigo": "886182-311-COT26",
-   "nombre": "Adquisición e instalación de adhesivos empavonados y señalética gráfica – DCSyH_ FISABS 2519  ",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Universidad de Aysen",
-   "monto": 1208065,
-   "cierre_iso": "2026-12-18T08:00:00-03:00",
-   "publicacion": "15-12 17:46",
-   "publicacion_iso": "2026-12-15T17:46:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     2,
-     "Servicio de impresión con instalación de adhesivo empavonado de 90 micras (120 x 145 cm) con logo y leyenda institucional según diseños adjuntos. Incluir cortes necesarios y servicio de instalación completo en terreno para la sede de la Universidad, ubicada en Francisco Bilbao N° 449, Coyhaique. Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de provisión e instalación completa de adhesivo empavonado negro blackout (liso, sin diseño, para oscuridad y privacidad total, ya que es una sala espejo) en vidrios del Box CAPS, Campus Errázuriz (Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Especificaciones: cubrir 2 paños de 267 x 74 cm y 280 x 208 cm aprox. Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de provisión e instalación completa de lámina adhesiva empavonado color blanco (lisa, sin diseño, para privacidad visual) de 260 cm de alto x 73 cm de ancho aprox., en sala técnica del CAPS, Campus Errázuriz (Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de diseño, confección e impresión de señaléticas en trovicel de 32 x 12 cm., según imagen de diseño referencial adjunto, para académicos y espacios comunes. Debe incluir cinta doble contacto para su instalación y entrega en sede Francisco Bilbao N° 449, Coyhaique, previa coordinación con la Unidad Requirente."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de diseño, confección e instalación de gráfica en trovicel de 60 x 30 cm y 5 mm de espesor, según imagen de diseño referencial adjunto.  Debe incluir 4 distanciadores metálicos e instalación en Campus ubicado en Presidente Errázuriz N° 532, Coyhaique, previa coordinación con la Unidad Requirente."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de diseño, confección e impresión de ruleta gráfica, según imagen de diseño referencial adjunto, para actividades del CAPS (Depto. Ciencias Sociales y Humanidades). Entrega en Coyhaique, previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-311-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere adquirir adhesivos empavonados (impresión con diseño, blackout negro y blanco) y artículos de señalética en trovicel/ruleta gráfica para el Depto. de Ciencias Sociales y Humanidades. El servicio debe incluir confección e instalación en dependencias de Coyhaique (Francisco Bilbao N° 449 y Presidente Errázuriz N° 532). Se podría seleccionar oferta con menor valor, siempre y cuando cumpla con todas las EETT requeridas.",
-   "motivo_ia": "Aplica por servicio de diseño, impresión y confección gráfica afín al área de producción visual.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -249,6 +159,66 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitaria"
+   ],
+   "nueva": false,
+   "codigo": "886182-311-COT26",
+   "nombre": "Adquisición e instalación de adhesivos empavonados y señalética gráfica – DCSyH_ FISABS 2519  ",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Universidad de Aysen",
+   "monto": 1208065,
+   "cierre_iso": "2026-12-18T15:00:00-03:00",
+   "publicacion": "15-12 17:46",
+   "publicacion_iso": "2026-12-15T17:46:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     2,
+     "Servicio de impresión con instalación de adhesivo empavonado de 90 micras (120 x 145 cm) con logo y leyenda institucional según diseños adjuntos. Incluir cortes necesarios y servicio de instalación completo en terreno para la sede de la Universidad, ubicada en Francisco Bilbao N° 449, Coyhaique. Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de provisión e instalación completa de adhesivo empavonado negro blackout (liso, sin diseño, para oscuridad y privacidad total, ya que es una sala espejo) en vidrios del Box CAPS, Campus Errázuriz (Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Especificaciones: cubrir 2 paños de 267 x 74 cm y 280 x 208 cm aprox. Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de provisión e instalación completa de lámina adhesiva empavonado color blanco (lisa, sin diseño, para privacidad visual) de 260 cm de alto x 73 cm de ancho aprox., en sala técnica del CAPS, Campus Errázuriz (Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de diseño, confección e impresión de señaléticas en trovicel de 32 x 12 cm., según imagen de diseño referencial adjunto, para académicos y espacios comunes. Debe incluir cinta doble contacto para su instalación y entrega en sede Francisco Bilbao N° 449, Coyhaique, previa coordinación con la Unidad Requirente."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de diseño, confección e instalación de gráfica en trovicel de 60 x 30 cm y 5 mm de espesor, según imagen de diseño referencial adjunto.  Debe incluir 4 distanciadores metálicos e instalación en Campus ubicado en Presidente Errázuriz N° 532, Coyhaique, previa coordinación con la Unidad Requirente."
+    ],
+    [
+     "82121505",
+     "Impresión promocional o publicitaria",
+     1,
+     "Servicio de diseño, confección e impresión de ruleta gráfica, según imagen de diseño referencial adjunto, para actividades del CAPS (Depto. Ciencias Sociales y Humanidades). Entrega en Coyhaique, previa coordinación y confirmación con la Unidad Requirente tras adjudicar."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-311-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir adhesivos empavonados (impresión con diseño, blackout negro y blanco) y artículos de señalética en trovicel/ruleta gráfica para el Depto. de Ciencias Sociales y Humanidades. El servicio debe incluir confección e instalación en dependencias de Coyhaique (Francisco Bilbao N° 449 y Presidente Errázuriz N° 532). Se podría seleccionar oferta con menor valor, siempre y cuando cumpla con todas las EETT requeridas.",
+   "motivo_ia": "Aplica por servicio de diseño, impresión y confección gráfica afín al área de producción visual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Ventas y marketing"
@@ -280,6 +250,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4609-362-COT26",
+   "nombre": "PRODUCCION INTEGRAL SHOW NAVIDEÑO",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-17T16:45:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-362-COT26",
+   "primera_vista_iso": "2026-12-16T17:00:57-03:00",
+   "removida_iso": "2026-12-17T17:00:27-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4609-357-COT26",
    "nombre": "SERVICIO INTEGRAL DE PRODUCCION EVENTO",
@@ -746,24 +734,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
    "primera_vista_iso": "2026-12-09T19:00:25-03:00",
    "removida_iso": "2026-12-11T11:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1173437-15-COT26",
-   "nombre": "MANTENCIÓN MÓVIL P0241 PLACA PATENTE SHFD75 CET AYSÉN",
-   "organismo": "Centro de Educación y Trabajo Puerto Aysén",
-   "monto": 833000,
-   "cierre_iso": "2026-12-10T17:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1173437-15-COT26",
-   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
-   "removida_iso": "2026-12-10T18:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

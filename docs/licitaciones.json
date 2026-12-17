@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T16:04:53.172158-03:00",
+ "actualizado": "2026-12-17T17:04:00.416965-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3905,
+ "total_chile": 3918,
  "total_aysen": 76,
  "filas": [
   {
@@ -232,27 +232,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-19-LP26",
    "primera_vista_iso": "2026-11-30T15:57:00-03:00",
    "removida_iso": "2026-12-17T16:04:53-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LE",
-   "codigo": "3791-106-LE26",
-   "nombre": "Contratación Artista Aniversario Puerto Cisnes 2027 L2",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "monto": 35700000.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-10T15:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-106-LE26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-10T16:06:18-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,
