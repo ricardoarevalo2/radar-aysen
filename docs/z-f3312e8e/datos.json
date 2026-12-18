@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T17:39:44.741195-03:00",
+ "actualizado": "2026-12-18T18:00:31.297076-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 142,
+ "total_region": 141,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,43 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador",
-    "grupo electrógeno"
-   ],
-   "nueva": false,
-   "codigo": "1403-597-COT26",
-   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 292460,
-   "cierre_iso": "2026-12-18T17:50:00-03:00",
-   "publicacion": "14-12 17:43",
-   "publicacion_iso": "2026-12-14T17:43:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "15101505",
-     "Diesel",
-     100,
-     "Petróleo diésel, en litros, para generador estacionario y portátil."
-    ],
-    [
-     "15101507",
-     "Bencina",
-     60,
-     "Bencina 93 octanos, en litros, para mototronzadora, motobomba y equipamiento menor."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requieren 100 litros de petróleo diésel para generador estacionario y portátil, y 60 litros de bencina 93 octanos para moto-tronzadora, motobomba y equipamiento menor. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 2 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria).",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -642,6 +605,97 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Conductores eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "1403-633-COT26",
+   "nombre": "COMPRA MATERIALES ELECTRICOS, CDP DE COCHRANE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 2334661,
+   "cierre_iso": "2026-12-19T18:00:00-03:00",
+   "publicacion": "18-12 17:55",
+   "publicacion_iso": "2026-12-18T17:55:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26121540",
+     "Cable galvanizado",
+     30,
+     "Caja metalica pregalvanizada 100 x 65 x 65"
+    ],
+    [
+     "26121540",
+     "Cable galvanizado",
+     60,
+     "Terminal tubo metalico rigido 20 mm"
+    ],
+    [
+     "26121540",
+     "Cable galvanizado",
+     30,
+     "Copla tubo metalico rigido 20 mm"
+    ],
+    [
+     "26121540",
+     "Cable galvanizado",
+     100,
+     "Abrazadera metalica 2p pc t/omega 20 mm"
+    ],
+    [
+     "26121540",
+     "Cable galvanizado",
+     40,
+     "Tbo metalico rigido EMT 20 mm 1.2 mm clase 4422 (20) DRL"
+    ],
+    [
+     "39101608",
+     "Focos cialiticos",
+     7,
+     "Proyector led polux 300 W"
+    ],
+    [
+     "39101608",
+     "Focos cialiticos",
+     10,
+     "Equipo estanco 2 x 18 W c/tubos"
+    ],
+    [
+     "39101608",
+     "Focos cialiticos",
+     50,
+     "Tubos led 18 W T8"
+    ],
+    [
+     "39101608",
+     "Focos cialiticos",
+     20,
+     "Foco led paflon 18 W redondo"
+    ],
+    [
+     "39121409",
+     "Conectores de cables eléctricos",
+     200,
+     "Cable libre de halogeno 2.5 rojo y blanco"
+    ],
+    [
+     "39121409",
+     "Conectores de cables eléctricos",
+     450,
+     "Cable libre de halogeno 1.5 rojo, blanco y verde"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-633-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9 - COMPRA MATERIALES ELECTRICOS, CDP DE COCHRANE,  no se aceptaran ofertas fuera del plazo solicitado, los productos deberán ser entregados en dirección solicitada por el demandante siendo a su costo la descarga de los mismos.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Materiales de física de energía y electricidad"
    ],
    "nueva": true,
@@ -900,6 +954,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-597-COT26",
+   "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 292460,
+   "cierre_iso": "2026-12-18T17:50:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador",
+    "grupo electrógeno"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
+   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
+   "removida_iso": "2026-12-18T18:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1003-76-COT26",
    "nombre": "BOMBAS SURTIDORAS DE COMBUSTIBLE PARA BARCAZAS FISCALES DIRECIÓN DE VIALIDAD",

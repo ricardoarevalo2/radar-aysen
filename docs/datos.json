@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T17:39:44.741195-03:00",
+ "actualizado": "2026-12-18T18:00:31.297076-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 142,
+ "total_region": 141,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -249,36 +249,6 @@
    "desaparecida_iso": ""
   },
   {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad"
-   ],
-   "nueva": true,
-   "codigo": "1531-36-COT26",
-   "nombre": "Vinilos para ventanas",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-   "unidad": "Delegación Presidencial Provincial General Carrera",
-   "monto": 400000,
-   "cierre_iso": "2026-12-21T12:00:00-03:00",
-   "publicacion": "18-12 16:34",
-   "publicacion_iso": "2026-12-18T16:34:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101502",
-     "Publicidad en carteles",
-     3,
-     "Vinilos adhesivo tipo one way vision, para 3 ventanas de medidas: 1.92 x 1.715; 1.92 x 1.71 y 1.92 x 1.72 mt\nSe debe considerar la confección de diseño, para lo cual enviaremos las imagenes seleccionadas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1531-36-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere cotizar vinilos adhesivo tipo one way vision, para la Delegación Presidencial Provincial, con entrega en calle Bernardo O'Higgins N°192 de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados a dicha entrega. Se solicita indicar datos de contacto y plazo de entrega.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Comunicación social y de masas"
@@ -371,7 +341,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-662-COT26",
    "primera_vista_iso": "2026-12-17T10:00:28-03:00",
    "removida_iso": "2026-12-18T10:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
