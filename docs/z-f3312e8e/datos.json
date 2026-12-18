@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T11:00:31.326758-03:00",
+ "actualizado": "2026-12-18T12:00:58.047472-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 123,
+ "total_region": 132,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -243,6 +243,78 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "1286962-98-COT26",
+   "nombre": "DMH/SOL 158 COMBUSTIBLE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
+   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "monto": 750000,
+   "cierre_iso": "2026-12-19T11:30:00-03:00",
+   "publicacion": "18-12 11:11",
+   "publicacion_iso": "2026-12-18T11:11:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "83101602",
+     "Suministro de petróleo",
+     450,
+     "COMBUSTIBLE PARA GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\", CON EL FIN DE MANTENER EL SERVICIO DE ATENCION Y FUNCIONAMIENTO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-98-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere el abastecimiento de combustible para generador del Centro Recreacional \"Alcalde Oscar Catalán Sánchez\"",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "nueva": true,
+   "codigo": "4778-431-COT26",
+   "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos y Servicios Generales",
+   "monto": 319592,
+   "cierre_iso": "2026-12-19T12:54:00-03:00",
+   "publicacion": "16-12 15:14",
+   "publicacion_iso": "2026-12-16T15:14:00-03:00",
+   "ofertas": 1,
+   "productos": [
+    [
+     "40101825",
+     "Calentadores de agua de uso doméstico",
+     1,
+     "KIT REGULADOR PROVID FLEXIBLE 8X1/2"
+    ],
+    [
+     "40101825",
+     "Calentadores de agua de uso doméstico",
+     1,
+     "CALEFONT TIRO FORZADO ABI 10 GALON\ncalefont a gas licuado, con tecnología ionizada y tiro forzado"
+    ],
+    [
+     "40101825",
+     "Calentadores de agua de uso doméstico",
+     1,
+     "KIT DUCTO 60 X 100 mm TIF CAM ABI\nkit de ducto de tiro forzado (TIF) 60/100 mm para calefón de cámara abierta (CAM ABI)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
+   "sin_detalle": false,
+   "descripcion": "Este equipo busca entregar la máxima eficiencia energética por eso debe contar con sus certificaciones correspondientes, el calefón debe incluir sensores de ionización y de temperatura para evitar fugas o sobrecalentamiento y a su vez la compatibilidad de Kit de ductos y regulador que deben cumplir con las normativas vigente de la súper intendencia de electricidad y combustibles (SEC).ADJUNTAR COTIZACIONES",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Materiales de física de energía y electricidad"
@@ -425,24 +497,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-96-COT26",
    "primera_vista_iso": "2026-12-16T18:00:26-03:00",
-   "removida_iso": "2026-12-17T17:40:32-03:00",
-   "estado_api": null,
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4778-431-COT26",
-   "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "monto": 319592,
-   "cierre_iso": "2026-12-17T17:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
-   "primera_vista_iso": "2026-12-16T16:00:28-03:00",
    "removida_iso": "2026-12-17T17:40:32-03:00",
    "estado_api": null,
    "adj_nombre": null,
@@ -1203,42 +1257,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
    "primera_vista_iso": "2026-12-09T12:00:27-03:00",
    "removida_iso": "2026-12-11T14:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1608-105-COT26",
-   "nombre": "La Delegación Presidencial Regional de Aysén requiere reinstalar y mejorar la aislación térmica de las cañerías de agua potable que abastecen a la oficina UPF",
-   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DE",
-   "monto": 1005550,
-   "cierre_iso": "2026-12-11T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1608-105-COT26",
-   "primera_vista_iso": "2026-12-09T18:00:29-03:00",
-   "removida_iso": "2026-12-11T13:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1343645-125-COT26",
-   "nombre": "HABILITACIÓN ELÉCTRICA Y DE CONECTIVIDAD EN EDIFICIOS MUNICIPALES",
-   "organismo": "I MUNICIPALIDAD DE O HIGGINS",
-   "monto": 1857254,
-   "cierre_iso": "2026-12-11T11:15:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1343645-125-COT26",
-   "primera_vista_iso": "2026-12-10T11:40:00-03:00",
-   "removida_iso": "2026-12-11T12:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
