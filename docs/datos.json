@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T14:00:35.763702-03:00",
+ "actualizado": "2026-12-18T15:00:36.578811-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 134,
+ "total_region": 138,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -161,6 +161,102 @@
    "sin_detalle": false,
    "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar cotización)",
    "motivo_ia": "Sirve para la empresa por la venta y producción de material publicitario visual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "nueva": true,
+   "codigo": "3797-602-COT26",
+   "nombre": "COMPUTADORES - DISCO DE MEMORIA",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 3850000,
+   "cierre_iso": "2026-12-20T15:00:00-03:00",
+   "publicacion": "18-12 14:04",
+   "publicacion_iso": "2026-12-18T14:04:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "43211503",
+     "Notebook, laptop o computador portátil excepto Tablet PC",
+     1,
+     "Notebook: Igual o similar a ASUS ExpertBook B3 o Lenovo, procesador AMD Ryzen 7, Intel Core i7 o Intel Core 7, o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB, puerto de red RJ45 integrado y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "PC All-in-One Touch: Igual o similar a ASUS, HP o Lenovo, pantalla táctil, procesador Intel Core i5-1335U, AMD Ryzen 5 de rendimiento equivalente o superior, memoria RAM mínima de 8 GB, almacenamiento SSD mínimo de 240 GB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "PC All-in-One: Igual o similar a ASUS Vivo AiO 24 V241, procesador Intel Core i5, AMD Ryzen 5 o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     2,
+     "Disco SSD externo portátil: Igual o similar a Kingston XS1000, con capacidad de almacenamiento de 2 TB. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "Tarjeta de memoria microSD: Igual o similar a SanDisk Extreme PRO, capacidad de 256 GB, Clase 10, U3 y V30, para grabadoras, DJI Osmo Pocket y otros dispositivos audiovisuales. CONSIDERAR ANEXO TECNICO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-602-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquirir computadores para fortalecer el desempeño de las Distintas Áreas De la Municipalidad Mejorando la productividad, así mismo los discos y memoria para Comunicaciones e Informática.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Comunicación social y de masas"
+   ],
+   "nueva": true,
+   "codigo": "3540-344-COT26",
+   "nombre": "Servicio de Internet Satelital Starlik ",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
+   "monto": 3332000,
+   "cierre_iso": "2026-12-24T12:00:00-03:00",
+   "publicacion": "18-12 14:54",
+   "publicacion_iso": "2026-12-18T14:54:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     12,
+     "Servicio de Internet Satelital Starlink para Taller de Mantenimiento, 12 MESES, a partir de 01-01-2027 al 31-12-2027, leer terminos de referencia y caracteristicas técnicas adjuntas."
+    ],
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     12,
+     "Servicio de Internet Satelital Starlink para CAMPAMENTO La TAPERA N°1, 12 MESES, a partir de 01-01-2027 al 31-12-2027, leer terminos de referencia y caracteristicas técnicas adjuntas."
+    ],
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     11,
+     "Servicio de Internet Satelital Starlink para CAMPAMENTO La TAPERA N°1, 11 MESES, a partir de 01-02-2027 al 31-12-2027, leer terminos de referencia y caracteristicas técnicas adjuntas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-344-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere contratar tres (3) servicios de conectividad a internet satelital para mantener la continuidad de las comunicaciones institucionales del Taller de Mantenimiento Coyhaique y del Campamento La Tapera, sobre los terminales satelitales y la infraestructura de red actualmente instalados. Actualmente, cada conexión opera bajo una modalidad de navegación sin cuotas ni límite de tráfico, registrando consumos mensuales por antena superior a 2 TB.",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   }

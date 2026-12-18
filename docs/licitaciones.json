@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T14:03:58.983784-03:00",
+ "actualizado": "2026-12-18T15:05:19.126711-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4067,
- "total_aysen": 74,
+ "total_chile": 4037,
+ "total_aysen": 75,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -116,7 +116,7 @@
     "Ventas y marketing"
    ],
    "motivo_ia": "",
-   "nueva": true,
+   "nueva": false,
    "codigo": "4066-24-LE26",
    "tipo_licitacion": "LE",
    "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ AÑO 2027 PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ” CÓD. BIP 40066883-0 FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
@@ -213,6 +213,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-101-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "2713-227-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "EXPOANIVERSARIO PUERTO AYSEN SOLICITUD FOLIO 1572",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "18-12 14:43",
+   "publicacion_iso": "2026-12-18T14:43:38.800000-03:00",
+   "cierre": "07-01 15:00",
+   "cierre_iso": "2027-01-07T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "LA DIRECCIÓN DE DESARROLLO COMUNITARIO, A TRAVÉS DEL PROGRAMA DE FORTALECIMIENTO PRODUCTIVO Y MEDIANTE SOLICITUD DE ADQUISICIÓN FOLIO N°1572 DE FECHA 14 DE DICIEMBRE DEL 2026, REQUIERE CONTRATAR EL SERVICIO DE PRODUCCIÓN, DESARROLLO Y DIFUSIÓN PARA LA REALIZACIÓN DE LA ACTIVIDAD DENOMINADA “EXPO ANIVERSARIO PUERTO AYSÉN” PARA LOS DÍAS 23,24,29 Y 30 DE ENERO DEL 2027.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "DIDECO/PROGRAMA DE FORTALECIMIENTO PRODUCTIVO DE LA COMUNA DE AYSEN, ADQUISICION DE SERVICIO PRODUCCION, DESARROLLO Y DIFUSION \"EXPO ANIVERSARIO PUERTO AYSEN\" SOLICITUD DE ADQUISCIONES FOLIO N°1572."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-227-LP26"
   }
  ],
  "historial": [
