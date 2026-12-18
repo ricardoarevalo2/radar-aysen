@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T19:00:29.615205-03:00",
+ "actualizado": "2026-12-18T20:00:31.661646-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 137,
+ "total_region": 138,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -729,7 +729,7 @@
     "interruptor",
     "interruptores"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "418-1978-COT26",
    "nombre": "COHM-INTERRUPTOR AUTOMATICO ComPacT NSX100F 18kA AC-DC 1P 30A TMD Schneider",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
@@ -759,7 +759,7 @@
    "motivos": [
     "Enfriamiento (aires acondicionados)"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "418-1976-COT26",
    "nombre": "COHM-SERVICIO DE SUMINISTRO Y INSTALACION DE EQUIPO SPLIT MURO INVERTER R32 ECO FLOW 24.000 BTU Y ACCESORIOS",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
