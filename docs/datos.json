@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T10:00:28.720372-03:00",
+ "actualizado": "2026-12-18T11:00:31.326758-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 124,
+ "total_region": 123,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -245,50 +245,6 @@
    "sin_detalle": false,
    "descripcion": "Adquisición de letrero en PVC considerando impresión y diseño de 3.6x1.5 mts, para proyecto PMU \"Reposición y Mejoramiento Mobiliario Urbano, Cochrane\"",
    "motivo_ia": "Aplica porque incluye letreros publicitarios con diseño e impresión, afín a publicidad y gráfica.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "marketing",
-    "publicidad",
-    "publicitarios"
-   ],
-   "nueva": true,
-   "codigo": "1538639-28-COT26",
-   "nombre": "Adquisición de cuadernillos, lápices y tarjetas de presentación personalizados para la Corporación de Desarrollo del Gobierno Regional de Aysén.",
-   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "unidad": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "monto": 3735913,
-   "cierre_iso": "2026-12-19T12:00:00-03:00",
-   "publicacion": "18-12 09:30",
-   "publicacion_iso": "2026-12-18T09:30:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "60105409",
-     "Materiales educativos de publicidad y marketing de marca",
-     500,
-     "Producción y personalización de lápices publicitarios metálicos de color blanco, tinta azul, terminaciones plateadas, estampado a color con logotipo y nombre institucional de la Corporación, sin estuche individual. Conforme a minuta adjunta."
-    ],
-    [
-     "82121503",
-     "Impresión digital",
-     500,
-     "Servicio de diseño e impresión de cuadernillos corporativos de bolsillo formato A6, mínimo 50 hojas, doble espiral metálico lateral, portada y contraportada laminadas a todo color, con imágenes representativas de la Región de Aysén y logotipo institucional. Conforme a minuta adjunta."
-    ],
-    [
-     "82121503",
-     "Impresión digital",
-     2,
-     "Servicio de diseño e impresión de tarjetas de presentación institucionales. Cada pack deberá contener 100 tarjetas personalizadas, correspondientes a un funcionario distinto, totalizando 200 unidades. Formato 90 × 50 mm, papel couché opaco de 350 g/m², impresión a todo color por una cara y termolaminado mate por ambas caras. Conforme a minuta técnica adjunta."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-28-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere adquirir 500 cuadernillos de bolsillo A6, 500 lápices metálicos blancos sin estuche y 2 sets de 100 tarjetas de presentación, personalizados con la identidad gráfica institucional. Incluye diseño, impresión, fabricación y despacho a Coyhaique. Plazo máximo de entrega de 5 días corridos desde el día siguiente a la aceptación de la orden de compra. Adjuntar cotización desglosada y antecedentes técnicos conforme a minuta adjunta.",
-   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   }

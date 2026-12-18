@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T10:00:28.720372-03:00",
+ "actualizado": "2026-12-18T11:00:31.326758-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 124,
+ "total_region": 123,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,48 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "885-1031-COT26",
-   "nombre": "La Contraloría General de la República, requiere el servicio de mantención preventiva de 16 equipos de aire acondicionado del tipo split muro, en la Contraloría Regional de Aysén.",
-   "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-   "unidad": "Contraloría General de la República",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-18T10:00:00-03:00",
-   "publicacion": "16-12 09:48",
-   "publicacion_iso": "2026-12-16T09:48:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     5,
-     "Equipos de aire acondicionado del tipo split muro de 24.000 BTU/h., ubicados en las oficinas de fiscalizadores (en 3er piso) y oficina personal UPAE (en 2do piso)."
-    ],
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     5,
-     "Equipos de aire acondicionado del tipo split muro de 18.000 BTU/h., ubicados en oficina del Contralor Regional (en 2do piso), en oficina de informático, oficina de abogados (en 1er piso) y Salón Auditorio (en Zócalo)."
-    ],
-    [
-     "72102305",
-     "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-     6,
-     "Equipos de aire acondicionado del tipo split muro de 12.000 BTU/h., ubicados en oficina de secretaria, oficina jefe UCE, secretaria UCE, sala de reuniones UCE (en 3er piso), en oficina de jefe UPAE, oficina secretaria UPAE (en 2do Piso)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=885-1031-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Contraloría General de la República, requiere el servicio de mantención preventiva de 16 equipos de aire acondicionado del tipo split muro, en el edificio institucional de la Contraloría Regional de Aysén del General Carlos Ibáñez del Campo, ubicado en calle Obispo Vielmo N° 275, comuna de Coyhaique.\nSe adjuntan términos de referencia con el detalle de las mantenciones a realizar.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -96,7 +54,7 @@
    "motivos": [
     "Cables eléctricos y accesorios"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "2151-100-COT26",
    "nombre": "Adquisición de caja de cable de red Cat5e y switch PoE 10 puertos (65W mínimo) o equivalente",
    "organismo": "SERVICIO NAC DE SALUD HOSPITAL DE PTO CISNES",
@@ -419,6 +377,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "885-1031-COT26",
+   "nombre": "La Contraloría General de la República, requiere el servicio de mantención preventiva de 16 equipos de aire acondicionado del tipo split muro, en la Contraloría Regional de Aysén.",
+   "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-18T10:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=885-1031-COT26",
+   "primera_vista_iso": "2026-12-16T10:00:27-03:00",
+   "removida_iso": "2026-12-18T11:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-603-COT26",
    "nombre": "COMPRA DE INSUMOS PARA LA UNIDAD ECA DE COYHAIQUE",
