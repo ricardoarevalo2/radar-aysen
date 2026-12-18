@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T09:00:35.173616-03:00",
+ "actualizado": "2026-12-18T10:00:28.720372-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 128,
+ "total_region": 124,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -250,6 +250,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-616-COT26",
    "sin_detalle": false,
    "descripcion": "CONTRATAR Y DISPONER DEL SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL SONIDO, LA ILUMINACIÓN Y PRESENTACIÓN DE ARTISTAS, ACTIVIDAD FERIA PRODUCTIVA FESTIVAL CHIVERO, AÑO 2027, EJECUCIÓN PROGRAMA DENOMINADO “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ”, COD. BIP 40066883-0, FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN, PARA DÍAS 02.01.2027 Y 03.01.2027, EN SECTOR CAMPO DE JINETEADAS, LOCALIDAD DE PUERTO IBÁÑEZ.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "1403-626-COT26",
+   "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 599900,
+   "cierre_iso": "2026-12-19T11:00:00-03:00",
+   "publicacion": "18-12 09:52",
+   "publicacion_iso": "2026-12-18T09:52:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "39121435",
+     "Hilos o cables de conexión",
+     100,
+     "CABLES DE PODER IEC C 13 1.8 M MONITOR Y PANTALLAS"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9 - COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE. CRITERIOS DE EVALUACIÓN: PRECIO 88% - PLAZO DE ENTREGA 10% - SUSTENTABILIDAD 2%",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""

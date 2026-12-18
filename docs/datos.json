@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T09:00:35.173616-03:00",
+ "actualizado": "2026-12-18T10:00:28.720372-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 128,
+ "total_region": 124,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "1195-662-COT26",
-   "nombre": "SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "Ilustre Municipalidad de Coyhaique",
-   "monto": 6000000,
-   "cierre_iso": "2026-12-18T09:30:00-03:00",
-   "publicacion": "17-12 09:03",
-   "publicacion_iso": "2026-12-17T09:03:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "SE REQUIERE SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027,COTIZACION SEGUN ANEXO ADJUNTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-662-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE REQUIERE SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027,COTIZACION SEGUN ANEXO ADJUNTO",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -247,9 +217,101 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "3797-601-COT26",
+   "nombre": "LETRERO PVC",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 102813,
+   "cierre_iso": "2026-12-19T10:00:00-03:00",
+   "publicacion": "18-12 09:22",
+   "publicacion_iso": "2026-12-18T09:22:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "82101501",
+     "Letreros publicitarios",
+     1,
+     "TELA PVC CON MARGEN DE 10CM, MEDIDAS 3.6X1.5MTS; SE CONSIDERA DISEÑO MÁS IMPRESIÓN FULL COLOR. EN DOCUMENTO ADJUNTO SE APERECIA IMAGEN REFERENCIAL ASOCIADA"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-601-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquisición de letrero en PVC considerando impresión y diseño de 3.6x1.5 mts, para proyecto PMU \"Reposición y Mejoramiento Mobiliario Urbano, Cochrane\"",
+   "motivo_ia": "Aplica porque incluye letreros publicitarios con diseño e impresión, afín a publicidad y gráfica.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "marketing",
+    "publicidad",
+    "publicitarios"
+   ],
+   "nueva": true,
+   "codigo": "1538639-28-COT26",
+   "nombre": "Adquisición de cuadernillos, lápices y tarjetas de presentación personalizados para la Corporación de Desarrollo del Gobierno Regional de Aysén.",
+   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "unidad": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
+   "monto": 3735913,
+   "cierre_iso": "2026-12-19T12:00:00-03:00",
+   "publicacion": "18-12 09:30",
+   "publicacion_iso": "2026-12-18T09:30:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "60105409",
+     "Materiales educativos de publicidad y marketing de marca",
+     500,
+     "Producción y personalización de lápices publicitarios metálicos de color blanco, tinta azul, terminaciones plateadas, estampado a color con logotipo y nombre institucional de la Corporación, sin estuche individual. Conforme a minuta adjunta."
+    ],
+    [
+     "82121503",
+     "Impresión digital",
+     500,
+     "Servicio de diseño e impresión de cuadernillos corporativos de bolsillo formato A6, mínimo 50 hojas, doble espiral metálico lateral, portada y contraportada laminadas a todo color, con imágenes representativas de la Región de Aysén y logotipo institucional. Conforme a minuta adjunta."
+    ],
+    [
+     "82121503",
+     "Impresión digital",
+     2,
+     "Servicio de diseño e impresión de tarjetas de presentación institucionales. Cada pack deberá contener 100 tarjetas personalizadas, correspondientes a un funcionario distinto, totalizando 200 unidades. Formato 90 × 50 mm, papel couché opaco de 350 g/m², impresión a todo color por una cara y termolaminado mate por ambas caras. Conforme a minuta técnica adjunta."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1538639-28-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir 500 cuadernillos de bolsillo A6, 500 lápices metálicos blancos sin estuche y 2 sets de 100 tarjetas de presentación, personalizados con la identidad gráfica institucional. Incluye diseño, impresión, fabricación y despacho a Coyhaique. Plazo máximo de entrega de 5 días corridos desde el día siguiente a la aceptación de la orden de compra. Adjuntar cotización desglosada y antecedentes técnicos conforme a minuta adjunta.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "1195-662-COT26",
+   "nombre": "SERVICIO DE PRODUCCION PARA ANIVERSARIO BALMACEDA 2Y 3 DE ENERO 2027",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": 6000000,
+   "cierre_iso": "2026-12-18T09:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-662-COT26",
+   "primera_vista_iso": "2026-12-17T10:00:28-03:00",
+   "removida_iso": "2026-12-18T10:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4609-362-COT26",
    "nombre": "PRODUCCION INTEGRAL SHOW NAVIDEÑO",
@@ -716,24 +778,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-584-COT26",
    "primera_vista_iso": "2026-12-10T11:40:00-03:00",
    "removida_iso": "2026-12-11T12:00:30-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1079689-611-COT26",
-   "nombre": "ADQUISICIÓN DE SERVICIO DE INTERNET SATELITAL FIJA Y EQUIPAMIENTO PARA LANCHAS INSTITUCIONALES",
-   "organismo": "SECCIÓN COMPRAS XI ZONA",
-   "monto": 3719000,
-   "cierre_iso": "2026-12-11T10:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Comunicación social y de masas"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1079689-611-COT26",
-   "primera_vista_iso": "2026-12-09T19:00:25-03:00",
-   "removida_iso": "2026-12-11T11:00:26-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
