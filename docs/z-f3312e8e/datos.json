@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T15:00:36.578811-03:00",
+ "actualizado": "2026-12-18T16:00:31.453732-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 138,
+ "total_region": 137,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -20,72 +20,6 @@
  },
  "filas": [
   {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios"
-   ],
-   "nueva": false,
-   "codigo": "2151-100-COT26",
-   "nombre": "Adquisición de caja de cable de red Cat5e y switch PoE 10 puertos (65W mínimo) o equivalente",
-   "organismo": "SERVICIO NAC DE SALUD HOSPITAL DE PTO CISNES",
-   "unidad": "Hospital Puerto Cisnes",
-   "monto": 500000,
-   "cierre_iso": "2026-12-18T15:00:00-03:00",
-   "publicacion": "17-12 10:31",
-   "publicacion_iso": "2026-12-17T10:31:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26121609",
-     "Cable de redes",
-     1,
-     "Caja de cable de red UTP Cat5e de 305 metros, apto para uso interior, categoría 5e. Referencia: Nexxt o equivalente técnico de igual o superior calidad. Se requiere entrega en dependencias del Hospital Dr. Jorge Ibar Bruce, Puerto Cisnes (despacho incluido)."
-    ],
-    [
-     "43222609",
-     "Routers de red",
-     4,
-     "Switch PoE de 10 puertos (8 puertos PoE+ 10/100 Mbps con presupuesto de energía mínimo de 65W + 2 puertos uplink). Referencia: Mercusys MS110P o equivalente técnico de igual o superior calidad (debe cumplir con 65W PoE mínimo y estándar IEEE 802.3af/at). Incluye fuente de poder original. Entrega en dependencias del Hospital Dr. Jorge Ibar Bruce, Puerto Cisnes (despacho incluido)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2151-100-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquisición de insumos de redes y conectividad para el Hospital Dr. Jorge Ibar Bruce de Puerto Cisnes: 1) Caja de cable de red UTP Cat5e de 305 m, referencia Nexxt o equivalente técnico de igual o superior calidad. 2) Switch PoE de 10 puertos (8 puertos PoE+ 10/100 Mbps con presupuesto mínimo de 65W), referencia Mercusys MS110P o equivalente técnico. Se requiere factura electrónica y despacho incluido a las dependencias del hospital.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador"
-   ],
-   "nueva": false,
-   "codigo": "1003-76-COT26",
-   "nombre": "BOMBAS SURTIDORAS DE COMBUSTIBLE PARA BARCAZAS FISCALES DIRECIÓN DE VIALIDAD",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Dirección de Vialidad - XI Región - Dirección Regional",
-   "monto": 2000000,
-   "cierre_iso": "2026-12-18T15:00:00-03:00",
-   "publicacion": "16-12 22:10",
-   "publicacion_iso": "2026-12-16T22:10:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40151532",
-     "Bombas de combustible",
-     2,
-     "Bombas eléctricas con medidor de litros incorporado para trasvasije y abastecimiento de combustible. Bombas de paletas rotativas, cuerpo de hierro fundido, rotor y paletas de bronce, el oferente, debe adjuntar la ficha técnica del equipo, considerar valor del flete hasta la ciudad de Coyhaique, además revisar especificaciones técnicas adjuntas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1003-76-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Departamento de Conservación requiere adquirir dos bombas eléctricas con medidor incorporado de uso industrial para el trasvasije y abastecimiento de combustible diésel destinado al generador del campamento y a barcazas fiscales pertenecientes a la Dirección de Vialidad Región de Aysén, se debe considerar el valor del traslado hasta la ciudad de Coyhaique, adjuntar ficha técnica del producto y revisar especificaciones técnicas adjuntas.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
    "tipo": "POSIBLE",
    "motivos": [
     "generador",
@@ -97,7 +31,7 @@
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
    "unidad": "Región de Aysén",
    "monto": 292460,
-   "cierre_iso": "2026-12-18T16:00:00-03:00",
+   "cierre_iso": "2026-12-18T17:50:00-03:00",
    "publicacion": "14-12 17:43",
    "publicacion_iso": "2026-12-14T17:43:00-03:00",
    "ofertas": 1,
@@ -157,7 +91,7 @@
    "motivos": [
     "iluminación"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4066-616-COT26",
    "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL SONIDO, LA ILUMINACIÓN Y PRESENTACIÓN DE ARTISTAS, ACTIVIDAD FERIA PRODUCTIVA FESTIVAL CHIVERO, AÑO 2027 COD. BIP 40066883-0",
    "organismo": "I MUNICIPALIDAD RIO IBANEZ",
@@ -280,6 +214,37 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
    "sin_detalle": false,
    "descripcion": "Este equipo busca entregar la máxima eficiencia energética por eso debe contar con sus certificaciones correspondientes, el calefón debe incluir sensores de ionización y de temperatura para evitar fugas o sobrecalentamiento y a su vez la compatibilidad de Kit de ductos y regulador que deben cumplir con las normativas vigente de la súper intendencia de electricidad y combustibles (SEC).ADJUNTAR COTIZACIONES",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado",
+    "climatización"
+   ],
+   "nueva": true,
+   "codigo": "3797-604-COT26",
+   "nombre": "SERVICIOS DE INSTALACIÓN DE EQUIPOS DE AIRE ACONDICIONADO",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 1300000,
+   "cierre_iso": "2026-12-19T16:00:00-03:00",
+   "publicacion": "18-12 15:40",
+   "publicacion_iso": "2026-12-18T15:40:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80111715",
+     "Profesionales",
+     1,
+     "SERVICIOS DE INSTALACIÓN DE EQUIPOS DE AIRE ACONDICIONADO\n \nEl servicio contempla la instalación de 2 equipos de aire acondicionado de 9.000 BTU, tipo INVERTER, incluyendo la instalación de las unidades de soporte correspondientes para cada equipo.\n \nLos trabajos se realizarán en la ciudad de Cochrane, específicamente en la Sala de Musculación del Gimnasio Municipal, considerando todos los elementos y trabajos necesarios para una correcta instalación y puesta en funcionamiento de los equipos."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-604-COT26",
+   "sin_detalle": false,
+   "descripcion": "Contempla la instalación de equipos de aire acondicionado, con la finalidad de mejorar las condiciones de climatización, confort y bienestar de los usuarios de la sala de musculación del Gimnasio Municipal.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -491,6 +456,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1003-76-COT26",
+   "nombre": "BOMBAS SURTIDORAS DE COMBUSTIBLE PARA BARCAZAS FISCALES DIRECIÓN DE VIALIDAD",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "monto": 2000000,
+   "cierre_iso": "2026-12-18T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1003-76-COT26",
+   "primera_vista_iso": "2026-12-16T22:29:20-03:00",
+   "removida_iso": "2026-12-18T16:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "2151-100-COT26",
+   "nombre": "Adquisición de caja de cable de red Cat5e y switch PoE 10 puertos (65W mínimo) o equivalente",
+   "organismo": "SERVICIO NAC DE SALUD HOSPITAL DE PTO CISNES",
+   "monto": 500000,
+   "cierre_iso": "2026-12-18T15:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2151-100-COT26",
+   "primera_vista_iso": "2026-12-17T11:00:28-03:00",
+   "removida_iso": "2026-12-18T16:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "761-255-COT26",
    "nombre": "\"Reparación de 5 equipos de aire acondicionado URS Aysén E12643/2026\t\t\t",
@@ -1281,24 +1282,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=2495-738-COT26",
    "primera_vista_iso": "2026-12-09T16:00:37-03:00",
    "removida_iso": "2026-12-11T17:36:58-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4144-367-COT26",
-   "nombre": "Se requiere contratar servicio de camarderia para la Cierre de Proyecto luminarias LED",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "monto": 1200000,
-   "cierre_iso": "2026-12-11T15:40:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "luminarias"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-367-COT26",
-   "primera_vista_iso": "2026-12-10T16:00:27-03:00",
-   "removida_iso": "2026-12-11T16:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
