@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T13:04:26.245247-03:00",
+ "actualizado": "2026-12-18T14:03:58.983784-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 4047,
- "total_aysen": 73,
+ "total_chile": 4067,
+ "total_aysen": 74,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -73,6 +73,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-31-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "2713-229-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Servicio de Producción - futbol  Folio 1571",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 12897000.0,
+   "moneda": "CLP",
+   "publicacion": "18-12 13:36",
+   "publicacion_iso": "2026-12-18T13:36:08.590000-03:00",
+   "cierre": "28-12 15:30",
+   "cierre_iso": "2026-12-28T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "adquirir el Servicio de Producción y Desarrollo del Encuentro Deportivo – Campeonato de Fútbol, de acuerdo a la solicitud de adquisición N°1571 de fecha 14 de diciembre de 2026 de la Dirección de Desarrollo Comunitario, Unidad Programa Fortalecimiento Productivo de la Comuna de Aysén",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Servicio de Producción y Desarrollo del Encuentro Deportivo según bases adjuntas"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-229-LE26"
   },
   {
    "mecanismo": "licitacion",

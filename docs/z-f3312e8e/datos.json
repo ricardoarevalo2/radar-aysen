@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T13:00:46.362486-03:00",
+ "actualizado": "2026-12-18T14:00:35.763702-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 131,
+ "total_region": 134,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -383,6 +383,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=418-1976-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIERE SERVICIO DE SUMINISTRO Y INSTALACION DE 02 EQUIPOS SPLIT MURO INVERTER R32 ECO FLOW 24.000 BTU Y ACCESORIOS.SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO EN ESPACIO DEL HOSPITAL DE PUERTO AYSÉN. COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR FICHA TÉCNICA DE LOS PRODUCTOS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "620956-50-COT26",
+   "nombre": "Certificación de calderas",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "unidad": "Complejo Fronterizo Jeinimeni",
+   "monto": 2500000,
+   "cierre_iso": "2026-12-21T11:00:00-03:00",
+   "publicacion": "18-12 13:55",
+   "publicacion_iso": "2026-12-18T13:55:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102301",
+     "Supervisión de instalación, ajuste o mantenimiento de calderas",
+     1,
+     "Certificación de calderas del Complejo Fronterizo Jeinimeni. Se adjuntan especificaciones."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=620956-50-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere cotizar el servicio para la certificación de calderas del Complejo Fronterizo Jeinimeni, ubicado en Camino Internacional sin número de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados para la prestación del servicio requerido. Se solicita indicar datos de contacto y plazo de ejecución.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
