@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T20:00:46.660004-03:00",
+ "actualizado": "2026-12-17T21:00:32.063365-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 131,
+ "total_region": 133,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -190,6 +190,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
    "sin_detalle": false,
    "descripcion": "Se requieren 100 litros de petróleo diésel para generador estacionario y portátil, y 60 litros de bencina 93 octanos para moto-tronzadora, motobomba y equipamiento menor. Entrega en Armando Hernández N°576, Puerto Aysén, en máx. 2 días hábiles. Criterios: precio 50%, plazo 20%, sustentabilidad 10%, proveedor local 20% (acreditar con patente o carpeta tributaria).",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "697209-38-COT26",
+   "nombre": "Reparación urgente de caldera de la Fiscalía Local de Aysén.",
+   "organismo": "MINISTERIO PUBLICO",
+   "unidad": "FR AYSEN",
+   "monto": 750000,
+   "cierre_iso": "2026-12-18T20:30:00-03:00",
+   "publicacion": "17-12 20:27",
+   "publicacion_iso": "2026-12-17T20:27:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102301",
+     "Supervisión de instalación, ajuste o mantenimiento de calderas",
+     1,
+     "La Unidad de Administración, Finanzas y Personas de la Fiscalía Regional de Aysén requiere la provisión e instalación urgente el reemplazo de una (1) válvula reductora de presión y reemplazo de un (1) manómetro para caldera de la Fiscalía Local de Aysén.\nAdicionalmente, se deberá instalar circuito de descarga o desagüe asociada al sistema de seguridad, destinada a conducir de manera controlada una eventual descarga hacia el exterior de la sala de calderas. La distancia estimada es de 4 metros."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=697209-38-COT26",
+   "sin_detalle": false,
+   "descripcion": "La Unidad de Administración, Finanzas y Personas de la Fiscalía Regional de Aysén requiere la provisión e instalación urgente el reemplazo de una (1) válvula reductora de presión y reemplazo de un (1) manómetro para caldera de la Fiscalía Local de Aysén.\n\nAdicionalmente, se deberá instalar circuito de descarga o desagüe asociada al sistema de seguridad, destinada a conducir de manera controlada una eventual descarga hacia el exterior de la sala de calderas. La distancia estimada es de 4 metros.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
