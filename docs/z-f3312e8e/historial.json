@@ -20,27 +20,6 @@
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-18T12:00:58-03:00"
  },
- "868-133-COT26": {
-  "codigo": "868-133-COT26",
-  "nombre": "“SERVICIO DE MANTENIMIENTO GENERADORES  Y PUESTA EN MARCHA UNIDADES UPS EN DEPENDENCIAS DE EDIFICIOS DEL GOBIERNO REGIONAL”.",
-  "organismo": "GOBIERNO REGIONAL DE AYSEN",
-  "unidad": "Gobierno Regional de Aysen - XI Región",
-  "monto": 3000000,
-  "cierre_iso": "2026-12-11T13:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "eléctricos"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=868-133-COT26",
-  "primera_vista_iso": "2026-12-09T12:00:27-03:00",
-  "ultima_activa_iso": "2026-12-11T13:00:28-03:00",
-  "removida_iso": "2026-12-11T14:00:28-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-18T10:00:28-03:00"
- },
  "2495-738-COT26": {
   "codigo": "2495-738-COT26",
   "nombre": "se requieren materiales de construcción y eléctricos ",
@@ -274,11 +253,11 @@
   "primera_vista_iso": "2026-12-10T19:00:30-03:00",
   "ultima_activa_iso": "2026-12-18T12:00:58-03:00",
   "removida_iso": "2026-12-18T12:52:42-03:00",
-  "estado_api": null,
+  "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": null
+  "adj_revisado_iso": "2026-12-18T13:00:46-03:00"
  },
  "1057062-592-COT26": {
   "codigo": "1057062-592-COT26",
@@ -299,7 +278,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-18T06:00:32-03:00"
+  "adj_revisado_iso": "2026-12-18T13:00:46-03:00"
  },
  "4144-370-COT26": {
   "codigo": "4144-370-COT26",
@@ -320,7 +299,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-18T06:00:32-03:00"
+  "adj_revisado_iso": "2026-12-18T13:00:46-03:00"
  },
  "886182-303-COT26": {
   "codigo": "886182-303-COT26",
@@ -341,7 +320,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-18T06:00:32-03:00"
+  "adj_revisado_iso": "2026-12-18T13:00:46-03:00"
  },
  "1344158-34-COT26": {
   "codigo": "1344158-34-COT26",
@@ -362,7 +341,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-18T07:00:30-03:00"
+  "adj_revisado_iso": "2026-12-18T13:00:46-03:00"
  },
  "1344158-32-COT26": {
   "codigo": "1344158-32-COT26",
@@ -705,7 +684,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-597-COT26",
   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -958,7 +937,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
   "primera_vista_iso": "2026-12-16T16:00:28-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1000,7 +979,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=868-137-COT26",
   "primera_vista_iso": "2026-12-16T17:00:57-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1042,7 +1021,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1003-76-COT26",
   "primera_vista_iso": "2026-12-16T22:29:20-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1063,7 +1042,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=2151-100-COT26",
   "primera_vista_iso": "2026-12-17T11:00:28-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1084,7 +1063,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-616-COT26",
   "primera_vista_iso": "2026-12-17T16:00:30-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1106,7 +1085,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1978-COT26",
   "primera_vista_iso": "2026-12-17T19:00:31-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1127,7 +1106,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1976-COT26",
   "primera_vista_iso": "2026-12-17T19:00:31-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1148,7 +1127,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=697209-38-COT26",
   "primera_vista_iso": "2026-12-17T21:00:32-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1169,7 +1148,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-97-COT26",
   "primera_vista_iso": "2026-12-18T08:00:30-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1190,7 +1169,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
   "primera_vista_iso": "2026-12-18T10:00:28-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -1211,7 +1190,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-98-COT26",
   "primera_vista_iso": "2026-12-18T12:00:58-03:00",
-  "ultima_activa_iso": "2026-12-18T12:52:42-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1049-2082-COT26": {
+  "codigo": "1049-2082-COT26",
+  "nombre": "Servicios de habilitación y mejoramiento de infraestructura IFOP Aysen",
+  "organismo": "INSTITUTO DE FOMENTO PESQUERO",
+  "unidad": "IFOP",
+  "monto": 7000000,
+  "cierre_iso": "2026-12-21T11:00:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Servicios eléctricos"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1049-2082-COT26",
+  "primera_vista_iso": "2026-12-18T13:00:46-03:00",
+  "ultima_activa_iso": "2026-12-18T13:00:46-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
