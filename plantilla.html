@@ -189,7 +189,17 @@
       align-items: center;
       justify-content: center;
       flex: none;
+      padding: 0;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.14s;
     }
+    .brand-mark:hover:not(:disabled) { background: var(--sky); border-color: var(--sky); color: #FFFFFF; box-shadow: 0 0 0 3px var(--sky-soft); }
+    .brand-mark:active:not(:disabled) { transform: scale(0.94); }
+    .brand-mark:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+    .brand-mark:disabled { cursor: wait; opacity: 0.85; }
+    .brand-mark.done-ok { background: var(--emerald-soft); border-color: var(--emerald-border); color: var(--emerald); }
+    .brand-mark.loading .ref-ico { animation: spinRef 0.8s linear infinite; }
     .brand-title { font-size: 15px; font-weight: 800; color: var(--text-bright); letter-spacing: -0.02em; }
     .brand-sep { color: var(--text-muted); font-size: 12px; }
     .brand-company { font-size: 13.5px; font-weight: 700; color: var(--text-solid); }
@@ -1226,17 +1236,14 @@
 <header class="top-bar">
   <div class="top-bar-head">
     <div class="brand-meta">
-      <div class="brand-mark" aria-hidden="true">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.4" y2="5.6"/></svg>
-      </div>
+      <button type="button" class="brand-mark" id="btn-actualizar" title="Actualizar ahora" aria-label="Actualizar ahora">
+        <svg class="ref-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.4" y2="5.6"/></svg>
+        <span id="ref-lbl" hidden></span>
+      </button>
       <span class="brand-title">Radar de Oportunidades</span>
       <span class="brand-sep" id="emp-sep" hidden>·</span>
       <span class="brand-company" id="empresa" hidden></span>
       <span class="brand-region">· <span id="region">Región de Aysén</span></span>
-      <button type="button" class="refresh-btn" id="btn-actualizar" title="Buscar datos actualizados sin caché">
-        <svg class="ref-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
-        <span id="ref-lbl">Actualizar</span>
-      </button>
     </div>
     <div class="top-bar-right">
       <div class="status-indicator">
@@ -2591,7 +2598,7 @@ function recargarDatos() {
   btn.disabled = true;
   btn.classList.remove('done-ok');
   btn.classList.add('loading');
-  lbl.textContent = 'Actualizando…';
+  btn.title = 'Actualizando…';
 
   const antesCodigos = new Set(todasActivas().map(f => f.codigo));
   const qs = '?_t=' + Date.now();
@@ -2627,12 +2634,12 @@ function recargarDatos() {
     btn.disabled = false;
     btn.classList.remove('loading');
     btn.classList.add('done-ok');
-    lbl.textContent = nuevasLlegadas > 0
+    btn.title = nuevasLlegadas > 0
       ? `✓ +${nuevasLlegadas} ${nuevasLlegadas === 1 ? 'nueva' : 'nuevas'}`
       : '✓ Al día';
     timerResetBtn = setTimeout(() => {
       btn.classList.remove('done-ok');
-      lbl.textContent = 'Actualizar';
+      btn.title = 'Actualizar ahora';
     }, 2600);
   }).catch(() => {
     window.location.reload();
