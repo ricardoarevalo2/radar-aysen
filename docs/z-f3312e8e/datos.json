@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T16:00:27.808309-03:00",
+ "actualizado": "2026-12-19T16:11:56.520501-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 106,
+ "total_region": 105,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,37 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "aire acondicionado",
-    "climatización"
-   ],
-   "nueva": true,
-   "codigo": "3797-604-COT26",
-   "nombre": "SERVICIOS DE INSTALACIÓN DE EQUIPOS DE AIRE ACONDICIONADO",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 1300000,
-   "cierre_iso": "2026-12-19T16:00:00-03:00",
-   "publicacion": "18-12 15:40",
-   "publicacion_iso": "2026-12-18T15:40:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80111715",
-     "Profesionales",
-     1,
-     "SERVICIOS DE INSTALACIÓN DE EQUIPOS DE AIRE ACONDICIONADO\n \nEl servicio contempla la instalación de 2 equipos de aire acondicionado de 9.000 BTU, tipo INVERTER, incluyendo la instalación de las unidades de soporte correspondientes para cada equipo.\n \nLos trabajos se realizarán en la ciudad de Cochrane, específicamente en la Sala de Musculación del Gimnasio Municipal, considerando todos los elementos y trabajos necesarios para una correcta instalación y puesta en funcionamiento de los equipos."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-604-COT26",
-   "sin_detalle": false,
-   "descripcion": "Contempla la instalación de equipos de aire acondicionado, con la finalidad de mejorar las condiciones de climatización, confort y bienestar de los usuarios de la sala de musculación del Gimnasio Municipal.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -792,6 +761,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-604-COT26",
+   "nombre": "SERVICIOS DE INSTALACIÓN DE EQUIPOS DE AIRE ACONDICIONADO",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 1300000,
+   "cierre_iso": "2026-12-19T16:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado",
+    "climatización"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-604-COT26",
+   "primera_vista_iso": "2026-12-18T16:00:31-03:00",
+   "removida_iso": "2026-12-19T16:11:56-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4778-431-COT26",
    "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
