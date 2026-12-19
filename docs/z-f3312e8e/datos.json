@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T14:00:31.182276-03:00",
+ "actualizado": "2026-12-19T15:00:29.032258-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 115,
+ "total_region": 113,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -639,7 +639,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "620956-50-COT26",
    "nombre": "Certificación de calderas",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
