@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T13:00:36.393412-03:00",
+ "actualizado": "2026-12-19T14:00:31.182276-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 120,
+ "total_region": 115,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicidad"
-   ],
-   "nueva": true,
-   "codigo": "1182705-270-COT26",
-   "nombre": " ADQUISICION DE PENDON PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "monto": 253350,
-   "cierre_iso": "2026-12-19T13:00:00-03:00",
-   "publicacion": "17-12 11:04",
-   "publicacion_iso": "2026-12-17T11:04:00-03:00",
-   "ofertas": 2,
-   "productos": [
-    [
-     "82101502",
-     "Publicidad en carteles",
-     1,
-     "Pendón Araña con logo institucional de 215x210cm, estructura + PAE con adhesivos. (Antes de la impresión se requiere aprobación del arte y colores que irán en el pendón).OBLIGATORIO: ADJUNTAR COTIZACION."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-270-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar cotización)",
-   "motivo_ia": "Sirve para la empresa por la venta y producción de material publicitario visual.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -232,6 +202,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1182705-270-COT26",
+   "nombre": " ADQUISICION DE PENDON PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "monto": 253350,
+   "cierre_iso": "2026-12-19T13:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-270-COT26",
+   "primera_vista_iso": "2026-12-17T12:00:30-03:00",
+   "removida_iso": "2026-12-19T14:00:31-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1538639-28-COT26",
    "nombre": "Adquisición de cuadernillos, lápices y tarjetas de presentación personalizados para la Corporación de Desarrollo del Gobierno Regional de Aysén.",
@@ -681,24 +669,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-588-COT26",
    "primera_vista_iso": "2026-12-11T16:00:25-03:00",
    "removida_iso": "2026-12-12T17:00:32-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2495-740-COT26",
-   "nombre": "Servicio de Producción, Montaje, Ambientación y Desmontaje - Feria Navideña Coyhaique 2026",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-12T14:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2495-740-COT26",
-   "primera_vista_iso": "2026-12-11T14:00:28-03:00",
-   "removida_iso": "2026-12-12T15:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
