@@ -61,7 +61,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-19T09:00:32-03:00"
+  "adj_revisado_iso": "2026-12-19T16:00:27-03:00"
  },
  "1746-285-COT26": {
   "codigo": "1746-285-COT26",
@@ -82,7 +82,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-19T09:00:32-03:00"
+  "adj_revisado_iso": "2026-12-19T16:00:27-03:00"
  },
  "4609-350-COT26": {
   "codigo": "4609-350-COT26",
@@ -125,27 +125,6 @@
   "adj_monto": null,
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-19T14:00:31-03:00"
- },
- "1403-588-COT26": {
-  "codigo": "1403-588-COT26",
-  "nombre": "MANTENIMIENTO DE LOS 187529 KILÓMETROS, SISTEMA DE FRENOS COMPLETO Y REPARA DE PARABRISAS DE VEHÍCULO FISCAL N°195 PLACA PATENTE KZZY-59",
-  "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-  "unidad": "Región de Aysén",
-  "monto": 2219958,
-  "cierre_iso": "2026-12-12T16:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "radio"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1403-588-COT26",
-  "primera_vista_iso": "2026-12-11T16:00:25-03:00",
-  "ultima_activa_iso": "2026-12-12T16:00:25-03:00",
-  "removida_iso": "2026-12-12T17:00:32-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-19T11:00:43-03:00"
  },
  "1403-591-COT26": {
   "codigo": "1403-591-COT26",
@@ -371,7 +350,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
   "primera_vista_iso": "2026-12-15T16:00:25-03:00",
-  "ultima_activa_iso": "2026-12-19T15:00:29-03:00",
+  "ultima_activa_iso": "2026-12-19T16:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -524,7 +503,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-19T09:00:32-03:00"
+  "adj_revisado_iso": "2026-12-19T16:00:27-03:00"
  },
  "3797-601-COT26": {
   "codigo": "3797-601-COT26",
@@ -583,7 +562,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-602-COT26",
   "primera_vista_iso": "2026-12-18T15:00:36-03:00",
-  "ultima_activa_iso": "2026-12-19T15:00:29-03:00",
+  "ultima_activa_iso": "2026-12-19T16:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -604,7 +583,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-344-COT26",
   "primera_vista_iso": "2026-12-18T15:00:36-03:00",
-  "ultima_activa_iso": "2026-12-19T15:00:29-03:00",
+  "ultima_activa_iso": "2026-12-19T16:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -625,7 +604,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-617-COT26",
   "primera_vista_iso": "2026-12-18T16:00:31-03:00",
-  "ultima_activa_iso": "2026-12-19T15:00:29-03:00",
+  "ultima_activa_iso": "2026-12-19T16:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -646,7 +625,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-320-COT26",
   "primera_vista_iso": "2026-12-18T17:39:44-03:00",
-  "ultima_activa_iso": "2026-12-19T15:00:29-03:00",
+  "ultima_activa_iso": "2026-12-19T16:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -667,7 +646,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1531-36-COT26",
   "primera_vista_iso": "2026-12-18T17:39:44-03:00",
-  "ultima_activa_iso": "2026-12-19T15:00:29-03:00",
+  "ultima_activa_iso": "2026-12-19T16:00:27-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,

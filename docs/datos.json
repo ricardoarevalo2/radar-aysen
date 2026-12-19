@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T15:00:29.032258-03:00",
+ "actualizado": "2026-12-19T16:00:27.808309-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 113,
+ "total_region": 106,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -49,7 +49,7 @@
    "motivos": [
     "audiovisuales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3797-602-COT26",
    "nombre": "COMPUTADORES - DISCO DE MEMORIA",
    "organismo": "I MUNICIPALIDAD DE COCHRANE",
@@ -163,7 +163,7 @@
    "motivos": [
     "Comunicación social y de masas"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3540-344-COT26",
    "nombre": "Servicio de Internet Satelital Starlik ",
    "organismo": "Ejercito de Chile",
@@ -649,24 +649,6 @@
     "radio"
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-591-COT26",
-   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
-   "removida_iso": "2026-12-12T17:00:32-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-588-COT26",
-   "nombre": "MANTENIMIENTO DE LOS 187529 KILÓMETROS, SISTEMA DE FRENOS COMPLETO Y REPARA DE PARABRISAS DE VEHÍCULO FISCAL N°195 PLACA PATENTE KZZY-59",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 2219958,
-   "cierre_iso": "2026-12-12T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "radio"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-588-COT26",
    "primera_vista_iso": "2026-12-11T16:00:25-03:00",
    "removida_iso": "2026-12-12T17:00:32-03:00",
    "estado_api": "",
