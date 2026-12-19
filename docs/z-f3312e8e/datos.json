@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T12:00:28.869983-03:00",
+ "actualizado": "2026-12-19T12:05:24.165871-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 127,
+ "total_region": 121,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -24,7 +24,7 @@
    "motivos": [
     "electricidad"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "4778-431-COT26",
    "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
