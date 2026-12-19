@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T17:00:30.741992-03:00",
+ "actualizado": "2026-12-19T18:00:29.409405-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 105,
+ "total_region": 102,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,396 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": true,
-   "codigo": "1403-631-COT26",
-   "nombre": "COMPRA MATERIALES DE CONSTRUCCION, CDP DE COCHRANE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 3292130,
-   "cierre_iso": "2026-12-19T17:00:00-03:00",
-   "publicacion": "18-12 16:54",
-   "publicacion_iso": "2026-12-18T16:54:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "10161511",
-     "Pinos",
-     6,
-     "Pino seco dimencionado 2x3\" x 3,2 mt"
-    ],
-    [
-     "12352310",
-     "Siliconas",
-     6,
-     "Silicona tapa goteras"
-    ],
-    [
-     "12352310",
-     "Siliconas",
-     10,
-     "Silicona transparente"
-    ],
-    [
-     "13102013",
-     "Policarbonato (PC)",
-     4,
-     "policarbonato alveolar 4 mm"
-    ],
-    [
-     "15111505",
-     "Butano",
-     4,
-     "Gas butano 190 gr."
-    ],
-    [
-     "23171529",
-     "La soldadura o el kit",
-     10,
-     "Soldadura 6011 3/32 1 kg"
-    ],
-    [
-     "23171614",
-     "Limadores de engranajes",
-     2,
-     "Lima cadena motosierra stihl 250"
-    ],
-    [
-     "24101507",
-     "Carretillas",
-     1,
-     "Carretilla"
-    ],
-    [
-     "27111508",
-     "Sierras",
-     1,
-     "Espada motosierra Stihl 250"
-    ],
-    [
-     "27111720",
-     "Llave \"T\" para grifos",
-     1,
-     "Llave monomando lava manos"
-    ],
-    [
-     "27111720",
-     "Llave \"T\" para grifos",
-     1,
-     "Llave monomando lava platos"
-    ],
-    [
-     "27112003",
-     "Rastrillos",
-     1,
-     "Rastrillo"
-    ],
-    [
-     "30101913",
-     "Carrete de estaño",
-     2,
-     "Carrete soldadura estaño 50% 1/2 kg"
-    ],
-    [
-     "30171706",
-     "Vidrio templado",
-     3,
-     "Vidrio para mascara de soldar grado 12"
-    ],
-    [
-     "30181505",
-     "Taza de WC",
-     2,
-     "Sifón doble para lavalatos"
-    ],
-    [
-     "30181505",
-     "Taza de WC",
-     3,
-     "Sifon lavamanos 1 1/4\""
-    ],
-    [
-     "30181505",
-     "Taza de WC",
-     1,
-     "tapa WC universal completo"
-    ],
-    [
-     "30181515",
-     "Estanque del WC",
-     1,
-     "Fitting WC completo universal"
-    ],
-    [
-     "30181515",
-     "Estanque del WC",
-     1,
-     "Fitting WC completo universal dual flush"
-    ],
-    [
-     "30181515",
-     "Estanque del WC",
-     1,
-     "Sello Flexible antifugas sanitario WC"
-    ],
-    [
-     "31151607",
-     "Cadenas corrientes",
-     1,
-     "Cadena para motosierra stihl 250"
-    ],
-    [
-     "31161507",
-     "Tornillos roscadores",
-     3,
-     "Tornillo lenteja autoperforante 1/2\" caja 100 unid"
-    ],
-    [
-     "31161507",
-     "Tornillos roscadores",
-     5,
-     "Tornillo vulcanita 3\" caja 100 unid"
-    ],
-    [
-     "31161507",
-     "Tornillos roscadores",
-     5,
-     "Tornillo vulcanita 4\" caja 100 unid"
-    ],
-    [
-     "31161507",
-     "Tornillos roscadores",
-     5,
-     "Tornillo vulcanita 1 5/8\" caja 100 unid"
-    ],
-    [
-     "31161507",
-     "Tornillos roscadores",
-     100,
-     "Perno tira fondo 3\""
-    ],
-    [
-     "31162307",
-     "Placas de montaje",
-     2,
-     "Terciado estructural 15 mm"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     1,
-     "Kit boquillas conectores para manguera 5 pcs"
-    ],
-    [
-     "31162906",
-     "Abrazaderas de manguera o tubo",
-     1,
-     "Kit ducha"
-    ],
-    [
-     "31191506",
-     "Discos abrasivos",
-     40,
-     "Disco corte metal 4 1/2\""
-    ],
-    [
-     "31191506",
-     "Discos abrasivos",
-     15,
-     "Disco corte metal 7\""
-    ],
-    [
-     "31191506",
-     "Discos abrasivos",
-     4,
-     "Disco desbaste 4 1/2\""
-    ],
-    [
-     "31201503",
-     "Cintas adhesivas de protección",
-     1,
-     "Cinta autoadhesiva aluminio 50 mm x 50 mt"
-    ],
-    [
-     "31201503",
-     "Cintas adhesivas de protección",
-     6,
-     "Cinta aisladora negra 18 mm x 5 mt"
-    ],
-    [
-     "31201503",
-     "Cintas adhesivas de protección",
-     10,
-     "tTeflon 1/2\" x 10 mt"
-    ],
-    [
-     "31201603",
-     "Gomas",
-     20,
-     "Goma para llave de 1/2\""
-    ],
-    [
-     "31211505",
-     "Pinturas aceitosas",
-     6,
-     "Anticorrosivo negro 1/4 gl"
-    ],
-    [
-     "31211604",
-     "Diluyentes para pinturas",
-     5,
-     "Aguaras 1 lt"
-    ],
-    [
-     "31211604",
-     "Diluyentes para pinturas",
-     5,
-     "Diluyente 1 lt"
-    ],
-    [
-     "31211701",
-     "Esmaltes",
-     10,
-     "Esmalte al agua 1 gl"
-    ],
-    [
-     "31211701",
-     "Esmaltes",
-     1,
-     "Esmalte sintético 1 gl"
-    ],
-    [
-     "31211904",
-     "Brochas",
-     6,
-     "Brocha 1\""
-    ],
-    [
-     "31211904",
-     "Brochas",
-     6,
-     "Brocha 2\""
-    ],
-    [
-     "31211904",
-     "Brochas",
-     6,
-     "Brocha 4\""
-    ],
-    [
-     "31211906",
-     "Rodillos de pintar",
-     6,
-     "Rodillo chiporro 23 cm"
-    ],
-    [
-     "31261501",
-     "Cubiertas y cajas de plástico",
-     5,
-     "Caja chuqui pvc"
-    ],
-    [
-     "31261601",
-     "Cascos y envolturas de plástico",
-     1,
-     "Casco para soldador fotocromático"
-    ],
-    [
-     "31371002",
-     "Lana aisladora",
-     17,
-     "Lana de vidrio 50 mm cubre 21,6 mt2"
-    ],
-    [
-     "39101601",
-     "ampolletas halógenas",
-     40,
-     "Ampolletas led luz fría 1000 lúmenes"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     3,
-     "Enchufe hembra 16 Amperes"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     3,
-     "Enchufe macho 16 Amperes"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     3,
-     "Enchufe sobrepuesto 3 puestos embutido"
-    ],
-    [
-     "39121436",
-     "Electrodos",
-     1,
-     "Porta electrodo para soldadora"
-    ],
-    [
-     "40141634",
-     "Válvulas de retención a bisagra",
-     6,
-     "Pomel 3/4\""
-    ],
-    [
-     "41114201",
-     "Cintas de medir",
-     1,
-     "Huincha de medir 5 mt"
-    ],
-    [
-     "46181504",
-     "Guantes protectores",
-     10,
-     "Guantes cabretilla"
-    ],
-    [
-     "46181504",
-     "Guantes protectores",
-     2,
-     "Guantes para soldador"
-    ],
-    [
-     "46181804",
-     "Gafas protectoras",
-     10,
-     "Antiparras de seguridad transparente"
-    ],
-    [
-     "47131604",
-     "Escobas",
-     2,
-     "Barre hojas"
-    ],
-    [
-     "47131604",
-     "Escobas",
-     6,
-     "Escobillon municipal"
-    ],
-    [
-     "53102102",
-     "Overol y sobretodo para hombre",
-     1,
-     "Pechera soldador"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-631-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9 - COMPRA MATERIALES DE CONSTRUCCION, CDP DE COCHRANE,  no se aceptaran ofertas fuera del plazo solicitado, los productos deberán ser entregados en dirección solicitada por el demandante siendo a su costo la descarga de los mismos.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -680,7 +290,7 @@
    "motivos": [
     "eléctrico"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1344158-38-COT26",
    "nombre": "adquisición y instalación de bomba periférica de1HP - 0,5 HP- ltros de (2) 10\"x2,75\" ; (4) 5\"x2,75\" y controladores eléctrico en sala de bombas.  - COMPLEJO FRONTERIZO COYHAIQUE ALTO",
    "organismo": "Unidad de Pasos fronterizos",
@@ -761,6 +371,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-631-COT26",
+   "nombre": "COMPRA MATERIALES DE CONSTRUCCION, CDP DE COCHRANE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 3292130,
+   "cierre_iso": "2026-12-19T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-631-COT26",
+   "primera_vista_iso": "2026-12-18T17:39:44-03:00",
+   "removida_iso": "2026-12-19T18:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3797-604-COT26",
    "nombre": "SERVICIOS DE INSTALACIÓN DE EQUIPOS DE AIRE ACONDICIONADO",
