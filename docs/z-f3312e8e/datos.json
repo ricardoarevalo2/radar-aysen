@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T20:00:31.661646-03:00",
+ "actualizado": "2026-12-18T21:00:32.251981-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 138,
+ "total_region": 137,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": true,
-   "codigo": "697209-38-COT26",
-   "nombre": "Reparación urgente de caldera de la Fiscalía Local de Aysén.",
-   "organismo": "MINISTERIO PUBLICO",
-   "unidad": "FR AYSEN",
-   "monto": 750000,
-   "cierre_iso": "2026-12-18T20:30:00-03:00",
-   "publicacion": "17-12 20:27",
-   "publicacion_iso": "2026-12-17T20:27:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102301",
-     "Supervisión de instalación, ajuste o mantenimiento de calderas",
-     1,
-     "La Unidad de Administración, Finanzas y Personas de la Fiscalía Regional de Aysén requiere la provisión e instalación urgente el reemplazo de una (1) válvula reductora de presión y reemplazo de un (1) manómetro para caldera de la Fiscalía Local de Aysén.\nAdicionalmente, se deberá instalar circuito de descarga o desagüe asociada al sistema de seguridad, destinada a conducir de manera controlada una eventual descarga hacia el exterior de la sala de calderas. La distancia estimada es de 4 metros."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=697209-38-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Unidad de Administración, Finanzas y Personas de la Fiscalía Regional de Aysén requiere la provisión e instalación urgente el reemplazo de una (1) válvula reductora de presión y reemplazo de un (1) manómetro para caldera de la Fiscalía Local de Aysén.\n\nAdicionalmente, se deberá instalar circuito de descarga o desagüe asociada al sistema de seguridad, destinada a conducir de manera controlada una eventual descarga hacia el exterior de la sala de calderas. La distancia estimada es de 4 metros.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -955,6 +925,24 @@
  ],
  "historial": [
   {
+   "codigo": "697209-38-COT26",
+   "nombre": "Reparación urgente de caldera de la Fiscalía Local de Aysén.",
+   "organismo": "MINISTERIO PUBLICO",
+   "monto": 750000,
+   "cierre_iso": "2026-12-18T20:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=697209-38-COT26",
+   "primera_vista_iso": "2026-12-17T21:00:32-03:00",
+   "removida_iso": "2026-12-18T21:00:32-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1403-597-COT26",
    "nombre": "COMPRA DE COMBUSTIBLE BENCINA Y DIÉSEL PARA GRUPO ELECTRÓGENO Y EQUIPOS BECI CDP PUERTO AYSÉN",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -1136,7 +1124,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
    "primera_vista_iso": "2026-12-14T18:00:27-03:00",
    "removida_iso": "2026-12-17T12:00:30-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
