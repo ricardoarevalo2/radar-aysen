@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T18:00:29.409405-03:00",
+ "actualizado": "2026-12-19T19:00:29.829040-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 102,
+ "total_region": 100,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,97 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conductores eléctricos",
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": true,
-   "codigo": "1403-633-COT26",
-   "nombre": "COMPRA MATERIALES ELECTRICOS, CDP DE COCHRANE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 2334661,
-   "cierre_iso": "2026-12-19T18:00:00-03:00",
-   "publicacion": "18-12 17:55",
-   "publicacion_iso": "2026-12-18T17:55:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26121540",
-     "Cable galvanizado",
-     30,
-     "Caja metalica pregalvanizada 100 x 65 x 65"
-    ],
-    [
-     "26121540",
-     "Cable galvanizado",
-     60,
-     "Terminal tubo metalico rigido 20 mm"
-    ],
-    [
-     "26121540",
-     "Cable galvanizado",
-     30,
-     "Copla tubo metalico rigido 20 mm"
-    ],
-    [
-     "26121540",
-     "Cable galvanizado",
-     100,
-     "Abrazadera metalica 2p pc t/omega 20 mm"
-    ],
-    [
-     "26121540",
-     "Cable galvanizado",
-     40,
-     "Tbo metalico rigido EMT 20 mm 1.2 mm clase 4422 (20) DRL"
-    ],
-    [
-     "39101608",
-     "Focos cialiticos",
-     7,
-     "Proyector led polux 300 W"
-    ],
-    [
-     "39101608",
-     "Focos cialiticos",
-     10,
-     "Equipo estanco 2 x 18 W c/tubos"
-    ],
-    [
-     "39101608",
-     "Focos cialiticos",
-     50,
-     "Tubos led 18 W T8"
-    ],
-    [
-     "39101608",
-     "Focos cialiticos",
-     20,
-     "Foco led paflon 18 W redondo"
-    ],
-    [
-     "39121409",
-     "Conectores de cables eléctricos",
-     200,
-     "Cable libre de halogeno 2.5 rojo y blanco"
-    ],
-    [
-     "39121409",
-     "Conectores de cables eléctricos",
-     450,
-     "Cable libre de halogeno 1.5 rojo, blanco y verde"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-633-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9 - COMPRA MATERIALES ELECTRICOS, CDP DE COCHRANE,  no se aceptaran ofertas fuera del plazo solicitado, los productos deberán ser entregados en dirección solicitada por el demandante siendo a su costo la descarga de los mismos.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -371,6 +280,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-633-COT26",
+   "nombre": "COMPRA MATERIALES ELECTRICOS, CDP DE COCHRANE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 2334661,
+   "cierre_iso": "2026-12-19T18:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conductores eléctricos",
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-633-COT26",
+   "primera_vista_iso": "2026-12-18T18:00:31-03:00",
+   "removida_iso": "2026-12-19T19:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-631-COT26",
    "nombre": "COMPRA MATERIALES DE CONSTRUCCION, CDP DE COCHRANE",
@@ -1250,24 +1178,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=886182-287-COT26",
    "primera_vista_iso": "2026-12-10T17:00:30-03:00",
    "removida_iso": "2026-12-13T16:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4066-605-COT26",
-   "nombre": "Servicio de Capacitación \" Dia de Campo: Uso y Manejo del Cerco Electrico con energía Renovable\"",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "monto": 750000,
-   "cierre_iso": "2026-12-12T18:24:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
-   "primera_vista_iso": "2026-12-10T18:00:25-03:00",
-   "removida_iso": "2026-12-12T19:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
