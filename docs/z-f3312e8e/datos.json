@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T11:00:43.865514-03:00",
+ "actualizado": "2026-12-19T12:00:28.869983-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 130,
+ "total_region": 127,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,66 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "1403-626-COT26",
-   "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 599900,
-   "cierre_iso": "2026-12-19T11:00:00-03:00",
-   "publicacion": "18-12 09:52",
-   "publicacion_iso": "2026-12-18T09:52:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121435",
-     "Hilos o cables de conexión",
-     100,
-     "CABLES DE PODER IEC C 13 1.8 M MONITOR Y PANTALLAS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9 - COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE. CRITERIOS DE EVALUACIÓN: PRECIO 88% - PLAZO DE ENTREGA 10% - SUSTENTABILIDAD 2%",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "generador"
-   ],
-   "nueva": true,
-   "codigo": "1286962-98-COT26",
-   "nombre": "DMH/SOL 158 COMBUSTIBLE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "monto": 750000,
-   "cierre_iso": "2026-12-19T11:30:00-03:00",
-   "publicacion": "18-12 11:11",
-   "publicacion_iso": "2026-12-18T11:11:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "83101602",
-     "Suministro de petróleo",
-     450,
-     "COMBUSTIBLE PARA GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\", CON EL FIN DE MANTENER EL SERVICIO DE ATENCION Y FUNCIONAMIENTO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-98-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere el abastecimiento de combustible para generador del Centro Recreacional \"Alcalde Oscar Catalán Sánchez\"",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -894,6 +834,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1286962-98-COT26",
+   "nombre": "DMH/SOL 158 COMBUSTIBLE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
+   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
+   "monto": 750000,
+   "cierre_iso": "2026-12-19T11:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-98-COT26",
+   "primera_vista_iso": "2026-12-18T12:00:58-03:00",
+   "removida_iso": "2026-12-19T12:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1403-626-COT26",
+   "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 599900,
+   "cierre_iso": "2026-12-19T11:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
+   "primera_vista_iso": "2026-12-18T10:00:28-03:00",
+   "removida_iso": "2026-12-19T12:00:28-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4066-616-COT26",
    "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL SONIDO, LA ILUMINACIÓN Y PRESENTACIÓN DE ARTISTAS, ACTIVIDAD FERIA PRODUCTIVA FESTIVAL CHIVERO, AÑO 2027 COD. BIP 40066883-0",
