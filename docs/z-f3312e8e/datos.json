@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T12:05:24.165871-03:00",
+ "actualizado": "2026-12-19T13:00:36.393412-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 121,
+ "total_region": 120,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,48 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "nueva": false,
-   "codigo": "4778-431-COT26",
-   "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "unidad": "Compras de Insumos y Servicios Generales",
-   "monto": 319592,
-   "cierre_iso": "2026-12-19T12:54:00-03:00",
-   "publicacion": "16-12 15:14",
-   "publicacion_iso": "2026-12-16T15:14:00-03:00",
-   "ofertas": 1,
-   "productos": [
-    [
-     "40101825",
-     "Calentadores de agua de uso doméstico",
-     1,
-     "KIT REGULADOR PROVID FLEXIBLE 8X1/2"
-    ],
-    [
-     "40101825",
-     "Calentadores de agua de uso doméstico",
-     1,
-     "CALEFONT TIRO FORZADO ABI 10 GALON\ncalefont a gas licuado, con tecnología ionizada y tiro forzado"
-    ],
-    [
-     "40101825",
-     "Calentadores de agua de uso doméstico",
-     1,
-     "KIT DUCTO 60 X 100 mm TIF CAM ABI\nkit de ducto de tiro forzado (TIF) 60/100 mm para calefón de cámara abierta (CAM ABI)"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
-   "sin_detalle": false,
-   "descripcion": "Este equipo busca entregar la máxima eficiencia energética por eso debe contar con sus certificaciones correspondientes, el calefón debe incluir sensores de ionización y de temperatura para evitar fugas o sobrecalentamiento y a su vez la compatibilidad de Kit de ductos y regulador que deben cumplir con las normativas vigente de la súper intendencia de electricidad y combustibles (SEC).ADJUNTAR COTIZACIONES",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -835,6 +793,24 @@
  ],
  "historial": [
   {
+   "codigo": "4778-431-COT26",
+   "nombre": "RELE-SOLICITUD N° 13.287-E.IND.COMPRA DE CALEFONT;KITREGULADOR;FLEXIBLE;KIT DUCTOS SALIDA DE GASES",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "monto": 319592,
+   "cierre_iso": "2026-12-19T12:54:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-431-COT26",
+   "primera_vista_iso": "2026-12-16T16:00:28-03:00",
+   "removida_iso": "2026-12-19T13:00:36-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1286962-98-COT26",
    "nombre": "DMH/SOL 158 COMBUSTIBLE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
    "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
@@ -992,7 +968,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=885-1031-COT26",
    "primera_vista_iso": "2026-12-16T10:00:27-03:00",
    "removida_iso": "2026-12-18T11:00:31-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1065,7 +1041,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-267-COT26",
    "primera_vista_iso": "2026-12-16T16:00:28-03:00",
    "removida_iso": "2026-12-17T17:00:27-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1106,7 +1082,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1274667-471-COT26",
    "primera_vista_iso": "2026-12-16T11:00:28-03:00",
    "removida_iso": "2026-12-17T12:00:30-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1142,7 +1118,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-615-COT26",
    "primera_vista_iso": "2026-12-16T11:00:28-03:00",
    "removida_iso": "2026-12-17T11:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1196,7 +1172,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4778-433-COT26",
    "primera_vista_iso": "2026-12-15T16:00:25-03:00",
    "removida_iso": "2026-12-16T16:32:20-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -1676,43 +1652,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
    "primera_vista_iso": "2026-12-10T18:00:25-03:00",
    "removida_iso": "2026-12-12T19:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "418-1930-COT26",
-   "nombre": "COHM-SERVICIO DE MEJORAMIENTO TALLER COMEDOR UNIDAD UHCIP 1ER. PISO, HOSPITAL DE PUERTO AYSEN.",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
-   "monto": 3100000,
-   "cierre_iso": "2026-12-12T13:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=418-1930-COT26",
-   "primera_vista_iso": "2026-12-02T11:00:31-03:00",
-   "removida_iso": "2026-12-12T14:00:23-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1182705-259-COT26",
-   "nombre": "MATERIALES ELECTRICOS PARA PROYECTO \" PLAN DE REGULARIZACION Y MODERNIZACION ELECTRICA DEL CET VALLE VERDE\" SOLICITUD N°0273",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "monto": 3821000,
-   "cierre_iso": "2026-12-12T12:27:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad",
-    "enchufe"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-259-COT26",
-   "primera_vista_iso": "2026-12-10T11:40:00-03:00",
-   "removida_iso": "2026-12-12T13:00:24-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
