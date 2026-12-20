@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T16:25:35.232521-03:00",
+ "actualizado": "2026-12-20T17:00:31.334245-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 93,
+ "total_region": 95,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -277,6 +277,91 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador",
+    "alargadores"
+   ],
+   "nueva": true,
+   "codigo": "1057062-620-COT26",
+   "nombre": "Adquisición de dispositivos médicos y suturas",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "unidad": "Proyectos",
+   "monto": 1475000,
+   "cierre_iso": "2026-12-21T16:30:00-03:00",
+   "publicacion": "20-12 16:28",
+   "publicacion_iso": "2026-12-20T16:28:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "42221603",
+     "Tubería de extensión arterial o intravenosa",
+     25,
+     "Alargador (línea de extensión) para línea arterial, conectores Luer-lock macho-macho, largo 150 cm (no superior), estéril, desechable. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42221603",
+     "Tubería de extensión arterial o intravenosa",
+     25,
+     "Alargador venoso simple, conectores Luer-lock macho-hembra, largo 25 cm, sin llave de tres pasos, estéril, desechable. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42221609",
+     "Juegos de administración de tubos arteriales o intravenosos",
+     50,
+     "Equipo de administración de soluciones con bureta graduada de 100 o 150 ml, microgotero (60 gotas/ml), con sitio de inyección en Y, regulador de flujo de rodillo, filtro de aire y conector Luer-lock, estéril, apirógeno y desechable. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42271902",
+     "Tubos esofágicos",
+     2,
+     "Sonda de Sengstaken-Blakemore de 3 vías, con balón gástrico y balón esofágico, calibre 16 Fr, largo 100 cm, estéril, desechable o equivalente técnico de iguales características. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42271915",
+     "Accesorios de traqueotomía",
+     10,
+     "Filtro intercambiador de calor y humedad (HME, nariz artificial) para cánula de traqueostomía, con doble elemento filtrante, sin componentes metálicos, conector universal de 15 mm, puerto de oxígeno y puerto de aspiración, libre de látex y DEHP, estéril (óxido de etileno), conforme a ISO 9360-2 o equivalente técnico de iguales características. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42311903",
+     "Drenaje médico de incisión",
+     4,
+     "Sistema de drenaje cerrado de aspiración continua con reservorio de fuelle (acordeón) tipo Hemovac de 400 ml, con tubo de drenaje, 12FR o 14FR o 18FR, estéril, desechable y libre de látex. Referencia: Sotecno Medical o equivalente técnico de iguales caractéristicas. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42311903",
+     "Drenaje médico de incisión",
+     4,
+     "Drenaje quirúrgico cerrado al vacío tipo Redón, equipo base completo, reservorio graduado de 200 cc como mínimo, con válvula antirreflujo y pinza de clamp. Estéril, desechable y libre de látex, presentación unitaria. Referencia: Drenofast o equivalente técnico de iguales características. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura sintética absorbible de ácido poliglicólico, calibre 2/0, con aguja curva y hebra de 70-75 cm, estéril, sobre individual. Se acepta cualquier formato de caja que complete la cantidad solicitada en unidades. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura no absorbible de nylon monofilamento, calibre 2/0, con aguja curva y hebra de 70-75 cm, estéril, sobre individual. Se acepta cualquier formato de caja que complete la cantidad solicitada en unidades. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ],
+    [
+     "42312201",
+     "Sutura",
+     144,
+     "Sutura no absorbible de nylon monofilamento, calibre 3/0, con aguja curva y hebra de 70-75 cm, estéril, sobre individual. Se acepta cualquier formato de caja que complete la cantidad solicitada en unidades. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-620-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere adquirir dispositivos médicos y suturas (drenajes al vacío, filtro TQT, suturas ác. poliglicólico y nylon, alargadores arterial y venoso, set con bureta y sonda Sengstaken), ETC. Insumos con entrega a domicilio en Eusebio Lillo 667, Coyhaique (no en empresa de transporte), colocar valores con IVA y despacho incluido. Se debe adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett de los productos ofertados.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
@@ -385,7 +470,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
    "primera_vista_iso": "2026-12-18T10:00:28-03:00",
    "removida_iso": "2026-12-19T12:00:28-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
