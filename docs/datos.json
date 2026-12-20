@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:00:31.027927-03:00",
+ "actualizado": "2026-12-19T21:00:36.799689-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 98,
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4066-617-COT26",
-   "nombre": "SERVICIO DE PRODUCCIÓN EVENTOS PARA IMPLEMENTACIÓN DE CARABANA NAVIDEÑA, ACTIVIDAD MUNICIPAL “NAVIDAD CULTURAL EN RÍO IBÁÑEZ 2026”",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO",
-   "monto": 1390000,
-   "cierre_iso": "2026-12-19T20:00:00-03:00",
-   "publicacion": "18-12 15:04",
-   "publicacion_iso": "2026-12-18T15:04:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1,
-     "SERVICIO DE PRODUCCIÓN EVENTOS PARA IMPLEMENTACIÓN DE CARABANA NAVIDEÑA, ACTIVIDAD MUNICIPAL “NAVIDAD CULTURAL EN RÍO IBÁÑEZ 2026”, A REALIZARSE ENTRE EL DÍA MIÉRCOLES 23.12.2026, EN LAS LOCALIDADES DE VILLA CERRO CASTILLO Y PUERTO IBÁÑEZ. SEGÚN TÉRMINOS DE REFERENCIA."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-617-COT26",
-   "sin_detalle": false,
-   "descripcion": "CONTRATAR EL SERVICIO DE PRODUCCIÓN INTEGRAL DE LA ACTIVIDAD “CARAVANA NAVIDEÑA RÍO IBÁÑEZ 2026”, QUE RECORRA LAS LOCALIDADES DE PUERTO INGENIERO IBÁÑEZ Y VILLA CERRO CASTILLO EL DÍA 23.12.2026, GENERANDO UN ESPACIO DE ENCUENTRO, ALEGRÍA Y CELEBRACIÓN NAVIDEÑA PARA LA COMUNIDAD.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -202,6 +172,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4066-617-COT26",
+   "nombre": "SERVICIO DE PRODUCCIÓN EVENTOS PARA IMPLEMENTACIÓN DE CARABANA NAVIDEÑA, ACTIVIDAD MUNICIPAL “NAVIDAD CULTURAL EN RÍO IBÁÑEZ 2026”",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": 1390000,
+   "cierre_iso": "2026-12-19T20:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-617-COT26",
+   "primera_vista_iso": "2026-12-18T16:00:31-03:00",
+   "removida_iso": "2026-12-19T21:00:36-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1182705-270-COT26",
    "nombre": " ADQUISICION DE PENDON PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
