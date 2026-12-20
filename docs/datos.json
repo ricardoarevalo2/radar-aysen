@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T17:00:31.334245-03:00",
+ "actualizado": "2026-12-20T18:00:45.370957-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 95,
+ "total_region": 92,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,66 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "publicitaria"
-   ],
-   "nueva": false,
-   "codigo": "886182-320-COT26",
-   "nombre": "Adquisición e instalación de adhesivos empavonados y señalética gráfica – DCSyH_ FISABS 2519",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Universidad de Aysen",
-   "monto": 1208065,
-   "cierre_iso": "2026-12-20T17:30:00-03:00",
-   "publicacion": "18-12 16:45",
-   "publicacion_iso": "2026-12-18T16:45:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     2,
-     "Servicio de impresión con instalación de adhesivo empavonado de 90\nmicras (120 x 145 cm) con logo y leyenda institucional según diseños\nadjuntos. Incluir cortes necesarios y servicio de instalación completo en\nterreno para la sede de la Universidad, ubicada en Francisco Bilbao N° 449,\nCoyhaique. Previa coordinación y confirmación con la Unidad Requirente tras\nadjudicar."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de provisión e instalación completa de adhesivo empavonado negro\nblackout (liso, sin diseño, para oscuridad y privacidad total, ya que es una\nsala espejo) en vidrios del Box CAPS, Campus Errázuriz (Ubicado en:\nPresidente Errázuriz N° 532, Coyhaique). Especificaciones: cubrir 2 paños de\n267 x 74 cm y 280 x 208 cm aprox. Previa coordinación y confirmación con\nla Unidad Requirente tras adjudicar."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de provisión e instalación completa de lámina adhesiva\nempavonado color blanco (lisa, sin diseño, para privacidad visual) de 260 cm\nde alto x 73 cm de ancho aprox., en sala técnica del CAPS, Campus Errázuriz\n(Ubicado en: Presidente Errázuriz N° 532, Coyhaique). Previa coordinación y\nconfirmación con la Unidad Requirente tras adjudicar."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de diseño, confección e impresión de señaléticas en trovicel de 32 x\n12 cm., según imagen de diseño referencial adjunto, para académicos y\nespacios comunes. Debe incluir cinta doble contacto para su instalación y\nentrega en sede Francisco Bilbao N° 449, Coyhaique, previa coordinación\ncon la Unidad Requirente."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de diseño, confección e instalación de gráfica en trovicel de 60 x 30\ncm y 5 mm de espesor, según imagen de diseño referencial adjunto. Debe\nincluir 4 distanciadores metálicos e instalación en Campus ubicado en\nPresidente Errázuriz N° 532, Coyhaique, previa coordinación con la Unidad\nRequirente."
-    ],
-    [
-     "82121505",
-     "Impresión promocional o publicitaria",
-     1,
-     "Servicio de diseño, confección e impresión de ruleta gráfica, según imagen\nde diseño referencial adjunto, para actividades del CAPS (Depto. Ciencias\nSociales y Humanidades). Entrega en Coyhaique, previa coordinación y\nconfirmación con la Unidad Requirente tras adjudicar."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-320-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere adquirir adhesivos empavonados (impresión con diseño, blackout negro y blanco) y\nartículos de señalética en trovicel/ruleta gráfica para el Depto. de Ciencias Sociales y Humanidades. El\nservicio debe incluir confección e instalación en dependencias de Coyhaique (Francisco Bilbao N° 449\ny Presidente Errázuriz N° 532). Se podría seleccionar oferta con menor valor, siempre y cuando cumpla\ncon todas las EETT requeridas.",
-   "motivo_ia": "Aplica por incluir servicios de diseño, impresión gráfica y señalética relacionados al rubro audiovisual y publicitario.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -118,6 +58,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "886182-320-COT26",
+   "nombre": "Adquisición e instalación de adhesivos empavonados y señalética gráfica – DCSyH_ FISABS 2519",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 1208065,
+   "cierre_iso": "2026-12-20T17:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "publicitaria"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-320-COT26",
+   "primera_vista_iso": "2026-12-18T17:39:44-03:00",
+   "removida_iso": "2026-12-20T18:00:45-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3797-602-COT26",
    "nombre": "COMPUTADORES - DISCO DE MEMORIA",
