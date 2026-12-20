@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T15:00:28.330853-03:00",
+ "actualizado": "2026-12-20T16:00:34.618775-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 91,
+ "total_region": 92,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,60 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisuales"
-   ],
-   "nueva": false,
-   "codigo": "3797-602-COT26",
-   "nombre": "COMPUTADORES - DISCO DE MEMORIA",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 3850000,
-   "cierre_iso": "2026-12-20T15:00:00-03:00",
-   "publicacion": "18-12 14:04",
-   "publicacion_iso": "2026-12-18T14:04:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "43211503",
-     "Notebook, laptop o computador portátil excepto Tablet PC",
-     1,
-     "Notebook: Igual o similar a ASUS ExpertBook B3 o Lenovo, procesador AMD Ryzen 7, Intel Core i7 o Intel Core 7, o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB, puerto de red RJ45 integrado y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     1,
-     "PC All-in-One Touch: Igual o similar a ASUS, HP o Lenovo, pantalla táctil, procesador Intel Core i5-1335U, AMD Ryzen 5 de rendimiento equivalente o superior, memoria RAM mínima de 8 GB, almacenamiento SSD mínimo de 240 GB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     1,
-     "PC All-in-One: Igual o similar a ASUS Vivo AiO 24 V241, procesador Intel Core i5, AMD Ryzen 5 o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     2,
-     "Disco SSD externo portátil: Igual o similar a Kingston XS1000, con capacidad de almacenamiento de 2 TB. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
-    ],
-    [
-     "43211507",
-     "Computadores de escritorio",
-     1,
-     "Tarjeta de memoria microSD: Igual o similar a SanDisk Extreme PRO, capacidad de 256 GB, Clase 10, U3 y V30, para grabadoras, DJI Osmo Pocket y otros dispositivos audiovisuales. CONSIDERAR ANEXO TECNICO"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-602-COT26",
-   "sin_detalle": false,
-   "descripcion": "Adquirir computadores para fortalecer el desempeño de las Distintas Áreas De la Municipalidad Mejorando la productividad, así mismo los discos y memoria para Comunicaciones e Informática.",
-   "motivo_ia": "Adquisición de discos y tarjetas de memoria para el área de comunicaciones e informática.",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -172,6 +118,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3797-602-COT26",
+   "nombre": "COMPUTADORES - DISCO DE MEMORIA",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 3850000,
+   "cierre_iso": "2026-12-20T15:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-602-COT26",
+   "primera_vista_iso": "2026-12-18T15:00:36-03:00",
+   "removida_iso": "2026-12-20T16:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4066-617-COT26",
    "nombre": "SERVICIO DE PRODUCCIÓN EVENTOS PARA IMPLEMENTACIÓN DE CARABANA NAVIDEÑA, ACTIVIDAD MUNICIPAL “NAVIDAD CULTURAL EN RÍO IBÁÑEZ 2026”",
