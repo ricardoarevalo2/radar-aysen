@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T12:00:34.640773-03:00",
+ "actualizado": "2026-12-21T13:00:34.693910-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 82,
+ "total_region": 90,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,90 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "nueva": false,
-   "codigo": "1344158-38-COT26",
-   "nombre": "adquisición y instalación de bomba periférica de1HP - 0,5 HP- ltros de (2) 10\"x2,75\" ; (4) 5\"x2,75\" y controladores eléctrico en sala de bombas.  - COMPLEJO FRONTERIZO COYHAIQUE ALTO",
-   "organismo": "Unidad de Pasos fronterizos",
-   "unidad": "Unidad de Pasos fronterizos",
-   "monto": 1090569,
-   "cierre_iso": "2026-12-21T12:00:00-03:00",
-   "publicacion": "18-12 16:31",
-   "publicacion_iso": "2026-12-18T16:31:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40151504",
-     "Bombas de circulación",
-     1,
-     "adquisición y instalación de bomba periférica 1Hp en captación de agua.  que incluya: Arreglo de conexiones e instalación de llave de corte; mover caseta."
-    ],
-    [
-     "40151504",
-     "Bombas de circulación",
-     2,
-     "adquisición y instalación de bombas periférica de 0,5 Hp en sala de bombas."
-    ],
-    [
-     "40161502",
-     "Filtros de agua",
-     2,
-     "adquisición y instalación de filtros de (2) 10\"x2,75\""
-    ],
-    [
-     "40161502",
-     "Filtros de agua",
-     4,
-     "adquisición y instalación de filtros de (4) 5\"x2,75\""
-    ],
-    [
-     "41112411",
-     "Controladores de presión",
-     2,
-     "adquisición y Instalación de dos controladores eléctrico en sala de bombas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-38-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZAR; Adquisición y instalación de 01 bomba periférica 1Hp en captación de agua; 02  bombas periférica de 0,5 Hp en sala de bombas; Filtros de (2) 10\"x2,75\" ; (4) 5\"x2,75\"; y 02 controladores eléctrico en sala de bombas.!!TODO COMFORME A LO SOLICITADO EN FORMULARIO ADJUNTO!!entrega de los productos y instalación se hará en 3 días, una vez generada la orden de compra.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "868-137-COT26",
-   "nombre": "MANTENCION DE CONEXIONES ELECTRICAS DE TABLEROS DEL EDIFICIO EJERCITO   N° 405  GOBIERNO REGIONAL DE AYSEN",
-   "organismo": "GOBIERNO REGIONAL DE AYSEN",
-   "unidad": "Gobierno Regional de Aysen - XI Región",
-   "monto": 3500000,
-   "cierre_iso": "2026-12-21T12:00:00-03:00",
-   "publicacion": "16-12 16:52",
-   "publicacion_iso": "2026-12-16T16:52:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121311",
-     "Accesorios eléctricos",
-     1,
-     "El Gobierno Regional de Aysén requiere de la mantención de conexiones eléctricas de tableros del edificio ejercito N°405, esto en el marco de una evaluación del estado operativo de las instalaciones eléctricas del edificio de Ejercito N°405"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=868-137-COT26",
-   "sin_detalle": false,
-   "descripcion": "El Gobierno Regional de Aysén requiere de la mantención de conexiones eléctricas de tableros del edificio ejercito N°405, esto en el marco de una evaluación del estado operativo de las instalaciones eléctricas del edificio de Ejercito N°405.-",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -220,6 +136,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "868-137-COT26",
+   "nombre": "MANTENCION DE CONEXIONES ELECTRICAS DE TABLEROS DEL EDIFICIO EJERCITO   N° 405  GOBIERNO REGIONAL DE AYSEN",
+   "organismo": "GOBIERNO REGIONAL DE AYSEN",
+   "monto": 3500000,
+   "cierre_iso": "2026-12-21T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cajas y accesorios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=868-137-COT26",
+   "primera_vista_iso": "2026-12-16T17:00:57-03:00",
+   "removida_iso": "2026-12-21T13:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1344158-38-COT26",
+   "nombre": "adquisición y instalación de bomba periférica de1HP - 0,5 HP- ltros de (2) 10\"x2,75\" ; (4) 5\"x2,75\" y controladores eléctrico en sala de bombas.  - COMPLEJO FRONTERIZO COYHAIQUE ALTO",
+   "organismo": "Unidad de Pasos fronterizos",
+   "monto": 1090569,
+   "cierre_iso": "2026-12-21T12:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctrico"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-38-COT26",
+   "primera_vista_iso": "2026-12-18T17:39:44-03:00",
+   "removida_iso": "2026-12-21T13:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1049-2082-COT26",
    "nombre": "Servicios de habilitación y mejoramiento de infraestructura IFOP Aysen",
