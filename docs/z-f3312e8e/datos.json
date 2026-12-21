@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T11:00:30.707224-03:00",
+ "actualizado": "2026-12-21T12:00:34.640773-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 77,
+ "total_region": 82,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,78 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "620956-50-COT26",
-   "nombre": "Certificación de calderas",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-   "unidad": "Complejo Fronterizo Jeinimeni",
-   "monto": 2500000,
-   "cierre_iso": "2026-12-21T11:00:00-03:00",
-   "publicacion": "18-12 13:55",
-   "publicacion_iso": "2026-12-18T13:55:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102301",
-     "Supervisión de instalación, ajuste o mantenimiento de calderas",
-     1,
-     "Certificación de calderas del Complejo Fronterizo Jeinimeni. Se adjuntan especificaciones."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=620956-50-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere cotizar el servicio para la certificación de calderas del Complejo Fronterizo Jeinimeni, ubicado en Camino Internacional sin número de la ciudad de Chile Chico, región de Aysén, por lo que debe considerar todos los costos asociados para la prestación del servicio requerido. Se solicita indicar datos de contacto y plazo de ejecución.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "nueva": false,
-   "codigo": "1049-2082-COT26",
-   "nombre": "Servicios de habilitación y mejoramiento de infraestructura IFOP Aysen",
-   "organismo": "INSTITUTO DE FOMENTO PESQUERO",
-   "unidad": "IFOP",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-21T11:00:00-03:00",
-   "publicacion": "18-12 12:58",
-   "publicacion_iso": "2026-12-18T12:58:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102201",
-     "Instalación o servicio de sistemas de energía eléctrica",
-     1,
-     "Se requiere el suministro e instalación de un empalme eléctrico monofásico aéreo certificado, con capacidad de 5 kW y una distancia aproximada de 12 metros. El servicio deberá incluir materiales, mano de obra, gestiones ante la empresa distribuidora, certificación, pruebas y puesta en servicio. Se adjuntan especificaciones técnicas."
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "Se requiere la fabricación e instalación de una mampara metálica, conforme a las dimensiones y características indicadas en las especificaciones técnicas adjuntas. El servicio deberá considerar suministro de materiales, fabricación, traslado, instalación y todos los elementos necesarios para su correcta ejecución y terminación."
-    ],
-    [
-     "72131702",
-     "Construcción de obras civiles",
-     1,
-     "Se requiere la construcción e instalación de un alero metálico para el resguardo de muestras de marea roja, de dimensiones aproximadas de 90 cm de ancho por 8 metros de largo, adosado a un container existente. El servicio deberá incluir materiales, fabricación, traslado, montaje y fijaciones. Se adjuntan especificaciones técnicas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1049-2082-COT26",
-   "sin_detalle": false,
-   "descripcion": "54370 - Se requiere que los proveedores tengan giro comercial asociado a los servicios solicitados, debe cumplir con todas las especificaciones técnicas solicitadas y debe adjuntar oferta económica con todos los detalles de sus servicios. Se priorizará proveedores locales. Revisar archivos adjuntos a la compra ágil.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -292,6 +220,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1049-2082-COT26",
+   "nombre": "Servicios de habilitación y mejoramiento de infraestructura IFOP Aysen",
+   "organismo": "INSTITUTO DE FOMENTO PESQUERO",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-21T11:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1049-2082-COT26",
+   "primera_vista_iso": "2026-12-18T13:00:46-03:00",
+   "removida_iso": "2026-12-21T12:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "620956-50-COT26",
+   "nombre": "Certificación de calderas",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "monto": 2500000,
+   "cierre_iso": "2026-12-21T11:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=620956-50-COT26",
+   "primera_vista_iso": "2026-12-18T14:00:35-03:00",
+   "removida_iso": "2026-12-21T12:00:34-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "418-1978-COT26",
    "nombre": "COHM-INTERRUPTOR AUTOMATICO ComPacT NSX100F 18kA AC-DC 1P 30A TMD Schneider",
@@ -1097,60 +1061,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3540-337-COT26",
    "primera_vista_iso": "2026-12-10T15:00:28-03:00",
    "removida_iso": "2026-12-14T15:00:25-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "854-46-COT26",
-   "nombre": "HERRAMIENTAS MENORES PARA MANTENIMIENTO  - JUNJI XI",
-   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
-   "monto": 1000000,
-   "cierre_iso": "2026-12-14T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Interruptores, controles y relés"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=854-46-COT26",
-   "primera_vista_iso": "2026-12-10T09:00:29-03:00",
-   "removida_iso": "2026-12-14T13:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1344158-34-COT26",
-   "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF HUEMULES",
-   "organismo": "Unidad de Pasos fronterizos",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-14T12:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "instalación eléctrica"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-34-COT26",
-   "primera_vista_iso": "2026-12-11T13:00:28-03:00",
-   "removida_iso": "2026-12-14T13:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1344158-32-COT26",
-   "nombre": "10 EQUIPOS DE AIRE ACONDICIONADO - CF HUEMULES",
-   "organismo": "Unidad de Pasos fronterizos",
-   "monto": 7200000,
-   "cierre_iso": "2026-12-14T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-32-COT26",
-   "primera_vista_iso": "2026-12-11T13:00:28-03:00",
-   "removida_iso": "2026-12-14T13:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

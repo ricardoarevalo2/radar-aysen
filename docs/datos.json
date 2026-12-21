@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T11:00:30.707224-03:00",
+ "actualizado": "2026-12-21T12:00:34.640773-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 77,
+ "total_region": 82,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -398,42 +398,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4609-350-COT26",
    "primera_vista_iso": "2026-12-10T15:00:28-03:00",
    "removida_iso": "2026-12-15T15:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1426103-38-COT26",
-   "nombre": "Adquisición de material impreso para comunicaciones de la  Dirección Regional de Aysén ",
-   "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
-   "monto": 386550,
-   "cierre_iso": "2026-12-14T12:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1426103-38-COT26",
-   "primera_vista_iso": "2026-12-09T17:00:27-03:00",
-   "removida_iso": "2026-12-14T13:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4609-351-COT26",
-   "nombre": "SHOW NAVIDEÑO",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "monto": 4600000,
-   "cierre_iso": "2026-12-14T12:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-351-COT26",
-   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
-   "removida_iso": "2026-12-14T13:00:27-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
