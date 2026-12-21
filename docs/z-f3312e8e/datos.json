@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T16:16:21.877265-03:00",
+ "actualizado": "2026-12-21T17:00:38.866256-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 95,
+ "total_region": 102,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,91 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "alargador",
-    "alargadores"
-   ],
-   "nueva": true,
-   "codigo": "1057062-620-COT26",
-   "nombre": "Adquisición de dispositivos médicos y suturas",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Proyectos",
-   "monto": 1475000,
-   "cierre_iso": "2026-12-21T16:30:00-03:00",
-   "publicacion": "20-12 16:28",
-   "publicacion_iso": "2026-12-20T16:28:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "42221603",
-     "Tubería de extensión arterial o intravenosa",
-     25,
-     "Alargador (línea de extensión) para línea arterial, conectores Luer-lock macho-macho, largo 150 cm (no superior), estéril, desechable. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42221603",
-     "Tubería de extensión arterial o intravenosa",
-     25,
-     "Alargador venoso simple, conectores Luer-lock macho-hembra, largo 25 cm, sin llave de tres pasos, estéril, desechable. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42221609",
-     "Juegos de administración de tubos arteriales o intravenosos",
-     50,
-     "Equipo de administración de soluciones con bureta graduada de 100 o 150 ml, microgotero (60 gotas/ml), con sitio de inyección en Y, regulador de flujo de rodillo, filtro de aire y conector Luer-lock, estéril, apirógeno y desechable. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42271902",
-     "Tubos esofágicos",
-     2,
-     "Sonda de Sengstaken-Blakemore de 3 vías, con balón gástrico y balón esofágico, calibre 16 Fr, largo 100 cm, estéril, desechable o equivalente técnico de iguales características. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42271915",
-     "Accesorios de traqueotomía",
-     10,
-     "Filtro intercambiador de calor y humedad (HME, nariz artificial) para cánula de traqueostomía, con doble elemento filtrante, sin componentes metálicos, conector universal de 15 mm, puerto de oxígeno y puerto de aspiración, libre de látex y DEHP, estéril (óxido de etileno), conforme a ISO 9360-2 o equivalente técnico de iguales características. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42311903",
-     "Drenaje médico de incisión",
-     4,
-     "Sistema de drenaje cerrado de aspiración continua con reservorio de fuelle (acordeón) tipo Hemovac de 400 ml, con tubo de drenaje, 12FR o 14FR o 18FR, estéril, desechable y libre de látex. Referencia: Sotecno Medical o equivalente técnico de iguales caractéristicas. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42311903",
-     "Drenaje médico de incisión",
-     4,
-     "Drenaje quirúrgico cerrado al vacío tipo Redón, equipo base completo, reservorio graduado de 200 cc como mínimo, con válvula antirreflujo y pinza de clamp. Estéril, desechable y libre de látex, presentación unitaria. Referencia: Drenofast o equivalente técnico de iguales características. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42312201",
-     "Sutura",
-     144,
-     "Sutura sintética absorbible de ácido poliglicólico, calibre 2/0, con aguja curva y hebra de 70-75 cm, estéril, sobre individual. Se acepta cualquier formato de caja que complete la cantidad solicitada en unidades. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42312201",
-     "Sutura",
-     144,
-     "Sutura no absorbible de nylon monofilamento, calibre 2/0, con aguja curva y hebra de 70-75 cm, estéril, sobre individual. Se acepta cualquier formato de caja que complete la cantidad solicitada en unidades. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ],
-    [
-     "42312201",
-     "Sutura",
-     144,
-     "Sutura no absorbible de nylon monofilamento, calibre 3/0, con aguja curva y hebra de 70-75 cm, estéril, sobre individual. Se acepta cualquier formato de caja que complete la cantidad solicitada en unidades. Adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett del producto ofertado."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-620-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere adquirir dispositivos médicos y suturas (drenajes al vacío, filtro TQT, suturas ác. poliglicólico y nylon, alargadores arterial y venoso, set con bureta y sonda Sengstaken), ETC. Insumos con entrega a domicilio en Eusebio Lillo 667, Coyhaique (no en empresa de transporte), colocar valores con IVA y despacho incluido. Se debe adjuntar ficha técnica, catálogo o enlace del fabricante para ver eett de los productos ofertados.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -193,9 +108,136 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "nueva": true,
+   "codigo": "1250353-41-COT26",
+   "nombre": "ADQ. IMPLEMENTOS SEGURIDAD B.E.C.I. CCP COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Economatos-Región de Aysén",
+   "monto": 680000,
+   "cierre_iso": "2026-12-22T17:00:00-03:00",
+   "publicacion": "21-12 16:53",
+   "publicacion_iso": "2026-12-21T16:53:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "26111702",
+     "Pilas alcalinas",
+     10,
+     "PILAS AA, DURACELL, PACK 2 UND."
+    ],
+    [
+     "46171505",
+     "Llaves",
+     2,
+     "LLAVE ALLEN (JUEGO 10)"
+    ],
+    [
+     "46171505",
+     "Llaves",
+     1,
+     "LLAVE REGULABLE - FRANCESA 16\""
+    ],
+    [
+     "46171505",
+     "Llaves",
+     1,
+     "LLAVE STILSON 16\""
+    ],
+    [
+     "46181504",
+     "Guantes protectores",
+     4,
+     "GUANTES CABRETILLA, TALLA L, PACK 10 UND."
+    ],
+    [
+     "46181504",
+     "Guantes protectores",
+     10,
+     "GUANTES SOLDADOR 16\", PAR."
+    ],
+    [
+     "46181802",
+     "Lentes de protección",
+     20,
+     "ANTIPARRAS DE SEGURIDAD"
+    ],
+    [
+     "53102102",
+     "Overol y sobretodo para hombre",
+     4,
+     "OVEROL AZUL, HOMBRE, TALLA XXL"
+    ],
+    [
+     "53102102",
+     "Overol y sobretodo para hombre",
+     10,
+     "OVEROL AZUL, HOMBRE, TALLA XL"
+    ],
+    [
+     "53102102",
+     "Overol y sobretodo para hombre",
+     10,
+     "OVEROL AZUL, HOMBRE, TALLA L"
+    ],
+    [
+     "53131624",
+     "Toallitas húmedas",
+     2,
+     "TOALLAS HUMEDAS DESINFECANTES, 90 UND."
+    ],
+    [
+     "60104912",
+     "Cables o electrodos eléctricos",
+     2,
+     "ALARGADOR CARRETE (3 CABLES), ENCHUFES, ROLLO 40 METROS"
+    ],
+    [
+     "60104912",
+     "Cables o electrodos eléctricos",
+     3,
+     "ALARGADOR NARANJO (3 CABLES), ROLLO 20 METROS"
+    ],
+    [
+     "60104912",
+     "Cables o electrodos eléctricos",
+     1,
+     "ALARGADOR BLANCO, 4 PUERTOS 3 - 5 METROS"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
+   "sin_detalle": false,
+   "descripcion": "PROVEEDOR REGIONAL.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "1057062-620-COT26",
+   "nombre": "Adquisición de dispositivos médicos y suturas",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 1475000,
+   "cierre_iso": "2026-12-21T16:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador",
+    "alargadores"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1057062-620-COT26",
+   "primera_vista_iso": "2026-12-20T17:00:31-03:00",
+   "removida_iso": "2026-12-21T17:00:38-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "868-137-COT26",
    "nombre": "MANTENCION DE CONEXIONES ELECTRICAS DE TABLEROS DEL EDIFICIO EJERCITO   N° 405  GOBIERNO REGIONAL DE AYSEN",
