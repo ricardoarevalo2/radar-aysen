@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T13:00:34.693910-03:00",
+ "actualizado": "2026-12-21T14:00:43.832820-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 90,
+ "total_region": 94,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -130,6 +130,66 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
    "sin_detalle": false,
    "descripcion": "E1O2RT9 - COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE. CRITERIOS DE EVALUACIÓN: PRECIO 88% - PLAZO DE ENTREGA 10% - SUSTENTABILIDAD 2%",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador"
+   ],
+   "nueva": true,
+   "codigo": "1691-2291-COT26",
+   "nombre": "TAPP - ALARGADOR VENOSO CONEXION  UD 150 CM MACHO/HEMBRA PARA REPOSICIÓN INSUMOS DEL HOSPITAL REGIONAL COYHAIQUE.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos Clínicos",
+   "monto": 280000,
+   "cierre_iso": "2026-12-22T13:30:00-03:00",
+   "publicacion": "21-12 13:12",
+   "publicacion_iso": "2026-12-21T13:12:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "42221616",
+     "Sets de extensión para catéteres intravenosos o arteriales",
+     600,
+     "CÓD. 42221620-96-2303 ALARGADOR VENOSO CONEXION UD 150 CM MACHO/HEMBRA"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1691-2291-COT26",
+   "sin_detalle": false,
+   "descripcion": "TAPP - ALARGADOR VENOSO CONEXION  UD 150 CM MACHO/HEMBRA.\nLOS PRECIOS OFERTADOS DEBEN INCLUIR TODOS LOS COSTOS ASOCIADOS, INCLUDIOS FLETES HASTA LA \nDIRECCIÓN DE DESPACHO ESTABLECIDA.LAS PROPUESTAS DEBEN AJUSTARSE ESTRÍCTAMENTE A LAS \nCARACTERÍSTICAS TÉCNICAS INDICADAS EN CADA REQUERIMIENTO. SE SOLICITA ADJUNTAR FICHA TÉCNICA\nCORRESPONDIENTE A LOS PRODUCTOS O SERVICIOS OFRECIDOS. SE SOLICITA COTIZACIÓN POR 30 DÍAS. \nSE SOLICITA 1 GUÍA DE DESPACHO DENTRO DE LA CAJA.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "generador"
+   ],
+   "nueva": true,
+   "codigo": "1003-81-COT26",
+   "nombre": "BOMBA SURTIDORA DE COMBUSTIBLE PARA ESTANQUE DE CAMPAMENTO PUNTA REMOLINO",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Dirección de Vialidad - XI Región - Dirección Regional",
+   "monto": 1550000,
+   "cierre_iso": "2026-12-22T15:00:00-03:00",
+   "publicacion": "21-12 13:22",
+   "publicacion_iso": "2026-12-21T13:22:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40151532",
+     "Bombas de combustible",
+     1,
+     "Bomba eléctrica para trasvasije de combustible, ver especificaciones técnicas.\nAdjuntar ficha técnica del producto."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1003-81-COT26",
+   "sin_detalle": false,
+   "descripcion": "El Departamento de Conservación requiere adquirir bomba eléctrica con medidor incorporado de uso industrial para el trasvasije y abastecimiento de combustible diésel destinado al generador del campamento perteneciente a la Dirección de Vialidad Región de Aysén.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -995,24 +1055,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-608-COT26",
    "primera_vista_iso": "2026-12-14T00:00:33-03:00",
    "removida_iso": "2026-12-15T00:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3540-337-COT26",
-   "nombre": "Contactor y relé térmico (P.2634)",
-   "organismo": "Ejercito de Chile",
-   "monto": 400000,
-   "cierre_iso": "2026-12-14T14:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Interruptores, controles y relés"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-337-COT26",
-   "primera_vista_iso": "2026-12-10T15:00:28-03:00",
-   "removida_iso": "2026-12-14T15:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
