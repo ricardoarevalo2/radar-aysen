@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T17:00:38.866256-03:00",
+ "actualizado": "2026-12-21T18:00:31.504905-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 102,
+ "total_region": 117,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -213,6 +213,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
    "sin_detalle": false,
    "descripcion": "PROVEEDOR REGIONAL.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "3171-169-COT26",
+   "nombre": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
+   "organismo": "GOBERNACION MARITIMA DE AYSEN",
+   "unidad": "GOBERNACION MARITIMA DE AYSEN",
+   "monto": 1532615,
+   "cierre_iso": "2026-12-24T09:30:00-03:00",
+   "publicacion": "21-12 17:21",
+   "publicacion_iso": "2026-12-21T17:21:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525, PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3171-169-COT26",
+   "sin_detalle": false,
+   "descripcion": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""

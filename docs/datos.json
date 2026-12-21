@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T17:00:38.866256-03:00",
+ "actualizado": "2026-12-21T18:00:31.504905-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 102,
+ "total_region": 117,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -106,6 +106,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=886182-326-COT26",
    "sin_detalle": false,
    "descripcion": "La Universidad de Aysén requiere contratar un servicio de publicidad digital en Meta Business (Facebook e Instagram) y Google.\nLa empresa o persona natural debe preocuparse de la realización y desarrollo de las actividades indicadas en el archivo adjunto. Oferta debe contemplar todo gasto para la prestación del servicio. Adjuntar especificaciones técnicas de lo ofertado. Desde la emisión de la oc hasta el 12 de enero 2027. Descripción en EETT adjuntas en cotizador.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "4609-369-COT26",
+   "nombre": "SERVICIO DE CAPACITACION",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 3200000,
+   "cierre_iso": "2026-12-22T17:15:00-03:00",
+   "publicacion": "21-12 17:13",
+   "publicacion_iso": "2026-12-21T17:13:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141617",
+     "Capacitaciones directas en el concesionario",
+     1,
+     "SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
