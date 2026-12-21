@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T09:03:37.752565-03:00",
+ "actualizado": "2026-12-21T10:03:49.753930-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 4123,
- "total_aysen": 77,
+ "total_chile": 4142,
+ "total_aysen": 79,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -578,6 +578,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4778-25-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Serv. Mantención Preventiva Puertas Automáticas",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos y Servicios Generales · Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "21-12 09:25",
+   "publicacion_iso": "2026-12-21T09:25:12.967000-03:00",
+   "cierre": "31-12 11:30",
+   "cierre_iso": "2026-12-31T11:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "El Hospital Regional Coyhaique requiere contratar el servicio de mantención preventiva anual de ocho 8 puertas automáticas correspondientes a los accesos de los pabellones quirúrgicos del establecimiento, con la finalidad de asegurar su correcto funcionamiento, mantener condiciones adecuadas de operación y seguridad, prevenir fallas y contribuir a la continuidad de las actividades asistenciales.\r\n\r\nEl servicio deberá comprender la inspección, limpieza, revisión, ajuste, regulación, lubricación y pruebas de funcionamiento de los componentes mecánicos, eléctricos, electrónicos y estructurales de las puertas, conforme a las condiciones establecidas en las presentes especificaciones técnicas.",
+   "productos": [
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1.0,
+     "Servicio integral de mantención preventiva de 8 puertas automáticas"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4778-25-LE26"
   },
   {
    "mecanismo": "licitacion",
