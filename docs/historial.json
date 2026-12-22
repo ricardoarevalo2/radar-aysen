@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-22T10:00:36-03:00"
+  "adj_revisado_iso": "2026-12-22T17:00:36-03:00"
  },
  "1343644-124-COT26": {
   "codigo": "1343644-124-COT26",
@@ -97,12 +97,12 @@
   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
   "primera_vista_iso": "2026-12-15T16:00:25-03:00",
   "ultima_activa_iso": "2026-12-22T16:00:32-03:00",
-  "removida_iso": null,
-  "estado_api": null,
+  "removida_iso": "2026-12-22T17:00:36-03:00",
+  "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": null
+  "adj_revisado_iso": "2026-12-22T17:00:36-03:00"
  },
  "886182-311-COT26": {
   "codigo": "886182-311-COT26",
@@ -207,7 +207,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-22T06:00:33-03:00"
+  "adj_revisado_iso": "2026-12-22T17:00:36-03:00"
  },
  "1182705-270-COT26": {
   "codigo": "1182705-270-COT26",
@@ -329,7 +329,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-344-COT26",
   "primera_vista_iso": "2026-12-18T15:00:36-03:00",
-  "ultima_activa_iso": "2026-12-22T16:00:32-03:00",
+  "ultima_activa_iso": "2026-12-22T17:00:36-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -434,7 +434,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-326-COT26",
   "primera_vista_iso": "2026-12-21T17:00:38-03:00",
-  "ultima_activa_iso": "2026-12-22T16:00:32-03:00",
+  "ultima_activa_iso": "2026-12-22T17:00:36-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -455,7 +455,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
   "primera_vista_iso": "2026-12-21T18:00:31-03:00",
-  "ultima_activa_iso": "2026-12-22T16:00:32-03:00",
+  "ultima_activa_iso": "2026-12-22T17:00:36-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -476,7 +476,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-275-COT26",
   "primera_vista_iso": "2026-12-22T11:00:41-03:00",
-  "ultima_activa_iso": "2026-12-22T16:00:32-03:00",
+  "ultima_activa_iso": "2026-12-22T17:00:36-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "3797-605-COT26": {
+  "codigo": "3797-605-COT26",
+  "nombre": " COMPUTADORES - NOTEBOOK - DISCO DE MEMORIA",
+  "organismo": "I MUNICIPALIDAD DE COCHRANE",
+  "unidad": "I MUNICIPALIDAD DE COCHRANE",
+  "monto": 5100000,
+  "cierre_iso": "2026-12-24T16:14:00-03:00",
+  "tipo": "POSIBLE",
+  "motivos": [
+   "audiovisuales"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=3797-605-COT26",
+  "primera_vista_iso": "2026-12-22T17:00:36-03:00",
+  "ultima_activa_iso": "2026-12-22T17:00:36-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,

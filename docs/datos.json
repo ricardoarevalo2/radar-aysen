@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T16:00:32.372042-03:00",
+ "actualizado": "2026-12-22T17:00:36.102461-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 113,
+ "total_region": 109,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -145,9 +145,81 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "audiovisuales"
+   ],
+   "nueva": true,
+   "codigo": "3797-605-COT26",
+   "nombre": " COMPUTADORES - NOTEBOOK - DISCO DE MEMORIA",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 5100000,
+   "cierre_iso": "2026-12-24T16:14:00-03:00",
+   "publicacion": "22-12 16:04",
+   "publicacion_iso": "2026-12-22T16:04:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "43211503",
+     "Notebook, laptop o computador portátil excepto Tablet PC",
+     1,
+     "Notebook: Igual o similar a ASUS ExpertBook B3 o Lenovo, procesador AMD Ryzen 7, Intel Core i7 o Intel Core 7, o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB, puerto de red RJ45 integrado y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "PC All-in-One Touch: Igual o similar a ASUS, HP o Lenovo, pantalla táctil, procesador Intel Core i5-1335U, AMD Ryzen 5 de rendimiento equivalente o superior, memoria RAM mínima de 8 GB, almacenamiento SSD mínimo de 240 GB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "PC All-in-One: Igual o similar a ASUS Vivo AiO 24 V241, procesador Intel Core i5, AMD Ryzen 5 o superior, memoria RAM mínima de 16 GB expandible, almacenamiento SSD de 1 TB y sistema operativo Windows 11 Pro. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     2,
+     "Disco SSD externo portátil: Igual o similar a Kingston XS1000, con capacidad de almacenamiento de 2 TB. Garantía mínima de 1 año. CONSIDERAR ANEXO TECNICO"
+    ],
+    [
+     "43211507",
+     "Computadores de escritorio",
+     1,
+     "Tarjeta de memoria microSD: Igual o similar a SanDisk Extreme PRO, capacidad de 256 GB, Clase 10, U3 y V30, para grabadoras, DJI Osmo Pocket y otros dispositivos audiovisuales. CONSIDERAR ANEXO TECNICO"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-605-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquirir computadores para fortalecer el desempeño de las Distintas Áreas De la Municipalidad Mejorando la productividad, así mismo los discos y memoria para Comunicaciones e Informática.",
+   "motivo_ia": "Insumos tecnológicos compatibles con equipamiento de comunicaciones y almacenamiento audiovisual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "2042-448-COT26",
+   "nombre": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental.",
+   "organismo": "I MUNICIPALIDAD DE TORTEL",
+   "monto": 2088450,
+   "cierre_iso": "2026-12-22T16:41:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "difusión"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-448-COT26",
+   "primera_vista_iso": "2026-12-15T16:00:25-03:00",
+   "removida_iso": "2026-12-22T17:00:36-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "886182-322-COT26",
    "nombre": "Adquisición de artículos promocionales para Congreso Una Salud y Acuicultura_segpún fisabs 2655",
