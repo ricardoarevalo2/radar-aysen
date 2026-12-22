@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T13:00:48.866305-03:00",
+ "actualizado": "2026-12-22T14:00:49.582019-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 121,
+ "total_region": 113,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -22,39 +22,9 @@
   {
    "tipo": "POSIBLE",
    "motivos": [
-    "alargador"
-   ],
-   "nueva": true,
-   "codigo": "1691-2291-COT26",
-   "nombre": "TAPP - ALARGADOR VENOSO CONEXION  UD 150 CM MACHO/HEMBRA PARA REPOSICIÓN INSUMOS DEL HOSPITAL REGIONAL COYHAIQUE.",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "unidad": "Compras de Insumos Clínicos",
-   "monto": 280000,
-   "cierre_iso": "2026-12-22T13:30:00-03:00",
-   "publicacion": "21-12 13:12",
-   "publicacion_iso": "2026-12-21T13:12:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "42221616",
-     "Sets de extensión para catéteres intravenosos o arteriales",
-     600,
-     "CÓD. 42221620-96-2303 ALARGADOR VENOSO CONEXION UD 150 CM MACHO/HEMBRA"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1691-2291-COT26",
-   "sin_detalle": false,
-   "descripcion": "TAPP - ALARGADOR VENOSO CONEXION  UD 150 CM MACHO/HEMBRA.\nLOS PRECIOS OFERTADOS DEBEN INCLUIR TODOS LOS COSTOS ASOCIADOS, INCLUDIOS FLETES HASTA LA \nDIRECCIÓN DE DESPACHO ESTABLECIDA.LAS PROPUESTAS DEBEN AJUSTARSE ESTRÍCTAMENTE A LAS \nCARACTERÍSTICAS TÉCNICAS INDICADAS EN CADA REQUERIMIENTO. SE SOLICITA ADJUNTAR FICHA TÉCNICA\nCORRESPONDIENTE A LOS PRODUCTOS O SERVICIOS OFRECIDOS. SE SOLICITA COTIZACIÓN POR 30 DÍAS. \nSE SOLICITA 1 GUÍA DE DESPACHO DENTRO DE LA CAJA.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
     "generador"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1003-81-COT26",
    "nombre": "BOMBA SURTIDORA DE COMBUSTIBLE PARA ESTANQUE DE CAMPAMENTO PUNTA REMOLINO",
    "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
@@ -327,6 +297,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1691-2291-COT26",
+   "nombre": "TAPP - ALARGADOR VENOSO CONEXION  UD 150 CM MACHO/HEMBRA PARA REPOSICIÓN INSUMOS DEL HOSPITAL REGIONAL COYHAIQUE.",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "monto": 280000,
+   "cierre_iso": "2026-12-22T13:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "alargador"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1691-2291-COT26",
+   "primera_vista_iso": "2026-12-21T14:00:43-03:00",
+   "removida_iso": "2026-12-22T14:00:49-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-626-COT26",
    "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
