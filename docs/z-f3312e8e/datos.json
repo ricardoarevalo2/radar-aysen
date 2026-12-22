@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:00:36.201938-03:00",
+ "actualizado": "2026-12-22T11:00:41.933168-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 124,
@@ -24,7 +24,7 @@
    "motivos": [
     "Conectores, enchufes y terminales"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1403-626-COT26",
    "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -120,7 +120,7 @@
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
    "unidad": "Economatos-Región de Aysén",
    "monto": 680000,
-   "cierre_iso": "2026-12-22T17:00:00-03:00",
+   "cierre_iso": "2026-12-23T10:00:00-03:00",
    "publicacion": "21-12 16:53",
    "publicacion_iso": "2026-12-21T16:53:00-03:00",
    "ofertas": 0,
@@ -213,6 +213,84 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
    "sin_detalle": false,
    "descripcion": "PROVEEDOR REGIONAL.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "nueva": true,
+   "codigo": "1182705-274-COT26",
+   "nombre": "SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "unidad": "FINANZAS",
+   "monto": 1250690,
+   "cierre_iso": "2026-12-23T11:00:00-03:00",
+   "publicacion": "22-12 10:06",
+   "publicacion_iso": "2026-12-22T10:06:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "46191601",
+     "Extintores",
+     6,
+     "Mantención (recarga) extintor PQS 6 kg CFT Aysén sede Puerto Aysén. Incluye etiquetado, collarín lila 2026 y amarras numeradas; trabajo en terreno"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     2,
+     "Extintor PQS 6 kg nuevo CFT Aysen sede Puerto Aysén. Certificado CESMEC, garantía 12 meses, incluye soporte mural"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     13,
+     "Mantención (recarga) extintor PQS 6 kg CFT Aysén sede Coyhaique. Incluye etiquetado, collarín lila 2026 y amarras numeradas; reemplazo mientras dura el trabajo"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     2,
+     "Extintor CO2 5 kg nuevo CFT Aysen sede Coyhaique (sala de computación y taller de electricidad). Certificado CESMEC, garantía 12 meses"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     2,
+     "Extintor PQS 6 kg nuevo Oficina 21 de Mayo, Coyhaique. Certificado CESMEC, garantía 12 meses, incluye soporte mural"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     1,
+     "Extintor CO2 2 kg nuevo Oficina 21 de Mayo, Coyhaque. Certificado CESMEC, garantía 12 meses"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     1,
+     "Gabinete ABS para extintor Oficina 21 de Mayo, Coyhaique (protección de extintor en exterior)"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     1,
+     "Trípode para extintor 6 kg Oficina 21 de Mayo, Coyhaique"
+    ],
+    [
+     "46191601",
+     "Extintores",
+     1,
+     "Trípode para extintor CO2 2 kg Oficina 21 de Mayo, Coyhaique"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-274-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284, SE SOLICITA ADJUNTAR COTIZACION E INCLUIR LOS COSTOS DE DESPACHO HASTA NUESTRAS DEPENDENCIAS UBICADAS EN COYHAIQUE Y PUERTO AYSEN.-",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -1072,24 +1150,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3540-338-COT26",
    "primera_vista_iso": "2026-12-10T16:00:27-03:00",
    "removida_iso": "2026-12-15T13:00:31-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "620956-46-COT26",
-   "nombre": "Materiales para manención",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-   "monto": 280000,
-   "cierre_iso": "2026-12-15T11:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolletas"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=620956-46-COT26",
-   "primera_vista_iso": "2026-12-11T17:36:58-03:00",
-   "removida_iso": "2026-12-15T12:00:25-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
