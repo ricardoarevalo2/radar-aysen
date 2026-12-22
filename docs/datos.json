@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T17:00:36.102461-03:00",
+ "actualizado": "2026-12-22T19:00:29.701951-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 109,
+ "total_region": 100,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,66 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Agencias de publicidad"
-   ],
-   "nueva": true,
-   "codigo": "886182-326-COT26",
-   "nombre": "Servicio de publicidad digital: RRSS para Congreso Una Salud y Acuicultura_segun fisabs 2656",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "unidad": "Universidad de Aysen",
-   "monto": 2500000,
-   "cierre_iso": "2026-12-22T17:00:00-03:00",
-   "publicacion": "21-12 16:52",
-   "publicacion_iso": "2026-12-21T16:52:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "82101801",
-     "Campañas publicitarias",
-     1,
-     "La Universidad de Aysén requiere contratar un\nservicio de publicidad digital en Meta Business (Facebook e Instagram) y google, con el\nobjetivo de difundir las II jornadas Latinoamericanas de Una Salud y Acuicultura.\nLas cotizaciones deberán entregar el detalle de TODO lo ofertado SEGUN LO\nSOLICITADO EN EETT, valorizando cada uno de los servicios solicitados en las\nEETT adjuntas. Se seleccionará la empresa que genera la mayor inversión efectiva en los medios solicitados."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-326-COT26",
-   "sin_detalle": false,
-   "descripcion": "La Universidad de Aysén requiere contratar un servicio de publicidad digital en Meta Business (Facebook e Instagram) y Google.\nLa empresa o persona natural debe preocuparse de la realización y desarrollo de las actividades indicadas en el archivo adjunto. Oferta debe contemplar todo gasto para la prestación del servicio. Adjuntar especificaciones técnicas de lo ofertado. Desde la emisión de la oc hasta el 12 de enero 2027. Descripción en EETT adjuntas en cotizador.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": true,
-   "codigo": "4609-369-COT26",
-   "nombre": "SERVICIO DE CAPACITACION",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 3200000,
-   "cierre_iso": "2026-12-22T17:15:00-03:00",
-   "publicacion": "21-12 17:13",
-   "publicacion_iso": "2026-12-21T17:13:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141617",
-     "Capacitaciones directas en el concesionario",
-     1,
-     "SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -101,6 +41,36 @@
    "sin_detalle": false,
    "descripcion": "Se requiere un pendón araña con logo institucional, para ornamentación del Centro de Simulación Clínica. EL producto debe ser entregado en oficina ubicado en Sargento Aldea 533, Puerto Aysén. (OBLIGATORIO:: adjuntar cotización)",
    "motivo_ia": "Servicio de publicidad y soporte gráfico compatible con el giro de comunicaciones y difusión.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": false,
+   "codigo": "4609-369-COT26",
+   "nombre": "SERVICIO DE CAPACITACION",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "monto": 3200000,
+   "cierre_iso": "2026-12-23T17:16:00-03:00",
+   "publicacion": "21-12 17:13",
+   "publicacion_iso": "2026-12-21T17:13:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141617",
+     "Capacitaciones directas en el concesionario",
+     1,
+     "SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
+   "sin_detalle": false,
+   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
@@ -202,6 +172,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "886182-326-COT26",
+   "nombre": "Servicio de publicidad digital: RRSS para Congreso Una Salud y Acuicultura_segun fisabs 2656",
+   "organismo": "UNIVERSIDAD DE AYSEN",
+   "monto": 2500000,
+   "cierre_iso": "2026-12-22T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Agencias de publicidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-326-COT26",
+   "primera_vista_iso": "2026-12-21T17:00:38-03:00",
+   "removida_iso": "2026-12-22T19:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "2042-448-COT26",
    "nombre": "Adquisición de material grafico y textil reutilizable para difusión y sensibilización ambiental.",
@@ -547,6 +535,5 @@
    "adj_iso": null
   }
  ],
- "pendientes": [],
- "api_caida_iso": "2026-12-22T18:00:49.844782-03:00"
+ "pendientes": []
 }

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T17:00:36.102461-03:00",
+ "actualizado": "2026-12-22T19:00:29.701951-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 109,
+ "total_region": 100,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -24,7 +24,7 @@
    "motivos": [
     "Materiales de física de electricidad"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1250353-41-COT26",
    "nombre": "ADQ. IMPLEMENTOS SEGURIDAD B.E.C.I. CCP COYHAIQUE",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -596,7 +596,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "3171-169-COT26",
    "nombre": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
    "organismo": "GOBERNACION MARITIMA DE AYSEN",
@@ -1353,26 +1353,7 @@
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
-  },
-  {
-   "codigo": "4644-178-COT26",
-   "nombre": "Adquisición de vestuario técnico, y radios portátiles para el Parque Nacional Laguna San Rafael",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "monto": 940000,
-   "cierre_iso": "2026-12-15T17:25:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cajas y accesorios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4644-178-COT26",
-   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
-   "removida_iso": "2026-12-15T18:00:35-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
   }
  ],
- "pendientes": [],
- "api_caida_iso": "2026-12-22T18:00:49.844782-03:00"
+ "pendientes": []
 }
