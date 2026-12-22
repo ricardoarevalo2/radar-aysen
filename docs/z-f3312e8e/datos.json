@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T14:04:26.030484-03:00",
+ "actualizado": "2026-12-22T15:00:33.525461-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 113,
+ "total_region": 116,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -261,6 +261,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=723-36-COT26",
    "sin_detalle": false,
    "descripcion": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS  OFICINAS DE SERCOTEC AYSEN",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "4778-433-COT26",
+   "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "unidad": "Compras de Insumos y Servicios Generales",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-23T14:58:00-03:00",
+   "publicacion": "15-12 15:50",
+   "publicacion_iso": "2026-12-15T15:50:00-03:00",
+   "ofertas": 2,
+   "productos": [
+    [
+     "30201803",
+     "Unidades para contenedores",
+     1,
+     "- SERVICIO ARRIENDO CONTAINER DESTINADO A BODEGA REAS PARA RESIDUOS ESPECIALES DEL HRC POR 12 MESES\n- TAMAÑO MÍNIMO: 40 PIES\n- EQUIPAMIENTO: EQUIPO AIRE ACONDICIONADO 12.000 BTU"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-433-COT26",
+   "sin_detalle": false,
+   "descripcion": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES - PRECIO DEBE INCLUIR COSTOS DE INSTALACIÓN Y/O FLETE - DEBE ADJUNTAR COTIZACIÓN/FICHA TÉCNICA DE LO OFERTADO - DEBE AJUSTARSE A LAS ESPECIFICACIONES SEÑALADAS",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -879,24 +909,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-604-COT26",
    "primera_vista_iso": "2026-12-14T10:00:27-03:00",
    "removida_iso": "2026-12-16T17:00:57-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4778-433-COT26",
-   "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-16T16:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-433-COT26",
-   "primera_vista_iso": "2026-12-15T16:00:25-03:00",
-   "removida_iso": "2026-12-16T16:32:20-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

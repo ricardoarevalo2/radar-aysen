@@ -1,104 +1,9 @@
 {
- "actualizado": "2026-12-22T14:06:26.065212-03:00",
+ "actualizado": "2026-12-22T15:02:37.563983-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3760,
- "total_aysen": 69,
+ "total_chile": 3692,
+ "total_aysen": 70,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conductores eléctricos"
-   ],
-   "motivo_ia": "",
-   "nueva": false,
-   "codigo": "3540-88-L126",
-   "tipo_licitacion": "L1",
-   "nombre": "REPUESTOS VEHICULOS MARCA MERCEDES BENZ",
-   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 1372000.0,
-   "moneda": "CLP",
-   "publicacion": "11-12 12:43",
-   "publicacion_iso": "2026-12-11T12:43:34.807000-03:00",
-   "cierre": "22-12 15:00",
-   "cierre_iso": "2026-12-22T15:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "La Sub-Jefatura Zonal CMT “Coyhaique” requiere adquirir repuestos para vehículos de la marca Mercedes Benz pertenecientes al Centro de Costo La Tapera, con cargo al convenio vigente.",
-   "productos": [
-    [
-     "31161611",
-     "Pernos de sujeción",
-     4.0,
-     "Pernos de Chasis con resorte y buje, tuerca y golilla"
-    ],
-    [
-     "26121540",
-     "Cable galvanizado",
-     1.0,
-     "Piola de acero 5mm rollos de 100 metros galvanizado para levante de rueda repuesto"
-    ],
-    [
-     "27112103",
-     "Abrazaderas",
-     20.0,
-     "Prensa Crosby Abrazadera 3/16\" Piola 5mm"
-    ],
-    [
-     "39101601",
-     "ampolletas halógenas",
-     1.0,
-     "Foco Direccional Esquinero Derecho 24V"
-    ],
-    [
-     "39101601",
-     "ampolletas halógenas",
-     1.0,
-     "Foco Direccional Esquinero Izquierdo 24V"
-    ],
-    [
-     "41111938",
-     "Sensores o transmisores de nivel",
-     1.0,
-     "Transmisor Flasher SNP26 PE"
-    ],
-    [
-     "39101601",
-     "ampolletas halógenas",
-     2.0,
-     "Foco redondo de doble cara de 4\" Ambar y Rojo 24V"
-    ],
-    [
-     "25172001",
-     "Sistemas de suspensión para automóviles",
-     2.0,
-     "Bujes de Barra Estabilizadora Trasera"
-    ],
-    [
-     "25172001",
-     "Sistemas de suspensión para automóviles",
-     2.0,
-     "Bujes de Barra Estabilizadora Intermedia"
-    ],
-    [
-     "25172001",
-     "Sistemas de suspensión para automóviles",
-     2.0,
-     "Pasadores para uso en Tolva roquera de 15 cubos sistema de apertura de la tolva, largo 157mm, se adjunta croquis pasador N°1"
-    ],
-    [
-     "25172001",
-     "Sistemas de suspensión para automóviles",
-     2.0,
-     "Pasadores para uso en Tolva roquera de 15 cubos sistema de apertura de la tolva, largo 317mm, se adjunta croquis pasador N°2"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-88-L126"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "POSIBLE",
@@ -243,6 +148,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "1280-59-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE EMPALME ELECTRICO",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Direccion de Vialidad - XI Región - Provincia de Cochrane",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 22000000.0,
+   "moneda": "CLP",
+   "publicacion": "22-12 14:32",
+   "publicacion_iso": "2026-12-22T14:32:32.880000-03:00",
+   "cierre": "30-12 16:00",
+   "cierre_iso": "2026-12-30T16:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "SERVICIO DE EMPALME ELECTRICO\r\nDescripción\tLas presentes bases son de carácter general y se refieren al servicio para empalme eléctrico al Recinto de la Oficina Provincial ubicado las cercanías de Puerto Bertrand",
+   "productos": [
+    [
+     "72102201",
+     "Instalación o servicio de sistemas de energía eléctrica",
+     1.0,
+     "Empalme eléctrico en campamento fiscal, según bases administrativas y especificaciones técnicas."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-59-LE26"
   },
   {
    "mecanismo": "licitacion",
@@ -391,6 +331,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "L1",
+   "codigo": "3540-88-L126",
+   "nombre": "REPUESTOS VEHICULOS MARCA MERCEDES BENZ",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "monto": 1372000.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-22T15:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conductores eléctricos"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-88-L126",
+   "primera_vista_iso": "2026-12-11T13:06:07-03:00",
+   "removida_iso": "2026-12-22T15:02:37-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "L1",
