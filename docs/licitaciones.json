@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T12:02:52.618501-03:00",
+ "actualizado": "2026-12-22T13:04:42.586857-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3721,
- "total_aysen": 67,
+ "total_chile": 3752,
+ "total_aysen": 69,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -108,6 +108,47 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-229-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Comunicación social y de masas"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "1280-58-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE CONECTIVIDAD A INTERNET SATELITAL",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "unidad": "Direccion de Vialidad - XI Región - Provincia de Cochrane",
+   "comuna": "Cochrane",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 24000000.0,
+   "moneda": "CLP",
+   "publicacion": "22-12 12:27",
+   "publicacion_iso": "2026-12-22T12:27:29.747000-03:00",
+   "cierre": "28-12 15:30",
+   "cierre_iso": "2026-12-28T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Se requiere contratar por un periodo de 24 meses  de servicio conectividad a internet satelital, según las presentes bases administrativas y especificaciones técnicas del servicio.",
+   "productos": [
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     24.0,
+     "Servicio de conectividad a internet satelital fijo, con antena tipo starlink  - Debe considerar 2 (dos)   servicios"
+    ],
+    [
+     "83121703",
+     "Servicios relacionados con Internet",
+     24.0,
+     "Servicio de conectividad a internet satelital móvil , con antena tipo starlink -  Debe considerar 3 (tres) servicios"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-58-LE26"
   },
   {
    "mecanismo": "licitacion",
