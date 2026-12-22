@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T11:00:41.933168-03:00",
+ "actualizado": "2026-12-22T12:00:36.864943-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 124,
+ "total_region": 119,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": false,
-   "codigo": "1403-626-COT26",
-   "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 599900,
-   "cierre_iso": "2026-12-22T11:14:00-03:00",
-   "publicacion": "18-12 09:52",
-   "publicacion_iso": "2026-12-18T09:52:00-03:00",
-   "ofertas": 6,
-   "productos": [
-    [
-     "39121435",
-     "Hilos o cables de conexión",
-     100,
-     "CABLES DE PODER IEC C 13 1.8 M MONITOR Y PANTALLAS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9 - COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE. CRITERIOS DE EVALUACIÓN: PRECIO 88% - PLAZO DE ENTREGA 10% - SUSTENTABILIDAD 2%",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -298,6 +268,36 @@
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "nueva": true,
+   "codigo": "723-36-COT26",
+   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
+   "organismo": "SERVICIO DE COOPERACION TECNICA",
+   "unidad": "Dirección Regional de Aysen del Gral Carlos Ibañez",
+   "monto": 600000,
+   "cierre_iso": "2026-12-23T11:30:00-03:00",
+   "publicacion": "22-12 11:08",
+   "publicacion_iso": "2026-12-22T11:08:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40101701",
+     "Aires acondicionados",
+     1,
+     "SERVICIO DE MANTENCION DE AIRES ACONDICIONADOS.  vER ANEXO ADJUNTO DEL REQUERIMIENTO 1 DIA HABIL\nMONTO MAXIMO DISPOBIBLE $600.000"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=723-36-COT26",
+   "sin_detalle": false,
+   "descripcion": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS  OFICINAS DE SERCOTEC AYSEN",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
    "nueva": true,
@@ -327,6 +327,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-626-COT26",
+   "nombre": "COMPRA DE CABLES DE PODER PARA MONITORES Y PANTALLAS DEL CRS COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 599900,
+   "cierre_iso": "2026-12-22T11:14:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-626-COT26",
+   "primera_vista_iso": "2026-12-18T10:00:28-03:00",
+   "removida_iso": "2026-12-22T12:00:36-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1057062-620-COT26",
    "nombre": "Adquisición de dispositivos médicos y suturas",
@@ -1130,25 +1148,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=3797-596-COT26",
    "primera_vista_iso": "2026-12-14T13:00:27-03:00",
-   "removida_iso": "2026-12-15T13:00:31-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "3540-338-COT26",
-   "nombre": "Ampolletas bipin dicroica (P.2653)",
-   "organismo": "Ejercito de Chile",
-   "monto": 110000,
-   "cierre_iso": "2026-12-15T12:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolleta",
-    "ampolletas"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-338-COT26",
-   "primera_vista_iso": "2026-12-10T16:00:27-03:00",
    "removida_iso": "2026-12-15T13:00:31-03:00",
    "estado_api": "",
    "adj_nombre": null,
