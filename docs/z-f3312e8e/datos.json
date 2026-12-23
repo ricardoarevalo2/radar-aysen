@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T14:00:52.684496-03:00",
+ "actualizado": "2026-12-23T15:00:31.626733-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 88,
+ "total_region": 89,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "aire acondicionado"
-   ],
-   "nueva": true,
-   "codigo": "4778-433-COT26",
-   "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "unidad": "Compras de Insumos y Servicios Generales",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-23T14:58:00-03:00",
-   "publicacion": "15-12 15:50",
-   "publicacion_iso": "2026-12-15T15:50:00-03:00",
-   "ofertas": 2,
-   "productos": [
-    [
-     "30201803",
-     "Unidades para contenedores",
-     1,
-     "- SERVICIO ARRIENDO CONTAINER DESTINADO A BODEGA REAS PARA RESIDUOS ESPECIALES DEL HRC POR 12 MESES\n- TAMAÑO MÍNIMO: 40 PIES\n- EQUIPAMIENTO: EQUIPO AIRE ACONDICIONADO 12.000 BTU"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-433-COT26",
-   "sin_detalle": false,
-   "descripcion": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES - PRECIO DEBE INCLUIR COSTOS DE INSTALACIÓN Y/O FLETE - DEBE ADJUNTAR COTIZACIÓN/FICHA TÉCNICA DE LO OFERTADO - DEBE AJUSTARSE A LAS ESPECIFICACIONES SEÑALADAS",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -404,9 +374,57 @@
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "nueva": true,
+   "codigo": "723-37-COT26",
+   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
+   "organismo": "SERVICIO DE COOPERACION TECNICA",
+   "unidad": "Dirección Regional de Aysen del Gral Carlos Ibañez",
+   "monto": 600000,
+   "cierre_iso": "2026-12-24T14:10:00-03:00",
+   "publicacion": "23-12 14:06",
+   "publicacion_iso": "2026-12-23T14:06:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40101701",
+     "Aires acondicionados",
+     1,
+     "Mantención de aires acondicionados. Ver anexo adjunto"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=723-37-COT26",
+   "sin_detalle": false,
+   "descripcion": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
   }
  ],
  "historial": [
+  {
+   "codigo": "4778-433-COT26",
+   "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "monto": 7000000,
+   "cierre_iso": "2026-12-23T14:58:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-433-COT26",
+   "primera_vista_iso": "2026-12-15T16:00:25-03:00",
+   "removida_iso": "2026-12-23T15:00:31-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "723-36-COT26",
    "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
@@ -1061,60 +1079,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4066-604-COT26",
    "primera_vista_iso": "2026-12-14T10:00:27-03:00",
    "removida_iso": "2026-12-16T17:00:57-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1458-42-COT26",
-   "nombre": "Servicio de Instalación de Piso Flotante y Reparaciones Menores Oficina Eje",
-   "organismo": "SERPLAC XI Región",
-   "monto": 2330000,
-   "cierre_iso": "2026-12-16T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1458-42-COT26",
-   "primera_vista_iso": "2026-12-11T16:00:25-03:00",
-   "removida_iso": "2026-12-16T16:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1201-237-COT26",
-   "nombre": "ADQUISICIÓN DE MATERIALES DE ASEO",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-   "monto": 1020000,
-   "cierre_iso": "2026-12-16T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1201-237-COT26",
-   "primera_vista_iso": "2026-12-15T10:00:25-03:00",
-   "removida_iso": "2026-12-16T16:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "697209-37-COT26",
-   "nombre": "Provisión e instalación de un motor eléctrico para portón de corredera",
-   "organismo": "MINISTERIO PUBLICO",
-   "monto": 2000000,
-   "cierre_iso": "2026-12-16T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=697209-37-COT26",
-   "primera_vista_iso": "2026-12-15T11:00:28-03:00",
-   "removida_iso": "2026-12-16T16:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T14:04:26.977144-03:00",
+ "actualizado": "2026-12-23T15:04:12.877245-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3840,
- "total_aysen": 77,
+ "total_chile": 3770,
+ "total_aysen": 76,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -219,6 +219,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-102-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4610-104-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Producción Aniversario Bahía Jara 2027",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Secplac · Chile Chico",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 15000000.0,
+   "moneda": "CLP",
+   "publicacion": "23-12 14:39",
+   "publicacion_iso": "2026-12-23T14:39:08.993000-03:00",
+   "cierre": "04-01 15:01",
+   "cierre_iso": "2027-01-04T15:01:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Ilustre Municipalidad de Chile Chico requiere contratar los servicios de producción técnica y artística, apoyo a la ejecución de actividades culturales y comunitarias, además de jineteadas y actividades camperas, destinadas al Aniversario de Bahía Jara, a realizarse los días 23 y 24 de enero de 2027.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Servicio de producción técnica y artística para el Aniversario Bahía Jara 2027, a realizarse los días 23 y 24 de enero de 2027, conforme a las bases administrativas y técnicas."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-104-LE26"
   },
   {
    "mecanismo": "licitacion",
