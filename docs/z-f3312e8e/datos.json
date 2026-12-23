@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T15:00:31.626733-03:00",
+ "actualizado": "2026-12-23T16:00:32.973868-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 89,
+ "total_region": 86,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -401,6 +401,84 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=723-37-COT26",
    "sin_detalle": false,
    "descripcion": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Conectores, enchufes y terminales"
+   ],
+   "nueva": true,
+   "codigo": "1195-664-COT26",
+   "nombre": "REPARACIONES FLOTA DE VEHICULOS Y CAMIONES",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "Ilustre Municipalidad de Coyhaique",
+   "monto": 7150000,
+   "cierre_iso": "2026-12-24T16:00:00-03:00",
+   "publicacion": "23-12 15:56",
+   "publicacion_iso": "2026-12-23T15:56:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "23171603",
+     "Cortadores de cañerías o tubos",
+     1,
+     "REVICION Y ENSAMBLE DE CAÑERIAS HIDRAULICAS A LA CARROCERIA. CAMION SHFK-70 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "25171714",
+     "Tambor de freno",
+     1,
+     "REVICION Y REPARACION DE BALATAS EJE TRASERO LADO COPILOTO. CAMION STGV-73 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "26101615",
+     "Alternadores",
+     1,
+     "CAMBIO DE ALTERNADOR. CAMIONETA JDXK-69 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "26101809",
+     "Freno de motor",
+     1,
+     "REGULACION DE FRENO DE MANO. CAMIONETA JDXK-69 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "26111808",
+     "Par de apriete de la transmisión",
+     1,
+     "DIAGNOSTICO Y REPARACION DE TRANSMISION. CAMION STGV-75 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "31161601",
+     "Pernos de anclaje",
+     2,
+     "CAMIO DE PERNOS EJE PALIER TRASERO. CAMIONETA JDXK-69 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "39121203",
+     "Conductos eléctricos",
+     1,
+     "-REVICION ELECTRICA LUCES INTERMITENTE Y DE ALZA VIDRIO DE LA PUERTA DEL CONDUCTOR. CAMION SHFK-70 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "39121409",
+     "Conectores de cables eléctricos",
+     1,
+     "REVICION Y REPARACION ARNES ELECTRICO. CAMION STGV-75 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ],
+    [
+     "40142412",
+     "Uniones de casquillo para soldar",
+     1,
+     "-SOLDADURA DE PISADERAS TRASERAS.CAMION SHFK-70 CONTEMPLAR MANO DE OBRAS E INSUMOS"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-664-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIERE REALIZAR REPARACION A  CAMION RECOLECTOR PATENTE STGV-75 EN LA TRANSMISION, DESMONTE Y REPARACION ARNES ELECTRICA ; CAMION STGV-73 POR EMBALATADO ; CAMION SHFK-70 REVICION DE CAÑERIAS HIDRAULICAS, REVICION ELECTRICA Y SOLADURA DE PIZADERAS Y CAMIONETA JDXK-69 POR CAMBIO DE ALTERNADOR, CAMBIO DE PERNOS DE PALIER Y REVICION DE FRENOS. SE DARA PRIORIDAD A PROVEEDOR LOCAL QUE CONTENGA SISTEMA DE CAMARAS POR SEGURIDAD. SE ADJUNTA PADRON DE CADA CAMION",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
