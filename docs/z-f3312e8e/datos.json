@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T16:00:32.973868-03:00",
+ "actualizado": "2026-12-23T17:00:55.439538-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 86,
+ "total_region": 92,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -26,7 +26,7 @@
     "Conectores, enchufes y terminales",
     "Interruptores, controles y relés"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "1403-640-COT26",
    "nombre": "COMPRA DE MATERIALES DE MANTENCION Y HERRAMIENTAS MANUALES  C.D.P. DE CHILE CHICO",
    "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
@@ -479,6 +479,96 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1195-664-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIERE REALIZAR REPARACION A  CAMION RECOLECTOR PATENTE STGV-75 EN LA TRANSMISION, DESMONTE Y REPARACION ARNES ELECTRICA ; CAMION STGV-73 POR EMBALATADO ; CAMION SHFK-70 REVICION DE CAÑERIAS HIDRAULICAS, REVICION ELECTRICA Y SOLADURA DE PIZADERAS Y CAMIONETA JDXK-69 POR CAMBIO DE ALTERNADOR, CAMBIO DE PERNOS DE PALIER Y REVICION DE FRENOS. SE DARA PRIORIDAD A PROVEEDOR LOCAL QUE CONTENGA SISTEMA DE CAMARAS POR SEGURIDAD. SE ADJUNTA PADRON DE CADA CAMION",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "nueva": true,
+   "codigo": "1403-644-COT26",
+   "nombre": "COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "unidad": "Región de Aysén",
+   "monto": 1085433,
+   "cierre_iso": "2026-12-24T17:00:00-03:00",
+   "publicacion": "23-12 16:14",
+   "publicacion_iso": "2026-12-23T16:14:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "14111507",
+     "Papel para fotocopiadora o impresora",
+     62,
+     "Resma papel fotocopia oficio 75 g, 500 hojas"
+    ],
+    [
+     "26121609",
+     "Cable de redes",
+     5,
+     "Cable DisplayPort Xtech XTC"
+    ],
+    [
+     "43211706",
+     "Teclados",
+     5,
+     "Kit teclado y mouse inalámbrico Kensington negro"
+    ],
+    [
+     "44101802",
+     "Máquinas sumadoras",
+     6,
+     "Calculadora Casio MX-12B-BK"
+    ],
+    [
+     "44111908",
+     "Pizarras magnéticas y accesorios",
+     4,
+     "Pizarra magnética planificador mensual 60 x 90"
+    ],
+    [
+     "44121615",
+     "Corcheteras",
+     15,
+     "Taco calendario escritorio 2027"
+    ],
+    [
+     "44121615",
+     "Corcheteras",
+     5,
+     "Corchetera Isofit CM-20"
+    ],
+    [
+     "44121701",
+     "Lápiz pasta",
+     24,
+     "Lápiz pasta Pilot BP1 1.0 azul"
+    ],
+    [
+     "44121701",
+     "Lápiz pasta",
+     24,
+     "Lápiz tinta Pilot Super Gel 0.7 azul"
+    ],
+    [
+     "60141102",
+     "Juegos de mesa",
+     20,
+     "Naipes Poker Maveric"
+    ],
+    [
+     "60141103",
+     "Cartas para jugar",
+     20,
+     "Naipes español 50 cartas"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-644-COT26",
+   "sin_detalle": false,
+   "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -1121,42 +1211,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-615-COT26",
    "primera_vista_iso": "2026-12-16T11:00:28-03:00",
    "removida_iso": "2026-12-17T11:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1286962-94-COT26",
-   "nombre": "DMH / SOL 150 ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR PARA CENTRO RECREATIVO \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "monto": 1250000,
-   "cierre_iso": "2026-12-16T16:59:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de energía y electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-94-COT26",
-   "primera_vista_iso": "2026-12-14T10:00:27-03:00",
-   "removida_iso": "2026-12-16T18:00:26-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "4066-604-COT26",
-   "nombre": "Servicio de Capacitación \"Dia de Campo: Uso y Manejo de Cerco Eléctrico Con Energía Renovable\"",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "monto": 750000,
-   "cierre_iso": "2026-12-16T16:53:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctrico"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4066-604-COT26",
-   "primera_vista_iso": "2026-12-14T10:00:27-03:00",
-   "removida_iso": "2026-12-16T17:00:57-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

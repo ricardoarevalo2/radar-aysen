@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T16:04:01.208520-03:00",
+ "actualizado": "2026-12-23T17:04:28.291893-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3741,
- "total_aysen": 75,
+ "total_chile": 3775,
+ "total_aysen": 76,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -254,6 +254,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-104-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4610-105-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Producción Fiesta Costumbrista Mallín Grande 2027",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Secplac · Chile Chico",
+   "comuna": "Chile Chico",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 25000000.0,
+   "moneda": "CLP",
+   "publicacion": "23-12 16:58",
+   "publicacion_iso": "2026-12-23T16:58:21.423000-03:00",
+   "cierre": "04-01 17:00",
+   "cierre_iso": "2027-01-04T17:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Ilustre Municipalidad de Chile Chico requiere contratar mediante licitación pública los servicios de producción técnica, artística, logística y operativa para la ejecución del Aniversario de Mallín Grande 2027, contemplando la realización de actividades costumbristas, tradicionales, recreativas y comunitarias, jineteadas, competencias camperas, presentaciones artísticas, asado popular y demás servicios necesarios para el adecuado desarrollo de la celebración, a ejecutarse los días 5, 6 y 7 de febrero de 2027, en la localidad de Mallín Grande.\r\nLas presentes bases de licitación, administrativas y técnicas regirán el proceso de Licitación Pública, adjudicación, formalización, plazos, obligaciones, sanciones y sistema de pago de la propuesta mencionada precedentemente.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "PRODUCCIÓN ANIVERSARIO MALLÍN GRANDE 2027"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-105-LE26"
   },
   {
    "mecanismo": "licitacion",
