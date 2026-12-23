@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T13:00:45.779838-03:00",
+ "actualizado": "2026-12-23T13:46:27.626043-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 89,
+ "total_region": 88,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -481,24 +481,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-264-COT26",
    "primera_vista_iso": "2026-12-14T18:00:27-03:00",
    "removida_iso": "2026-12-17T10:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1746-287-COT26",
-   "nombre": " INSUMOS VARIOS PARA DIFUSIÓN",
-   "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-   "monto": 800000,
-   "cierre_iso": "2026-12-16T13:17:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "difusión"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1746-287-COT26",
-   "primera_vista_iso": "2026-12-14T11:00:32-03:00",
-   "removida_iso": "2026-12-16T14:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T13:02:56.505055-03:00",
+ "actualizado": "2026-12-23T13:49:30.409375-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3826,
- "total_aysen": 76,
+ "total_chile": 3842,
+ "total_aysen": 77,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -328,6 +328,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-110-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "luminarias"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "3791-112-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Mejoramiento Plazoleta Población Nueva Esperanza de Puerto Cisnes",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas · Cisnes",
+   "comuna": "Cisnes",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 130958342.0,
+   "moneda": "CLP",
+   "publicacion": "23-12 13:30",
+   "publicacion_iso": "2026-12-23T13:30:55.933000-03:00",
+   "cierre": "25-01 15:30",
+   "cierre_iso": "2027-01-25T15:30:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Licitación de proyecto que tiene por objeto el mejoramiento del área verde y de equipamiento ubicada en Pasaje Nueva Esperanza esquina calle Los Mallines, de la localidad de Puerto Cisnes, Comuna de Cisnes, Región de Aysén, la que se encuentra en estado de deterioro y al cumplimiento de la vida útil de su mobiliario urbano, juegos infantiles, luminarias y pavimentos y requieren se reemplazados.",
+   "productos": [
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1.0,
+     "Mejoramiento Plazoleta Población Nueva Esperanza de Puerto Cisnes, según lo indican los antecedentes anexados."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-112-LP26"
   }
  ],
  "historial": [
