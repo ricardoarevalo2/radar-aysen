@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T11:00:37.993094-03:00",
+ "actualizado": "2026-12-23T12:00:38.754886-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 95,
+ "total_region": 91,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,114 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "nueva": true,
-   "codigo": "1182705-274-COT26",
-   "nombre": "SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "monto": 1250690,
-   "cierre_iso": "2026-12-23T11:00:00-03:00",
-   "publicacion": "22-12 10:06",
-   "publicacion_iso": "2026-12-22T10:06:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "46191601",
-     "Extintores",
-     6,
-     "Mantención (recarga) extintor PQS 6 kg CFT Aysén sede Puerto Aysén. Incluye etiquetado, collarín lila 2026 y amarras numeradas; trabajo en terreno"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     2,
-     "Extintor PQS 6 kg nuevo CFT Aysen sede Puerto Aysén. Certificado CESMEC, garantía 12 meses, incluye soporte mural"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     13,
-     "Mantención (recarga) extintor PQS 6 kg CFT Aysén sede Coyhaique. Incluye etiquetado, collarín lila 2026 y amarras numeradas; reemplazo mientras dura el trabajo"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     2,
-     "Extintor CO2 5 kg nuevo CFT Aysen sede Coyhaique (sala de computación y taller de electricidad). Certificado CESMEC, garantía 12 meses"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     2,
-     "Extintor PQS 6 kg nuevo Oficina 21 de Mayo, Coyhaique. Certificado CESMEC, garantía 12 meses, incluye soporte mural"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     1,
-     "Extintor CO2 2 kg nuevo Oficina 21 de Mayo, Coyhaque. Certificado CESMEC, garantía 12 meses"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     1,
-     "Gabinete ABS para extintor Oficina 21 de Mayo, Coyhaique (protección de extintor en exterior)"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     1,
-     "Trípode para extintor 6 kg Oficina 21 de Mayo, Coyhaique"
-    ],
-    [
-     "46191601",
-     "Extintores",
-     1,
-     "Trípode para extintor CO2 2 kg Oficina 21 de Mayo, Coyhaique"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-274-COT26",
-   "sin_detalle": false,
-   "descripcion": "SE SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284, SE SOLICITA ADJUNTAR COTIZACION E INCLUIR LOS COSTOS DE DESPACHO HASTA NUESTRAS DEPENDENCIAS UBICADAS EN COYHAIQUE Y PUERTO AYSEN.-",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "nueva": true,
-   "codigo": "723-36-COT26",
-   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
-   "organismo": "SERVICIO DE COOPERACION TECNICA",
-   "unidad": "Dirección Regional de Aysen del Gral Carlos Ibañez",
-   "monto": 600000,
-   "cierre_iso": "2026-12-23T11:30:00-03:00",
-   "publicacion": "22-12 11:08",
-   "publicacion_iso": "2026-12-22T11:08:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101701",
-     "Aires acondicionados",
-     1,
-     "SERVICIO DE MANTENCION DE AIRES ACONDICIONADOS.  vER ANEXO ADJUNTO DEL REQUERIMIENTO 1 DIA HABIL\nMONTO MAXIMO DISPOBIBLE $600.000"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=723-36-COT26",
-   "sin_detalle": false,
-   "descripcion": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS  OFICINAS DE SERCOTEC AYSEN",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -515,6 +407,42 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "723-36-COT26",
+   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
+   "organismo": "SERVICIO DE COOPERACION TECNICA",
+   "monto": 600000,
+   "cierre_iso": "2026-12-23T11:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=723-36-COT26",
+   "primera_vista_iso": "2026-12-22T12:00:36-03:00",
+   "removida_iso": "2026-12-23T12:00:38-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "codigo": "1182705-274-COT26",
+   "nombre": "SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "monto": 1250690,
+   "cierre_iso": "2026-12-23T11:00:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-274-COT26",
+   "primera_vista_iso": "2026-12-22T11:00:41-03:00",
+   "removida_iso": "2026-12-23T12:00:38-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1250353-41-COT26",
    "nombre": "ADQ. IMPLEMENTOS SEGURIDAD B.E.C.I. CCP COYHAIQUE",
