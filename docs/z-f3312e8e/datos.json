@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T17:00:55.439538-03:00",
+ "actualizado": "2026-12-23T18:00:52.765589-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 92,
+ "total_region": 93,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,332 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios",
-    "Conectores, enchufes y terminales",
-    "Interruptores, controles y relés"
-   ],
-   "nueva": false,
-   "codigo": "1403-640-COT26",
-   "nombre": "COMPRA DE MATERIALES DE MANTENCION Y HERRAMIENTAS MANUALES  C.D.P. DE CHILE CHICO",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 5242629,
-   "cierre_iso": "2026-12-23T17:00:00-03:00",
-   "publicacion": "22-12 16:44",
-   "publicacion_iso": "2026-12-22T16:44:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "15111509",
-     "Gas metilacetileno propadieno (MAPP)",
-     5,
-     "GAS DESECHABLE 190GRS PROVIDUS UNIDAD"
-    ],
-    [
-     "23171504",
-     "Sopletes",
-     1,
-     "SOPLETE A GAS PORTATIL 190 GR. LLAMA REGULABLE PG800"
-    ],
-    [
-     "23171509",
-     "Soldadura",
-     5,
-     "SOLDADURA 1 MT ESTAÑO - PASTA SOLDAR"
-    ],
-    [
-     "23171515",
-     "Electrodos para soldar",
-     5,
-     "ELECTRODO 6011 X 3/32"
-    ],
-    [
-     "24101501",
-     "Carretillas",
-     10,
-     "AMPOLLETAS LED DE 90 W 6500k LUZ fria"
-    ],
-    [
-     "24101501",
-     "Carretillas",
-     1,
-     "CARRETILLA AMARILLA CONCRETERA"
-    ],
-    [
-     "25172906",
-     "Reflectores",
-     10,
-     "PROYECTOR AEREA LOGIC SOFTLIGHT LED 100W"
-    ],
-    [
-     "26121634",
-     "Cable de cobre",
-     300,
-     "CABLE X METRO BLANCO 2.5MM"
-    ],
-    [
-     "26121634",
-     "Cable de cobre",
-     300,
-     "CABLE X METRO ROJO 2.5MM"
-    ],
-    [
-     "26121634",
-     "Cable de cobre",
-     300,
-     "CABLE X METRO VERDE 2.5MM"
-    ],
-    [
-     "27112003",
-     "Rastrillos",
-     1,
-     "RASTRILLO 14D NEGRO"
-    ],
-    [
-     "27112003",
-     "Rastrillos",
-     1,
-     "BARRE HOJAS, 18 DIENTES METAL FIJO M/MADERA"
-    ],
-    [
-     "27112004",
-     "Palas",
-     1,
-     "PALA AGRICOLA M/LARGO"
-    ],
-    [
-     "27112201",
-     "Paletas",
-     1,
-     "PLANA LENGUA DE VACA 175 MM"
-    ],
-    [
-     "27112305",
-     "Marcadores o portadores de metal",
-     1,
-     "NIVEL ALUMINIO 18 PLG"
-    ],
-    [
-     "27112801",
-     "Brocas",
-     5,
-     "BROCA PARA METAl 10MM"
-    ],
-    [
-     "27112801",
-     "Brocas",
-     5,
-     "BROCA PARA METAL 8MM"
-    ],
-    [
-     "30102304",
-     "Perfiles de acero",
-     10,
-     "PERFIL CUADRADO 30X30X2MMX6MT"
-    ],
-    [
-     "30102304",
-     "Perfiles de acero",
-     6,
-     "PERFIL CUADRADO 50X50X3MMX6MT"
-    ],
-    [
-     "30103604",
-     "Revestimiento o láminas de madera",
-     6,
-     "TERCIADO ESTRUCTURAL 18MM X 122 X 244"
-    ],
-    [
-     "30131704",
-     "Azulejos o baldosas de cerámica",
-     5,
-     "CERAMICA CAJA VINTAGE 51X51CM 2.08M2"
-    ],
-    [
-     "31152002",
-     "Alambre de espinas",
-     500,
-     "ALAMBRE PUAS ROLLO 500M GALBANIZADO, DIMENCIONES APROX. 30X25X5 CM"
-    ],
-    [
-     "31152002",
-     "Alambre de espinas",
-     4,
-     "ALAMBRE GALVANIZADO #14 - 1KG"
-    ],
-    [
-     "31161504",
-     "Tornillos para metales",
-     500,
-     "TORNILLO HEX P/BROCA/GOLILLA ZINC 12 X 2"
-    ],
-    [
-     "31161509",
-     "Tornillos para muros en seco",
-     500,
-     "TORNILLO HEX P/BROCA/GOLILLA ZINC 12 X 1. 1/2"
-    ],
-    [
-     "31161509",
-     "Tornillos para muros en seco",
-     500,
-     "TORNILLO ROSCA GRUESA CRS FOSF. 6 x 2"
-    ],
-    [
-     "31161509",
-     "Tornillos para muros en seco",
-     500,
-     "TORNILLO ROSCA GRUESA CRS FOSF. 8 x 3"
-    ],
-    [
-     "31161601",
-     "Pernos de anclaje",
-     30,
-     "PERNO ANCLAJE ZINCADO 5/16 x 4"
-    ],
-    [
-     "31162006",
-     "Clavos de alambre",
-     5,
-     "CLAVOS CORRIENTE 4\""
-    ],
-    [
-     "31162006",
-     "Clavos de alambre",
-     5,
-     "CLAVOS CORRIENTE 3\""
-    ],
-    [
-     "31162006",
-     "Clavos de alambre",
-     5,
-     "CLAVOS CORRIENTE 2\""
-    ],
-    [
-     "31162006",
-     "Clavos de alambre",
-     20,
-     "DISCO DE CORTE DE METAL  4.1/2\" 1MM"
-    ],
-    [
-     "31162006",
-     "Clavos de alambre",
-     5,
-     "DISCO DESBASTE PARA METAL 4,1/2 X 6MM"
-    ],
-    [
-     "31201601",
-     "Adhesivos químicos",
-     4,
-     "BEKRON POLVO AC - 25KG"
-    ],
-    [
-     "31201613",
-     "Adhesivo re-usable",
-     4,
-     "FRAGUE BLANCO  1KG"
-    ],
-    [
-     "31211505",
-     "Pinturas aceitosas",
-     4,
-     "ANTICORROSIVO  NEGRO 1GL"
-    ],
-    [
-     "31211506",
-     "Pinturas de látex",
-     2,
-     "ESMALTE AL AGUA BLANCO 1GL"
-    ],
-    [
-     "31211604",
-     "Diluyentes para pinturas",
-     4,
-     "AGUARRAS 1 LT"
-    ],
-    [
-     "31211707",
-     "Barnices",
-     1,
-     "BARNIZ MARINO QUÍMICA ROBLE 1GL"
-    ],
-    [
-     "31211803",
-     "Diluyentes para pinturas y barnices",
-     3,
-     "DILUYENTE DUCO 1LT"
-    ],
-    [
-     "31211904",
-     "Brochas",
-     5,
-     "BROCHA 4 PLG"
-    ],
-    [
-     "31211906",
-     "Rodillos de pintar",
-     8,
-     "RODILLO CHIPORRO NATURAL PC 18CM"
-    ],
-    [
-     "39121402",
-     "Enchufes eléctricos",
-     15,
-     "ENCHUFE EMBUTIDO MEC TRIPLE 10AMP"
-    ],
-    [
-     "39121533",
-     "Piezas de interruptor y accesorios",
-     5,
-     "INTERRUPTOR DOBLE EMBUTIDO"
-    ],
-    [
-     "39121533",
-     "Piezas de interruptor y accesorios",
-     7,
-     "INTERRUPTOR EMBUTIDO SIMPLE 9/24"
-    ],
-    [
-     "40141702",
-     "Grifos",
-     5,
-     "LLAVE JARDIN BOLA ROJO 3/4 X 1 PLG"
-    ],
-    [
-     "40141702",
-     "Grifos",
-     7,
-     "LLAVE MONOMANDO PMB DUCHA/TINA"
-    ],
-    [
-     "40142008",
-     "Mangueras para agua",
-     15,
-     "MANGUERA DE JARDÍN TRANSPARENTE NIVEL 1/2\""
-    ],
-    [
-     "60121001",
-     "Pinturas",
-     2,
-     "PINTURA CAFE TINETA"
-    ],
-    [
-     "60121001",
-     "Pinturas",
-     10,
-     "PINTURA ESMALTE AL AGUA COLOR MARFIL TINETA 5 DE GALONES"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-640-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9 - SE REQUIEREN ADQUIRIR MATERIALES DE MANTENCIÓN Y HERRAMIENTAS PARA EL CDP DE CHILE CHICO. Serán válidas las ofertas por la totalidad de los productos solicitados. los productos deberán ser entregados en calle diego portales 724 chile chico, sin recargo por flete. Las ofertas no podrán superar el presupuesto estimado de lo contrario serán desestimadas. Revisar requerimiento administrativo adjunto.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -575,6 +249,26 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-640-COT26",
+   "nombre": "COMPRA DE MATERIALES DE MANTENCION Y HERRAMIENTAS MANUALES  C.D.P. DE CHILE CHICO",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 5242629,
+   "cierre_iso": "2026-12-23T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios",
+    "Conectores, enchufes y terminales",
+    "Interruptores, controles y relés"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-640-COT26",
+   "primera_vista_iso": "2026-12-22T17:00:36-03:00",
+   "removida_iso": "2026-12-23T18:00:52-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4778-433-COT26",
    "nombre": "FRL - SERVICIO ARRIENDO CONTENEDOR PARA BODEGA REAS PARA EL HRC POR 12 MESES",

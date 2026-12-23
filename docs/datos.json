@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T17:00:55.439538-03:00",
+ "actualizado": "2026-12-23T18:00:52.765589-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 92,
+ "total_region": 93,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,36 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "nueva": false,
-   "codigo": "4609-369-COT26",
-   "nombre": "SERVICIO DE CAPACITACION",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "monto": 3200000,
-   "cierre_iso": "2026-12-23T17:16:00-03:00",
-   "publicacion": "21-12 17:13",
-   "publicacion_iso": "2026-12-21T17:13:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "80141617",
-     "Capacitaciones directas en el concesionario",
-     1,
-     "SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
-   "sin_detalle": false,
-   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -142,6 +112,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4609-369-COT26",
+   "nombre": "SERVICIO DE CAPACITACION",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "monto": 3200000,
+   "cierre_iso": "2026-12-23T17:16:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
+   "primera_vista_iso": "2026-12-21T18:00:31-03:00",
+   "removida_iso": "2026-12-23T18:00:52-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1182705-275-COT26",
    "nombre": "ADQUISICION DE PENDON PARA CFT DE LA RAGION DE AYSEN, FOLIO N°278",
