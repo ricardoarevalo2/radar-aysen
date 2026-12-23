@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T10:00:31.735507-03:00",
+ "actualizado": "2026-12-23T11:00:37.993094-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 104,
+ "total_region": 95,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,114 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "nueva": false,
-   "codigo": "1250353-41-COT26",
-   "nombre": "ADQ. IMPLEMENTOS SEGURIDAD B.E.C.I. CCP COYHAIQUE",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Economatos-Región de Aysén",
-   "monto": 680000,
-   "cierre_iso": "2026-12-23T10:00:00-03:00",
-   "publicacion": "21-12 16:53",
-   "publicacion_iso": "2026-12-21T16:53:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26111702",
-     "Pilas alcalinas",
-     10,
-     "PILAS AA, DURACELL, PACK 2 UND."
-    ],
-    [
-     "46171505",
-     "Llaves",
-     2,
-     "LLAVE ALLEN (JUEGO 10)"
-    ],
-    [
-     "46171505",
-     "Llaves",
-     1,
-     "LLAVE REGULABLE - FRANCESA 16\""
-    ],
-    [
-     "46171505",
-     "Llaves",
-     1,
-     "LLAVE STILSON 16\""
-    ],
-    [
-     "46181504",
-     "Guantes protectores",
-     4,
-     "GUANTES CABRETILLA, TALLA L, PACK 10 UND."
-    ],
-    [
-     "46181504",
-     "Guantes protectores",
-     10,
-     "GUANTES SOLDADOR 16\", PAR."
-    ],
-    [
-     "46181802",
-     "Lentes de protección",
-     20,
-     "ANTIPARRAS DE SEGURIDAD"
-    ],
-    [
-     "53102102",
-     "Overol y sobretodo para hombre",
-     4,
-     "OVEROL AZUL, HOMBRE, TALLA XXL"
-    ],
-    [
-     "53102102",
-     "Overol y sobretodo para hombre",
-     10,
-     "OVEROL AZUL, HOMBRE, TALLA XL"
-    ],
-    [
-     "53102102",
-     "Overol y sobretodo para hombre",
-     10,
-     "OVEROL AZUL, HOMBRE, TALLA L"
-    ],
-    [
-     "53131624",
-     "Toallitas húmedas",
-     2,
-     "TOALLAS HUMEDAS DESINFECANTES, 90 UND."
-    ],
-    [
-     "60104912",
-     "Cables o electrodos eléctricos",
-     2,
-     "ALARGADOR CARRETE (3 CABLES), ENCHUFES, ROLLO 40 METROS"
-    ],
-    [
-     "60104912",
-     "Cables o electrodos eléctricos",
-     3,
-     "ALARGADOR NARANJO (3 CABLES), ROLLO 20 METROS"
-    ],
-    [
-     "60104912",
-     "Cables o electrodos eléctricos",
-     1,
-     "ALARGADOR BLANCO, 4 PUERTOS 3 - 5 METROS"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
-   "sin_detalle": false,
-   "descripcion": "PROVEEDOR REGIONAL.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -623,6 +515,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1250353-41-COT26",
+   "nombre": "ADQ. IMPLEMENTOS SEGURIDAD B.E.C.I. CCP COYHAIQUE",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 680000,
+   "cierre_iso": "2026-12-23T10:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Materiales de física de electricidad"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
+   "primera_vista_iso": "2026-12-21T17:00:38-03:00",
+   "removida_iso": "2026-12-23T11:00:37-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1003-81-COT26",
    "nombre": "BOMBA SURTIDORA DE COMBUSTIBLE PARA ESTANQUE DE CAMPAMENTO PUNTA REMOLINO",
@@ -1295,24 +1205,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=911089-132-COT26",
    "primera_vista_iso": "2026-12-15T13:00:31-03:00",
    "removida_iso": "2026-12-16T13:00:24-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1233615-1090-COT26",
-   "nombre": "RMG-SOL01535-Liceo Luisa Rabanal, Equipamiento para simulación, Electricidad EMTP 29.05, despacho incluido a Chile Chico.",
-   "organismo": "Servicio Local de Educación Pública Aysén",
-   "monto": 7000000,
-   "cierre_iso": "2026-12-16T10:16:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Materiales de física de electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1233615-1090-COT26",
-   "primera_vista_iso": "2026-12-10T17:00:30-03:00",
-   "removida_iso": "2026-12-16T11:00:28-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
