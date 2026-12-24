@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-24T16:02:30.856277-03:00",
+ "actualizado": "2026-12-24T17:03:28.876958-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3781,
+ "total_chile": 3782,
  "total_aysen": 73,
  "filas": [
   {
@@ -483,27 +483,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26",
    "primera_vista_iso": "2026-12-09T15:04:01-03:00",
    "removida_iso": "2026-12-17T18:02:20-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LP",
-   "codigo": "886182-19-LP26",
-   "nombre": "SERVICIOS TELECOMUNICACIONES Y REDES UAYSEN",
-   "organismo": "UNIVERSIDAD DE AYSEN",
-   "monto": null,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-17T15:30:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Comunicación social y de masas"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-19-LP26",
-   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
-   "removida_iso": "2026-12-17T16:04:53-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,
