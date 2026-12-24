@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T11:02:13.321525-03:00",
+ "actualizado": "2026-12-24T12:02:25.096792-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3787,
- "total_aysen": 74,
+ "total_chile": 3749,
+ "total_aysen": 73,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -263,6 +263,41 @@
    ],
    "motivo_ia": "",
    "nueva": true,
+   "codigo": "2713-230-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "Producción de Aniversario 85 de Islas Huichas",
+   "organismo": "I MUNICIPALIDAD DE AYSEN",
+   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+   "comuna": "Aysén",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "24-12 11:17",
+   "publicacion_iso": "2026-12-24T11:17:41.710000-03:00",
+   "cierre": "04-01 15:31",
+   "cierre_iso": "2027-01-04T15:31:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Servicio de Producción y Desarrollo de Eventos, que contempla la contratación de presentación artistas nacionales, regionales y locales, además de la producción técnica integral y todos los requerimientos necesarios para la correcta ejecución de las actividades planificadas, las cuales se llevarán a cabo entre los días 15 al 20 de febrero de 2027, en diferentes lugares de Islas Huichas.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Servicio de producción de Aniversario N° 85 de Islas Huichas"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-230-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
    "codigo": "4610-105-LE26",
    "tipo_licitacion": "LE",
    "nombre": "Producción Fiesta Costumbrista Mallín Grande 2027",
@@ -359,6 +394,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-101-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4733-51-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "FIESTA CIERRE TEMPORADA DEL ERIZO",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "comuna": "Las Guaitecas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "24-12 12:01",
+   "publicacion_iso": "2026-12-24T12:01:10.503000-03:00",
+   "cierre": "06-01 15:00",
+   "cierre_iso": "2027-01-06T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Las presentes Bases reglamentan la licitación pública para la contratación del servicio de producción artística para la actividad de cierre de la temporada del erizo, a realizarse el día 15 de enero de 2027 en la localidad de Melinka, en el marco del Programa de Diversificación Productiva.\r\n\r\nEl servicio deberá considerar la presentación de artistas, la provisión e instalación de amplificación, sonido y equipamiento técnico necesario para el correcto desarrollo de la actividad, así como la entrega de premios, de acuerdo con los montos y condiciones establecidos en las presentes bases técnicas, siendo todos estos costos con cargo del proveedor adjudicado",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Las presentes Bases reglamentan la licitación pública para la contratación del servicio de producción artística para la actividad de cierre de la temporada del erizo, a realizarse el día 15 de enero de 2027 en la localidad de Melinka, en el marco del Prog"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-51-LE26"
   },
   {
    "mecanismo": "licitacion",

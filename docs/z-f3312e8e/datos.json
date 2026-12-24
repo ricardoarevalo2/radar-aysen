@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T11:00:32.886102-03:00",
+ "actualizado": "2026-12-24T12:00:34.421938-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 72,
+ "total_region": 73,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -243,6 +243,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4778-438-COT26",
    "sin_detalle": false,
    "descripcion": "FRL - SE Nº13907 EQUIPOS INDUSTRIALES - AIRES ACONDICIONADO TIPO SPLIT PARA EL HOSPITAL REGIONAL COYHAIQUE - DEBE AJUSTARSE A ESPECIFICACIONES SOLICITADAS - DEBE ADJUNTAR COTIZACION/FICHA TECNICA",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "4144-386-COT26",
+   "nombre": "Se requiere servicio de regularizacion de sistema de calefaccion  Sala caldera, Municipalidad de Lago Verde",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "unidad": "Finanzas",
+   "monto": 5500000,
+   "cierre_iso": "2026-12-29T08:00:00-03:00",
+   "publicacion": "24-12 11:41",
+   "publicacion_iso": "2026-12-24T11:41:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102301",
+     "Supervisión de instalación, ajuste o mantenimiento de calderas",
+     1,
+     "ervicio de regularizacion de sistema de calefaccion Sala caldera,caldera a leña, sistema electrico ,lineas radiadores,se adjuntan solictud de pedido"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere servicio de regularizacion de sistema de calefaccion  Sala caldera, Municipalidad de Lago Verde",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -846,29 +876,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-267-COT26",
    "primera_vista_iso": "2026-12-16T16:00:28-03:00",
    "removida_iso": "2026-12-17T17:00:27-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-596-COT26",
-   "nombre": "COMPRA DE AMPOLLETAS HALÓGENAS Y LUMINARIAS LED PEATONALES CDP PUERTO AYSÉN",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 629860,
-   "cierre_iso": "2026-12-17T11:20:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "ampolleta",
-    "ampolletas",
-    "certificación sec",
-    "iluminación",
-    "luminaria",
-    "luminarias"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-596-COT26",
-   "primera_vista_iso": "2026-12-14T18:00:27-03:00",
-   "removida_iso": "2026-12-17T12:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
