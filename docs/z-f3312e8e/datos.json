@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T14:00:36.015593-03:00",
+ "actualizado": "2026-12-24T15:00:33.266044-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 69,
+ "total_region": 66,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "nueva": true,
-   "codigo": "723-37-COT26",
-   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
-   "organismo": "SERVICIO DE COOPERACION TECNICA",
-   "unidad": "Dirección Regional de Aysen del Gral Carlos Ibañez",
-   "monto": 600000,
-   "cierre_iso": "2026-12-24T14:10:00-03:00",
-   "publicacion": "23-12 14:06",
-   "publicacion_iso": "2026-12-23T14:06:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101701",
-     "Aires acondicionados",
-     1,
-     "Mantención de aires acondicionados. Ver anexo adjunto"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=723-37-COT26",
-   "sin_detalle": false,
-   "descripcion": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -279,6 +249,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "723-37-COT26",
+   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
+   "organismo": "SERVICIO DE COOPERACION TECNICA",
+   "monto": 600000,
+   "cierre_iso": "2026-12-24T14:10:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=723-37-COT26",
+   "primera_vista_iso": "2026-12-23T15:00:31-03:00",
+   "removida_iso": "2026-12-24T15:00:33-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3171-169-COT26",
    "nombre": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
