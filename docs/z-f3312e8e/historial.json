@@ -20,27 +20,6 @@
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-24T05:00:50-03:00"
  },
- "1344158-35-COT26": {
-  "codigo": "1344158-35-COT26",
-  "nombre": "01 MODULO PREFABRICADO TRANSPORTABLE - CF COYHAIQUE ALTO",
-  "organismo": "Unidad de Pasos fronterizos",
-  "unidad": "Unidad de Pasos fronterizos",
-  "monto": 7200000,
-  "cierre_iso": "2026-12-17T10:54:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "instalación eléctrica"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1344158-35-COT26",
-  "primera_vista_iso": "2026-12-11T14:00:28-03:00",
-  "ultima_activa_iso": "2026-12-17T10:00:28-03:00",
-  "removida_iso": "2026-12-17T11:00:28-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-24T10:00:31-03:00"
- },
  "1403-596-COT26": {
   "codigo": "1403-596-COT26",
   "nombre": "COMPRA DE AMPOLLETAS HALÓGENAS Y LUMINARIAS LED PEATONALES CDP PUERTO AYSÉN",
@@ -151,48 +130,6 @@
   "adj_monto": null,
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-24T07:00:45-03:00"
- },
- "1403-615-COT26": {
-  "codigo": "1403-615-COT26",
-  "nombre": "SERVICIO DE MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE AIRE ACONDICIONADO DE LAS DIDTINTAS UNIDADES DE GENDARMERIA DE CHILE, REGION DE AYSEN.-",
-  "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-  "unidad": "Región de Aysén",
-  "monto": 1573537,
-  "cierre_iso": "2026-12-17T10:32:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Enfriamiento (aires acondicionados)"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1403-615-COT26",
-  "primera_vista_iso": "2026-12-16T11:00:28-03:00",
-  "ultima_activa_iso": "2026-12-17T10:00:28-03:00",
-  "removida_iso": "2026-12-17T11:00:28-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-24T10:00:31-03:00"
- },
- "1274667-471-COT26": {
-  "codigo": "1274667-471-COT26",
-  "nombre": "RVB - ADQUISICIÓN DE 1 SISTEMA DE ALIMENTACIÓN ININTERRUMPIDA UPS PARA CESFAM PUERTO AYSÉN",
-  "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
-  "unidad": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN",
-  "monto": 210000,
-  "cierre_iso": "2026-12-17T11:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "eléctrico"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1274667-471-COT26",
-  "primera_vista_iso": "2026-12-16T11:00:28-03:00",
-  "ultima_activa_iso": "2026-12-17T11:00:28-03:00",
-  "removida_iso": "2026-12-17T12:00:30-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-24T10:00:31-03:00"
  },
  "1182705-267-COT26": {
   "codigo": "1182705-267-COT26",
@@ -802,7 +739,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=723-37-COT26",
   "primera_vista_iso": "2026-12-23T15:00:31-03:00",
-  "ultima_activa_iso": "2026-12-24T10:00:31-03:00",
+  "ultima_activa_iso": "2026-12-24T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -823,7 +760,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1195-664-COT26",
   "primera_vista_iso": "2026-12-23T16:00:32-03:00",
-  "ultima_activa_iso": "2026-12-24T10:00:31-03:00",
+  "ultima_activa_iso": "2026-12-24T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -844,7 +781,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-644-COT26",
   "primera_vista_iso": "2026-12-23T17:00:55-03:00",
-  "ultima_activa_iso": "2026-12-24T10:00:31-03:00",
+  "ultima_activa_iso": "2026-12-24T11:00:32-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "4778-438-COT26": {
+  "codigo": "4778-438-COT26",
+  "nombre": "FRL - SE Nº13907 EQUIPOS INDUSTRIALES - AIRES ACONDICIONADO TIPO SPLIT PARA EL HOSPITAL REGIONAL COYHAIQUE",
+  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+  "unidad": "Compras de Insumos y Servicios Generales",
+  "monto": 6815920,
+  "cierre_iso": "2026-12-25T10:30:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Enfriamiento (aires acondicionados)"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=4778-438-COT26",
+  "primera_vista_iso": "2026-12-24T11:00:32-03:00",
+  "ultima_activa_iso": "2026-12-24T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
