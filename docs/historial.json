@@ -62,27 +62,6 @@
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-24T09:00:33-03:00"
  },
- "2042-473-COT26": {
-  "codigo": "2042-473-COT26",
-  "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
-  "organismo": "I MUNICIPALIDAD DE TORTEL",
-  "unidad": "Ilustre Municipalidad de Tortel",
-  "monto": 868000,
-  "cierre_iso": "2026-12-17T13:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "audiovisual"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
-  "primera_vista_iso": "2026-12-16T12:00:39-03:00",
-  "ultima_activa_iso": "2026-12-17T13:00:27-03:00",
-  "removida_iso": "2026-12-17T14:00:31-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-24T09:00:33-03:00"
- },
  "1057062-605-COT26": {
   "codigo": "1057062-605-COT26",
   "nombre": "Adquisición de material promocional e impreso institucional para difusión de carreras (FISABS 2640_URY25991)",
@@ -267,12 +246,12 @@
   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-344-COT26",
   "primera_vista_iso": "2026-12-18T15:00:36-03:00",
   "ultima_activa_iso": "2026-12-24T12:00:34-03:00",
-  "removida_iso": null,
-  "estado_api": null,
+  "removida_iso": "2026-12-24T13:00:35-03:00",
+  "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": null
+  "adj_revisado_iso": "2026-12-24T13:00:35-03:00"
  },
  "4066-617-COT26": {
   "codigo": "4066-617-COT26",
@@ -293,7 +272,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-24T06:00:33-03:00"
+  "adj_revisado_iso": "2026-12-24T13:00:35-03:00"
  },
  "886182-320-COT26": {
   "codigo": "886182-320-COT26",
@@ -314,7 +293,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-24T04:00:32-03:00"
+  "adj_revisado_iso": "2026-12-24T13:00:35-03:00"
  },
  "1531-36-COT26": {
   "codigo": "1531-36-COT26",
@@ -434,7 +413,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-605-COT26",
   "primera_vista_iso": "2026-12-22T17:00:36-03:00",
-  "ultima_activa_iso": "2026-12-24T12:00:34-03:00",
+  "ultima_activa_iso": "2026-12-24T13:00:35-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,

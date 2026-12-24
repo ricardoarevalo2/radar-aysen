@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T12:00:34.421938-03:00",
+ "actualizado": "2026-12-24T13:00:35.420793-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 73,
+ "total_region": 69,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -14,48 +14,6 @@
   "83121700": "Comunicación social y de masas"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Comunicación social y de masas"
-   ],
-   "nueva": false,
-   "codigo": "3540-344-COT26",
-   "nombre": "Servicio de Internet Satelital Starlik ",
-   "organismo": "Ejercito de Chile",
-   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
-   "monto": 3332000,
-   "cierre_iso": "2026-12-24T12:00:00-03:00",
-   "publicacion": "18-12 14:54",
-   "publicacion_iso": "2026-12-18T14:54:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     12,
-     "Servicio de Internet Satelital Starlink para Taller de Mantenimiento, 12 MESES, a partir de 01-01-2027 al 31-12-2027, leer terminos de referencia y caracteristicas técnicas adjuntas."
-    ],
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     12,
-     "Servicio de Internet Satelital Starlink para CAMPAMENTO La TAPERA N°1, 12 MESES, a partir de 01-01-2027 al 31-12-2027, leer terminos de referencia y caracteristicas técnicas adjuntas."
-    ],
-    [
-     "83121703",
-     "Servicios relacionados con Internet",
-     11,
-     "Servicio de Internet Satelital Starlink para CAMPAMENTO La TAPERA N°1, 11 MESES, a partir de 01-02-2027 al 31-12-2027, leer terminos de referencia y caracteristicas técnicas adjuntas."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-344-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere contratar tres (3) servicios de conectividad a internet satelital para mantener la continuidad de las comunicaciones institucionales del Taller de Mantenimiento Coyhaique y del Campamento La Tapera, sobre los terminales satelitales y la infraestructura de red actualmente instalados. Actualmente, cada conexión opera bajo una modalidad de navegación sin cuotas ni límite de tráfico, registrando consumos mensuales por antena superior a 2 TB.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "POSIBLE",
    "motivos": [
@@ -112,6 +70,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3540-344-COT26",
+   "nombre": "Servicio de Internet Satelital Starlik ",
+   "organismo": "Ejercito de Chile",
+   "monto": 3332000,
+   "cierre_iso": "2026-12-24T12:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Comunicación social y de masas"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3540-344-COT26",
+   "primera_vista_iso": "2026-12-18T15:00:36-03:00",
+   "removida_iso": "2026-12-24T13:00:35-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4609-369-COT26",
    "nombre": "SERVICIO DE CAPACITACION",
@@ -433,24 +409,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4609-357-COT26",
    "primera_vista_iso": "2026-12-15T15:00:28-03:00",
    "removida_iso": "2026-12-17T15:00:28-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "2042-473-COT26",
-   "nombre": "ADQUISICION  DE  EQUIPAMIENTO  AUDIOVISUAL .",
-   "organismo": "I MUNICIPALIDAD DE TORTEL",
-   "monto": 868000,
-   "cierre_iso": "2026-12-17T13:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "audiovisual"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=2042-473-COT26",
-   "primera_vista_iso": "2026-12-16T12:00:39-03:00",
-   "removida_iso": "2026-12-17T14:00:31-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
