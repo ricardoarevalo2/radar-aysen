@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T09:00:33.609324-03:00",
+ "actualizado": "2026-12-24T10:00:31.741330-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 84,
+ "total_region": 76,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "3171-169-COT26",
-   "nombre": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
-   "organismo": "GOBERNACION MARITIMA DE AYSEN",
-   "unidad": "GOBERNACION MARITIMA DE AYSEN",
-   "monto": 1532615,
-   "cierre_iso": "2026-12-24T09:30:00-03:00",
-   "publicacion": "21-12 17:21",
-   "publicacion_iso": "2026-12-21T17:21:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102304",
-     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
-     1,
-     "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525, PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3171-169-COT26",
-   "sin_detalle": false,
-   "descripcion": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -249,6 +219,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "3171-169-COT26",
+   "nombre": "REPARACIÓN DE CAÑERIA EN BAÑO DE VIVIENDA FISCAL, UBICADA EN JOSE MIGUEL CARRERA Nº525,  PUERTO CHACABUCO, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS.",
+   "organismo": "GOBERNACION MARITIMA DE AYSEN",
+   "monto": 1532615,
+   "cierre_iso": "2026-12-24T09:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3171-169-COT26",
+   "primera_vista_iso": "2026-12-21T18:00:31-03:00",
+   "removida_iso": "2026-12-24T10:00:31-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-640-COT26",
    "nombre": "COMPRA DE MATERIALES DE MANTENCION Y HERRAMIENTAS MANUALES  C.D.P. DE CHILE CHICO",
