@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-24T18:01:38.693785-03:00",
+ "actualizado": "2026-12-24T19:01:36.263234-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3782,
+ "total_chile": 3783,
  "total_aysen": 73,
  "filas": [
   {
@@ -466,27 +466,5 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-227-LP26"
   }
  ],
- "historial": [
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "LE",
-   "codigo": "742-16-LE26",
-   "nombre": "ARRIENDO DE ESPACIO RADIAL",
-   "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
-   "monto": 7500000.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-17T18:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Inserciones publicitarias en medios"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=742-16-LE26",
-   "primera_vista_iso": "2026-12-09T15:04:01-03:00",
-   "removida_iso": "2026-12-17T18:02:20-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  }
- ]
+ "historial": []
 }
