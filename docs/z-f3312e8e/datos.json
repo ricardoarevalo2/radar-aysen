@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T17:00:32.718537-03:00",
+ "actualizado": "2026-12-24T18:00:30.252766-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 59,
+ "total_region": 47,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,96 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios"
-   ],
-   "nueva": true,
-   "codigo": "1403-644-COT26",
-   "nombre": "COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 1085433,
-   "cierre_iso": "2026-12-24T17:00:00-03:00",
-   "publicacion": "23-12 16:14",
-   "publicacion_iso": "2026-12-23T16:14:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "14111507",
-     "Papel para fotocopiadora o impresora",
-     62,
-     "Resma papel fotocopia oficio 75 g, 500 hojas"
-    ],
-    [
-     "26121609",
-     "Cable de redes",
-     5,
-     "Cable DisplayPort Xtech XTC"
-    ],
-    [
-     "43211706",
-     "Teclados",
-     5,
-     "Kit teclado y mouse inalámbrico Kensington negro"
-    ],
-    [
-     "44101802",
-     "Máquinas sumadoras",
-     6,
-     "Calculadora Casio MX-12B-BK"
-    ],
-    [
-     "44111908",
-     "Pizarras magnéticas y accesorios",
-     4,
-     "Pizarra magnética planificador mensual 60 x 90"
-    ],
-    [
-     "44121615",
-     "Corcheteras",
-     15,
-     "Taco calendario escritorio 2027"
-    ],
-    [
-     "44121615",
-     "Corcheteras",
-     5,
-     "Corchetera Isofit CM-20"
-    ],
-    [
-     "44121701",
-     "Lápiz pasta",
-     24,
-     "Lápiz pasta Pilot BP1 1.0 azul"
-    ],
-    [
-     "44121701",
-     "Lápiz pasta",
-     24,
-     "Lápiz tinta Pilot Super Gel 0.7 azul"
-    ],
-    [
-     "60141102",
-     "Juegos de mesa",
-     20,
-     "Naipes Poker Maveric"
-    ],
-    [
-     "60141103",
-     "Cartas para jugar",
-     20,
-     "Naipes español 50 cartas"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-644-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL, QUE EL PROVEEDOR QUE SE ENCUENTRE DENTRO DEL RADIO URBANO DE COYHAIQUE Y CON 01 DÍA HÁBIL DE PLAZO.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -172,6 +82,24 @@
  ],
  "historial": [
   {
+   "codigo": "1403-644-COT26",
+   "nombre": "COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 1085433,
+   "cierre_iso": "2026-12-24T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-644-COT26",
+   "primera_vista_iso": "2026-12-23T17:00:55-03:00",
+   "removida_iso": "2026-12-24T18:00:30-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1195-664-COT26",
    "nombre": "REPARACIONES FLOTA DE VEHICULOS Y CAMIONES",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
@@ -220,7 +148,7 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=3171-169-COT26",
    "primera_vista_iso": "2026-12-21T18:00:31-03:00",
    "removida_iso": "2026-12-24T10:00:31-03:00",
-   "estado_api": null,
+   "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
    "adj_iso": null
@@ -749,24 +677,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1403-603-COT26",
    "primera_vista_iso": "2026-12-15T13:00:31-03:00",
    "removida_iso": "2026-12-17T19:00:31-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1286962-96-COT26",
-   "nombre": "DMH/SOL 156 SERVICIO DE INSTALACION TABLERO ELECTRICO CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-   "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-   "monto": 500000,
-   "cierre_iso": "2026-12-17T17:10:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-96-COT26",
-   "primera_vista_iso": "2026-12-16T18:00:26-03:00",
-   "removida_iso": "2026-12-17T17:40:32-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
