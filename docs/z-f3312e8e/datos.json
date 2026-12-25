@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-25T10:00:30.837942-03:00",
+ "actualizado": "2026-12-25T11:00:29.787699-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 42,
+ "total_region": 39,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Enfriamiento (aires acondicionados)"
-   ],
-   "nueva": true,
-   "codigo": "4778-438-COT26",
-   "nombre": "FRL - SE Nº13907 EQUIPOS INDUSTRIALES - AIRES ACONDICIONADO TIPO SPLIT PARA EL HOSPITAL REGIONAL COYHAIQUE",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-   "unidad": "Compras de Insumos y Servicios Generales",
-   "monto": 6815920,
-   "cierre_iso": "2026-12-25T10:30:00-03:00",
-   "publicacion": "24-12 10:20",
-   "publicacion_iso": "2026-12-24T10:20:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "40101701",
-     "Aires acondicionados",
-     7,
-     "AIRE ACONDICIONADO, TIPO SPLIT, TECNOLOGÍA INVERTER, 24.000 BTU"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-438-COT26",
-   "sin_detalle": false,
-   "descripcion": "FRL - SE Nº13907 EQUIPOS INDUSTRIALES - AIRES ACONDICIONADO TIPO SPLIT PARA EL HOSPITAL REGIONAL COYHAIQUE - DEBE AJUSTARSE A ESPECIFICACIONES SOLICITADAS - DEBE ADJUNTAR COTIZACION/FICHA TECNICA",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -81,6 +51,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4778-438-COT26",
+   "nombre": "FRL - SE Nº13907 EQUIPOS INDUSTRIALES - AIRES ACONDICIONADO TIPO SPLIT PARA EL HOSPITAL REGIONAL COYHAIQUE",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+   "monto": 6815920,
+   "cierre_iso": "2026-12-25T10:30:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4778-438-COT26",
+   "primera_vista_iso": "2026-12-24T11:00:32-03:00",
+   "removida_iso": "2026-12-25T11:00:29-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "1403-644-COT26",
    "nombre": "COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL",
