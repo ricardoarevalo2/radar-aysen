@@ -18,7 +18,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T05:00:47-03:00"
+  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
  },
  "4778-431-COT26": {
   "codigo": "4778-431-COT26",
@@ -60,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T05:00:47-03:00"
+  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
  },
  "418-1978-COT26": {
   "codigo": "418-1978-COT26",
@@ -82,7 +82,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T05:00:47-03:00"
+  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
  },
  "418-1976-COT26": {
   "codigo": "418-1976-COT26",
@@ -103,7 +103,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T06:00:31-03:00"
+  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
  },
  "1286962-97-COT26": {
   "codigo": "1286962-97-COT26",
@@ -141,27 +141,6 @@
   "primera_vista_iso": "2026-12-18T10:00:28-03:00",
   "ultima_activa_iso": "2026-12-22T11:00:41-03:00",
   "removida_iso": "2026-12-22T12:00:36-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T08:00:31-03:00"
- },
- "1286962-98-COT26": {
-  "codigo": "1286962-98-COT26",
-  "nombre": "DMH/SOL 158 COMBUSTIBLE GENERADOR CENTRO RECREACIONAL \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-  "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-  "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-  "monto": 750000,
-  "cierre_iso": "2026-12-19T11:30:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "generador"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-98-COT26",
-  "primera_vista_iso": "2026-12-18T12:00:58-03:00",
-  "ultima_activa_iso": "2026-12-19T11:00:43-03:00",
-  "removida_iso": "2026-12-19T12:00:28-03:00",
   "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
@@ -421,7 +400,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T05:00:47-03:00"
+  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
  },
  "723-36-COT26": {
   "codigo": "723-36-COT26",
@@ -564,7 +543,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
   "primera_vista_iso": "2026-12-24T12:00:34-03:00",
-  "ultima_activa_iso": "2026-12-26T11:00:30-03:00",
+  "ultima_activa_iso": "2026-12-26T12:00:31-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
