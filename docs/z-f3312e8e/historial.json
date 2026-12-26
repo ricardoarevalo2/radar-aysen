@@ -18,7 +18,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
+  "adj_revisado_iso": "2026-12-26T18:00:35-03:00"
  },
  "868-137-COT26": {
   "codigo": "868-137-COT26",
@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
+  "adj_revisado_iso": "2026-12-26T18:00:35-03:00"
  },
  "418-1978-COT26": {
   "codigo": "418-1978-COT26",
@@ -61,7 +61,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
+  "adj_revisado_iso": "2026-12-26T18:00:35-03:00"
  },
  "418-1976-COT26": {
   "codigo": "418-1976-COT26",
@@ -82,7 +82,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
+  "adj_revisado_iso": "2026-12-26T18:00:35-03:00"
  },
  "1286962-97-COT26": {
   "codigo": "1286962-97-COT26",
@@ -183,28 +183,6 @@
   "primera_vista_iso": "2026-12-18T17:39:44-03:00",
   "ultima_activa_iso": "2026-12-21T12:00:34-03:00",
   "removida_iso": "2026-12-21T13:00:34-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T16:00:34-03:00"
- },
- "1403-633-COT26": {
-  "codigo": "1403-633-COT26",
-  "nombre": "COMPRA MATERIALES ELECTRICOS, CDP DE COCHRANE",
-  "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-  "unidad": "Región de Aysén",
-  "monto": 2334661,
-  "cierre_iso": "2026-12-19T18:00:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Conductores eléctricos",
-   "Conectores, enchufes y terminales"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1403-633-COT26",
-  "primera_vista_iso": "2026-12-18T18:00:31-03:00",
-  "ultima_activa_iso": "2026-12-19T18:00:29-03:00",
-  "removida_iso": "2026-12-19T19:00:29-03:00",
   "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
@@ -336,7 +314,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T12:00:31-03:00"
+  "adj_revisado_iso": "2026-12-26T18:00:35-03:00"
  },
  "723-36-COT26": {
   "codigo": "723-36-COT26",
@@ -479,7 +457,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
   "primera_vista_iso": "2026-12-24T12:00:34-03:00",
-  "ultima_activa_iso": "2026-12-26T17:14:22-03:00",
+  "ultima_activa_iso": "2026-12-26T18:00:35-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
