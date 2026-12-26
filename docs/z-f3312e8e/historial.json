@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T02:00:30-03:00"
+  "adj_revisado_iso": "2026-12-26T08:00:31-03:00"
  },
  "868-137-COT26": {
   "codigo": "868-137-COT26",
@@ -56,27 +56,6 @@
   "primera_vista_iso": "2026-12-16T17:00:57-03:00",
   "ultima_activa_iso": "2026-12-21T12:00:34-03:00",
   "removida_iso": "2026-12-21T13:00:34-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T05:00:47-03:00"
- },
- "4066-616-COT26": {
-  "codigo": "4066-616-COT26",
-  "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL SONIDO, LA ILUMINACIÓN Y PRESENTACIÓN DE ARTISTAS, ACTIVIDAD FERIA PRODUCTIVA FESTIVAL CHIVERO, AÑO 2027 COD. BIP 40066883-0",
-  "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-  "unidad": "DIDECO",
-  "monto": 6000000,
-  "cierre_iso": "2026-12-19T08:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "iluminación"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=4066-616-COT26",
-  "primera_vista_iso": "2026-12-17T16:00:30-03:00",
-  "ultima_activa_iso": "2026-12-19T08:00:33-03:00",
-  "removida_iso": "2026-12-19T09:00:32-03:00",
   "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
@@ -145,7 +124,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T01:00:34-03:00"
+  "adj_revisado_iso": "2026-12-26T08:00:31-03:00"
  },
  "1403-626-COT26": {
   "codigo": "1403-626-COT26",
@@ -166,7 +145,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T01:00:34-03:00"
+  "adj_revisado_iso": "2026-12-26T08:00:31-03:00"
  },
  "1286962-98-COT26": {
   "codigo": "1286962-98-COT26",
@@ -187,7 +166,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T01:00:34-03:00"
+  "adj_revisado_iso": "2026-12-26T08:00:31-03:00"
  },
  "1049-2082-COT26": {
   "codigo": "1049-2082-COT26",
@@ -208,7 +187,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-26T01:00:34-03:00"
+  "adj_revisado_iso": "2026-12-26T08:00:31-03:00"
  },
  "620956-50-COT26": {
   "codigo": "620956-50-COT26",
@@ -585,7 +564,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
   "primera_vista_iso": "2026-12-24T12:00:34-03:00",
-  "ultima_activa_iso": "2026-12-26T07:00:31-03:00",
+  "ultima_activa_iso": "2026-12-26T08:00:31-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
