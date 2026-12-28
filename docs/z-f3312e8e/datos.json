@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T18:00:36.983340-03:00",
+ "actualizado": "2026-12-28T19:00:35.746073-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 71,
+ "total_region": 69,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -75,6 +75,42 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1692-702-COT26",
    "sin_detalle": false,
    "descripcion": "SE REQUIRE LA ADQUISICIÓN DE 1 AIRE ACONDICIONADO PARA EL HOSPITAL DE COCHRANE. SE DEBE INCLUIR EN EL VALOR DEL PRODUCTO EL FLETE PARA ENVÍO HASTA LA COMUNA DE COCHRANE. SE DEBE ADK¿JUNTAR FICHA TÉCNICA D  ELOS PRODUCTOS OFERTADOS. SE ADJUNTAN ESPECIFICACIONES DEL PRODUCTO REQUERIDO, TAMBIEN SE PUEDE OFERTAR PRODUCTO DE SIMILARES CARATERISTICAS. EL PLAZO DE ENTREGA NO PUEDE SER SUPERIOR A 3 DÍAS DESDE EL ENVÍO DE LA ORDEN DE COMPRA",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "iluminación"
+   ],
+   "nueva": true,
+   "codigo": "1503534-2-COT26",
+   "nombre": "Fabricación y adquisición de dos carros móviles para la elaboración y comercialización de alimentos – Corazón de la Patagonia, Coyhaique.",
+   "organismo": "CORPORACIÓN MUNICIPAL DE DESARROLLO ECONÓMICO Y PRODUCTIVO DE COYHAIQUE",
+   "unidad": "CORPORACIÓN MUNICIPAL DE DESARROLLO ECONÓMICO Y PRODUCTIVO DE COYHAIQU",
+   "monto": 6000000,
+   "cierre_iso": "2027-01-04T22:00:00-03:00",
+   "publicacion": "28-12 18:13",
+   "publicacion_iso": "2026-12-28T18:13:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "48102002",
+     "Quioscos",
+     1,
+     "Fabricación y suministro de carro móvil para elaboración y venta de sopaipillas, de 1,80 × 1,30 × 2,30 m, con estructura metálica, aislación térmica, revestimiento exterior negro, freidora a gas o eléctrica, mesón de acero inoxidable, espacio para bidón de 20 litros, iluminación, alero abatible con amortiguador, pisadera antideslizante, patas estabilizadoras y gráfica institucional Corazón de la Patagonia. Incluye flete y descarga en Coyhaique, conforme a especificaciones técnicas adjuntas."
+    ],
+    [
+     "48102101",
+     "Mostradores",
+     1,
+     "Fabricación y suministro de carro móvil de empuje manual para exhibición y venta de dulces, de 1,46 × 1,35 × 1,75 m, con estructura metálica, revestimiento negro, mesón de acero inoxidable, cuatro alerones abatibles con amortiguadores y seguros de cierre total, dos ruedas reforzadas de aro 20 o superior, soporte abatible, bodega inferior y gráfica institucional Corazón de la Patagonia. Incluye flete y descarga en Coyhaique, según especificaciones técnicas adjuntas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1503534-2-COT26",
+   "sin_detalle": false,
+   "descripcion": "Se requiere la fabricación y suministro de dos carros móviles para Corazón de la Patagonia, uno destinado a la elaboración y venta de sopaipillas y otro a la exhibición y venta de dulces. Ambos deberán incorporar equipamiento, protección climática y gráfica institucional, conforme a las especificaciones técnicas adjuntas. Se deberá cotizar ambos carros en una única oferta, considerando un presupuesto máximo de $6.000.000, IVA, flete y descarga en Coyhaique incluidos.",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
