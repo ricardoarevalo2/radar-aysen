@@ -1,44 +1,9 @@
 {
- "actualizado": "2026-12-28T16:02:56.409126-03:00",
+ "actualizado": "2026-12-28T17:02:37.546307-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3345,
- "total_aysen": 61,
+ "total_chile": 3309,
+ "total_aysen": 60,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Ventas y marketing"
-   ],
-   "motivo_ia": "",
-   "nueva": false,
-   "codigo": "4066-24-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ AÑO 2027 PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ” CÓD. BIP 40066883-0 FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
-   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-   "unidad": "DIDECO · Río Ibáñez",
-   "comuna": "Río Ibáñez",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "publicacion": "17-12 14:42",
-   "publicacion_iso": "2026-12-17T14:42:27.057000-03:00",
-   "cierre": "28-12 17:00",
-   "cierre_iso": "2026-12-28T17:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "SERVICIO DE PRODUCCIÓN DE EVENTOS, ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ, AÑO 2027, PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ”, CÓD. BIP 40066883-0, FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1.0,
-     "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL\r\nSONIDO, ILUMINACIÓN, SISTEMA AUDIOVISUAL PANTALLA LED, LOGÍSTICA, SERVICIOS ARTÍSTICOS Y OTROS, ACT. FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ, AÑO 2027, Según TDR adjuntos."
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4066-24-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "OPORTUNIDAD",
@@ -356,6 +321,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "4066-24-LE26",
+   "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ AÑO 2027 PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ” CÓD. BIP 40066883-0 FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "monto": null,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-28T17:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4066-24-LE26",
+   "primera_vista_iso": "2026-12-17T15:04:26-03:00",
+   "removida_iso": "2026-12-28T17:02:37-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LE",

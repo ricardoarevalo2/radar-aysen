@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T16:02:56-03:00",
+ "actualizado": "2026-12-28T17:02:37-03:00",
  "orgs_actualizado": "2026-12-28T05:01:36-03:00",
  "prefijos_aysen_orgs": [
   "1195",
@@ -193,39 +193,6 @@
    "ultima_activa_iso": "2026-12-28T15:01:32-03:00",
    "removida_iso": "2026-12-28T16:02:56-03:00"
   },
-  "3791-104-LP26": {
-   "codigo": "3791-104-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "CONSTRUCCIÓN SALA MULTIPROPÓSITO PUYUHUAPI",
-   "descripcion": "Construcción de un recinto con  una superficie total de 132,2 m² del tipo sala de usos múltiples, ubicado en Carretera Austral esquina Calle 7 de la localidad de Puerto Puyuhuapi, comuna de Cisnes, Región de Aysén, destinado a recibir, en una ubicación estratégica, a los visitantes que llegan a Puyuhuapi.",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "unidad": "Finanzas",
-   "comuna": "Cisnes",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 161663717.0,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "",
-   "publicacion_iso": "",
-   "cierre": "21-12 15:30",
-   "cierre_iso": "2026-12-21T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "72131502",
-     "codigo_categoria": "72131500",
-     "nombre": "Construcción de casas",
-     "categoria": "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción residencial",
-     "descripcion": "Licitación para la contratación de las obras del proyecto CONSTRUCCIÓN SALA MULTIPROPÓSITO PUYUHUAPI”, Código 1-C-2024-1214, según lo indican los antecedentes anexados",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-104-LP26",
-   "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
-  },
   "3791-107-LE26": {
    "codigo": "3791-107-LE26",
    "tipo_licitacion": "LE",
@@ -322,7 +289,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5039-13-LP26",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "5048-82-O126": {
@@ -355,7 +322,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-82-O126",
    "visto": "2026-11-30T15:57:00-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "5254-1-LP26": {
@@ -391,39 +358,6 @@
    "ultima_activa_iso": "2026-12-24T11:02:13-03:00",
    "removida_iso": "2026-12-24T12:02:25-03:00"
   },
-  "5048-57-O126": {
-   "codigo": "5048-57-O126",
-   "tipo_licitacion": "O1",
-   "nombre": "TERM MEJ RUTA 7 SUR. SECTOR: MURTA-PUERTO RÍO TRANQUILO - CAPILLA DE MARMOL",
-   "descripcion": "El proyecto contempla la terminación del mejoramiento de la Ruta 7 Sur, entre el Puente El Belga y el Acceso Capilla de Mármol, mediante obras de pavimentación, mejoramiento geométrico, movimientos de tierra, drenaje, contención, seguridad vial y obras complementarias.",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "comuna": "Santiago Centro",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "30-09 09:15",
-   "publicacion_iso": "2026-09-30T09:15:00-03:00",
-   "cierre": "21-12 15:30",
-   "cierre_iso": "2026-12-21T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "101101001",
-     "codigo_categoria": "101000000",
-     "nombre": "Licitación Pública de Obra",
-     "categoria": "Consultoria / Consultoria / Planificación y Factibilidad",
-     "descripcion": "Licitación Pública de Obra",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-57-O126",
-   "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
-  },
   "5048-71-O126": {
    "codigo": "5048-71-O126",
    "tipo_licitacion": "O1",
@@ -454,7 +388,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-71-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "828-4-O126": {
@@ -487,7 +421,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=828-4-O126",
    "visto": "2026-11-30T16:13:08-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1272-13-O126": {
@@ -520,7 +454,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-13-O126",
    "visto": "2026-11-30T19:48:08-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4733-42-LP26": {
@@ -553,7 +487,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-42-LP26",
    "visto": "2026-12-01T10:06:13-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1201-35-LP26": {
@@ -627,7 +561,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-108-LP26",
    "visto": "2026-12-03T10:05:19-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1149-24-O126": {
@@ -660,7 +594,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1149-24-O126",
    "visto": "2026-12-03T10:42:15-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1197594-23-LP26": {
@@ -693,169 +627,8 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-23-LP26",
    "visto": "2026-12-04T13:07:23-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
-  },
-  "3950-56-LE26": {
-   "codigo": "3950-56-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SUMINISTRO DE LEÑA PARA ESTABLECIMIENTOS DSR",
-   "descripcion": "SUMINISTRO DE LEÑA PARA ESTABLECIMIENTOS DEPENDIENTES DE LA DIRECCIÓN DE SALUD RURAL DEL SERVICIO DE SALUD AYSÉN, AÑO 2027\r\nPSR Balmaceda\r\nPSR El Blanco\r\nPSR Arroyo El Gato\r\nPSR Puerto Ingeniero Ibáñez\r\nPSR Lago Atravesado\r\nPSR Lago Verde\r\nCECOSF Mañihuales\r\nPSR Ñirehuao\r\nPSR Puerto Aguirre\r\nPSR Puerto Sánchez\r\nPSR Raúl Marín Balmaceda\r\nPSR Puerto Río Tranquilo\r\nPSR Valle Simpson\r\nPSR Villa Amengual\r\nPSR Villa Ortega\r\nCESFAM La Junta\r\nPSR Raúl Marín Balmaceda",
-   "organismo": "DIRECCION SALUD RURAL",
-   "unidad": "Dirección de Salud Rural",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "04-12 12:44",
-   "publicacion_iso": "2026-12-04T12:44:30.067000-03:00",
-   "cierre": "21-12 15:30",
-   "cierre_iso": "2026-12-21T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Balmaceda (hasta 30cm)",
-     "cantidad": 25.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL El Blanco (hasta 30cm)",
-     "cantidad": 90.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL El Gato (hasta 30cm)",
-     "cantidad": 42.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Puerto Ibañez (hasta 30cm)",
-     "cantidad": 25.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Lago Atravesado (hasta 30cm)",
-     "cantidad": 36.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Lago Verde (hasta 30cm)",
-     "cantidad": 40.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Mañihuales (hasta 30cm)",
-     "cantidad": 25.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Ñirehuao (hasta 30cm)",
-     "cantidad": 42.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Puerto Aguirre (hasta 30cm)",
-     "cantidad": 20.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Puerto Sanchez (hasta 30cm)",
-     "cantidad": 36.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Raúl Marín Balmaceda (hasta 30cm)",
-     "cantidad": 5.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Tranquilo (hasta 30cm)",
-     "cantidad": 20.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Valle Simpson (hasta 30cm)",
-     "cantidad": 42.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Amengual (hasta 30cm)",
-     "cantidad": 42.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Villa Ortega (hasta 30cm)",
-     "cantidad": 42.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA Cesfam La Junta (hasta 30cm)",
-     "cantidad": 40.0
-    },
-    {
-     "codigo_producto": "11121603",
-     "codigo_categoria": "11121600",
-     "nombre": "Troncos",
-     "categoria": "Productos derivados de minerales, plantas y animales / Productos no comestibles de origen vegetal / Madera",
-     "descripcion": "METROS CUBICOS DE LEÑA PARA POSTA DE SALUD RURAL Raúl Marín Balmaceda (hasta 50cm)",
-     "cantidad": 25.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-56-LE26",
-   "visto": "2026-12-04T13:07:23-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
   },
   "3791-110-LE26": {
    "codigo": "3791-110-LE26",
@@ -887,7 +660,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-110-LE26",
    "visto": "2026-12-07T12:04:14-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1272-16-O126": {
@@ -920,7 +693,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-16-O126",
    "visto": "2026-12-09T16:07:00-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1272-17-O126": {
@@ -953,7 +726,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-17-O126",
    "visto": "2026-12-09T16:07:00-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "2042-20-LE26": {
@@ -1075,7 +848,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4779-6-LP26",
    "visto": "2026-12-09T17:07:33-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "418-83-LE26": {
@@ -1141,7 +914,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26",
    "visto": "2026-12-10T11:44:23-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1197594-24-LP26": {
@@ -1222,7 +995,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-24-LP26",
    "visto": "2026-12-10T17:04:35-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4733-46-LP26": {
@@ -1255,41 +1028,8 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-46-LP26",
    "visto": "2026-12-10T18:06:08-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
-  },
-  "734-83-LE26": {
-   "codigo": "734-83-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SERVICIO DE SUMINISTRO DE ALIMENTOS PERECIBLES",
-   "descripcion": "El Servicio de Salud Aysén, solicita ofertas de interesados en participar del proceso de\r\ncontratación de “SERVICIO DE SERVICIO DE SUMINISTRO ALIMENTOS PERECIBLES Y\r\nNO PERECIBLES PARA RESIDENCIA HOGAR PROTEGIDO POR 12 MESES” para\r\nCOSAM Coyhaique, de acuerdo a los requerimientos de las presentes Bases de Licitación, en\r\nconformidad a lo establecido en la Ley N°19.886 sobre compras y contrataciones públicas y su\r\nreglamento.\r\nEl objetivo de la presente licitación es la contratación de SERVICIO DE SERVICIO DE\r\nSUMINISTRO ALIMENTOS PERECIBLES Y NO PERECIBLES PARA RESIDENCIA\r\nHOGAR PROTEGIDO para abastecer de insumos a la Residencia Hogar Protegido, periodo de\r\n12 meses, dependiente del Centro de Salud Comunitaria COSAM Coyhaique.",
-   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
-   "unidad": "DIRECCION",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "11-12 09:29",
-   "publicacion_iso": "2026-12-11T09:29:04.627000-03:00",
-   "cierre": "21-12 16:00",
-   "cierre_iso": "2026-12-21T16:00:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "93131608",
-     "codigo_categoria": "93131600",
-     "nombre": "Servicios de suministro de alimentos",
-     "categoria": "Organizaciones y consultorías políticas, demográficas, económicas, sociales y de administración pública / Ayuda y asistencia humanitaria / Política, planificación y programas de alimentación y nutrición",
-     "descripcion": "“SERVICIO DE\r\nSUMINISTRO DE ALIMENTOS\r\nPERECIBLES Y NO PERECIBLES PARA LA\r\nRESIDENCIA HOGAR PROTEGIDO POR 12\r\nMESES”,",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-83-LE26",
-   "visto": "2026-12-11T10:04:05-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
   },
   "3540-88-L126": {
    "codigo": "3540-88-L126",
@@ -1404,87 +1144,6 @@
    "ultima_activa_iso": "2026-12-22T14:06:26-03:00",
    "removida_iso": "2026-12-22T15:02:37-03:00"
   },
-  "3540-90-L126": {
-   "codigo": "3540-90-L126",
-   "tipo_licitacion": "L1",
-   "nombre": "REPUESTOS MAQUINARIA KOMATSU (p.2626-2639)",
-   "descripcion": "La Sub-Jefatura Zonal CMT “Coyhaique” requiere adquirir repuestos para maquinaria de la marca Komatsu pertenecientes al Centro de Costo La Tapera, con cargo al convenio vigente.",
-   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-   "unidad": "Cuerpo Militar del Trabajo Subjefatura Zonal Coyhaique",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 1975340.0,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "11-12 12:43",
-   "publicacion_iso": "2026-12-11T12:43:50.963000-03:00",
-   "cierre": "21-12 15:08",
-   "cierre_iso": "2026-12-21T15:08:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Calzas P020SC",
-     "cantidad": 10.0
-    },
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Pasador P020P",
-     "cantidad": 10.0
-    },
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Cuchilla al Boro 7 pies Codigo Referencia 5D9559YB",
-     "cantidad": 4.0
-    },
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Pernos 5/8 x 2 1/2 Codigo Referencia D4F3656",
-     "cantidad": 62.0
-    },
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Tuerca 5/8 Codigo Referencia D4K0367",
-     "cantidad": 72.0
-    },
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Golilla 5/8 Codigo Referencia 5P8247",
-     "cantidad": 72.0
-    },
-    {
-     "codigo_producto": "20111601",
-     "codigo_categoria": "20111600",
-     "nombre": "Maquinaria de perforación o excavación",
-     "categoria": "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación",
-     "descripcion": "Perno 5/8 x 3 Codigo Referencia D4F3658",
-     "cantidad": 8.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-90-L126",
-   "visto": "2026-12-11T13:06:07-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
-  },
   "3540-91-L126": {
    "codigo": "3540-91-L126",
    "tipo_licitacion": "L1",
@@ -1525,39 +1184,6 @@
    "visto": "2026-12-11T13:06:07-03:00",
    "ultima_activa_iso": "2026-12-22T09:03:49-03:00",
    "removida_iso": "2026-12-22T10:04:04-03:00"
-  },
-  "2713-226-LE26": {
-   "codigo": "2713-226-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SERVICIO DE GUARDIAS DE SEGURIDAD FOLIO 1555.",
-   "descripcion": "QUE LA ILUSTRE MUNICIPALIDAD DE AYSÉN, A TRAVÉS DE LA DIRECCIÓN DE SEGURIDAD PÚBLICA, Y MEDIANTE SOLICITUD DE ADQUISICIONES FOLIO N°1555, DE FECHA 4 DE DICIEMBRE DEL 2026, REQUIERE LA ADQUISICIÓN DE 1.833. HORAS DE SERVICIO DE GUARDIAS DE SEGURIDAD PRIVADOS, EL QUE ES NECESARIO PARA ACTIVIDADES QUE SE REALIZARAN EN EL MARCO DE LA CELEBRACIÓN DEL ANIVERSARIO 99 DE PUERTO AYSEN, LOS DÍAS 09,10,15,16,17,22,23,24,29 Y 30 DE ENERO DEL 2027.",
-   "organismo": "I MUNICIPALIDAD DE AYSEN",
-   "unidad": "I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
-   "comuna": "Aysén",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "11-12 15:11",
-   "publicacion_iso": "2026-12-11T15:11:43.023000-03:00",
-   "cierre": "21-12 15:30",
-   "cierre_iso": "2026-12-21T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "92121504",
-     "codigo_categoria": "92121500",
-     "nombre": "Guardias de seguridad",
-     "categoria": "Servicios de defensa nacional, orden público y seguridad / Seguridad y protección personal / Guardaespaldas y seguridad personal",
-     "descripcion": "ADQUISICION DE SERVICIO DE GUARDIAS DE SEGURIDAD POR 1833 HORAS, NECESARIOS PARA ANIVERSARIO DE N°99, DE PUERTO AYSEN LOS DIAS, 09,10,15,16,17,22,23,24,\r\n29 Y 30 DE ENERO DEL 2027, SOLICITUD DE ADQUISICIONES FOLIO N°1555, DE SEGURIDAD PUBLICA.",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-226-LE26",
-   "visto": "2026-12-11T16:06:11-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
   },
   "1280-56-LP26": {
    "codigo": "1280-56-LP26",
@@ -1638,7 +1264,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=733913-18-LP26",
    "visto": "2026-12-11T17:04:21-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1004-81-CO26": {
@@ -2454,7 +2080,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-94-L126",
    "visto": "2026-12-15T13:05:57-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1746-50-LE26": {
@@ -2522,39 +2148,6 @@
    "visto": "2026-12-15T16:08:04-03:00",
    "ultima_activa_iso": "2026-12-24T11:02:13-03:00",
    "removida_iso": "2026-12-24T12:02:25-03:00"
-  },
-  "907-8-LE26": {
-   "codigo": "907-8-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "YFF Ss Agrotécnico diagnóstico tuberculosis bovina",
-   "descripcion": "Servicios Agrotécnicos para el diagnóstico de tuberculosis bovina en establecimientos de cuatro comunas de la Región de Aysén componente N° 2 del  Programa para mejoramiento sanitario reproductivo bovino. E102RT9",
-   "organismo": "SERVICIO AGRICOLA Y GANADERO",
-   "unidad": "SAG - Aysen",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 16750000.0,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "11-12 10:53",
-   "publicacion_iso": "2026-12-11T10:53:34.977000-03:00",
-   "cierre": "21-12 15:30",
-   "cierre_iso": "2026-12-21T15:30:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "70122010",
-     "codigo_categoria": "70122000",
-     "nombre": "Servicios de información de salud animal",
-     "categoria": "Servicios agrícolas, pesqueros, forestales y relacionados con la fauna / Servicios de ganadería / Salud animal",
-     "descripcion": "Servicios Agrotécnicos para el diagnóstico de tuberculosis bovina.",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=907-8-LE26",
-   "visto": "2026-12-15T16:08:04-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
   },
   "1746-48-LE26": {
    "codigo": "1746-48-LE26",
@@ -2652,7 +2245,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-67-LP26",
    "visto": "2026-12-16T09:06:39-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "418-84-LP26": {
@@ -2685,7 +2278,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-84-LP26",
    "visto": "2026-12-16T13:05:12-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "418-85-LE26": {
@@ -2726,7 +2319,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-85-LE26",
    "visto": "2026-12-16T13:05:12-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1049-97-LP26": {
@@ -2889,7 +2482,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=418-86-LE26",
    "visto": "2026-12-16T15:04:14-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-62-LP26": {
@@ -2995,7 +2588,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-228-LR26",
    "visto": "2026-12-16T17:05:14-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1692-32-LE26": {
@@ -3028,7 +2621,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1692-32-LE26",
    "visto": "2026-12-16T18:04:49-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1004-79-LP26": {
@@ -3102,7 +2695,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-101-LP26",
    "visto": "2026-12-17T12:57:56-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4066-24-LE26": {
@@ -3117,7 +2710,7 @@
    "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
    "monto": null,
    "moneda": "CLP",
-   "estado": "Publicada",
+   "estado": "Cerrada",
    "codigo_estado": 5,
    "publicacion": "17-12 14:42",
    "publicacion_iso": "2026-12-17T14:42:27.057000-03:00",
@@ -3136,7 +2729,7 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4066-24-LE26",
    "visto": "2026-12-17T15:04:26-03:00",
    "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
-   "removida_iso": null
+   "removida_iso": "2026-12-28T17:02:37-03:00"
   },
   "4733-47-LP26": {
    "codigo": "4733-47-LP26",
@@ -3168,7 +2761,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-47-LP26",
    "visto": "2026-12-17T15:04:26-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "734-85-LE26": {
@@ -3201,7 +2794,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-85-LE26",
    "visto": "2026-12-17T15:04:26-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3791-63-LE26": {
@@ -3267,41 +2860,8 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=886182-22-LE26",
    "visto": "2026-12-17T18:02:20-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
-  },
-  "1538639-12-LE26": {
-   "codigo": "1538639-12-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "Servicio de Implementación y Parametrización de Pl",
-   "descripcion": "Contratar servicios profesionales de implementación, parametrización, configuración y puesta en marcha de una solución tecnológica existente para fortalecer la gestión, seguimiento, control y priorización de la cartera de iniciativas de inversión y desarrollo territorial de la Corporación de Desarrollo del Gobierno Regional de Aysén, incluyendo acceso institucional a la plataforma, carga inicial de información, capacitación y transferencia de conocimientos, conforme a las bases administrativas y términos de referencia.",
-   "organismo": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "unidad": "CORPORACIÓN DE DESARROLLO DEL GOBIERNO REGIONAL DE AYSÉN",
-   "comuna": "",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "estado": "Cerrada",
-   "codigo_estado": 5,
-   "publicacion": "15-12 16:23",
-   "publicacion_iso": "2026-12-15T16:23:00-03:00",
-   "cierre": "21-12 16:00",
-   "cierre_iso": "2026-12-21T16:00:00-03:00",
-   "productos": [
-    {
-     "codigo_producto": "81111508",
-     "codigo_categoria": "81111500",
-     "nombre": "Implantación de aplicaciones",
-     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Ingeniería en computación e informática",
-     "descripcion": "Servicio profesional de implementación, parametrización, configuración y puesta en marcha de una solución tecnológica para la gestión y seguimiento de iniciativas de inversión y desarrollo territorial, incluyendo acceso institucional a la plataforma, carg",
-     "cantidad": 1.0
-    }
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1538639-12-LE26",
-   "visto": "2026-12-18T10:04:04-03:00",
-   "ultima_activa_iso": "2026-12-21T15:04:22-03:00",
-   "removida_iso": "2026-12-21T16:04:14-03:00"
   },
   "3949-8-LE26": {
    "codigo": "3949-8-LE26",
@@ -3407,7 +2967,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-227-LP26",
    "visto": "2026-12-18T15:05:19-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4733-48-LE26": {
@@ -3473,7 +3033,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1692-33-LE26",
    "visto": "2026-12-18T16:06:15-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1692-34-LE26": {
@@ -3514,7 +3074,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1692-34-LE26",
    "visto": "2026-12-18T16:06:15-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "657-31-O126": {
@@ -3547,7 +3107,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=657-31-O126",
    "visto": "2026-12-18T16:06:15-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1004-82-LP26": {
@@ -3596,7 +3156,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-82-LP26",
    "visto": "2026-12-21T10:03:49-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4778-25-LE26": {
@@ -3629,7 +3189,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4778-25-LE26",
    "visto": "2026-12-21T10:03:49-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1004-83-LP26": {
@@ -3703,7 +3263,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-86-L126",
    "visto": "2026-12-21T13:06:54-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "2042-22-LP26": {
@@ -3736,7 +3296,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2042-22-LP26",
    "visto": "2026-12-21T16:17:52-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1272-18-LP26": {
@@ -3769,7 +3329,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-18-LP26",
    "visto": "2026-12-22T09:03:49-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1272-19-O126": {
@@ -3802,7 +3362,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-19-O126",
    "visto": "2026-12-22T13:04:42-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1280-58-LE26": {
@@ -3876,7 +3436,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-59-LE26",
    "visto": "2026-12-22T15:02:37-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4610-100-LR26": {
@@ -3909,7 +3469,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-100-LR26",
    "visto": "2026-12-22T15:02:37-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3791-111-LE26": {
@@ -3942,7 +3502,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-111-LE26",
    "visto": "2026-12-22T18:02:31-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-66-LE26": {
@@ -3975,7 +3535,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-66-LE26",
    "visto": "2026-12-22T18:02:31-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1280-60-LE26": {
@@ -4008,7 +3568,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-60-LE26",
    "visto": "2026-12-23T11:02:48-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-67-LE26": {
@@ -4049,7 +3609,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-67-LE26",
    "visto": "2026-12-23T11:02:48-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4610-102-LE26": {
@@ -4082,7 +3642,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-102-LE26",
    "visto": "2026-12-23T13:02:56-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4733-50-LE26": {
@@ -4115,7 +3675,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-50-LE26",
    "visto": "2026-12-23T13:02:56-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3791-112-LP26": {
@@ -4148,7 +3708,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-112-LP26",
    "visto": "2026-12-23T13:49:30-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4610-104-LE26": {
@@ -4181,7 +3741,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-104-LE26",
    "visto": "2026-12-23T15:04:12-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-64-LE26": {
@@ -4238,7 +3798,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-64-LE26",
    "visto": "2026-12-23T16:04:01-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4610-105-LE26": {
@@ -4271,7 +3831,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-105-LE26",
    "visto": "2026-12-23T17:04:28-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-63-LE26": {
@@ -4320,7 +3880,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-63-LE26",
    "visto": "2026-12-24T10:04:06-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "2713-230-LE26": {
@@ -4353,7 +3913,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-230-LE26",
    "visto": "2026-12-24T12:02:25-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4733-51-LE26": {
@@ -4386,7 +3946,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-51-LE26",
    "visto": "2026-12-24T12:02:25-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "907-10-LE26": {
@@ -4419,7 +3979,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=907-10-LE26",
    "visto": "2026-12-24T12:02:25-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-68-LE26": {
@@ -4460,7 +4020,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-68-LE26",
    "visto": "2026-12-24T23:41:22-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1272-20-O126": {
@@ -4493,7 +4053,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1272-20-O126",
    "visto": "2026-12-28T11:02:46-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-57-LP26": {
@@ -4542,7 +4102,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-57-LP26",
    "visto": "2026-12-28T14:02:07-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "3950-73-L126": {
@@ -4583,7 +4143,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-73-L126",
    "visto": "2026-12-28T14:02:07-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "4733-52-LE26": {
@@ -4616,7 +4176,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-52-LE26",
    "visto": "2026-12-28T15:01:32-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   },
   "1004-84-LP26": {
@@ -4665,7 +4225,7 @@
    ],
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004-84-LP26",
    "visto": "2026-12-28T16:02:56-03:00",
-   "ultima_activa_iso": "2026-12-28T16:02:56-03:00",
+   "ultima_activa_iso": "2026-12-28T17:02:37-03:00",
    "removida_iso": null
   }
  },
@@ -4924,11 +4484,6 @@
    "region": "Región Metropolitana de Santiago",
    "prefijo": "1057049",
    "visto": "2026-12-18T12:55:31-03:00"
-  },
-  "906816-28-LE26": {
-   "region": "Región de Antofagasta",
-   "prefijo": "906816",
-   "visto": "2026-12-18T17:42:12-03:00"
   },
   "4965-25-L126": {
    "region": "Región del Libertador General Bernardo O´Higgins",
