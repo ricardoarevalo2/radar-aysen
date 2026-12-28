@@ -62,48 +62,6 @@
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
  },
- "1049-2082-COT26": {
-  "codigo": "1049-2082-COT26",
-  "nombre": "Servicios de habilitación y mejoramiento de infraestructura IFOP Aysen",
-  "organismo": "INSTITUTO DE FOMENTO PESQUERO",
-  "unidad": "IFOP",
-  "monto": 7000000,
-  "cierre_iso": "2026-12-21T11:00:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Servicios eléctricos"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1049-2082-COT26",
-  "primera_vista_iso": "2026-12-18T13:00:46-03:00",
-  "ultima_activa_iso": "2026-12-21T11:00:30-03:00",
-  "removida_iso": "2026-12-21T12:00:34-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
- },
- "620956-50-COT26": {
-  "codigo": "620956-50-COT26",
-  "nombre": "Certificación de calderas",
-  "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-  "unidad": "Complejo Fronterizo Jeinimeni",
-  "monto": 2500000,
-  "cierre_iso": "2026-12-21T11:00:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Gasfitería, calefacción y aire acondicionado"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=620956-50-COT26",
-  "primera_vista_iso": "2026-12-18T14:00:35-03:00",
-  "ultima_activa_iso": "2026-12-21T11:00:30-03:00",
-  "removida_iso": "2026-12-21T12:00:34-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T06:00:32-03:00"
- },
  "1344158-38-COT26": {
   "codigo": "1344158-38-COT26",
   "nombre": "adquisición y instalación de bomba periférica de1HP - 0,5 HP- ltros de (2) 10\"x2,75\" ; (4) 5\"x2,75\" y controladores eléctrico en sala de bombas.  - COMPLEJO FRONTERIZO COYHAIQUE ALTO",
@@ -250,7 +208,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T04:00:34-03:00"
+  "adj_revisado_iso": "2026-12-28T11:00:34-03:00"
  },
  "723-36-COT26": {
   "codigo": "723-36-COT26",
@@ -393,7 +351,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
   "primera_vista_iso": "2026-12-24T12:00:34-03:00",
-  "ultima_activa_iso": "2026-12-28T10:00:35-03:00",
+  "ultima_activa_iso": "2026-12-28T11:00:34-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1692-702-COT26": {
+  "codigo": "1692-702-COT26",
+  "nombre": "ADQUISICIÓN DE 1 AIRE ACONDICIONADO PARA EL HOSPITAL DE COCHRANE",
+  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE",
+  "unidad": "Hospital Cochrane",
+  "monto": 249385,
+  "cierre_iso": "2026-12-29T10:45:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Enfriamiento (aires acondicionados)"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1692-702-COT26",
+  "primera_vista_iso": "2026-12-28T11:00:34-03:00",
+  "ultima_activa_iso": "2026-12-28T11:00:34-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
