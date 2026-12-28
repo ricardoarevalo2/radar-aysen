@@ -39,71 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T02:00:40-03:00"
- },
- "418-1978-COT26": {
-  "codigo": "418-1978-COT26",
-  "nombre": "COHM-INTERRUPTOR AUTOMATICO ComPacT NSX100F 18kA AC-DC 1P 30A TMD Schneider",
-  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
-  "unidad": "H Puerto Aysén",
-  "monto": 400000,
-  "cierre_iso": "2026-12-21T10:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "interruptor",
-   "interruptores"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=418-1978-COT26",
-  "primera_vista_iso": "2026-12-17T19:00:31-03:00",
-  "ultima_activa_iso": "2026-12-21T10:00:36-03:00",
-  "removida_iso": "2026-12-21T11:00:30-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T02:00:40-03:00"
- },
- "418-1976-COT26": {
-  "codigo": "418-1976-COT26",
-  "nombre": "COHM-SERVICIO DE SUMINISTRO Y INSTALACION DE EQUIPO SPLIT MURO INVERTER R32 ECO FLOW 24.000 BTU Y ACCESORIOS",
-  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
-  "unidad": "H Puerto Aysén",
-  "monto": 2000000,
-  "cierre_iso": "2026-12-21T10:00:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Enfriamiento (aires acondicionados)"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=418-1976-COT26",
-  "primera_vista_iso": "2026-12-17T19:00:31-03:00",
-  "ultima_activa_iso": "2026-12-21T10:00:36-03:00",
-  "removida_iso": "2026-12-21T11:00:30-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T02:00:40-03:00"
- },
- "1286962-97-COT26": {
-  "codigo": "1286962-97-COT26",
-  "nombre": "DMH / SOL 150 ESTACION DE ENERGIA PORTATIL CON PANEL SOLAR PARA CENTRO RECREATIVO \"ALCALDE OSCAR CATALAN SANCHEZ\"",
-  "organismo": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-  "unidad": "Corporación de Deportes y Recreación de la Municipalidad de Aysén",
-  "monto": 1350000,
-  "cierre_iso": "2026-12-21T10:00:00-03:00",
-  "tipo": "OPORTUNIDAD",
-  "motivos": [
-   "Materiales de física de energía y electricidad"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1286962-97-COT26",
-  "primera_vista_iso": "2026-12-18T08:00:30-03:00",
-  "ultima_activa_iso": "2026-12-21T10:00:36-03:00",
-  "removida_iso": "2026-12-21T11:00:30-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T04:00:34-03:00"
+  "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
  },
  "1403-626-COT26": {
   "codigo": "1403-626-COT26",
@@ -124,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T04:00:34-03:00"
+  "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
  },
  "1049-2082-COT26": {
   "codigo": "1049-2082-COT26",
@@ -145,7 +81,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T04:00:34-03:00"
+  "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
  },
  "620956-50-COT26": {
   "codigo": "620956-50-COT26",
@@ -272,7 +208,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T02:00:40-03:00"
+  "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
  },
  "3171-169-COT26": {
   "codigo": "3171-169-COT26",
@@ -293,7 +229,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-28T04:00:34-03:00"
+  "adj_revisado_iso": "2026-12-28T10:00:35-03:00"
  },
  "1182705-274-COT26": {
   "codigo": "1182705-274-COT26",
@@ -457,7 +393,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
   "primera_vista_iso": "2026-12-24T12:00:34-03:00",
-  "ultima_activa_iso": "2026-12-28T09:00:34-03:00",
+  "ultima_activa_iso": "2026-12-28T10:00:35-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
