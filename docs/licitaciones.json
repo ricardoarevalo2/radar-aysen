@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-28T14:02:07.190418-03:00",
+ "actualizado": "2026-12-28T15:01:32.613821-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3960,
+ "total_chile": 3935,
  "total_aysen": 77,
  "filas": [
   {
@@ -464,6 +464,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-227-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4733-52-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE PRODUCCIÓN ARTÍSTICA GUAITECAS 2027",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "comuna": "Las Guaitecas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 47642700.0,
+   "moneda": "CLP",
+   "publicacion": "28-12 14:38",
+   "publicacion_iso": "2026-12-28T14:38:33.230000-03:00",
+   "cierre": "08-01 10:00",
+   "cierre_iso": "2027-01-08T10:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "La Ilustre Municipalidad de Guaitecas requiere contratar el servicio integral de producción artística, técnica y logística para la ejecución de la Expo Feria Ciprés de las Guaitecas, Expo Cultural Guaitecas con Regata a Vela y Fiesta Costumbrista, en el marco del Programa de Diversificación Productiva 2027, conforme a las bases administrativas, técnicas y sus anexos.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Servicio integral de producción artística, técnica y logística para la ejecución de tres eventos del Programa de Diversificación Productiva Guaitecas 2027, conforme a las bases administrativas, técnicas y sus respectivos anexos."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-52-LE26"
   }
  ],
  "historial": []
