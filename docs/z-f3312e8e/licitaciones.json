@@ -1,84 +1,9 @@
 {
- "actualizado": "2026-12-28T15:01:32.613821-03:00",
+ "actualizado": "2026-12-28T16:02:56.409126-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3935,
- "total_aysen": 77,
+ "total_chile": 3345,
+ "total_aysen": 61,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "certificación sec",
-    "iluminación",
-    "red eléctrica",
-    "te1"
-   ],
-   "motivo_ia": "",
-   "nueva": false,
-   "codigo": "2495-31-LP26",
-   "tipo_licitacion": "LP",
-   "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027",
-   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-   "unidad": "DIRECCION DESARROLLO COMUNITARIO · Coyhaique",
-   "comuna": "Coyhaique",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": null,
-   "moneda": "CLP",
-   "publicacion": "16-12 14:53",
-   "publicacion_iso": "2026-12-16T14:53:20.683000-03:00",
-   "cierre": "28-12 15:01",
-   "cierre_iso": "2026-12-28T15:01:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública para contratar el “SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027”. Esta iniciativa tiene por objeto ejecutar de manera integral la producción logística, técnica y operativa del evento, incluyendo armado, desarme, lavado y guardado de 35 carpas municipales de 8x18 metros, arriendo de 2 carpas de 6x12 metros y provisión e instalación de 4 carpas tipo araña; provisión de mobiliario ferial y mesas tipo pallet; ornamentación integral (incluyendo banderines y 27 banderas protocolares) y gráficas exteriores; acreditación de expositores (credenciales); red eléctrica para 330 puntos de expositores con certificación SEC TE1; escenario regional, pantalla LED, amplificación e iluminación y artistas regionales (10, 11 y 12 de febrero), sistema de audio en tres terrazas y animador; baños químicos (15 unidades miércoles 10 y jueves 11; 30 unidades viernes 12, sábado 13 y domingo 14), aseo e insumos permanentes de baños y lavamanos móviles; guardias de seguridad OS-10 (215 turnos, con Directiva de Funcionamiento OS-10 y seguro de vida obligatorio Ley N° 21.659), resguardo nocturno (12 personas), ambulancias y extintores; póliza de seguro de responsabilidad civil / daños contra terceros del evento masivo; y equipo de producción general y apoyo operativo, a desarrollarse entre los días 10 y 14 de febrero de 2027 (más jornadas previas de montaje y posteriores de desmontaje conforme a las Bases Técnicas).\r\n\r\nLa Expo Patagonia 2027 busca fortalecer la economía local, promover el emprendimiento, la artesanía, la gastronomía y el rescate patrimonial de la cultura de la Patagonia, consolidándose como la principal vitrina comercial y turística de la comuna de Coyhaique y de la Región de Aysén.\r\n\r\nEl evento se desarrollará en el Parque Urbano Municipal de Coyhaique, ubicado en el sector Campos de Hielo (entre calles Simpson y Baquedano, con acceso vehicular por camino a Cerro Negro), reuniendo a cientos de microempresarios, artesanos, productores gourmet, emprendedores locales y visitantes de la región y del resto del país.",
-   "productos": [
-    [
-     "80141607",
-     "Producción de eventos",
-     1.0,
-     "Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública, para contratar el “SERVICIO DE PRODUCCIÓN Y DESARROLLO EXPO PATAGONIA SANTIAGO 2026 Y LANZAMIENTO DE TEMPORADA TURÍSTICA 2027”, está iniciativa busca ser la principal vitr"
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-31-LP26"
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "eléctricos",
-    "iluminación",
-    "red eléctrica"
-   ],
-   "motivo_ia": "",
-   "nueva": false,
-   "codigo": "3791-107-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "Red Eléctrica Sector Muelle de Melimoyu",
-   "organismo": "I MUNICIPALIDAD DE CISNES",
-   "unidad": "Finanzas · Cisnes",
-   "comuna": "Cisnes",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 53041782.0,
-   "moneda": "CLP",
-   "publicacion": "",
-   "publicacion_iso": "",
-   "cierre": "28-12 15:30",
-   "cierre_iso": "2026-12-28T15:30:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "Licitación pública de Proyecto PMB, aprobado por SUBDERE para mejorar el sistema de alumbrado del sector de la rampa de Melimoyu y de su calle de acceso, reemplazando el alumbrado solar existente, deteriorado y en desuso, por un sistema de alimentación eléctrica alterna (220 V) con respaldo de energía, de acuerdo a Bases y demás documentos del proceso",
-   "productos": [
-    [
-     "39111603",
-     "Alumbrado público",
-     1.0,
-     "Mejoramiento Red Eléctrica y Obras Anexas Sector Muelle de Melimoyu, según lo indican los antecedentes anexados."
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "POSIBLE",
@@ -368,6 +293,53 @@
  "historial": [
   {
    "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "3791-107-LE26",
+   "nombre": "Red Eléctrica Sector Muelle de Melimoyu",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "monto": 53041782.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-28T15:30:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "eléctricos",
+    "iluminación",
+    "red eléctrica"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-107-LE26",
+   "primera_vista_iso": "2026-11-30T15:57:00-03:00",
+   "removida_iso": "2026-12-28T16:02:56-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LP",
+   "codigo": "2495-31-LP26",
+   "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "monto": null,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-28T15:01:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "certificación sec",
+    "iluminación",
+    "red eléctrica",
+    "te1"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-31-LP26",
+   "primera_vista_iso": "2026-12-16T15:04:14-03:00",
+   "removida_iso": "2026-12-28T16:02:56-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
+   "mecanismo": "licitacion",
    "tipo_licitacion": "L1",
    "codigo": "3540-88-L126",
    "nombre": "REPUESTOS VEHICULOS MARCA MERCEDES BENZ",
@@ -382,49 +354,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-88-L126",
    "primera_vista_iso": "2026-12-11T13:06:07-03:00",
    "removida_iso": "2026-12-22T15:02:37-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "L1",
-   "codigo": "3540-89-L126",
-   "nombre": "Repuestos originales o genuinos para excavadoras Caterpillar (P.2642)",
-   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-   "monto": 5400000.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-21T15:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "interruptor"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-89-L126",
-   "primera_vista_iso": "2026-12-11T13:06:07-03:00",
-   "removida_iso": "2026-12-21T15:04:22-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "L1",
-   "codigo": "3540-92-L126",
-   "nombre": "Insumos para talleres de mantenimiento (P.2662-2645)",
-   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-   "monto": 833000.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-21T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conectores, enchufes y terminales",
-    "Interruptores, controles y relés"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-92-L126",
-   "primera_vista_iso": "2026-12-11T15:04:37-03:00",
-   "removida_iso": "2026-12-21T15:04:22-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,
