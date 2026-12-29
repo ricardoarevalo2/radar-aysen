@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T12:03:49.768675-03:00",
+ "actualizado": "2026-12-29T13:05:01.339394-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3289,
- "total_aysen": 57,
+ "total_chile": 3314,
+ "total_aysen": 60,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -218,6 +218,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-110-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "electricidad"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4733-49-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "Construcción Sede Deportiva Club Valle Estero",
+   "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "unidad": "I MUNICIPALIDAD DE LAS GUAITECAS",
+   "comuna": "Las Guaitecas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "29-12 12:04",
+   "publicacion_iso": "2026-12-29T12:04:22.540000-03:00",
+   "cierre": "13-01 17:31",
+   "cierre_iso": "2027-01-13T17:31:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "LA EJECUCIÓN DE LA OBRA CONTEMPLA DESARME DE LO EXISTENTE, RETIRO DE ESCOMBROS, CONSTRUCCIÓN DE LA NUEVA SEDE HASTA LA ETAPA DE TERMINACIONES.\r\nESTE PROYECTO CONSIDERA 111,87 M2. DONDE 8,85 M2 CORRESPONDEN A BAÑO COMUN Y BAÑO PARA PERSONAS EN SITRUACION DE DISCAPACIDAD. 18,87 M2 CORRESPONDEN AL AREA DE COCINA Y 84,53 M2 CORRESPONDEN AL AREA COMUN. LA ESTRUCTURA SE CONTEMPLA EN MADERA, REVESTIMIENTOS DE TERCIADO RANURADO Y TEJUELAS DE FIBROCEMENTO. CONTEMPLA PROYECTO DE AGUA POTABLE, ALCANTARILLADO Y ELECTRICIDAD.",
+   "productos": [
+    [
+     "72131702",
+     "Construcción de obras civiles",
+     1.0,
+     "Construcción sede deportiva Club Valle Estero, localidad de Melinka, Comuna de Guaitecas"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-49-LP26"
   },
   {
    "mecanismo": "licitacion",

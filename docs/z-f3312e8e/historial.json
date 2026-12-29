@@ -39,7 +39,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-29T07:00:32-03:00"
+  "adj_revisado_iso": "2026-12-29T13:00:40-03:00"
  },
  "1003-81-COT26": {
   "codigo": "1003-81-COT26",
@@ -60,7 +60,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-29T07:00:32-03:00"
+  "adj_revisado_iso": "2026-12-29T13:00:40-03:00"
  },
  "1250353-41-COT26": {
   "codigo": "1250353-41-COT26",
@@ -68,15 +68,15 @@
   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
   "unidad": "Economatos-Región de Aysén",
   "monto": 680000,
-  "cierre_iso": "2026-12-23T10:00:00-03:00",
+  "cierre_iso": "2026-12-31T05:16:00-03:00",
   "tipo": "OPORTUNIDAD",
   "motivos": [
    "Materiales de física de electricidad"
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
   "primera_vista_iso": "2026-12-21T17:00:38-03:00",
-  "ultima_activa_iso": "2026-12-23T10:00:31-03:00",
-  "removida_iso": "2026-12-23T11:00:37-03:00",
+  "ultima_activa_iso": "2026-12-29T13:00:40-03:00",
+  "removida_iso": null,
   "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
@@ -102,7 +102,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-29T07:00:32-03:00"
+  "adj_revisado_iso": "2026-12-29T13:00:40-03:00"
  },
  "1182705-274-COT26": {
   "codigo": "1182705-274-COT26",
@@ -308,7 +308,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1503534-2-COT26",
   "primera_vista_iso": "2026-12-28T19:00:35-03:00",
-  "ultima_activa_iso": "2026-12-29T12:00:39-03:00",
+  "ultima_activa_iso": "2026-12-29T13:00:40-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -329,7 +329,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-609-COT26",
   "primera_vista_iso": "2026-12-29T11:00:38-03:00",
-  "ultima_activa_iso": "2026-12-29T12:00:39-03:00",
+  "ultima_activa_iso": "2026-12-29T13:00:40-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
