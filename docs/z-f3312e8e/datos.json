@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T08:00:34.513018-03:00",
+ "actualizado": "2026-12-29T09:00:35.089976-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 70,
+ "total_region": 67,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Gasfitería, calefacción y aire acondicionado"
-   ],
-   "nueva": false,
-   "codigo": "4144-386-COT26",
-   "nombre": "Se requiere servicio de regularizacion de sistema de calefaccion  Sala caldera, Municipalidad de Lago Verde",
-   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
-   "unidad": "Finanzas",
-   "monto": 5500000,
-   "cierre_iso": "2026-12-29T08:00:00-03:00",
-   "publicacion": "24-12 11:41",
-   "publicacion_iso": "2026-12-24T11:41:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "72102301",
-     "Supervisión de instalación, ajuste o mantenimiento de calderas",
-     1,
-     "ervicio de regularizacion de sistema de calefaccion Sala caldera,caldera a leña, sistema electrico ,lineas radiadores,se adjuntan solictud de pedido"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
-   "sin_detalle": false,
-   "descripcion": "Se requiere servicio de regularizacion de sistema de calefaccion  Sala caldera, Municipalidad de Lago Verde",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -117,6 +87,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "4144-386-COT26",
+   "nombre": "Se requiere servicio de regularizacion de sistema de calefaccion  Sala caldera, Municipalidad de Lago Verde",
+   "organismo": "I MUNICIPALIDAD DE LAGO VERDE",
+   "monto": 5500000,
+   "cierre_iso": "2026-12-29T08:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=4144-386-COT26",
+   "primera_vista_iso": "2026-12-24T12:00:34-03:00",
+   "removida_iso": "2026-12-29T09:00:35-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4778-438-COT26",
    "nombre": "FRL - SE Nº13907 EQUIPOS INDUSTRIALES - AIRES ACONDICIONADO TIPO SPLIT PARA EL HOSPITAL REGIONAL COYHAIQUE",
