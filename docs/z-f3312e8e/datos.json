@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T10:00:37.901044-03:00",
+ "actualizado": "2026-12-29T11:00:38.291372-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 63,
+ "total_region": 58,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -20,31 +20,31 @@
  },
  "filas": [
   {
-   "tipo": "OPORTUNIDAD",
+   "tipo": "POSIBLE",
    "motivos": [
-    "Enfriamiento (aires acondicionados)"
+    "iluminación"
    ],
    "nueva": true,
-   "codigo": "1692-702-COT26",
-   "nombre": "ADQUISICIÓN DE 1 AIRE ACONDICIONADO PARA EL HOSPITAL DE COCHRANE",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE",
-   "unidad": "Hospital Cochrane",
-   "monto": 249385,
-   "cierre_iso": "2026-12-29T10:45:00-03:00",
-   "publicacion": "28-12 10:39",
-   "publicacion_iso": "2026-12-28T10:39:00-03:00",
+   "codigo": "3797-609-COT26",
+   "nombre": "SERVICIO DE AUDIO, ILUMINACION Y PANTALLAS DE EXTERIOR DIA DE LA OVEJERIA ",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-30T10:15:00-03:00",
+   "publicacion": "29-12 10:06",
+   "publicacion_iso": "2026-12-29T10:06:00-03:00",
    "ofertas": 0,
    "productos": [
     [
-     "40101701",
-     "Aires acondicionados",
+     "39121107",
+     "Sistemas de control de iluminación",
      1,
-     "EQUIPO DE AIRE ACONDICIONADO PORTÁTIL QUE CUMPLA CON LOS SIGUIENTES REQUISITOS:\n\n-\tCAPACIDAD DE CLIMATIZACIÓN: CAPÁZ DE CLIMATIZAR ÁREAS ENTRE 20 Y 25 M2.\n-\tPOTTENCIA: 9000 BTU\n-\tFUNCIONALIDAD 4 EN 1: QUE INCLUYA LAS 4 FUCNIONES, CALOR, FRÍO, VENTILADOR Y DESHUMIDIFICADOR EN UN SOLO EQUIPO.\n-\tCONTROL REMOTO Y PANTALLA TÁCTIL: PARA UN MENJO INSTUITIVO Y FÁCIL DE UTILIZAR\n-\t4 VELOCIDADES ADJUSTABLES: QUE PERMITA AJUSTAR LAS NECESIDADSES DEL AIRE SEGÚN LAS NECESIDADES DEL USUARIO.\n-\tTEMPORIZADOR PR"
+     "CONTRATACIÓN SERVICIO DE AUDIO, ILUMINACION Y PANTALLAS DE EXTERIOR DÍA 16 DE ENERO 2027 PARQUE COSTUMBRISTA DE COCHRANE DESDE LAS 09:00 A 02:00 HRS. SEGÚN ESPECIFICACIONES TECNICAS ADJUNTAS."
     ]
    ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1692-702-COT26",
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-609-COT26",
    "sin_detalle": false,
-   "descripcion": "SE REQUIRE LA ADQUISICIÓN DE 1 AIRE ACONDICIONADO PARA EL HOSPITAL DE COCHRANE. SE DEBE INCLUIR EN EL VALOR DEL PRODUCTO EL FLETE PARA ENVÍO HASTA LA COMUNA DE COCHRANE. SE DEBE ADK¿JUNTAR FICHA TÉCNICA D  ELOS PRODUCTOS OFERTADOS. SE ADJUNTAN ESPECIFICACIONES DEL PRODUCTO REQUERIDO, TAMBIEN SE PUEDE OFERTAR PRODUCTO DE SIMILARES CARATERISTICAS. EL PLAZO DE ENTREGA NO PUEDE SER SUPERIOR A 3 DÍAS DESDE EL ENVÍO DE LA ORDEN DE COMPRA",
+   "descripcion": "Según aprobación de decreto exento N°2690 de fecha 14 de diciembre de 2026, se precisa adquirir soporte técnico de audio, iluminación y pantallas modulares para el día 16 de enero de 2027 a contar de las 09:00 a 02:00 hrs. Para el correcto desarrollo y cumplimiento de la actividad “Día de la Ovejería 2027” financiada por programa “Transferencia para el Desarrollo del Turismo y Fomento Productivo de la comuna de Cochrane, Código BIP 40072539-0",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
@@ -87,6 +87,24 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1692-702-COT26",
+   "nombre": "ADQUISICIÓN DE 1 AIRE ACONDICIONADO PARA EL HOSPITAL DE COCHRANE",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE",
+   "monto": 249385,
+   "cierre_iso": "2026-12-29T10:45:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Enfriamiento (aires acondicionados)"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1692-702-COT26",
+   "primera_vista_iso": "2026-12-28T11:00:34-03:00",
+   "removida_iso": "2026-12-29T11:00:38-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "4144-386-COT26",
    "nombre": "Se requiere servicio de regularizacion de sistema de calefaccion  Sala caldera, Municipalidad de Lago Verde",
