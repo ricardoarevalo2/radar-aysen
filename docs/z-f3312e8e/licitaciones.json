@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T17:02:24.572310-03:00",
+ "actualizado": "2026-12-29T18:02:28.554925-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3252,
- "total_aysen": 56,
+ "total_chile": 3272,
+ "total_aysen": 57,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -182,6 +182,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1197594-23-LP26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "iluminación"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "4066-25-LE26",
+   "tipo_licitacion": "LE",
+   "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ AÑO 2027 PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ” CÓD. BIP 40066883-0 FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "DIDECO · Río Ibáñez",
+   "comuna": "Río Ibáñez",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": null,
+   "moneda": "CLP",
+   "publicacion": "29-12 17:18",
+   "publicacion_iso": "2026-12-29T17:18:07.613000-03:00",
+   "cierre": "06-01 12:00",
+   "cierre_iso": "2027-01-06T12:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "SERVICIO DE PRODUCCIÓN DE EVENTOS ACTIVIDAD FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ AÑO 2027 PROGRAMA “TRANSFERENCIA FORTALECIMIENTO PRODUCTIVO PARA LA COMUNA DE RÍO IBÁÑEZ” CÓD. BIP 40066883-0 FINANCIADO POR EL GOBIERNO REGIONAL DE AYSÉN.",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL\r\nSONIDO, ILUMINACIÓN, SISTEMA AUDIOVISUAL PANTALLA LED, LOGÍSTICA, SERVICIOS ARTÍSTICOS Y OTROS, ACT. FERIA PRODUCTIVA JINETEADAS PUERTO IBÁÑEZ, AÑO 2027, Según TDR adjuntos."
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4066-25-LE26"
   },
   {
    "mecanismo": "licitacion",
