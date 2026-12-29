@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T14:27:48.809162-03:00",
+ "actualizado": "2026-12-29T16:02:23.339569-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3335,
- "total_aysen": 60,
+ "total_chile": 3228,
+ "total_aysen": 56,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -354,27 +354,6 @@
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-31-LP26",
    "primera_vista_iso": "2026-12-16T15:04:14-03:00",
    "removida_iso": "2026-12-28T16:02:56-03:00",
-   "estado_api": "cerrada",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "mecanismo": "licitacion",
-   "tipo_licitacion": "L1",
-   "codigo": "3540-88-L126",
-   "nombre": "REPUESTOS VEHICULOS MARCA MERCEDES BENZ",
-   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-   "monto": 1372000.0,
-   "moneda": "CLP",
-   "cierre_iso": "2026-12-22T15:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Conductores eléctricos"
-   ],
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3540-88-L126",
-   "primera_vista_iso": "2026-12-11T13:06:07-03:00",
-   "removida_iso": "2026-12-22T15:02:37-03:00",
    "estado_api": "cerrada",
    "adj_nombre": null,
    "adj_monto": null,

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T14:27:48.809162-03:00",
+ "actualizado": "2026-12-29T16:02:23.339569-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3335,
- "total_aysen": 60,
+ "total_chile": 3228,
+ "total_aysen": 56,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -291,7 +291,7 @@
     "Ventas y marketing"
    ],
    "motivo_ia": "",
-   "nueva": true,
+   "nueva": false,
    "codigo": "4733-52-LE26",
    "tipo_licitacion": "LE",
    "nombre": "SERVICIO DE PRODUCCIÓN ARTÍSTICA GUAITECAS 2027",
