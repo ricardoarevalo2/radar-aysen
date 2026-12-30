@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:00:29.889639-03:00",
+ "actualizado": "2026-12-30T18:00:52.295728-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 58,
@@ -19,187 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios",
-    "Conectores, enchufes y terminales"
-   ],
-   "nueva": true,
-   "codigo": "1403-647-COT26",
-   "nombre": "COMPRA MATERIALES DE FERRETERIA CDP DE CHILE CHICO",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "unidad": "Región de Aysén",
-   "monto": 3000000,
-   "cierre_iso": "2026-12-30T17:35:00-03:00",
-   "publicacion": "29-12 17:29",
-   "publicacion_iso": "2026-12-29T17:29:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "26121634",
-     "Cable de cobre",
-     200,
-     "CABLE X METRO BLANCO 2,5MM"
-    ],
-    [
-     "26121634",
-     "Cable de cobre",
-     200,
-     "CABLE X METRO ROJO 2,5MM"
-    ],
-    [
-     "26121634",
-     "Cable de cobre",
-     200,
-     "CABLE X METRO VERDE 2,5MM"
-    ],
-    [
-     "30102304",
-     "Perfiles de acero",
-     4,
-     "PERFIL CUADRADO 75X75X3MMX6MT"
-    ],
-    [
-     "30102304",
-     "Perfiles de acero",
-     4,
-     "PERFIL CUADRADO 50X50X2MMX6MT"
-    ],
-    [
-     "31201502",
-     "Cinta autoadhesiva aislante eléctrica",
-     10,
-     "CINTA AISLADORA SIMPLE DE COLOR NEGRA DE 19MM"
-    ],
-    [
-     "31201503",
-     "Cintas adhesivas de protección",
-     2,
-     "TEFLON PARA AGUA"
-    ],
-    [
-     "31201606",
-     "Calafateos",
-     4,
-     "TAPA GOTERA EXPRESS GRIS 230"
-    ],
-    [
-     "31201606",
-     "Calafateos",
-     5,
-     "ESPUMA EXPANSIVA POLIURETANO 750"
-    ],
-    [
-     "31201616",
-     "Adhesivos líquidos",
-     2,
-     "ADHESIVO PVC 250CC"
-    ],
-    [
-     "31211502",
-     "Pinturas de base acuosa",
-     4,
-     "PINTURA AL AGUA COLOR BLANCO HUEZO DE 5"
-    ],
-    [
-     "31211502",
-     "Pinturas de base acuosa",
-     3,
-     "PINTURA AL AGUA TINETA COLOR MARFIL DE 5"
-    ],
-    [
-     "31211904",
-     "Brochas",
-     4,
-     "BROCHA DE 3\" PULGADAS"
-    ],
-    [
-     "31211906",
-     "Rodillos de pintar",
-     4,
-     "RODILLO CHIPORRO NATURAL PC 18CM"
-    ],
-    [
-     "31231313",
-     "Tubería de plástico",
-     1,
-     "TUBO PVC HCO 32MM X 6 METROS"
-    ],
-    [
-     "39121205",
-     "Canaletas para cables",
-     40,
-     "CONDUIT GALBANIZADO DE 20MM"
-    ],
-    [
-     "39121434",
-     "Conectores de tubos metálicos eléctricos (EMT)",
-     30,
-     "CODO GALBANIZADO DE 20MM"
-    ],
-    [
-     "39121434",
-     "Conectores de tubos metálicos eléctricos (EMT)",
-     30,
-     "UNION GALBANIZADA DE 20MM"
-    ],
-    [
-     "39121601",
-     "Disyuntores",
-     5,
-     "AUTOMATICO DE 20 AMPERES"
-    ],
-    [
-     "39121601",
-     "Disyuntores",
-     5,
-     "AUTOMATICO DE 25 AMPERES"
-    ],
-    [
-     "40141607",
-     "Válvulas esféricas",
-     2,
-     "LLAVE PASO 32MM 1PULGADA"
-    ],
-    [
-     "40141702",
-     "Grifos",
-     5,
-     "LLAVE MONOMANDO DUCHA TELEFONO"
-    ],
-    [
-     "40142320",
-     "Uniones de tubería",
-     2,
-     "UNION TANQUE 32MM 1PULGADA"
-    ],
-    [
-     "40142613",
-     "Conectores de tubo",
-     2,
-     "TERMINAL PIEZA NEGRA HE 32MM 1\""
-    ],
-    [
-     "40142613",
-     "Conectores de tubo",
-     8,
-     "TERMINAL HE 32MM PVC"
-    ],
-    [
-     "46181504",
-     "Guantes protectores",
-     10,
-     "GUANTE CABRETILLA CON FORRO TALLA L"
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-647-COT26",
-   "sin_detalle": false,
-   "descripcion": "E1O2RT9, Se requiere la compra de diversos artículos de ferretería necesarios para la mantención de la unidad penal de Chile Chico. Serán válidas las ofertas por la totalidad de los productos solicitados. los productos deberán ser entregados en calle Diego Portales 724 Chile Chico. La oferta no podrá superar el valor estimado de lo contrario será desestimada.",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -343,7 +162,7 @@
    "motivos": [
     "Cajas y accesorios eléctricos"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "418-2000-COT26",
    "nombre": "COHM-MATERIALES DE SOPORTE ELECTRICO HOSPITAL PUERTO AYSEN",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
@@ -436,6 +255,25 @@
   }
  ],
  "historial": [
+  {
+   "codigo": "1403-647-COT26",
+   "nombre": "COMPRA MATERIALES DE FERRETERIA CDP DE CHILE CHICO",
+   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+   "monto": 3000000,
+   "cierre_iso": "2026-12-30T17:35:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Cables eléctricos y accesorios",
+    "Conectores, enchufes y terminales"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-647-COT26",
+   "primera_vista_iso": "2026-12-29T18:00:32-03:00",
+   "removida_iso": "2026-12-30T18:00:52-03:00",
+   "estado_api": null,
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "codigo": "3797-609-COT26",
    "nombre": "SERVICIO DE AUDIO, ILUMINACION Y PANTALLAS DE EXTERIOR DIA DE LA OVEJERIA ",
