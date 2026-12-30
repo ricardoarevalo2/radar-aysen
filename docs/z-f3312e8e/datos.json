@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T15:00:32.405985-03:00",
+ "actualizado": "2026-12-30T16:00:33.717428-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 58,
+ "total_region": 60,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -309,6 +309,36 @@
    "desaparecida_iso": ""
   },
   {
+   "tipo": "POSIBLE",
+   "motivos": [
+    "aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "418-2006-COT26",
+   "nombre": "COHM- BOMBA DE CONDENSADO PARA AIRE ACONDICIONADO 12B/36B",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "unidad": "H Puerto Aysén",
+   "monto": 700000,
+   "cierre_iso": "2027-01-04T10:00:00-03:00",
+   "publicacion": "30-12 15:09",
+   "publicacion_iso": "2026-12-30T15:09:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "40151531",
+     "Bombas desaguadoras",
+     10,
+     "SE REQUIEREN 10 UNIDADES DE BOMBA DE CONDENSADO PARA AIRE ACONDICIONADO 12B/36B (foto referencia adjunta)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=418-2006-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIEREN ADQUIRIR LOS MATERIALES DEL LISTADO ADJUNTO. SE EXIGE COTIZAR LA TOTALIDAD DEL LISTADO. CON DESPACHO INCLUIDO AL HOSPITAL DE PUERTO AYSÉN. COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR FICHA TÉCNICA DE LOS PRODUCTOS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
    "tipo": "OPORTUNIDAD",
    "motivos": [
     "Cajas y accesorios eléctricos"
@@ -370,6 +400,36 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=1503534-2-COT26",
    "sin_detalle": false,
    "descripcion": "Se requiere la fabricación y suministro de dos carros móviles para Corazón de la Patagonia, uno destinado a la elaboración y venta de sopaipillas y otro a la exhibición y venta de dulces. Ambos deberán incorporar equipamiento, protección climática y gráfica institucional, conforme a las especificaciones técnicas adjuntas. Se deberá cotizar ambos carros en una única oferta, considerando un presupuesto máximo de $6.000.000, IVA, flete y descarga en Coyhaique incluidos.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "418-2007-COT26",
+   "nombre": " COHM-SERVICIO DE INSPECCION PERIODICA CERTIFICACION Y OBTENCIÓN DE SELLO VERDE SEC PARA INSTALACIONES  DE GAS COSAM ADULTO HOSPITAL DE PUERTO AYSEN",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+   "unidad": "H Puerto Aysén",
+   "monto": 500000,
+   "cierre_iso": "2027-01-05T10:00:00-03:00",
+   "publicacion": "30-12 15:27",
+   "publicacion_iso": "2026-12-30T15:27:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102304",
+     "Mantenimiento o reparación de sistemas de fontanería, gasfitería",
+     1,
+     "SE REQUIERE SERVICIO DE INSPECCION PERIODICA CERTIFICACION Y OBTENCIÓN DE SELLO VERDE SEC PARA INSTALACIONES DE GAS COSAM ADULTO HOSPITAL DE PUERTO AYSEN (DETALLE DE INSTALACIONES EN DOCUMENTO ADJUNTO)"
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=418-2007-COT26",
+   "sin_detalle": false,
+   "descripcion": "SE REQUIEREN ADQUIRIR SERVICIO DE INSPECCION PERIODICA CERTIFICACION Y OBTENCIÓN DE SELLO VERDE SEC PARA INSTALACIONES  DE GAS COSAM ADULTO HOSPITAL DE PUERTO AYSEN, DETALLE ADJUNTO DEL ESTABLECIMIENTO SE EXIGE COTIZAR LA TOTALIDAD DEL SERVICIO REQUERIDO AL HOSPITAL DE PUERTO AYSÉN. COTIZACIÓN VÁLIDA POR 30 DÍAS. ADJUNTAR TELÉFONO Y CORREO PARA REALIZAR SEGUIMIENTO. DEBE INCORPORAR DATOS BANCARIOS EN LA COTIZACIÓN",
    "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""

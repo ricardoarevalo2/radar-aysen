@@ -1,44 +1,9 @@
 {
- "actualizado": "2026-12-30T15:02:07.483754-03:00",
+ "actualizado": "2026-12-30T16:02:11.553209-03:00",
  "empresa": "Zeus Electricidad",
- "total_chile": 3362,
- "total_aysen": 66,
+ "total_chile": 3331,
+ "total_aysen": 67,
  "filas": [
-  {
-   "mecanismo": "licitacion",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Servicios eléctricos"
-   ],
-   "motivo_ia": "",
-   "nueva": false,
-   "codigo": "1280-59-LE26",
-   "tipo_licitacion": "LE",
-   "nombre": "SERVICIO DE EMPALME ELECTRICO",
-   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-   "unidad": "Direccion de Vialidad - XI Región - Provincia de Cochrane",
-   "comuna": "Cochrane",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 22000000.0,
-   "moneda": "CLP",
-   "publicacion": "22-12 14:32",
-   "publicacion_iso": "2026-12-22T14:32:32.880000-03:00",
-   "cierre": "30-12 16:00",
-   "cierre_iso": "2026-12-30T16:00:00-03:00",
-   "estado": "Publicada",
-   "descripcion": "SERVICIO DE EMPALME ELECTRICO\r\nDescripción\tLas presentes bases son de carácter general y se refieren al servicio para empalme eléctrico al Recinto de la Oficina Provincial ubicado las cercanías de Puerto Bertrand",
-   "productos": [
-    [
-     "72102201",
-     "Instalación o servicio de sistemas de energía eléctrica",
-     1.0,
-     "Empalme eléctrico en campamento fiscal, según bases administrativas y especificaciones técnicas."
-    ]
-   ],
-   "sin_detalle": false,
-   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-59-LE26"
-  },
   {
    "mecanismo": "licitacion",
    "tipo": "POSIBLE",
@@ -326,6 +291,27 @@
   }
  ],
  "historial": [
+  {
+   "mecanismo": "licitacion",
+   "tipo_licitacion": "LE",
+   "codigo": "1280-59-LE26",
+   "nombre": "SERVICIO DE EMPALME ELECTRICO",
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "monto": 22000000.0,
+   "moneda": "CLP",
+   "cierre_iso": "2026-12-30T16:00:00-03:00",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Servicios eléctricos"
+   ],
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1280-59-LE26",
+   "primera_vista_iso": "2026-12-22T15:02:37-03:00",
+   "removida_iso": "2026-12-30T16:02:11-03:00",
+   "estado_api": "cerrada",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
   {
    "mecanismo": "licitacion",
    "tipo_licitacion": "LE",
