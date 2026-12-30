@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:00:34.454901-03:00",
+ "actualizado": "2026-12-30T13:00:34.924857-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
  "total_region": 55,
@@ -71,6 +71,36 @@
    "sin_detalle": false,
    "descripcion": "Se requiere adquirir adhesivos empavonados (impresión con diseño, blackout negro y blanco), artículos de señalética en trovicel y ruleta gráfica para el Depto. de Ciencias Sociales y Humanidades. El servicio debe incluir confección e instalación en dependencias de Coyhaique (Francisco Bilbao N°449 y Presidente Errázuriz N°532). Se podrá privilegiar el menor plazo ofertado que cumpla con lo especificado.",
    "motivo_ia": "Aplica por servicio de impresión publicitaria, señalética y gráfica afín a la producción visual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "1098710-305-COT26",
+   "nombre": "servicio de producción para actividad de observación del eclipse en Melinka",
+   "organismo": "SUBSECRETARIA DE CIENCIA, TECNOLOGIA, CONOCIMIENTO E INNOVACION",
+   "unidad": "SUBSECRETARIA DE CIENCIA, TECNOLOGIA, CONOCIMIENTO E INNOVACION",
+   "monto": 7200000,
+   "cierre_iso": "2027-01-05T15:00:00-03:00",
+   "publicacion": "30-12 12:43",
+   "publicacion_iso": "2026-12-30T12:43:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Servicio de producción de actividad pública de observación del eclipse solar anular en Melinka, región de Aysén, en el Estadio municipal de Guaitecas: pantalla, escenario, amplificación y soporte técnico. Según detalle adjunto."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=1098710-305-COT26",
+   "sin_detalle": false,
+   "descripcion": "Servicio de producción de actividad pública de observación del eclipse solar anular en Melinka, región de Aysén",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   }

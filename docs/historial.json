@@ -18,7 +18,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-30T07:00:34-03:00"
+  "adj_revisado_iso": "2026-12-30T13:00:34-03:00"
  },
  "4609-369-COT26": {
   "codigo": "4609-369-COT26",
@@ -75,7 +75,28 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=886182-328-COT26",
   "primera_vista_iso": "2026-12-29T14:27:06-03:00",
-  "ultima_activa_iso": "2026-12-30T12:00:34-03:00",
+  "ultima_activa_iso": "2026-12-30T13:00:34-03:00",
+  "removida_iso": null,
+  "estado_api": null,
+  "adj_nombre": null,
+  "adj_monto": null,
+  "adj_iso": null,
+  "adj_revisado_iso": null
+ },
+ "1098710-305-COT26": {
+  "codigo": "1098710-305-COT26",
+  "nombre": "servicio de producción para actividad de observación del eclipse en Melinka",
+  "organismo": "SUBSECRETARIA DE CIENCIA, TECNOLOGIA, CONOCIMIENTO E INNOVACION",
+  "unidad": "SUBSECRETARIA DE CIENCIA, TECNOLOGIA, CONOCIMIENTO E INNOVACION",
+  "monto": 7200000,
+  "cierre_iso": "2027-01-05T15:00:00-03:00",
+  "tipo": "OPORTUNIDAD",
+  "motivos": [
+   "Ventas y marketing"
+  ],
+  "link": "https://buscador.mercadopublico.cl/ficha?code=1098710-305-COT26",
+  "primera_vista_iso": "2026-12-30T13:00:34-03:00",
+  "ultima_activa_iso": "2026-12-30T13:00:34-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
