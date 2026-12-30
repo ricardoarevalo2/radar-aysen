@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T10:00:34.945807-03:00",
+ "actualizado": "2026-12-30T11:00:32.849976-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 60,
+ "total_region": 53,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,36 +19,6 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
-  {
-   "tipo": "POSIBLE",
-   "motivos": [
-    "iluminación"
-   ],
-   "nueva": true,
-   "codigo": "3797-609-COT26",
-   "nombre": "SERVICIO DE AUDIO, ILUMINACION Y PANTALLAS DE EXTERIOR DIA DE LA OVEJERIA ",
-   "organismo": "I MUNICIPALIDAD DE COCHRANE",
-   "unidad": "I MUNICIPALIDAD DE COCHRANE",
-   "monto": 5000000,
-   "cierre_iso": "2026-12-30T10:15:00-03:00",
-   "publicacion": "29-12 10:06",
-   "publicacion_iso": "2026-12-29T10:06:00-03:00",
-   "ofertas": 0,
-   "productos": [
-    [
-     "39121107",
-     "Sistemas de control de iluminación",
-     1,
-     "CONTRATACIÓN SERVICIO DE AUDIO, ILUMINACION Y PANTALLAS DE EXTERIOR DÍA 16 DE ENERO 2027 PARQUE COSTUMBRISTA DE COCHRANE DESDE LAS 09:00 A 02:00 HRS. SEGÚN ESPECIFICACIONES TECNICAS ADJUNTAS."
-    ]
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-609-COT26",
-   "sin_detalle": false,
-   "descripcion": "Según aprobación de decreto exento N°2690 de fecha 14 de diciembre de 2026, se precisa adquirir soporte técnico de audio, iluminación y pantallas modulares para el día 16 de enero de 2027 a contar de las 09:00 a 02:00 hrs. Para el correcto desarrollo y cumplimiento de la actividad “Día de la Ovejería 2027” financiada por programa “Transferencia para el Desarrollo del Turismo y Fomento Productivo de la comuna de Cochrane, Código BIP 40072539-0",
-   "motivo_ia": "",
-   "en_gracia": false,
-   "desaparecida_iso": ""
-  },
   {
    "tipo": "OPORTUNIDAD",
    "motivos": [
@@ -407,6 +377,24 @@
  ],
  "historial": [
   {
+   "codigo": "3797-609-COT26",
+   "nombre": "SERVICIO DE AUDIO, ILUMINACION Y PANTALLAS DE EXTERIOR DIA DE LA OVEJERIA ",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-30T10:15:00-03:00",
+   "tipo": "POSIBLE",
+   "motivos": [
+    "iluminación"
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-609-COT26",
+   "primera_vista_iso": "2026-12-29T11:00:38-03:00",
+   "removida_iso": "2026-12-30T11:00:32-03:00",
+   "estado_api": "",
+   "adj_nombre": null,
+   "adj_monto": null,
+   "adj_iso": null
+  },
+  {
    "codigo": "1692-702-COT26",
    "nombre": "ADQUISICIÓN DE 1 AIRE ACONDICIONADO PARA EL HOSPITAL DE COCHRANE",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE",
@@ -582,24 +570,6 @@
    ],
    "link": "https://buscador.mercadopublico.cl/ficha?code=723-36-COT26",
    "primera_vista_iso": "2026-12-22T12:00:36-03:00",
-   "removida_iso": "2026-12-23T12:00:38-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1182705-274-COT26",
-   "nombre": "SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "monto": 1250690,
-   "cierre_iso": "2026-12-23T11:00:00-03:00",
-   "tipo": "POSIBLE",
-   "motivos": [
-    "electricidad"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-274-COT26",
-   "primera_vista_iso": "2026-12-22T11:00:41-03:00",
    "removida_iso": "2026-12-23T12:00:38-03:00",
    "estado_api": "",
    "adj_nombre": null,

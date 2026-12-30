@@ -33,7 +33,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1250353-41-COT26",
   "primera_vista_iso": "2026-12-21T17:00:38-03:00",
-  "ultima_activa_iso": "2026-12-30T10:00:34-03:00",
+  "ultima_activa_iso": "2026-12-30T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": "",
   "adj_nombre": null,
@@ -62,27 +62,6 @@
   "adj_iso": null,
   "adj_revisado_iso": "2026-12-30T10:00:34-03:00"
  },
- "1182705-274-COT26": {
-  "codigo": "1182705-274-COT26",
-  "nombre": "SOLICITA COMPRA DE MANTENCION, RECARGA Y EXTINTORES NUEVOS PARA CFT AYSEN  - SOLICITUD N°0284",
-  "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-  "unidad": "FINANZAS",
-  "monto": 1250690,
-  "cierre_iso": "2026-12-23T11:00:00-03:00",
-  "tipo": "POSIBLE",
-  "motivos": [
-   "electricidad"
-  ],
-  "link": "https://buscador.mercadopublico.cl/ficha?code=1182705-274-COT26",
-  "primera_vista_iso": "2026-12-22T11:00:41-03:00",
-  "ultima_activa_iso": "2026-12-23T11:00:37-03:00",
-  "removida_iso": "2026-12-23T12:00:38-03:00",
-  "estado_api": "",
-  "adj_nombre": null,
-  "adj_monto": null,
-  "adj_iso": null,
-  "adj_revisado_iso": "2026-12-30T10:00:34-03:00"
- },
  "723-36-COT26": {
   "codigo": "723-36-COT26",
   "nombre": "SERVICIO DE MANTENCION DE AIRES ACONDICONADOS OFICINA SERCOTEC AYSEN",
@@ -102,7 +81,7 @@
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": "2026-12-30T05:00:32-03:00"
+  "adj_revisado_iso": "2026-12-30T11:00:32-03:00"
  },
  "1403-640-COT26": {
   "codigo": "1403-640-COT26",
@@ -266,7 +245,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1503534-2-COT26",
   "primera_vista_iso": "2026-12-28T19:00:35-03:00",
-  "ultima_activa_iso": "2026-12-30T10:00:34-03:00",
+  "ultima_activa_iso": "2026-12-30T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -288,12 +267,12 @@
   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-609-COT26",
   "primera_vista_iso": "2026-12-29T11:00:38-03:00",
   "ultima_activa_iso": "2026-12-30T10:00:34-03:00",
-  "removida_iso": null,
-  "estado_api": null,
+  "removida_iso": "2026-12-30T11:00:32-03:00",
+  "estado_api": "",
   "adj_nombre": null,
   "adj_monto": null,
   "adj_iso": null,
-  "adj_revisado_iso": null
+  "adj_revisado_iso": "2026-12-30T11:00:32-03:00"
  },
  "1403-647-COT26": {
   "codigo": "1403-647-COT26",
@@ -309,7 +288,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-647-COT26",
   "primera_vista_iso": "2026-12-29T18:00:32-03:00",
-  "ultima_activa_iso": "2026-12-30T10:00:34-03:00",
+  "ultima_activa_iso": "2026-12-30T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
@@ -330,7 +309,7 @@
   ],
   "link": "https://buscador.mercadopublico.cl/ficha?code=418-2000-COT26",
   "primera_vista_iso": "2026-12-29T18:00:32-03:00",
-  "ultima_activa_iso": "2026-12-30T10:00:34-03:00",
+  "ultima_activa_iso": "2026-12-30T11:00:32-03:00",
   "removida_iso": null,
   "estado_api": null,
   "adj_nombre": null,
