@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T13:00:34.924857-03:00",
+ "actualizado": "2026-12-30T14:00:35.226455-03:00",
  "empresa": "Santa María Radio y TV",
  "region": "Región de Aysén",
- "total_region": 55,
+ "total_region": 57,
  "rubros": {
   "80141600": "Ventas y marketing",
   "82101600": "Publicidad en medios no impresos",
@@ -71,6 +71,36 @@
    "sin_detalle": false,
    "descripcion": "Se requiere adquirir adhesivos empavonados (impresión con diseño, blackout negro y blanco), artículos de señalética en trovicel y ruleta gráfica para el Depto. de Ciencias Sociales y Humanidades. El servicio debe incluir confección e instalación en dependencias de Coyhaique (Francisco Bilbao N°449 y Presidente Errázuriz N°532). Se podrá privilegiar el menor plazo ofertado que cumpla con lo especificado.",
    "motivo_ia": "Aplica por servicio de impresión publicitaria, señalética y gráfica afín a la producción visual.",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "nueva": true,
+   "codigo": "3797-614-COT26",
+   "nombre": "Servicio de Producción Artística para actividad Festival del Rio 2027",
+   "organismo": "I MUNICIPALIDAD DE COCHRANE",
+   "unidad": "I MUNICIPALIDAD DE COCHRANE",
+   "monto": 5000000,
+   "cierre_iso": "2026-12-31T17:00:00-03:00",
+   "publicacion": "30-12 13:35",
+   "publicacion_iso": "2026-12-30T13:35:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1,
+     "Servicio de Producción Artística para actividad Festival del Rio 2027, a realizarse el día 09 de enero de 2027 entre las 18:00 y las 23:00 en Cochrane. La propuesta debe considerar los solicitado en Términos de Referencia adjunto."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=3797-614-COT26",
+   "sin_detalle": false,
+   "descripcion": "Adquirir servicio de “producción artística” para actividad 3: Festival del Rio del programa \"TRANSFERENCIA PARA EL DESARROLLO DEL TURISMO Y FOMENTO PRODUCTIVO DE LA COMUNA DE COCHRANE”. Aprobado según Decreto Exento N° 3181 de fecha 07/11/2025. Y sus modificaciones mediante Decreto Exento N° 2048 de fecha 22/09/2026, que aprueba Resolución Exenta N°2290 de fecha 22 de septiembre de 2026, del Gobierno Regional de Aysén, que APRUEBA LA REEVALUACIÓN DEL PROGRAMA TDTFP",
+   "motivo_ia": "",
    "en_gracia": false,
    "desaparecida_iso": ""
   },
