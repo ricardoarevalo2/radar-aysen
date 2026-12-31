@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-31T12:01:59.094934-03:00",
+ "actualizado": "2026-12-31T13:02:25.153595-03:00",
  "empresa": "Santa María Radio y TV",
- "total_chile": 3451,
- "total_aysen": 66,
+ "total_chile": 3506,
+ "total_aysen": 67,
  "filas": [
   {
    "mecanismo": "licitacion",
@@ -353,6 +353,41 @@
    ],
    "sin_detalle": false,
    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-230-LE26"
+  },
+  {
+   "mecanismo": "licitacion",
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Ventas y marketing"
+   ],
+   "motivo_ia": "",
+   "nueva": true,
+   "codigo": "2495-32-LP26",
+   "tipo_licitacion": "LP",
+   "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027",
+   "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+   "unidad": "DIRECCION DESARROLLO COMUNITARIO · Coyhaique",
+   "comuna": "Coyhaique",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "motivo_geo": "Región comprador: Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 272936000.0,
+   "moneda": "CLP",
+   "publicacion": "31-12 12:02",
+   "publicacion_iso": "2026-12-31T12:02:16.237000-03:00",
+   "cierre": "11-01 15:00",
+   "cierre_iso": "2027-01-11T15:00:00-03:00",
+   "estado": "Publicada",
+   "descripcion": "Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública para contratar el “SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027”. Esta iniciativa tiene por objeto ejecutar de manera integral la producción logística, técnica y operativa del evento. La Expo Patagonia 2027 se desarrollará durante cinco (5) jornadas continuas en el Parque Urbano Municipal de Coyhaique (sector Campos de Hielo, entre calles Simpson y Baquedano, con ingreso peatonal y vehicular por calle Campos de Hielo y salida por Ruta 243 hacia Baquedano), conforme a los horarios oficiales establecidos en las Bases de Postulación de Expositores: miércoles 10 y jueves 11 de febrero de 10:00 a 23:00 horas; y viernes 12, sábado 13 y domingo 14 de febrero de 10:00 a 02:00 horas (carpas de artesanía hasta las 20:00 horas, prorrogable). El contrato contempla la operación del escenario regional, su equipamiento técnico y la programación de artistas regionales durante las cinco (5) jornadas del evento (en bloque principal miércoles 10, jueves 11 y viernes 12, y en bloque diurno/vespertino sábado 13 y domingo 14 de febrero), más las jornadas previas de montaje diferenciado (lunes 8 y martes 9 de febrero) y posteriores de desmontaje, lavado y guardado coordinadas con la Inspección Técnica del Servicio (I.T.S.).",
+   "productos": [
+    [
+     "80141607",
+     "Producción de eventos",
+     1.0,
+     "Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública para contratar el “SERVICIO DE PRODUCCIÓN INTEGRAL EXPO PATAGONIA 2027”. Esta iniciativa tiene por objeto ejecutar de manera integral la producción logística, técnica y ope"
+    ]
+   ],
+   "sin_detalle": false,
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2495-32-LP26"
   }
  ],
  "historial": [
