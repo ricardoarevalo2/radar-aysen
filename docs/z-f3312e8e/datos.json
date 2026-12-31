@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:00:27.838158-03:00",
+ "actualizado": "2026-12-31T17:00:27.627058-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
  "total_region": 42,
@@ -24,7 +24,7 @@
    "motivos": [
     "aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "418-2006-COT26",
    "nombre": "COHM- BOMBA DE CONDENSADO PARA AIRE ACONDICIONADO 12B/36B",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
@@ -120,7 +120,7 @@
    "motivos": [
     "Gasfitería, calefacción y aire acondicionado"
    ],
-   "nueva": true,
+   "nueva": false,
    "codigo": "418-2007-COT26",
    "nombre": " COHM-SERVICIO DE INSPECCION PERIODICA CERTIFICACION Y OBTENCIÓN DE SELLO VERDE SEC PARA INSTALACIONES  DE GAS COSAM ADULTO HOSPITAL DE PUERTO AYSEN",
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
@@ -251,24 +251,6 @@
    "link": "https://buscador.mercadopublico.cl/ficha?code=4778-438-COT26",
    "primera_vista_iso": "2026-12-24T11:00:32-03:00",
    "removida_iso": "2026-12-25T11:00:29-03:00",
-   "estado_api": "",
-   "adj_nombre": null,
-   "adj_monto": null,
-   "adj_iso": null
-  },
-  {
-   "codigo": "1403-644-COT26",
-   "nombre": "COMPRA DE MATERIALES PARA OFICINAS DE ÁREA TÉCNICA REGIONAL",
-   "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-   "monto": 1085433,
-   "cierre_iso": "2026-12-24T17:00:00-03:00",
-   "tipo": "OPORTUNIDAD",
-   "motivos": [
-    "Cables eléctricos y accesorios"
-   ],
-   "link": "https://buscador.mercadopublico.cl/ficha?code=1403-644-COT26",
-   "primera_vista_iso": "2026-12-23T17:00:55-03:00",
-   "removida_iso": "2026-12-24T18:00:30-03:00",
    "estado_api": "",
    "adj_nombre": null,
    "adj_monto": null,
