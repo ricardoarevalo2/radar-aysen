@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-01T08:00:33.441126-03:00",
+ "actualizado": "2027-01-01T09:00:27.517902-03:00",
  "empresa": "Zeus Electricidad",
  "region": "Región de Aysén",
- "total_region": 38,
+ "total_region": 40,
  "rubros": {
   "25172700": "Aire acondicionado",
   "25173900": "Componentes eléctricos",
@@ -19,6 +19,36 @@
   "39121400": "Conectores, enchufes y terminales"
  },
  "filas": [
+  {
+   "tipo": "OPORTUNIDAD",
+   "motivos": [
+    "Gasfitería, calefacción y aire acondicionado"
+   ],
+   "nueva": true,
+   "codigo": "620956-1-COT27",
+   "nombre": "SERVICO DE CALDERERO Y MANTENCIONES MENORES DE INFRAESTRUTURA CF",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+   "unidad": "Complejo Fronterizo Jeinimeni",
+   "monto": 1350000,
+   "cierre_iso": "2027-01-02T10:00:00-03:00",
+   "publicacion": "01-01 08:26",
+   "publicacion_iso": "2027-01-01T08:26:00-03:00",
+   "ofertas": 0,
+   "productos": [
+    [
+     "72102301",
+     "Supervisión de instalación, ajuste o mantenimiento de calderas",
+     1,
+     "Se requiere cotizar servicio de calderero y mantenciones menores  de la infraestructura, para el complejo fronterizo jeinimeni, de la ciudad de chile chico, region de aysen, por el perido de un mes ENERO 2027, se adjunta especificaciones tecnicas."
+    ]
+   ],
+   "link": "https://buscador.mercadopublico.cl/ficha?code=620956-1-COT27",
+   "sin_detalle": false,
+   "descripcion": "Se rquiere  cotizar  servicio  de calderero  y mantenciones menores de infraestruturas, para  el complejo fronterizo jeinmeni, ubicado  en camino internacional sin numero, de la ciudad de chile chico, region de aysen,  el un periodo de enero 2027.",
+   "motivo_ia": "",
+   "en_gracia": false,
+   "desaparecida_iso": ""
+  },
   {
    "tipo": "POSIBLE",
    "motivos": [
